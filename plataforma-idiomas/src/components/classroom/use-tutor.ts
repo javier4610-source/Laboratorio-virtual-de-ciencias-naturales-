@@ -145,7 +145,7 @@ export function useTutor({ onFinal }: { onFinal?: (turn: TutorTurn, item: TutorI
   );
 
   const start = useCallback(
-    (cfg: { language: ConversationInfo["language"]; level: ConversationInfo["level"]; variant: string; nativeLanguage: string }) => {
+    (cfg: { language: ConversationInfo["language"]; level: ConversationInfo["level"]; variant: string; nativeLanguage: string; scenario?: string }) => {
       setItems([]);
       setControl(null);
       setStats({ turns: 0, errorsAddressed: 0, errorsResolved: 0 });

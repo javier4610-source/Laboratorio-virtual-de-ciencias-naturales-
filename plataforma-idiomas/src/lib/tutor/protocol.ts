@@ -20,6 +20,8 @@ export type TutorRequest =
       level: CefrLevel;
       variant: string;
       nativeLanguage: string;
+      /** Roleplay: slug del escenario. */
+      scenario?: string;
     }
   | { kind: "message"; conversationId: string; text: string; modality: "text" | "voice"; sttConfidence?: number }
   | { kind: "reveal"; conversationId: string };

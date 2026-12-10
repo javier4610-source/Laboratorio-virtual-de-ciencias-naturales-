@@ -22,7 +22,10 @@
     "predev": "node scripts/comprobar-dependencias.mjs",
     "prebuild": "node scripts/comprobar-dependencias.mjs",
     "prestart": "node scripts/comprobar-dependencias.mjs",
-    "verificar:gramatica": "tsx scripts/verificar-gramatica.ts"
+    "verificar:gramatica": "tsx scripts/verificar-gramatica.ts",
+    "roleplay:sql": "tsx scripts/escenarios-sql.ts",
+    "verificar:roleplay": "tsx scripts/verificar-roleplay.ts",
+    "verificar:roleplay-db": "bash supabase/tests/probar_roleplay.sh"
   },
   "engines": {
     "node": ">=20.9"

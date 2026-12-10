@@ -9,6 +9,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
+import { Check, Circle, Drama, Flag, RotateCcw } from "lucide-react";
+import { explain } from "@/lib/grammar/types";
+import type { Scenario } from "@/lib/roleplay/scenarios";
 import { AlertCircle, BookOpen, BookOpenCheck, BookmarkCheck, BookmarkPlus, GraduationCap, Layers, Moon, Plus, Sun } from "lucide-react";
 import type { CefrLevel, TargetLanguage, TutorTurn, Utterance } from "@/lib/tutor/schema";
 import type { EngineName } from "@/lib/tutor/protocol";
@@ -40,11 +43,13 @@ interface Props {
   capabilities: Capabilities;
   initialLanguage: TargetLanguage;
   initialLevel: CefrLevel;
+  /** Simulador de roleplay: la conversación es una escena con objetivos. */
+  scenario?: Scenario | null;
 }
 
 const DEFAULT_RATE: Record<CefrLevel, SpeechRate> = { A0: 0.75, A1: 0.75, A2: 1, B1: 1, B2: 1, C1: 1.25, C2: 1.25 };
 
-export function Classroom({ capabilities, initialLanguage, initialLevel }: Props) {
+export function Classroom({ capabilities, initialLanguage, initialLevel, scenario = null }: Props) {
   const [language, setLanguage] = useState<TargetLanguage>(initialLanguage);
   const [level, setLevel] = useState<CefrLevel>(initialLevel);
   const [explainIn, setExplainIn] = useState(LANGUAGES[initialLanguage].defaultNative);
@@ -89,8 +94,8 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
     speech.stop();
     firstTurn.current = true;
     setVocabulary([]);
-    void start({ language, level, variant: LANGUAGES[language].variant, nativeLanguage: explainIn });
-  }, [language, level, explainIn, start, speech]);
+    void start({ language, level, variant: LANGUAGES[language].variant, nativeLanguage: explainIn, scenario: scenario?.slug });
+  }, [language, level, explainIn, start, speech, scenario]);
 
   // Nueva conversación al cambiar de idioma, nivel o idioma de explicación.
   useEffect(() => {
@@ -111,6 +116,12 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
   const lastTutorId = [...tutor.items].reverse().find((i) => i.kind === "tutor")?.id;
   const feedbackLang = tutor.conversation?.feedbackLanguage ?? explainIn;
 
+  // Roleplay: objetivos cumplidos hasta ahora y fin de la escena.
+  const finalTurns = tutor.items.flatMap((i) => (i.kind === "tutor" && i.turn ? [i.turn] : []));
+  const objectivesMet = new Set(finalTurns.flatMap((t) => t.pedagogy.objectives_met));
+  const sceneEnded = !!scenario && finalTurns.at(-1)?.pedagogy.next_action === "end_scenario";
+  const sceneTurns = Math.max(0, finalTurns.length - 1);
+
   return (
     <TooltipProvider>
       <div className="flex h-dvh flex-col bg-background">
@@ -126,6 +137,7 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
           onLevel={setLevel}
           onExplainIn={setExplainIn}
           onNew={startConversation}
+          scenario={scenario}
         />
 
         <div className="mx-auto grid w-full max-w-6xl flex-1 grid-cols-1 gap-6 overflow-hidden px-4 lg:grid-cols-[minmax(0,1fr)_300px]">
@@ -140,6 +152,9 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
                 </div>
                 <button type="button" onClick={tutor.dismissNotice} className="text-muted-foreground hover:text-foreground" aria-label="Cerrar aviso">×</button>
               </div>
+            )}
+            {scenario && (
+              <ScenarioBrief scenario={scenario} explainIn={explainIn} met={objectivesMet} turns={sceneTurns} />
             )}
             <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto py-6 pr-1" aria-live="polite" data-testid="chat">
               {tutor.items.map((item) =>
@@ -163,6 +178,17 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
                   />
                 ),
               )}
+              {scenario && sceneEnded && (
+                <SceneEnd
+                  scenario={scenario}
+                  explainIn={explainIn}
+                  met={objectivesMet}
+                  turns={sceneTurns}
+                  stats={tutor.stats}
+                  language={language}
+                  onAgain={startConversation}
+                />
+              )}
             </div>
 
             <div className="pb-4">
@@ -171,19 +197,25 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
                   <AlertCircle className="size-4 text-warning" /> {notice}
                 </p>
               )}
-              <Composer
-                ref={composerRef}
-                disabled={tutor.busy || !tutor.conversation}
-                awaitingRetry={tutor.awaitingRetry}
-                language={language}
-                variant={info.variant}
-                serverStt={capabilities.serverStt}
-                onSend={(t, modality, confidence) => {
-                  speech.stop();
-                  void tutor.send(t, modality, confidence);
-                }}
-                onNotice={setNotice}
-              />
+              {sceneEnded ? (
+                <p className="rounded-xl border border-border bg-muted/50 px-4 py-3 text-center text-sm text-muted-foreground" data-testid="scene-closed">
+                  La escena ha terminado: repítela para practicar otra vez o elige otra situación.
+                </p>
+              ) : (
+                <Composer
+                  ref={composerRef}
+                  disabled={tutor.busy || !tutor.conversation}
+                  awaitingRetry={tutor.awaitingRetry}
+                  language={language}
+                  variant={info.variant}
+                  serverStt={capabilities.serverStt}
+                  onSend={(t, modality, confidence) => {
+                    speech.stop();
+                    void tutor.send(t, modality, confidence);
+                  }}
+                  onNotice={setNotice}
+                />
+              )}
               <p className="mt-2 text-center text-xs text-muted-foreground">
                 Enter para enviar · Mayús+Enter para nueva línea · Pasa el cursor sobre una palabra para ver su significado
               </p>
@@ -192,6 +224,7 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
 
           {/* Panel lateral */}
           <aside className="hidden min-h-0 space-y-4 overflow-y-auto py-6 lg:block" aria-label="Ajustes y progreso">
+            {scenario && <PhrasesPanel scenario={scenario} language={language} onPick={(p) => composerRef.current?.fill(p.replace(/…+/g, ""))} />}
             <SettingsPanel settings={settings} update={updateSettings} language={language} level={level} />
             <SessionPanel stats={tutor.stats} attempt={tutor.awaitingRetry ? tutor.control : null} />
             <VocabularyPanel items={vocabulary} language={language} level={level} accounts={capabilities.accounts} />
@@ -205,10 +238,11 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
 // ---------------------------------------------------------------------------
 
 function Header({
-  language, level, explainIn, engine, onLanguage, onLevel, onExplainIn, onNew,
+  language, level, explainIn, engine, onLanguage, onLevel, onExplainIn, onNew, scenario,
 }: {
   language: TargetLanguage; level: CefrLevel; explainIn: string; engine: EngineName;
   onLanguage: (l: TargetLanguage) => void; onLevel: (l: CefrLevel) => void; onExplainIn: (l: string) => void; onNew: () => void;
+  scenario: Scenario | null;
 }) {
   const { resolvedTheme, setTheme } = useTheme();
   const select = "h-9 rounded-lg border border-border bg-card px-2.5 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
@@ -218,6 +252,7 @@ function Header({
         <Link href="/" className="mr-2 flex items-center gap-2 font-serif text-lg font-semibold tracking-tight">
           <GraduationCap className="size-5 text-primary" /> Academia Lía
         </Link>
+        {scenario && <span className="text-sm font-medium text-muted-foreground">Roleplay</span>}
         <label className="sr-only" htmlFor="lang">Idioma que estudias</label>
         <select id="lang" className={select} value={language} onChange={(e) => onLanguage(e.target.value as TargetLanguage)} data-testid="language-select">
           {Object.values(LANGUAGES).map((l) => (
@@ -256,9 +291,25 @@ function Header({
           <Button asChild variant="ghost" size="sm">
             <Link href={`/gramatica?lang=${language}`} data-testid="grammar-link"><BookOpenCheck /> Gramática</Link>
           </Button>
-          <Button variant="outline" size="sm" onClick={onNew}>
-            <Plus /> Nueva conversación
-          </Button>
+          {scenario ? (
+            <>
+              <Button asChild variant="ghost" size="sm">
+                <Link href={`/roleplay?lang=${language}`} data-testid="scenarios-link"><Drama /> Escenas</Link>
+              </Button>
+              <Button variant="outline" size="sm" onClick={onNew} data-testid="restart-scene">
+                <RotateCcw /> Repetir escena
+              </Button>
+            </>
+          ) : (
+            <>
+              <Button asChild variant="ghost" size="sm">
+                <Link href={`/roleplay?lang=${language}`} data-testid="roleplay-link"><Drama /> Roleplay</Link>
+              </Button>
+              <Button variant="outline" size="sm" onClick={onNew}>
+                <Plus /> Nueva conversación
+              </Button>
+            </>
+          )}
           <Button
             variant="ghost"
             size="icon-sm"
@@ -526,6 +577,92 @@ function VocabularyPanel({
       <Link href={`/vocabulario?lang=${language}&nivel=${level}`} className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
         <Layers className="size-4" /> Ir al repaso
       </Link>
+    </Panel>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Roleplay
+
+function ScenarioBrief({ scenario, explainIn, met, turns }: { scenario: Scenario; explainIn: string; met: Set<string>; turns: number }) {
+  return (
+    <section className="mt-4 rounded-xl border border-border bg-card p-4 shadow-sm" data-testid="scenario-brief">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h1 className="font-serif text-xl font-semibold tracking-tight">{explain(scenario.title, explainIn)}</h1>
+        <span className="text-xs tabular-nums text-muted-foreground" data-testid="scenario-turns">
+          Turno {Math.min(turns, scenario.maxTurns)} / {scenario.maxTurns}
+        </span>
+      </div>
+      <p className="mt-1 text-sm text-muted-foreground">
+        {explain(scenario.setting, explainIn)} Lía: <strong className="font-medium text-foreground">{explain(scenario.tutorRole, explainIn)}</strong>
+        {" · "}Tú: <strong className="font-medium text-foreground">{explain(scenario.learnerRole, explainIn)}</strong>
+      </p>
+      <ol className="mt-3 flex flex-wrap gap-2" aria-label="Objetivos de la escena">
+        {scenario.objectives.map((o) => {
+          const done = met.has(o.id);
+          return (
+            <li
+              key={o.id}
+              className={cn("flex items-center gap-1.5 rounded-full px-3 py-1 text-sm", done ? "bg-success/10 text-success" : "bg-muted text-muted-foreground")}
+              data-testid="scenario-objective"
+              data-met={done}
+            >
+              {done ? <Check className="size-3.5" /> : <Circle className="size-3.5" />} {explain(o.description, explainIn)}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}
+
+function SceneEnd({
+  scenario, explainIn, met, turns, stats, language, onAgain,
+}: {
+  scenario: Scenario; explainIn: string; met: Set<string>; turns: number;
+  stats: ReturnType<typeof useTutor>["stats"]; language: TargetLanguage; onAgain: () => void;
+}) {
+  const done = scenario.objectives.filter((o) => met.has(o.id)).length;
+  const all = done === scenario.objectives.length;
+  return (
+    <section className="rounded-2xl border border-primary/30 bg-primary/5 p-5 text-center" data-testid="scene-end">
+      <Flag className="mx-auto size-6 text-primary" />
+      <h2 className="mt-2 font-serif text-2xl font-semibold">{all ? "¡Escena superada!" : "Fin de la escena"}</h2>
+      <p className="mt-1 text-muted-foreground" data-testid="scene-score">
+        {done} de {scenario.objectives.length} objetivos · {turns} {turns === 1 ? "turno" : "turnos"} · {stats.errorsResolved} de {stats.errorsAddressed} correcciones resueltas
+      </p>
+      {!all && (
+        <p className="mt-2 text-sm">
+          Te faltó: {scenario.objectives.filter((o) => !met.has(o.id)).map((o) => explain(o.description, explainIn).toLowerCase()).join(" · ")}
+        </p>
+      )}
+      <div className="mt-4 flex flex-wrap justify-center gap-3">
+        <Button onClick={onAgain} data-testid="scene-again"><RotateCcw /> Repetir escena</Button>
+        <Button asChild variant="outline"><Link href={`/roleplay?lang=${language}`}><Drama /> Otra escena</Link></Button>
+      </div>
+    </section>
+  );
+}
+
+function PhrasesPanel({ scenario, language, onPick }: { scenario: Scenario; language: TargetLanguage; onPick: (p: string) => void }) {
+  return (
+    <Panel title="Frases útiles" testId="phrases-panel">
+      <ul className="space-y-1.5">
+        {scenario.phrases[language].map((p) => (
+          <li key={p}>
+            <button
+              type="button"
+              onClick={() => onPick(p)}
+              lang={language}
+              className={cn("w-full rounded-md px-2 py-1 text-left text-sm hover:bg-muted", language === "zh" && "font-cjk")}
+              title="Escribir en el cuadro de mensaje"
+            >
+              {p}
+            </button>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 text-xs text-muted-foreground">Toca una frase para empezar a escribirla. Completa los «…».</p>
     </Panel>
   );
 }

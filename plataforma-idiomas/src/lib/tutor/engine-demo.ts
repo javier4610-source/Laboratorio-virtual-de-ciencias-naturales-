@@ -11,6 +11,7 @@
 import type { DetectedError, TargetLanguage, TutorTurn, Utterance } from "./schema";
 import type { SessionContextInput, TurnControl } from "./prompt";
 import type { DeepPartial } from "./protocol";
+import { ACK, objectivesIn, ROLEPLAY_DEMO } from "@/lib/roleplay/demo-script";
 
 // ---------------------------------------------------------------------------
 // Utilidades para escribir el guion
@@ -389,7 +390,9 @@ export function runDemoTurn(args: DemoArgs): TutorTurn {
   const { control } = args;
   const msg = args.input.message;
 
-  const base = (partial: Pick<TutorTurn, "learner_input" | "feedback" | "reply"> & { next: TutorTurn["pedagogy"]["next_action"] }): TutorTurn => ({
+  const base = (
+    partial: Pick<TutorTurn, "learner_input" | "feedback" | "reply"> & { next: TutorTurn["pedagogy"]["next_action"]; objectives?: string[] },
+  ): TutorTurn => ({
     schema_version: "1.0",
     learner_input: partial.learner_input,
     feedback: partial.feedback,
@@ -399,23 +402,42 @@ export function runDemoTurn(args: DemoArgs): TutorTurn {
       next_action: partial.next,
       level_fit: { within_level: true, above_level_items: [] },
       can_do_evidence: [],
-      objectives_met: [],
+      objectives_met: partial.objectives ?? [],
     },
     speech: { rate: args.speechRate, style: partial.feedback?.errors.length ? "encouraging" : "warm" },
     memory_updates: [],
   });
 
+  // Roleplay: Lía habla en su papel y avanza por los objetivos de la escena.
+  const scenario = args.input.session.mode === "roleplay" ? args.input.session.scenario : null;
+  const roleplay = scenario?.slug ? ROLEPLAY_DEMO[scenario.slug]?.[lang] : undefined;
+
   if (msg.sessionStart) {
     return base({
       learner_input: { understood: true, used_native_language: false, is_correct: true, is_retry_successful: null },
       feedback: null,
-      reply: script.greeting,
+      reply: roleplay ? roleplay.opening : script.greeting,
       next: "continue",
     });
   }
 
   const errors = detectErrors(script, msg.text);
-  const nextReply = script.replies[args.tutorTurnsSoFar % script.replies.length];
+  let nextReply = script.replies[args.tutorTurnsSoFar % script.replies.length];
+  let next: TutorTurn["pedagogy"]["next_action"] = "continue";
+  let objectives: string[] = [];
+  if (roleplay && scenario) {
+    const pending = scenario.objectives.filter((o) => !o.met).map((o) => o.id);
+    objectives = objectivesIn(roleplay, msg.text, pending);
+    const remaining = pending.filter((id) => !objectives.includes(id));
+    const ack = objectives.length ? [ACK[lang]] : [];
+    if (!remaining.length || scenario.turnsUsed + 1 >= scenario.maxTurns) {
+      nextReply = [...ack, ...roleplay.closing];
+      next = "end_scenario";
+    } else {
+      // Primer elemento: lo que sustituye el «¡Ahora sí!» tras un reintento.
+      nextReply = [ack[0] ?? ACK[lang], roleplay.nudges[remaining[0]]];
+    }
+  }
 
   if (errors.length) {
     // Si es el mismo error pendiente, conserva su id para que el servidor escale la revelación.
@@ -453,16 +475,18 @@ export function runDemoTurn(args: DemoArgs): TutorTurn {
         reveal_level: "none",
         model_answer: null,
       },
-      reply: [script.success, ...nextReply.slice(1)],
-      next: "continue",
+      reply: roleplay ? nextReply : [script.success, ...nextReply.slice(1)],
+      next,
+      objectives,
     });
   }
 
   return base({
     learner_input: { understood: true, used_native_language: false, is_correct: true, is_retry_successful: null },
     feedback: null,
-    reply: nextReply,
-    next: "continue",
+    reply: roleplay && next !== "end_scenario" && !objectives.length ? nextReply.slice(1) : nextReply,
+    next,
+    objectives,
   });
 }
 

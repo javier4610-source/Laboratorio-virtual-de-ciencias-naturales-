@@ -19,6 +19,7 @@ export default function Home() {
         <nav className="flex items-center gap-5 text-sm font-medium">
           <Link href="/vocabulario" className="text-muted-foreground hover:text-foreground">Vocabulario</Link>
           <Link href="/gramatica" className="text-muted-foreground hover:text-foreground">Gramática</Link>
+          <Link href="/roleplay" className="text-muted-foreground hover:text-foreground">Roleplay</Link>
           <Link href="/aula" className="text-primary hover:underline">Entrar al aula</Link>
         </nav>
       </header>

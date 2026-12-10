@@ -10,6 +10,7 @@ Proyecto independiente dentro de este repositorio (no comparte código ni build 
 | 4 · Población del banco léxico | ✅ | [`docs/04-poblacion-lexico.md`](docs/04-poblacion-lexico.md) · [`scripts/lexico/`](scripts/lexico) · [`src/lib/lexico/`](src/lib/lexico) |
 | 5 · Entrenador de vocabulario (FSRS) | ✅ | [`docs/05-entrenador-vocabulario.md`](docs/05-entrenador-vocabulario.md) · [`src/lib/srs/`](src/lib/srs) · [`src/components/vocabulary/`](src/components/vocabulary) · `/vocabulario` |
 | 6 · Práctica de gramática | ✅ | [`docs/06-practica-gramatica.md`](docs/06-practica-gramatica.md) · [`src/lib/grammar/`](src/lib/grammar) · [`src/components/grammar/`](src/components/grammar) · `/gramatica` |
+| 7 · Simulador de roleplay | ✅ | [`docs/07-simulador-roleplay.md`](docs/07-simulador-roleplay.md) · [`src/lib/roleplay/`](src/lib/roleplay) · `/roleplay` |
 
 ## Ejecutar el aula
 
@@ -30,6 +31,7 @@ npm run verificar:claude   # camino real de Claude contra una API simulada (requ
 npm run verificar:lexico   # pipeline del banco léxico (unidades + Batches API simulada)
 npm run verificar:srs      # entrenador de vocabulario: FSRS, corrección, sesión, modo local y servidor simulado
 npm run verificar:gramatica # práctica de gramática: contenido, corrección por fragmentos y retroalimentación en 4 pasos
+npm run verificar:roleplay  # simulador de roleplay: guion, objetivos, cierre de escena y migración al día
 npm run build && npm run test:e2e   # pruebas de navegador (Playwright) en modo demostración
 npm run verificar:db       # aplica las migraciones en un PostgreSQL local con pgvector y ejecuta la prueba de humo
 npm run verificar:entrenador-db  # lo anterior + funciones SQL del entrenador con RLS

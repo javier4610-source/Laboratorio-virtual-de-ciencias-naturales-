@@ -28,6 +28,8 @@ import {
 class TutorEngineError extends Error {}
 import { runDemoTurn, streamDemoTurn } from "@/lib/tutor/engine-demo";
 import { CefrLevel, TargetLanguage, type TutorTurn } from "@/lib/tutor/schema";
+import { scenarioBySlug } from "@/lib/roleplay/scenarios";
+import { sessionFor } from "@/lib/roleplay/session";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -39,6 +41,7 @@ const RequestSchema = z.discriminatedUnion("kind", [
     level: CefrLevel,
     variant: z.string().regex(/^[a-z]{2}-[A-Z]{2}$/),
     nativeLanguage: z.string().regex(/^[a-z]{2,3}$/),
+    scenario: z.string().refine((slug) => scenarioBySlug(slug) !== null, "Escenario desconocido").optional(),
   }),
   z.object({
     kind: z.literal("message"),
@@ -74,7 +77,7 @@ export async function POST(req: Request) {
   const r = body.data;
 
   if (r.kind === "start") {
-    conv = await store.create({ userId, language: r.language, variant: r.variant, level: r.level, nativeLanguage: r.nativeLanguage });
+    conv = await store.create({ userId, language: r.language, variant: r.variant, level: r.level, nativeLanguage: r.nativeLanguage, scenario: r.scenario ?? null });
     sessionStart = true;
   } else {
     conv = await store.get(r.conversationId, userId);
@@ -177,7 +180,7 @@ async function runTurn(a: TurnArgs) {
       speechRateOverride: conv.settings.speechRateOverride,
       displayName: conv.settings.displayName,
     },
-    session: { mode: "free_talk" },
+    session: sessionFor({ scenario: conv.scenario, nativeLanguage: conv.nativeLanguage, objectivesMet: conv.state.objectivesMet, tutorTurns: conv.tutorTurns }),
     retry: {
       pendingErrorIds: conv.state.pending.map((p) => p.id),
       pendingErrors: conv.state.pending,
@@ -224,7 +227,7 @@ async function runTurn(a: TurnArgs) {
     speechRate,
     grammarCodes: new Set(extras.grammarCatalog.map((g) => g.code)),
     canDoCodes: new Set(extras.canDoTargets.map((c) => c.code)),
-    scenarioObjectiveIds: new Set<string>(),
+    scenarioObjectiveIds: new Set((input.session.scenario?.objectives ?? []).map((o) => o.id)),
   };
 
   let errors: string[] = [];

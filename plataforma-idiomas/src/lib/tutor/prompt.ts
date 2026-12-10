@@ -61,6 +61,8 @@ export interface SessionContextInput {
     mode: SessionMode;
     lessonFocus?: { code: string; title: string } | null;
     scenario?: {
+      /** Identificador del escenario (roleplay_scenarios.slug). */
+      slug?: string;
       title: string;
       setting: string;
       tutorRole: string;

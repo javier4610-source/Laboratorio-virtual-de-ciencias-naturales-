@@ -39,6 +39,8 @@ export interface ConversationRecord {
   tutorTurns: number;
   lastLearnerText: string | null;
   lastLearnerMessageId: string | null;
+  /** Roleplay: slug del escenario (null en conversación libre). */
+  scenario: string | null;
 }
 
 export interface KnownErrorPattern {
@@ -69,6 +71,7 @@ export interface CreateConversation {
   variant: string;
   level: CefrLevel;
   nativeLanguage: string;
+  scenario?: string | null;
 }
 
 export interface ConversationStore {
@@ -127,6 +130,7 @@ export class MemoryStore implements ConversationStore {
     const conv: ConversationRecord = {
       id: crypto.randomUUID(),
       ...init,
+      scenario: init.scenario ?? null,
       settings: { ...DEFAULT_SETTINGS },
       state: initialTurnState(),
       memory: {},
@@ -234,13 +238,26 @@ export class SupabaseStore implements ConversationStore {
     }
     const level = enrollment.current_level as CefrLevel;
 
+    let scenarioId: string | null = null;
+    if (init.scenario) {
+      const { data: sc, error: scError } = await this.db
+        .from("roleplay_scenarios")
+        .select("id")
+        .eq("slug", init.scenario)
+        .maybeSingle();
+      if (scError) throw scError;
+      if (!sc) throw new Error(`El escenario «${init.scenario}» no está en la base de datos: aplica las migraciones pendientes`);
+      scenarioId = sc.id as string;
+    }
+
     const { data: conv, error } = await this.db
       .from("conversations")
       .insert({
         user_id: init.userId,
         enrollment_id: enrollment.id,
         language_code: init.language,
-        mode: "free_talk",
+        mode: scenarioId ? "roleplay" : "free_talk",
+        scenario_id: scenarioId,
         level_at_start: level,
       })
       .select("id")
@@ -268,6 +285,7 @@ export class SupabaseStore implements ConversationStore {
       tutorTurns: 0,
       lastLearnerText: null,
       lastLearnerMessageId: null,
+      scenario: scenarioId ? init.scenario! : null,
     };
   }
 
@@ -275,7 +293,7 @@ export class SupabaseStore implements ConversationStore {
     if (!userId) return null;
     const { data: c } = await this.db
       .from("conversations")
-      .select("id, user_id, language_code, level_at_start, turn_state, enrollments(target_variant, current_level)")
+      .select("id, user_id, language_code, level_at_start, turn_state, enrollments(target_variant, current_level), roleplay_scenarios(slug)")
       .eq("id", id)
       .eq("user_id", userId)
       .maybeSingle();
@@ -316,6 +334,7 @@ export class SupabaseStore implements ConversationStore {
       tutorTurns: count ?? 0,
       lastLearnerText: (lastLearner?.content_text as string) ?? null,
       lastLearnerMessageId: (lastLearner?.id as string) ?? null,
+      scenario: ((Array.isArray(c.roleplay_scenarios) ? c.roleplay_scenarios[0] : c.roleplay_scenarios) as Row | null)?.slug as string ?? null,
     };
   }
 

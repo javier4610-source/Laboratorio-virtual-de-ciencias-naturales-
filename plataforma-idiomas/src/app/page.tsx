@@ -16,7 +16,10 @@ export default function Home() {
         <span className="flex items-center gap-2 font-serif text-xl font-semibold tracking-tight">
           <GraduationCap className="size-6 text-primary" /> Academia Lía
         </span>
-        <Link href="/aula" className="text-sm font-medium text-primary hover:underline">Entrar al aula</Link>
+        <nav className="flex items-center gap-5 text-sm font-medium">
+          <Link href="/vocabulario" className="text-muted-foreground hover:text-foreground">Vocabulario</Link>
+          <Link href="/aula" className="text-primary hover:underline">Entrar al aula</Link>
+        </nav>
       </header>
 
       <main className="mx-auto max-w-6xl px-6 pb-20">

@@ -1,7 +1,7 @@
 {
   "name": "plataforma-idiomas",
   "private": true,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Academia digital de idiomas (EN · FR · ES · ZH), A0 → C2, con tutora IA «Lía».",
   "type": "module",
   "scripts": {
@@ -16,7 +16,9 @@
     "verificar:claude": "tsx scripts/verificar-claude-simulado.ts",
     "lexico": "tsx scripts/lexico/lexico.ts",
     "verificar:lexico": "tsx scripts/verificar-lexico.ts",
-    "lexico:ejecutar": "tsx scripts/lexico/ejecutar.ts"
+    "lexico:ejecutar": "tsx scripts/lexico/ejecutar.ts",
+    "verificar:srs": "tsx scripts/verificar-srs.ts && tsx --conditions=react-server scripts/verificar-srs-servidor.ts",
+    "verificar:entrenador-db": "bash supabase/tests/probar_entrenador.sh"
   },
   "engines": {
     "node": ">=20.9"
@@ -41,6 +43,7 @@
     "react-dom": "^19.3.1",
     "server-only": "^0.0.1",
     "tailwind-merge": "^3.7.3",
+    "ts-fsrs": "5.4.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {

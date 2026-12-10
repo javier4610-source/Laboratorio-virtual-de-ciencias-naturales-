@@ -9,7 +9,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
-import { AlertCircle, BookOpen, GraduationCap, Moon, Plus, Sun } from "lucide-react";
+import { AlertCircle, BookOpen, BookmarkCheck, BookmarkPlus, GraduationCap, Layers, Moon, Plus, Sun } from "lucide-react";
 import type { CefrLevel, TargetLanguage, TutorTurn, Utterance } from "@/lib/tutor/schema";
 import type { EngineName } from "@/lib/tutor/protocol";
 import { useSpeech, type SpeechRate } from "@/lib/speech/use-speech";
@@ -20,6 +20,8 @@ import { Switch } from "@/components/ui/switch";
 import { Segmented } from "@/components/ui/segmented";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
+import { LocalSrsStore } from "@/lib/srs/local-store";
+import { tonesFromMarked } from "@/lib/srs/content";
 import { useTutor, type TutorItem } from "./use-tutor";
 import { useClassroomSettings, type ClassroomSettings } from "./settings";
 import { UtteranceView } from "./utterance-view";
@@ -192,7 +194,7 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
           <aside className="hidden min-h-0 space-y-4 overflow-y-auto py-6 lg:block" aria-label="Ajustes y progreso">
             <SettingsPanel settings={settings} update={updateSettings} language={language} level={level} />
             <SessionPanel stats={tutor.stats} attempt={tutor.awaitingRetry ? tutor.control : null} />
-            <VocabularyPanel items={vocabulary} language={language} />
+            <VocabularyPanel items={vocabulary} language={language} level={level} accounts={capabilities.accounts} />
           </aside>
         </div>
       </div>
@@ -248,6 +250,9 @@ function Header({
           ) : (
             <Badge tone="accent" data-testid="engine-badge">Tutora IA</Badge>
           )}
+          <Button asChild variant="ghost" size="sm">
+            <Link href={`/vocabulario?lang=${language}&nivel=${level}`} data-testid="trainer-link"><Layers /> Vocabulario</Link>
+          </Button>
           <Button variant="outline" size="sm" onClick={onNew}>
             <Plus /> Nueva conversación
           </Button>
@@ -447,7 +452,43 @@ function SessionPanel({ stats, attempt }: { stats: { turns: number; errorsAddres
   );
 }
 
-function VocabularyPanel({ items, language }: { items: TutorTurn["vocabulary_spotlight"]; language: TargetLanguage }) {
+function VocabularyPanel({
+  items, language, level, accounts,
+}: { items: TutorTurn["vocabulary_spotlight"]; language: TargetLanguage; level: CefrLevel; accounts: boolean }) {
+  const [saved, setSaved] = useState<Record<string, string>>({});
+
+  const add = async (v: TutorTurn["vocabulary_spotlight"][number]) => {
+    let message: string;
+    try {
+      if (accounts) {
+        const res = await fetch("/api/vocabulario/palabras", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ language, lemma: v.lemma }),
+        });
+        const body = (await res.json().catch(() => ({}))) as { message?: string; error?: string };
+        message = body.message ?? body.error ?? `Error ${res.status}`;
+      } else {
+        const zh = language === "zh";
+        message = new LocalSrsStore(window.localStorage).addWord(language, {
+          lemma: v.lemma,
+          lemmaAlt: null,
+          pos: v.part_of_speech,
+          gender: null,
+          level,
+          phonetic: v.phonetic,
+          tones: zh ? tonesFromMarked(v.phonetic, Array.from(v.lemma).length) : null,
+          translations: v.gloss ? [v.gloss] : [],
+          definition: null,
+          example: null,
+        }).message;
+      }
+    } catch (e) {
+      message = e instanceof Error ? e.message : String(e);
+    }
+    setSaved((prev) => ({ ...prev, [v.lemma]: message }));
+  };
+
   return (
     <Panel title="Vocabulario de la sesión" testId="vocabulary-panel">
       {items.length === 0 ? (
@@ -457,14 +498,31 @@ function VocabularyPanel({ items, language }: { items: TutorTurn["vocabulary_spo
       ) : (
         <ul className="space-y-2">
           {items.map((v) => (
-            <li key={v.lemma} className="text-sm">
-              <span className={cn("font-semibold", language === "zh" && "font-cjk text-base")}>{v.lemma}</span>{" "}
-              <span className={cn("text-muted-foreground", language !== "zh" && "font-ipa")}>{language === "zh" ? v.phonetic : `/${v.phonetic}/`}</span>
-              <span className="block text-muted-foreground">{v.gloss}</span>
+            <li key={v.lemma} className="flex items-start gap-2 text-sm">
+              <div className="min-w-0 flex-1">
+                <span className={cn("font-semibold", language === "zh" && "font-cjk text-base")}>{v.lemma}</span>{" "}
+                <span className={cn("text-muted-foreground", language !== "zh" && "font-ipa")}>{language === "zh" ? v.phonetic : `/${v.phonetic}/`}</span>
+                <span className="block text-muted-foreground">{v.gloss}</span>
+                {saved[v.lemma] && <span className="block text-xs text-primary" role="status">{saved[v.lemma]}</span>}
+              </div>
+              <Button
+                variant="ghost"
+                size="icon-sm"
+                aria-label={`Añadir «${v.lemma}» al repaso`}
+                title="Añadir al repaso espaciado"
+                disabled={saved[v.lemma] !== undefined}
+                onClick={() => void add(v)}
+                data-testid="add-to-review"
+              >
+                {saved[v.lemma] !== undefined ? <BookmarkCheck /> : <BookmarkPlus />}
+              </Button>
             </li>
           ))}
         </ul>
       )}
+      <Link href={`/vocabulario?lang=${language}&nivel=${level}`} className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+        <Layers className="size-4" /> Ir al repaso
+      </Link>
     </Panel>
   );
 }

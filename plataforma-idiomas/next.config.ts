@@ -3,7 +3,26 @@ import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 
+/**
+ * `next dev` solo sirve sus recursos internos (JavaScript, recarga en caliente) a
+ * «localhost». Si la página se abre por 127.0.0.1, por la IP de la red local (la
+ * dirección «Network» que imprime Next, o desde el móvil) o por un nombre .local,
+ * el JavaScript se bloquea y la página se queda cargando sin responder.
+ * Permitimos solo direcciones locales y de red privada; DEV_ORIGINS añade otras
+ * (separadas por comas). No afecta a `next start` (producción).
+ */
+const allowedDevOrigins = [
+  "127.0.0.1",
+  "[::1]",
+  "192.168.*.*",
+  "10.*.*.*",
+  "172.*.*.*",
+  "*.local",
+  ...(process.env.DEV_ORIGINS ?? "").split(",").map((s) => s.trim()).filter(Boolean),
+];
+
 const nextConfig: NextConfig = {
+  allowedDevOrigins,
   // El repositorio contiene otro proyecto en la raíz: fijamos la raíz de este.
   turbopack: { root },
   outputFileTracingRoot: root,

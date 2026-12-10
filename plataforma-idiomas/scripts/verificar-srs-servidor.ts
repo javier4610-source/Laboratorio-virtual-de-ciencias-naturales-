@@ -163,6 +163,12 @@ async function main() {
     await assert.rejects(submitReview(none.db, { cardId: row.id, grade: 3, expectedLastReview: null, durationMs: null }), (e: unknown) => e instanceof SrsError && e.status === 404);
   });
 
+  await test("Sin la migración 0011: mensaje claro (503) en vez del error técnico", async () => {
+    const { db } = fakeDb({ srs_deck_stats: () => ({ error: { code: "PGRST202", message: "Could not find the function public.srs_deck_stats(p_language) in the schema cache" } }) }, {});
+    await assert.rejects(loadQueue(db, "fr", { level: "A1", explainIn: "es" }), (e: unknown) =>
+      e instanceof SrsError && e.status === 503 && /migraciones pendientes/.test(e.message));
+  });
+
   await test("Alta desde el aula: palabra publicada o no", async () => {
     const yes = fakeDb({ srs_add_lemma: () => ({ data: "sense-1" }) }, {});
     assert.deepEqual(await addLemma(yes.db, "fr", "chat"), { added: true, message: "«chat» está en tu repaso." });

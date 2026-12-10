@@ -19,6 +19,21 @@ export class SrsError extends Error {
   }
 }
 
+/**
+ * Traduce los errores de Supabase. El más habitual al instalar: la base de datos no
+ * tiene aún las funciones del entrenador (PostgREST PGRST202 / Postgres 42883).
+ */
+export function dbError(context: string, error: { code?: string; message: string }): SrsError {
+  if (error.code === "PGRST202" || error.code === "42883" || /could not find the function|function .* does not exist/i.test(error.message)) {
+    return new SrsError(
+      "A la base de datos le faltan las funciones del entrenador: aplica las migraciones pendientes " +
+        "(supabase db push, o ejecuta supabase/migrations/20261210000011_entrenador_vocabulario.sql en el editor SQL de Supabase).",
+      503,
+    );
+  }
+  return new SrsError(`${context}: ${error.message}`, 500);
+}
+
 export async function loadParams(db: SupabaseClient, language: TargetLanguage): Promise<SchedulerParams> {
   const { data } = await db
     .from("srs_parameters")
@@ -44,7 +59,7 @@ interface StatsRow {
 
 async function deckStats(db: SupabaseClient, language: TargetLanguage): Promise<StatsRow> {
   const { data, error } = await db.rpc("srs_deck_stats", { p_language: language });
-  if (error) throw new SrsError(`No se pudieron leer las estadísticas: ${error.message}`, 500);
+  if (error) throw dbError("No se pudieron leer las estadísticas", error);
   return data as StatsRow;
 }
 
@@ -73,20 +88,20 @@ export async function loadQueue(
   if (missing > 0) {
     const level = await levelFor(db, language, options.level);
     const { data, error } = await db.rpc("srs_add_from_bank", { p_language: language, p_max_level: level, p_count: missing });
-    if (error) throw new SrsError(`No se pudieron añadir palabras del banco: ${error.message}`, 500);
+    if (error) throw dbError("No se pudieron añadir palabras del banco", error);
     added = Number(data ?? 0);
     if (added > 0) stats = await deckStats(db, language);
   }
 
   const { data: queue, error: qErr } = await db.rpc("get_review_queue", { p_language: language, p_limit: 200 });
-  if (qErr) throw new SrsError(`No se pudo leer la cola de repaso: ${qErr.message}`, 500);
+  if (qErr) throw dbError("No se pudo leer la cola de repaso", qErr);
   const ids = (queue as Array<{ card_id: string; card_type: string }>)
     .filter((q) => isTrainerCardType(q.card_type))
     .map((q) => q.card_id);
   if (!ids.length) return { cards: [], stats: toStats(stats), params, added };
 
   const { data: details, error: dErr } = await db.rpc("srs_card_details", { p_card_ids: ids, p_explain: options.explainIn });
-  if (dErr) throw new SrsError(`No se pudo leer el detalle de las tarjetas: ${dErr.message}`, 500);
+  if (dErr) throw dbError("No se pudo leer el detalle de las tarjetas", dErr);
   const cards = (details as Array<{ card: CardDetailRow }>).map((d) => cardFromRow(d.card));
   return { cards, stats: toStats(stats), params, added };
 }
@@ -122,7 +137,7 @@ export async function submitReview(
   if (rErr) {
     if (rErr.code === "40001") throw new SrsError("Esta tarjeta ya se había calificado (¿otra pestaña?).", 409);
     if (rErr.code === "P0002") throw new SrsError("La tarjeta no existe.", 404);
-    throw new SrsError(rErr.message, 500);
+    throw dbError("No se pudo guardar el repaso", rErr);
   }
   const memory = memoryFromRow(updated as CardRow);
 
@@ -136,7 +151,7 @@ export async function submitReview(
 
 export async function addLemma(db: SupabaseClient, language: TargetLanguage, lemma: string) {
   const { data, error } = await db.rpc("srs_add_lemma", { p_language: language, p_lemma: lemma, p_origin: "tutor" });
-  if (error) throw new SrsError(error.message, 500);
+  if (error) throw dbError("No se pudo añadir la palabra", error);
   return data
     ? { added: true, message: `«${lemma}» está en tu repaso.` }
     : { added: false, message: `«${lemma}» aún no está publicada en el banco léxico.` };

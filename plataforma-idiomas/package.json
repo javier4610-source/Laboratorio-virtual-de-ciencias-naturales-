@@ -18,7 +18,10 @@
     "verificar:lexico": "tsx scripts/verificar-lexico.ts",
     "lexico:ejecutar": "tsx scripts/lexico/ejecutar.ts",
     "verificar:srs": "tsx scripts/verificar-srs.ts && tsx --conditions=react-server scripts/verificar-srs-servidor.ts",
-    "verificar:entrenador-db": "bash supabase/tests/probar_entrenador.sh"
+    "verificar:entrenador-db": "bash supabase/tests/probar_entrenador.sh",
+    "predev": "node scripts/comprobar-dependencias.mjs",
+    "prebuild": "node scripts/comprobar-dependencias.mjs",
+    "prestart": "node scripts/comprobar-dependencias.mjs"
   },
   "engines": {
     "node": ">=20.9"

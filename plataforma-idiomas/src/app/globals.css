@@ -157,3 +157,5 @@ rt {
 @media (prefers-reduced-motion: reduce) {
   .typing-dot, .caret { animation: none; }
 }
+
+@keyframes aparecer { to { opacity: 1; } }

@@ -93,7 +93,14 @@ export function Trainer({ mode, serverTts, initialLanguage, initialLevel }: Prop
       />
       <main className="mx-auto max-w-3xl px-4 py-8">
         {trainer.phase === "loading" && (
-          <p className="flex items-center justify-center gap-2 py-24 text-muted-foreground"><Loader2 className="size-4 animate-spin" /> Preparando tu repaso…</p>
+          <div className="py-24 text-center text-muted-foreground" data-testid="trainer-loading">
+            <p className="flex items-center justify-center gap-2"><Loader2 className="size-4 animate-spin" /> Preparando tu repaso…</p>
+            {/* Se pinta en el servidor: aparece aunque el JavaScript de la página no llegue a cargar. */}
+            <p className="mx-auto mt-6 max-w-md text-sm opacity-0 [animation:aparecer_0.3s_ease_10s_forwards]">
+              ¿Sigue sin cargar? Abre la plataforma en <strong>http://localhost:3000</strong> (no por la IP) o reinicia{" "}
+              <code>npm run dev</code>. Más ayuda en docs/03 · «Solución de problemas».
+            </p>
+          </div>
         )}
 
         {trainer.phase === "error" && (

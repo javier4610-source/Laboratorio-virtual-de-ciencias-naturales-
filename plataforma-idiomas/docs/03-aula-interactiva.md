@@ -104,3 +104,13 @@ Pinyin por carácter sobre cada hanzi (`<ruby>`), colores de tono (1.º–4.º y
 4. Abre **http://localhost:3000/api/estado**. Indica qué motor usa la tutora y de dónde sale la credencial (sin mostrarla), el último fallo de la IA con su causa, la voz y las cuentas.
 5. Si la IA falla (credencial caducada, modelo no disponible, red, límite de uso), el aula muestra un aviso con la causa y **sigue funcionando en modo demostración**. Vuelve a intentar con Claude pasado un minuto. Los errores de un turno muestran también su detalle técnico.
 6. Con Supabase configurado, `/aula` exige iniciar sesión (enlace mágico). Para probar sin cuentas, deja vacías las variables `NEXT_PUBLIC_SUPABASE_*`.
+7. **La página se queda cargando** («Preparando tu repaso…», el aula no responde al enviar): ábrela en
+   **http://localhost:3000**. En desarrollo, Next.js 16 solo entrega su JavaScript a los orígenes permitidos; el
+   proyecto ya permite `127.0.0.1`, las IP de red privada (192.168.x.x, 10.x.x.x, 172.x.x.x) y los nombres
+   `.local` (`allowedDevOrigins` en `next.config.ts`). Para otra dirección o dominio, arranca con
+   `DEV_ORIGINS=mi-host npm run dev` (en PowerShell: `$env:DEV_ORIGINS="mi-host"; npm run dev`). Reinicia
+   `npm run dev` después de actualizar.
+8. **Tras `git pull`, ejecuta `npm install`.** Si falta alguna dependencia, `npm run dev` lo indica y se detiene.
+9. **Con Supabase**, aplica las migraciones nuevas (`supabase db push`). Si faltan, el entrenador de vocabulario lo
+   dice («aplica las migraciones pendientes»). Sin el banco léxico cargado (fase 4) el mazo con cuentas está vacío;
+   sin cuentas se usa el mazo de demostración.

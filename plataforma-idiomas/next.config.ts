@@ -47,7 +47,7 @@ const staticConfig: NextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   pageExtensions: ["static.tsx"],
-  env: { NEXT_PUBLIC_STATIC: "1" },
+  env: { NEXT_PUBLIC_STATIC: "1", NEXT_PUBLIC_BASE_PATH: process.env.NEXT_BASE_PATH ?? "" },
 };
 
 export default staticExport ? { ...nextConfig, ...staticConfig, outputFileTracingIncludes: undefined } : nextConfig;

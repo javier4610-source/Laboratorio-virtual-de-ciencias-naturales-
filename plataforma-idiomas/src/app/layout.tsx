@@ -16,9 +16,17 @@ export const viewport: Viewport = {
   ],
 };
 
+/**
+ * Versión estática: si la dirección se escribió con otras mayúsculas/minúsculas que la carpeta
+ * publicada (p. ej. …/laboratorio-… en vez de …/Laboratorio-…), se corrige antes de cargar nada.
+ */
+const BASE = process.env.NEXT_PUBLIC_STATIC === "1" ? process.env.NEXT_PUBLIC_BASE_PATH ?? "" : "";
+const fixCase = `(function(b){var p=location.pathname;if(b&&p.indexOf(b)!==0&&p.toLowerCase().indexOf(b.toLowerCase())===0)location.replace(b+p.slice(b.length)+location.search+location.hash)})(${JSON.stringify(BASE)})`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" suppressHydrationWarning>
+      {BASE ? <head><script dangerouslySetInnerHTML={{ __html: fixCase }} /></head> : null}
       <body>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           {children}

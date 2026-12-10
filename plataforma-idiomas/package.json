@@ -1,7 +1,7 @@
 {
   "name": "plataforma-idiomas",
   "private": true,
-  "version": "0.4.0",
+  "version": "0.8.0",
   "description": "Academia digital de idiomas (EN · FR · ES · ZH), A0 → C2, con tutora IA «Lía».",
   "type": "module",
   "scripts": {
@@ -25,7 +25,8 @@
     "verificar:gramatica": "tsx scripts/verificar-gramatica.ts",
     "roleplay:sql": "tsx scripts/escenarios-sql.ts",
     "verificar:roleplay": "tsx scripts/verificar-roleplay.ts",
-    "verificar:roleplay-db": "bash supabase/tests/probar_roleplay.sh"
+    "verificar:roleplay-db": "bash supabase/tests/probar_roleplay.sh",
+    "verificar:pronunciacion": "tsx scripts/verificar-pronunciacion.ts"
   },
   "engines": {
     "node": ">=20.9"

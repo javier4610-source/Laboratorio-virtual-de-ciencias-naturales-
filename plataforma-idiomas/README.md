@@ -11,6 +11,7 @@ Proyecto independiente dentro de este repositorio (no comparte código ni build 
 | 5 · Entrenador de vocabulario (FSRS) | ✅ | [`docs/05-entrenador-vocabulario.md`](docs/05-entrenador-vocabulario.md) · [`src/lib/srs/`](src/lib/srs) · [`src/components/vocabulary/`](src/components/vocabulary) · `/vocabulario` |
 | 6 · Práctica de gramática | ✅ | [`docs/06-practica-gramatica.md`](docs/06-practica-gramatica.md) · [`src/lib/grammar/`](src/lib/grammar) · [`src/components/grammar/`](src/components/grammar) · `/gramatica` |
 | 7 · Simulador de roleplay | ✅ | [`docs/07-simulador-roleplay.md`](docs/07-simulador-roleplay.md) · [`src/lib/roleplay/`](src/lib/roleplay) · `/roleplay` |
+| 8 · Laboratorio de pronunciación | ✅ | [`docs/08-laboratorio-pronunciacion.md`](docs/08-laboratorio-pronunciacion.md) · [`src/lib/pronunciation/`](src/lib/pronunciation) · `/pronunciacion` |
 
 ## Ejecutar el aula
 
@@ -32,6 +33,7 @@ npm run verificar:lexico   # pipeline del banco léxico (unidades + Batches API 
 npm run verificar:srs      # entrenador de vocabulario: FSRS, corrección, sesión, modo local y servidor simulado
 npm run verificar:gramatica # práctica de gramática: contenido, corrección por fragmentos y retroalimentación en 4 pasos
 npm run verificar:roleplay  # simulador de roleplay: guion, objetivos, cierre de escena y migración al día
+npm run verificar:pronunciacion # laboratorio: F0 (YIN), tonos del chino, lectura palabra a palabra y contenido
 npm run build && npm run test:e2e   # pruebas de navegador (Playwright) en modo demostración
 npm run verificar:db       # aplica las migraciones en un PostgreSQL local con pgvector y ejecuta la prueba de humo
 npm run verificar:entrenador-db  # lo anterior + funciones SQL del entrenador con RLS

@@ -9,7 +9,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
-import { Check, Circle, Drama, Flag, RotateCcw } from "lucide-react";
+import { AudioLines, Check, Circle, Drama, Flag, RotateCcw } from "lucide-react";
 import { explain } from "@/lib/grammar/types";
 import type { Scenario } from "@/lib/roleplay/scenarios";
 import { AlertCircle, BookOpen, BookOpenCheck, BookmarkCheck, BookmarkPlus, GraduationCap, Layers, Moon, Plus, Sun } from "lucide-react";
@@ -290,6 +290,9 @@ function Header({
           </Button>
           <Button asChild variant="ghost" size="sm">
             <Link href={`/gramatica?lang=${language}`} data-testid="grammar-link"><BookOpenCheck /> Gramática</Link>
+          </Button>
+          <Button asChild variant="ghost" size="sm">
+            <Link href={`/pronunciacion?lang=${language}`} data-testid="pronunciation-link"><AudioLines /> Pronunciación</Link>
           </Button>
           {scenario ? (
             <>

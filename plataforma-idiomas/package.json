@@ -1,0 +1,20 @@
+{
+  "name": "plataforma-idiomas",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Academia digital de idiomas (EN · FR · ES · ZH), A0 → C2, con tutora IA «Lía».",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "verificar:tutor": "tsx scripts/verificar-tutor.ts",
+    "verificar:db": "bash supabase/tests/validar.sh"
+  },
+  "dependencies": {
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

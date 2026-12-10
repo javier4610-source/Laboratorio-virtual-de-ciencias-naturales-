@@ -34,4 +34,20 @@ const nextConfig: NextConfig = {
   experimental: { agentUpgrade: false },
 };
 
-export default nextConfig;
+/**
+ * Versión estática (STATIC_EXPORT=1, `npm run build:estatico`): un sitio sin servidor para
+ * GitHub Pages. Solo se compilan los ficheros `*.static.tsx` (páginas que funcionan en el
+ * navegador), así que quedan fuera las rutas /api, el inicio de sesión y proxy.ts.
+ * NEXT_BASE_PATH es la carpeta donde se publica (p. ej. /mi-repo/idiomas).
+ */
+const staticExport = process.env.STATIC_EXPORT === "1";
+const staticConfig: NextConfig = {
+  output: "export",
+  basePath: process.env.NEXT_BASE_PATH || undefined,
+  trailingSlash: true,
+  images: { unoptimized: true },
+  pageExtensions: ["static.tsx"],
+  env: { NEXT_PUBLIC_STATIC: "1" },
+};
+
+export default staticExport ? { ...nextConfig, ...staticConfig, outputFileTracingIncludes: undefined } : nextConfig;

@@ -13,8 +13,8 @@ const walk = (dir) => readdirSync(dir).flatMap((f) => {
 const files = walk(dist)
   .map((p) => relative(dist, p).split('\\').join('/'))
   // .woff es el respaldo de .woff2 para navegadores antiguos: no hace falta guardarlo. .vite/ es el manifiesto de
-  // fragmentos que usa `npm run perf` (no lo pide la aplicación).
-  .filter((f) => f !== 'sw.js' && !f.endsWith('.woff') && !f.endsWith('.map') && !f.startsWith('.vite/'))
+  // fragmentos que usa `npm run perf` (no lo pide la aplicación). idiomas/ es la plataforma de idiomas (otra aplicación).
+  .filter((f) => f !== 'sw.js' && !f.endsWith('.woff') && !f.endsWith('.map') && !f.startsWith('.vite/') && !f.startsWith('idiomas/'))
   .sort();
 
 const hash = createHash('sha256');

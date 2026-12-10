@@ -2,6 +2,8 @@
 
 Proyecto independiente dentro de este repositorio (no comparte código ni build con el Laboratorio Virtual).
 
+**Probar en línea (sin instalar nada, modo demostración):** https://javier4610-source.github.io/laboratorio-virtual-de-ciencias-naturales-/idiomas/
+
 | Fase | Estado | Entregables |
 |---|---|---|
 | 1 · Arquitectura y base de datos | ✅ | [`docs/01-arquitectura-y-base-de-datos.md`](docs/01-arquitectura-y-base-de-datos.md) · [`supabase/migrations/`](supabase/migrations) (11 migraciones) |
@@ -12,6 +14,7 @@ Proyecto independiente dentro de este repositorio (no comparte código ni build 
 | 6 · Práctica de gramática | ✅ | [`docs/06-practica-gramatica.md`](docs/06-practica-gramatica.md) · [`src/lib/grammar/`](src/lib/grammar) · [`src/components/grammar/`](src/components/grammar) · `/gramatica` |
 | 7 · Simulador de roleplay | ✅ | [`docs/07-simulador-roleplay.md`](docs/07-simulador-roleplay.md) · [`src/lib/roleplay/`](src/lib/roleplay) · `/roleplay` |
 | 8 · Laboratorio de pronunciación | ✅ | [`docs/08-laboratorio-pronunciacion.md`](docs/08-laboratorio-pronunciacion.md) · [`src/lib/pronunciation/`](src/lib/pronunciation) · `/pronunciacion` |
+| 9 · Versión estática (GitHub Pages) | ✅ | [`docs/09-version-estatica-github-pages.md`](docs/09-version-estatica-github-pages.md) · [`src/app/_static/`](src/app/_static) · [`src/lib/tutor/local-tutor.ts`](src/lib/tutor/local-tutor.ts) · `npm run build:estatico` |
 
 ## Ejecutar el aula
 

@@ -18,7 +18,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { parse as parsePartialJson, Allow } from "partial-json";
 import { TutorTurnSchema, type TutorTurn } from "./schema";
-import { getSystemPrompt } from "./prompt";
+import { getSystemPrompt } from "./system-prompt";
 import type { DeepPartial } from "./protocol";
 
 export const TUTOR_MODEL = process.env.TUTOR_MODEL || "claude-opus-5-5";

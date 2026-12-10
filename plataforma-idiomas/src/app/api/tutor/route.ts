@@ -15,7 +15,6 @@ import {
   defaultSpeechRate,
   feedbackLanguage,
   PROMPT_VERSION,
-  type SessionContextInput,
 } from "@/lib/tutor/prompt";
 import { encodeEvent, redactPartial, type EngineName, type TutorStreamEvent } from "@/lib/tutor/protocol";
 import { finalizeTurn, repairNote } from "@/lib/tutor/pipeline";
@@ -29,7 +28,7 @@ class TutorEngineError extends Error {}
 import { runDemoTurn, streamDemoTurn } from "@/lib/tutor/engine-demo";
 import { CefrLevel, TargetLanguage, type TutorTurn } from "@/lib/tutor/schema";
 import { scenarioBySlug } from "@/lib/roleplay/scenarios";
-import { sessionFor } from "@/lib/roleplay/session";
+import { buildTurnInput, currentAttempt } from "@/lib/tutor/turn-input";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -53,9 +52,6 @@ const RequestSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("reveal"), conversationId: z.string().uuid() }),
 ]);
 
-const LANGUAGE_NAMES: Record<string, string> = {
-  es: "español", en: "English", fr: "français", zh: "中文", pt: "português", de: "Deutsch", it: "italiano",
-};
 
 const MAX_REGENERATIONS = 1;
 
@@ -154,7 +150,7 @@ interface TurnArgs {
 async function runTurn(a: TurnArgs) {
   const { conv, store } = a;
   const isNewMessage = !a.sessionStart && !a.requestedAnswer;
-  const attempt = conv.state.pending.length ? conv.state.nextAttempt : 1;
+  const attempt = currentAttempt(conv);
 
   // Historial ANTES de añadir el mensaje actual (el actual va dentro del contexto).
   const history = toAnthropicHistory(conv);
@@ -167,33 +163,7 @@ async function runTurn(a: TurnArgs) {
   }
 
   const extras = await store.extras(conv, a.learnerText);
-  const input: SessionContextInput = {
-    learner: {
-      nativeLanguage: conv.nativeLanguage,
-      nativeLanguageName: LANGUAGE_NAMES[conv.nativeLanguage] ?? conv.nativeLanguage,
-      targetLanguage: conv.language,
-      targetVariant: conv.variant,
-      level: conv.level,
-      zhScript: conv.settings.zhScript,
-      correctionIntensity: conv.settings.correctionIntensity,
-      feedbackLanguageMode: conv.settings.feedbackLanguageMode,
-      speechRateOverride: conv.settings.speechRateOverride,
-      displayName: conv.settings.displayName,
-    },
-    session: sessionFor({ scenario: conv.scenario, nativeLanguage: conv.nativeLanguage, objectivesMet: conv.state.objectivesMet, tutorTurns: conv.tutorTurns }),
-    retry: {
-      pendingErrorIds: conv.state.pending.map((p) => p.id),
-      pendingErrors: conv.state.pending,
-      attemptNumber: attempt,
-      learnerRequestedAnswer: a.requestedAnswer,
-    },
-    message: { text: a.learnerText, modality: a.modality, sttConfidence: a.sttConfidence, sessionStart: a.sessionStart },
-    grammarCatalog: extras.grammarCatalog,
-    canDoTargets: extras.canDoTargets,
-    knownErrorPatterns: extras.knownErrorPatterns,
-    learnerMemory: conv.memory,
-    lexiconHints: extras.lexiconHints,
-  };
+  const input = buildTurnInput(conv, extras, a);
   const { block, control } = buildSessionContext(input);
   const speechRate = conv.settings.speechRateOverride ?? defaultSpeechRate(conv.level);
 

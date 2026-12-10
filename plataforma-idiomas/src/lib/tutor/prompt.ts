@@ -9,22 +9,9 @@
  * Todo lo que es una DECISIÓN pedagógica determinista (cuánto revelar, cuántas
  * correcciones, a qué velocidad hablar) la toma este módulo, no el modelo.
  */
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import type { CefrLevel, ErrorCategory, TargetLanguage } from "./schema";
 
 export const PROMPT_VERSION = "lia-1.0";
-
-let cachedSystemPrompt: string | null = null;
-
-/** Lee el prompt de sistema una sola vez y elimina el comentario de cabecera. */
-export function getSystemPrompt(promptsDir = join(process.cwd(), "prompts")): string {
-  if (cachedSystemPrompt === null) {
-    const raw = readFileSync(join(promptsDir, "tutor-lia.system.md"), "utf8");
-    cachedSystemPrompt = raw.replace(/^<!--[\s\S]*?-->\s*/, "").trim();
-  }
-  return cachedSystemPrompt;
-}
 
 // ---------------------------------------------------------------------------
 // Entradas

@@ -13,6 +13,7 @@ import {
   type DeepPartial,
   type EngineName,
   type TutorRequest,
+  type TutorStreamEvent,
 } from "@/lib/tutor/protocol";
 
 export interface LearnerItem {
@@ -44,6 +45,32 @@ export interface SessionStats {
   errorsResolved: number;
 }
 
+/** Versión estática (GitHub Pages): no hay /api, Lía corre en el navegador. */
+export const STATIC_SITE = process.env.NEXT_PUBLIC_STATIC === "1";
+
+async function* tutorEvents(request: TutorRequest, signal: AbortSignal): AsyncGenerator<TutorStreamEvent> {
+  if (STATIC_SITE) {
+    const { runLocalTutor } = await import("@/lib/tutor/local-tutor");
+    yield* runLocalTutor(request, signal);
+    return;
+  }
+  const res = await fetch("/api/tutor", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(request),
+    signal,
+  });
+  if (res.status === 401) {
+    window.location.href = "/login";
+    return;
+  }
+  if (!res.ok || !res.body) {
+    const msg = ((await res.json().catch(() => ({}))) as { error?: string }).error;
+    throw new Error(msg ?? "Lía no está disponible ahora mismo.");
+  }
+  yield* readEvents(res.body);
+}
+
 let localId = 0;
 const nextId = (p: string) => `${p}-${Date.now().toString(36)}-${(localId++).toString(36)}`;
 
@@ -73,21 +100,7 @@ export function useTutor({ onFinal }: { onFinal?: (turn: TutorTurn, item: TutorI
       setBusy(true);
 
       try {
-        const res = await fetch("/api/tutor", {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify(request),
-          signal: abort.signal,
-        });
-        if (res.status === 401) {
-          window.location.href = "/login";
-          return;
-        }
-        if (!res.ok || !res.body) {
-          const msg = ((await res.json().catch(() => ({}))) as { error?: string }).error;
-          throw new Error(msg ?? "Lía no está disponible ahora mismo.");
-        }
-        for await (const ev of readEvents(res.body)) {
+        for await (const ev of tutorEvents(request, abort.signal)) {
           switch (ev.type) {
             case "meta":
               convRef.current = ev.conversation;

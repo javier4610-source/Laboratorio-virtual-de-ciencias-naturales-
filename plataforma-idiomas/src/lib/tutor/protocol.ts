@@ -5,6 +5,7 @@
  *   partial  → objeto TutorTurn incompleto mientras el modelo escribe (solo texto visible)
  *   reset    → la salida no superó la validación y se está regenerando
  *   final    → TutorTurn validado y saneado (lo único que puede revelar correcciones)
+ *   notice   → aviso para el aula (p. ej. la IA no está disponible y el turno lo sirve la demo)
  *   error    → fallo irrecuperable, con mensaje apto para el estudiante
  */
 import type { CefrLevel, TargetLanguage, TutorTurn } from "./schema";
@@ -43,7 +44,8 @@ export type TutorStreamEvent =
   | { type: "partial"; turn: DeepPartial<TutorTurn> }
   | { type: "reset"; reason: string }
   | { type: "final"; turn: TutorTurn; tutorMessageId: string; warnings: string[] }
-  | { type: "error"; message: string };
+  | { type: "notice"; engine: EngineName; message: string; detail?: string }
+  | { type: "error"; message: string; detail?: string };
 
 export const encodeEvent = (e: TutorStreamEvent) => JSON.stringify(e) + "\n";
 

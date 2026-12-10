@@ -16,6 +16,12 @@ export interface ValidationContext {
   grammarCodes: ReadonlySet<string>;
   canDoCodes: ReadonlySet<string>;
   scenarioObjectiveIds: ReadonlySet<string>;
+  /**
+   * Último intento de generación: los fallos de detalle (un tono, una transcripción)
+   * se reparan en lugar de rechazar el turno entero. En los intentos anteriores se
+   * rechazan para que el modelo los corrija él mismo.
+   */
+  lenient?: boolean;
 }
 
 export type ValidationResult =
@@ -53,38 +59,99 @@ const SANDHI_MARKED = new Set(["一", "不"]);
 const stripSpaces = (s: string) => s.replace(/\s+/g, "");
 const unescapeXml = (s: string) => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 
-function checkUtterance(u: Utterance, where: string, lang: ValidationContext["targetLanguage"], problems: string[]) {
+const PUNCT_NO_SPACE_BEFORE = /^[.,!?;:…)\]}»。，！？；：、）」』]/u;
+
+/** Reconstruye el texto a partir de los tokens (lo que se muestra y se resalta). */
+function textFromTokens(u: Utterance, lang: ValidationContext["targetLanguage"]): string {
+  if (lang === "zh") return u.tokens.map((t) => t.surface).join("");
+  return u.tokens
+    .map((t, i) => (i > 0 && !(t.is_punctuation && PUNCT_NO_SPACE_BEFORE.test(t.surface)) ? " " : "") + t.surface)
+    .join("")
+    .replace(/([¿¡«(]) /gu, "$1");
+}
+
+/**
+ * Comprueba una frase. Con `repair`, corrige lo reparable y lo anota en `warnings`;
+ * sin él, cada problema va a `problems` (rechazo y regeneración).
+ */
+function checkUtterance(
+  u: Utterance,
+  where: string,
+  lang: ValidationContext["targetLanguage"],
+  problems: string[],
+  warnings: string[],
+  repair: boolean,
+) {
+  const report = (msg: string, fix?: () => void) => {
+    if (repair && fix) {
+      fix();
+      warnings.push(`${msg} (reparado)`);
+    } else if (repair) {
+      warnings.push(msg);
+    } else {
+      problems.push(msg);
+    }
+  };
+
   const joined = u.tokens.map((t) => t.surface).join("");
   if (stripSpaces(joined) !== stripSpaces(u.text)) {
-    problems.push(`${where}: los tokens no reproducen el texto («${joined}» ≠ «${u.text}»)`);
+    report(`${where}: los tokens no reproducen el texto («${joined}» ≠ «${u.text}»)`, () => {
+      u.text = textFromTokens(u, lang);
+    });
   }
   for (const [i, t] of u.tokens.entries()) {
     const at = `${where}.tokens[${i}] «${t.surface}»`;
     if (t.is_punctuation) continue;
-    if (!t.phonetic.trim()) problems.push(`${at}: falta la transcripción`);
+    if (!t.phonetic.trim()) report(`${at}: falta la transcripción`);
     if (lang !== "zh") {
-      if (t.tones !== null) problems.push(`${at}: 'tones' debe ser null fuera del chino`);
+      if (t.tones !== null) report(`${at}: 'tones' debe ser null fuera del chino`, () => (t.tones = null));
       continue;
     }
     if (!HAN.test(t.surface)) continue; // cifras o letras latinas dentro de un texto chino
     const chars = Array.from(t.surface);
-    if (!t.tones || t.tones.length !== chars.length) {
-      problems.push(`${at}: se esperaban ${chars.length} tonos`);
-      continue;
-    }
-    const syllables = t.phonetic.trim().split(/[\s']+/);
+    const syllables = t.phonetic.trim().split(/[\s']+/).filter(Boolean);
+    const fromPinyin = () => (t.tones = syllables.map(toneOfSyllable));
     if (syllables.length !== chars.length) {
-      problems.push(`${at}: 'phonetic' debe tener una sílaba por carácter separada por espacios`);
+      // Sin una sílaba por carácter no se puede alinear; se muestra el pinyin tal cual, sin colores.
+      report(`${at}: 'phonetic' debe tener una sílaba por carácter separada por espacios`, () => (t.tones = null));
       continue;
     }
-    chars.forEach((ch, k) => {
-      if (SANDHI_MARKED.has(ch)) return; // yí / bú: el pinyin muestra el tono realizado
-      const shown = toneOfSyllable(syllables[k]);
-      if (shown !== t.tones![k]) {
-        problems.push(`${at}: el pinyin «${syllables[k]}» (tono ${shown}) no coincide con tones[${k}] = ${t.tones![k]}`);
-      }
-    });
+    if (!t.tones || t.tones.length !== chars.length) {
+      report(`${at}: se esperaban ${chars.length} tonos`, fromPinyin);
+      continue;
+    }
+    const mismatch = chars.findIndex((ch, k) => !SANDHI_MARKED.has(ch) && toneOfSyllable(syllables[k]) !== t.tones![k]);
+    if (mismatch >= 0) {
+      // El pinyin es lo que ve el estudiante: los colores se alinean con él.
+      report(`${at}: el pinyin «${syllables[mismatch]}» no coincide con tones[${mismatch}] = ${t.tones[mismatch]}`, fromPinyin);
+    }
   }
+}
+
+/** Límites que la API no impone en la salida estructurada: se recortan antes de validar. */
+function trimOverflow(raw: unknown, warnings: string[]): unknown {
+  if (!raw || typeof raw !== "object") return raw;
+  const r = structuredClone(raw) as Record<string, unknown>;
+  const cap = (key: string, max: number) => {
+    const v = r[key];
+    if (Array.isArray(v) && v.length > max) {
+      warnings.push(`${key}: ${v.length} elementos, se conservan ${max}`);
+      r[key] = v.slice(0, max);
+    }
+  };
+  cap("reply", 4);
+  cap("vocabulary_spotlight", 3);
+  cap("memory_updates", 3);
+  const dropEmpty = (u: unknown) => {
+    if (u && typeof u === "object" && Array.isArray((u as { tokens?: unknown }).tokens)) {
+      const utt = u as { tokens: { surface?: unknown }[] };
+      utt.tokens = utt.tokens.filter((t) => typeof t?.surface === "string" && t.surface.length > 0);
+    }
+  };
+  if (Array.isArray(r.reply)) r.reply.forEach(dropEmpty);
+  const fb = r.feedback as { model_answer?: unknown } | null | undefined;
+  if (fb && typeof fb === "object") dropEmpty(fb.model_answer);
+  return r;
 }
 
 /**
@@ -93,16 +160,19 @@ function checkUtterance(u: Utterance, where: string, lang: ValidationContext["ta
  *  - Desviaciones de política (revelar de más, exceso de correcciones, códigos inventados) → se corrigen.
  */
 export function validateTutorTurn(raw: unknown, ctx: ValidationContext): ValidationResult {
-  const parsed = TutorTurnSchema.safeParse(raw);
+  const warnings: string[] = [];
+  const parsed = TutorTurnSchema.safeParse(trimOverflow(raw, warnings));
   if (!parsed.success) {
     return { ok: false, errors: parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`) };
   }
   const turn = structuredClone(parsed.data);
   const fatal: string[] = [];
-  const warnings: string[] = [];
+  const repair = !!ctx.lenient;
 
-  turn.reply.forEach((u, i) => checkUtterance(u, `reply[${i}]`, ctx.targetLanguage, fatal));
-  if (turn.feedback?.model_answer) checkUtterance(turn.feedback.model_answer, "model_answer", ctx.targetLanguage, fatal);
+  turn.reply.forEach((u, i) => checkUtterance(u, `reply[${i}]`, ctx.targetLanguage, fatal, warnings, repair));
+  if (turn.feedback?.model_answer) {
+    checkUtterance(turn.feedback.model_answer, "model_answer", ctx.targetLanguage, fatal, warnings, repair);
+  }
   if (fatal.length) return { ok: false, errors: fatal };
 
   const fb = turn.feedback;

@@ -68,6 +68,17 @@ const badTokens = structuredClone(examples[0]);
 badTokens.reply[0].tokens.pop();
 check(!validateTutorTurn(badTokens, ctx1).ok, "tokens que no reproducen el texto → rechazado");
 
+// --- Último intento (lenient): se repara en lugar de rechazar ---
+const r5 = validateTutorTurn(badTone, { ...ctx2, lenient: true });
+check(r5.ok && r5.turn.reply[0].tokens[1].tones?.[0] === 1, "último intento: tono reparado a partir del pinyin");
+const r6 = validateTutorTurn(badTokens, { ...ctx1, lenient: true });
+check(r6.ok && r6.turn.reply[0].text === r6.turn.reply[0].tokens.map((t) => t.surface).join(" ").replace(/ ([.,!?;:])/g, "$1"),
+  `último intento: texto reconstruido desde los tokens («${r6.ok ? r6.turn.reply[0].text : ""}»)`);
+const tooMany = structuredClone(examples[0]);
+tooMany.reply = [...tooMany.reply, ...tooMany.reply, ...tooMany.reply, ...tooMany.reply, ...tooMany.reply];
+const r7 = validateTutorTurn(tooMany, ctx1);
+check(r7.ok && r7.turn.reply.length === 4, "más de 4 frases → se recortan (la API no impone .max)");
+
 // --- Control del turno ---
 const input: SessionContextInput = {
   learner: {

@@ -129,6 +129,16 @@ export function Classroom({ capabilities, initialLanguage, initialLevel }: Props
         <div className="mx-auto grid w-full max-w-6xl flex-1 grid-cols-1 gap-6 overflow-hidden px-4 lg:grid-cols-[minmax(0,1fr)_300px]">
           {/* Conversación */}
           <main className="flex min-h-0 flex-col">
+            {tutor.serverNotice && (
+              <div role="status" data-testid="server-notice" className="mt-4 flex items-start gap-2 rounded-xl border border-warning/40 bg-warning/10 px-4 py-3 text-sm">
+                <AlertCircle className="mt-0.5 size-4 shrink-0 text-warning" />
+                <div className="min-w-0 flex-1">
+                  <p className="font-medium">{tutor.serverNotice.message}</p>
+                  {tutor.serverNotice.detail && <p className="mt-1 break-words text-muted-foreground">{tutor.serverNotice.detail}</p>}
+                </div>
+                <button type="button" onClick={tutor.dismissNotice} className="text-muted-foreground hover:text-foreground" aria-label="Cerrar aviso">×</button>
+              </div>
+            )}
             <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto py-6 pr-1" aria-live="polite" data-testid="chat">
               {tutor.items.map((item) =>
                 item.kind === "learner" ? (
@@ -292,7 +302,11 @@ function TutorMessage({
 
         {item.status === "error" && (
           <p className="flex items-center gap-2 rounded-lg bg-danger/10 px-3 py-2 text-sm text-danger" role="alert">
-            <AlertCircle className="size-4" /> {item.error}
+            <AlertCircle className="size-4 shrink-0" />
+            <span>
+              {item.error}
+              {item.errorDetail && <span className="mt-1 block break-words text-xs opacity-80" data-testid="error-detail">{item.errorDetail}</span>}
+            </span>
           </p>
         )}
 

@@ -12,10 +12,11 @@
     "verificar:tutor": "tsx scripts/verificar-tutor.ts",
     "verificar:demo": "tsx scripts/verificar-demo.ts",
     "verificar:db": "bash supabase/tests/validar.sh",
-    "test:e2e": "playwright test --trace off"
+    "test:e2e": "playwright test --trace off",
+    "verificar:claude": "tsx scripts/verificar-claude-simulado.ts"
   },
   "engines": {
-    "node": ">=22.13"
+    "node": ">=20.9"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

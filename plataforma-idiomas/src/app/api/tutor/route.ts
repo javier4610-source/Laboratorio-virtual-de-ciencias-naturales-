@@ -19,7 +19,13 @@ import {
 } from "@/lib/tutor/prompt";
 import { encodeEvent, redactPartial, type EngineName, type TutorStreamEvent } from "@/lib/tutor/protocol";
 import { finalizeTurn, repairNote } from "@/lib/tutor/pipeline";
-import { claudeConfigured, runClaudeTurn, TutorRefusalError, TUTOR_MODEL } from "@/lib/tutor/engine-claude";
+import {
+  claudeConfigured, describeClaudeError, noteClaudeFailure, noteClaudeSuccess, recentClaudeFailure,
+  runClaudeTurn, TutorRefusalError, TUTOR_MODEL,
+} from "@/lib/tutor/engine-claude";
+
+/** Fallo del motor con explicación para quien administra la plataforma. */
+class TutorEngineError extends Error {}
 import { runDemoTurn, streamDemoTurn } from "@/lib/tutor/engine-demo";
 import { CefrLevel, TargetLanguage, type TutorTurn } from "@/lib/tutor/schema";
 
@@ -101,6 +107,7 @@ export async function POST(req: Request) {
             err instanceof TutorRefusalError
               ? "Lía no puede responder a ese mensaje. Probemos con otro tema."
               : "Lía no ha podido responder. Inténtalo de nuevo en un momento.",
+          detail: err instanceof TutorRefusalError ? undefined : err instanceof Error ? err.message : String(err),
         });
       } finally {
         controller.close();
@@ -172,9 +179,14 @@ async function runTurn(a: TurnArgs) {
   const { block, control } = buildSessionContext(input);
   const speechRate = conv.settings.speechRateOverride ?? defaultSpeechRate(conv.level);
 
+  // Si Claude falló hace poco por un problema de infraestructura, este turno lo sirve la demo.
+  let engine: EngineName = a.engine;
+  const recent = engine === "claude" ? recentClaudeFailure() : null;
+  if (recent) engine = "demo";
+
   a.send({
     type: "meta",
-    engine: a.engine,
+    engine,
     control,
     learnerMessageId,
     conversation: {
@@ -186,6 +198,9 @@ async function runTurn(a: TurnArgs) {
       feedbackLanguage: feedbackLanguage(input.learner),
     },
   });
+  if (recent) {
+    a.send({ type: "notice", engine: "demo", message: "La tutora IA no está disponible; este turno lo responde el modo demostración.", detail: recent.detail });
+  }
 
   const validation = {
     learnerMessage: a.learnerText,
@@ -205,23 +220,42 @@ async function runTurn(a: TurnArgs) {
     let telemetry = { model: "demo", promptVersion: PROMPT_VERSION } as {
       model: string; promptVersion: string; inputTokens?: number; outputTokens?: number; firstTokenMs?: number | null;
     };
-    if (a.engine === "claude") {
-      const res = await runClaudeTurn({
-        history,
-        contextBlock: block,
-        repairNote: attemptGen > 0 ? repairNote(errors) : undefined,
-        onPartial: (turn) => a.send({ type: "partial", turn: redactPartial(turn) }),
-        signal: a.signal,
-      });
-      raw = res.raw;
-      telemetry = { model: res.model || TUTOR_MODEL, promptVersion: PROMPT_VERSION, inputTokens: res.inputTokens, outputTokens: res.outputTokens, firstTokenMs: res.firstTokenMs };
+    let claudeRes: Awaited<ReturnType<typeof runClaudeTurn>> | null = null;
+    if (engine === "claude") {
+      let sentPartial = false;
+      try {
+        claudeRes = await runClaudeTurn({
+          history,
+          contextBlock: block,
+          repairNote: attemptGen > 0 ? repairNote(errors) : undefined,
+          onPartial: (turn) => {
+            sentPartial = true;
+            a.send({ type: "partial", turn: redactPartial(turn) });
+          },
+          signal: a.signal,
+        });
+        noteClaudeSuccess();
+      } catch (err) {
+        if (err instanceof TutorRefusalError || a.signal.aborted) throw err;
+        const failure = describeClaudeError(err);
+        console.error(`[tutor] Claude falló (${failure.code}): ${failure.detail}`, err);
+        if (!failure.canFallback) throw new TutorEngineError(failure.detail);
+        noteClaudeFailure(failure);
+        if (sentPartial) a.send({ type: "reset", reason: "Cambiando al modo demostración…" });
+        a.send({ type: "notice", engine: "demo", message: "La tutora IA no está disponible; este turno lo responde el modo demostración.", detail: failure.detail });
+        engine = "demo";
+      }
+    }
+    if (claudeRes) {
+      raw = claudeRes.raw;
+      telemetry = { model: claudeRes.model || TUTOR_MODEL, promptVersion: PROMPT_VERSION, inputTokens: claudeRes.inputTokens, outputTokens: claudeRes.outputTokens, firstTokenMs: claudeRes.firstTokenMs };
     } else {
       const turn: TutorTurn = runDemoTurn({ input, control, speechRate, tutorTurnsSoFar: Math.max(0, conv.tutorTurns - 1) });
       for await (const partial of streamDemoTurn(turn)) a.send({ type: "partial", turn: redactPartial(partial) });
       raw = turn;
     }
 
-    const result = finalizeTurn(raw, conv.state, validation);
+    const result = finalizeTurn(raw, conv.state, { ...validation, lenient: attemptGen === MAX_REGENERATIONS });
     if (result.ok) {
       if (result.warnings.length) console.info("[tutor] avisos del validador:", result.warnings);
       const tutorMessageId = await store.appendTutor(conv, result.turn, result.state, telemetry);

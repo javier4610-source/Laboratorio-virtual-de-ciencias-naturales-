@@ -31,6 +31,8 @@ export interface TutorItem {
   partial: DeepPartial<TutorTurn>;
   turn: TutorTurn | null;
   error?: string;
+  /** Causa técnica (para quien administra la plataforma). */
+  errorDetail?: string;
   isReveal: boolean;
 }
 
@@ -50,6 +52,8 @@ export function useTutor({ onFinal }: { onFinal?: (turn: TutorTurn, item: TutorI
   const [conversation, setConversation] = useState<ConversationInfo | null>(null);
   const [engine, setEngine] = useState<EngineName | null>(null);
   const [control, setControl] = useState<TurnControl | null>(null);
+  /** Aviso del servidor (p. ej. la IA no está disponible y responde la demo). */
+  const [serverNotice, setServerNotice] = useState<{ message: string; detail?: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [stats, setStats] = useState<SessionStats>({ turns: 0, errorsAddressed: 0, errorsResolved: 0 });
   const abortRef = useRef<AbortController | null>(null);
@@ -90,6 +94,11 @@ export function useTutor({ onFinal }: { onFinal?: (turn: TutorTurn, item: TutorI
               setConversation(ev.conversation);
               setEngine(ev.engine);
               setControl(ev.control);
+              if (ev.engine === "claude") setServerNotice(null);
+              break;
+            case "notice":
+              setEngine(ev.engine);
+              setServerNotice({ message: ev.message, detail: ev.detail });
               break;
             case "partial":
               patchTutor(tutorId, { partial: ev.turn });
@@ -121,7 +130,7 @@ export function useTutor({ onFinal }: { onFinal?: (turn: TutorTurn, item: TutorI
               break;
             }
             case "error":
-              patchTutor(tutorId, { status: "error", error: ev.message });
+              patchTutor(tutorId, { status: "error", error: ev.message, errorDetail: ev.detail });
               break;
           }
         }
@@ -166,5 +175,5 @@ export function useTutor({ onFinal }: { onFinal?: (turn: TutorTurn, item: TutorI
   const awaitingRetry = lastTutor?.turn?.pedagogy.next_action === "await_retry";
   const lastLearnerText = [...items].reverse().find((i): i is LearnerItem => i.kind === "learner")?.text ?? "";
 
-  return { items, conversation, engine, control, busy, stats, awaitingRetry, lastLearnerText, start, send, reveal };
+  return { items, conversation, engine, control, serverNotice, dismissNotice: () => setServerNotice(null), busy, stats, awaitingRetry, lastLearnerText, start, send, reveal };
 }

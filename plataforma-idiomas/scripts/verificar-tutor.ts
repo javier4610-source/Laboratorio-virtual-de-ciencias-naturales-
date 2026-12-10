@@ -20,7 +20,7 @@ check(examples.length === 2, `el prompt contiene 2 ejemplos JSON (${examples.len
 const base = (over: Partial<ValidationContext>): ValidationContext => ({
   learnerMessage: "",
   targetLanguage: "fr",
-  control: { attempt_number: 1, awaiting_retry: false, pending_error_ids: [], reveal_policy: "hint", max_corrections: 2 },
+  control: { attempt_number: 1, awaiting_retry: false, pending_error_ids: [], pending_errors: [], reveal_policy: "hint", max_corrections: 2 },
   speechRate: 0.75,
   grammarCodes: new Set(["fr.articles.contraction_a"]),
   canDoCodes: new Set(["SI.A1.04"]),
@@ -37,7 +37,7 @@ check(r1.ok && r1.warnings.length === 0, `ejemplo 1 válido sin avisos ${r1.ok ?
 const ctx2 = base({
   learnerMessage: "我想买两杯咖啡。",
   targetLanguage: "zh",
-  control: { attempt_number: 2, awaiting_retry: true, pending_error_ids: ["e1"], reveal_policy: "partial", max_corrections: 1 },
+  control: { attempt_number: 2, awaiting_retry: true, pending_error_ids: ["e1"], pending_errors: [], reveal_policy: "partial", max_corrections: 1 },
   grammarCodes: new Set(),
 });
 const r2 = validateTutorTurn(examples[1], ctx2);

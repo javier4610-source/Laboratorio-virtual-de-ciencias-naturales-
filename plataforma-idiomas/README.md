@@ -6,15 +6,25 @@ Proyecto independiente dentro de este repositorio (no comparte código ni build 
 |---|---|---|
 | 1 · Arquitectura y base de datos | ✅ | [`docs/01-arquitectura-y-base-de-datos.md`](docs/01-arquitectura-y-base-de-datos.md) · [`supabase/migrations/`](supabase/migrations) (8 migraciones) |
 | 2 · Tutor IA «Lía» | ✅ | [`docs/02-tutor-ia-lia.md`](docs/02-tutor-ia-lia.md) · [`prompts/tutor-lia.system.md`](prompts/tutor-lia.system.md) · [`src/lib/tutor/`](src/lib/tutor) |
-| 3 · Aula interactiva (Next.js) | pendiente | |
+| 3 · Aula interactiva (Next.js) | ✅ | [`docs/03-aula-interactiva.md`](docs/03-aula-interactiva.md) · [`src/app/`](src/app) · [`src/components/classroom/`](src/components/classroom) |
 | 4 · Población del banco léxico | pendiente | |
+
+## Ejecutar el aula
+
+```bash
+npm install
+npm run dev      # http://localhost:3000 — sin claves arranca en modo demostración
+```
+
+Configuración (Claude, voz, Supabase): ver [`docs/03-aula-interactiva.md`](docs/03-aula-interactiva.md) y `.env.example`.
 
 ## Verificación
 
 ```bash
-npm install
 npm run typecheck          # tipos de src/ y scripts/
 npm run verificar:tutor    # ejemplos del prompt vs. contrato JSON + validador
+npm run verificar:demo     # tutora de demostración en los 4 idiomas por la misma canalización
+npm run build && npm run test:e2e   # pruebas de navegador (Playwright) en modo demostración
 npm run verificar:db       # aplica las migraciones en un PostgreSQL local con pgvector y ejecuta la prueba de humo
 ```
 

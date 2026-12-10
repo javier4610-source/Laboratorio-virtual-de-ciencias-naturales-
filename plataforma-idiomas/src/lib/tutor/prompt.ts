@@ -11,7 +11,7 @@
  */
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { CefrLevel, TargetLanguage } from "./schema";
+import type { CefrLevel, ErrorCategory, TargetLanguage } from "./schema";
 
 export const PROMPT_VERSION = "lia-1.0";
 
@@ -73,12 +73,16 @@ export interface SessionContextInput {
   /** Errores pendientes de reintento (de turnos anteriores) y número de intento actual. */
   retry: {
     pendingErrorIds: string[];
+    /** Detalle de cada error pendiente, para que el modelo sepa a qué se refiere cada id. */
+    pendingErrors?: PendingError[];
     attemptNumber: number; // 1 si no se está reintentando
     learnerRequestedAnswer: boolean; // botón «Ver respuesta» de la interfaz
   };
   message: {
     text: string;
     modality: "text" | "voice";
+    /** Primer turno de la sesión: no hay mensaje del estudiante; Lía saluda. */
+    sessionStart?: boolean;
     sttConfidence?: number;
     pronunciation?: PronunciationAssessment | null;
   };
@@ -119,10 +123,18 @@ export function feedbackLanguage(input: SessionContextInput["learner"]): string 
   return input.feedbackLanguageMode === "target_from_b2" && advanced ? input.targetLanguage : input.nativeLanguage;
 }
 
+export interface PendingError {
+  id: string;
+  category: ErrorCategory;
+  fragment: string;
+  rule_code: string | null;
+}
+
 export interface TurnControl {
   attempt_number: number;
   awaiting_retry: boolean;
   pending_error_ids: string[];
+  pending_errors: PendingError[];
   reveal_policy: RevealPolicy;
   max_corrections: number;
 }
@@ -133,6 +145,7 @@ export function computeTurnControl(input: SessionContextInput): TurnControl {
     attempt_number: awaiting ? input.retry.attemptNumber : 1,
     awaiting_retry: awaiting,
     pending_error_ids: input.retry.pendingErrorIds,
+    pending_errors: input.retry.pendingErrors ?? [],
     reveal_policy: revealPolicy(awaiting ? input.retry.attemptNumber : 1, input.retry.learnerRequestedAnswer),
     max_corrections: maxCorrections(input.learner.level, input.learner.correctionIntensity),
   };
@@ -196,7 +209,7 @@ export function buildSessionContext(input: SessionContextInput): { block: string
       : "",
     `<learner_message modality="${input.message.modality}"${
       input.message.sttConfidence != null ? ` stt_confidence="${input.message.sttConfidence.toFixed(2)}"` : ""
-    }>${escapeXml(input.message.text)}</learner_message>`,
+    }${input.message.sessionStart ? ' session_start="true"' : ""}>${escapeXml(input.message.text)}</learner_message>`,
     "</session_context>",
   ];
   return { block: parts.filter(Boolean).join("\n"), control };

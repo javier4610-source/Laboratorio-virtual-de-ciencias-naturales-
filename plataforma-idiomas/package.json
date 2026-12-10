@@ -15,7 +15,8 @@
     "test:e2e": "playwright test --trace off",
     "verificar:claude": "tsx scripts/verificar-claude-simulado.ts",
     "lexico": "tsx scripts/lexico/lexico.ts",
-    "verificar:lexico": "tsx scripts/verificar-lexico.ts"
+    "verificar:lexico": "tsx scripts/verificar-lexico.ts",
+    "lexico:ejecutar": "tsx scripts/lexico/ejecutar.ts"
   },
   "engines": {
     "node": ">=20.9"

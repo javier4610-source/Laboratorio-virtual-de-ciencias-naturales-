@@ -109,31 +109,50 @@ Precios de la API por lotes (50 % de descuento) para el modelo por defecto (`cla
 
 En total, **unos 200–250 $ por los cuatro idiomas**. Es una estimación: el razonamiento del modelo y la longitud real de las fichas varían. **Antes de lanzarlo completo, haz un piloto** con `--objetivo 200` en un idioma, revisa `informe.md` y mira el uso real en la consola de Anthropic. El modelo se cambia con `LEXICO_MODEL`.
 
-## Cómo ejecutarlo
+## Cómo ejecutarlo (en tu ordenador)
+
+**Requisitos:** Node.js 20.9 o superior, Python 3 (https://www.python.org/downloads/; en Windows marca «Add python.exe to PATH») y Git.
 
 ```bash
-cd plataforma-idiomas
-ant auth login                                   # o ANTHROPIC_API_KEY (enriquecimiento)
-export OPENAI_API_KEY=…                           # embeddings
-python -m pip install -r scripts/lexico/requirements.txt
+git clone -b claude/intelligent-rubin-19yarn https://github.com/javier4610-source/laboratorio-virtual-de-ciencias-naturales-.git
+cd laboratorio-virtual-de-ciencias-naturales-/plataforma-idiomas
+npm install
+ant auth login        # o define ANTHROPIC_API_KEY
 ```
 
-Inglés, francés y español (ejemplo con francés):
+**1 · Piloto** (200 palabras de francés, unos 2–3 $):
 ```bash
+npm run lexico:ejecutar -- --piloto
+```
+Revisa `datos/lexico/fr/informe.md` y el gasto en la consola de Anthropic.
+
+**2 · Todo** (cuatro idiomas, 5 000 palabras cada uno):
+```bash
+npm run lexico:ejecutar
+```
+Cada lote de Claude puede tardar hasta una hora (la Batches API tiene un máximo de 24 h). Si cierras la terminal, vuelve a lanzar el mismo comando: retoma donde iba sin pagar de nuevo lo ya hecho.
+
+Opciones:
+- `--idiomas fr,zh`: solo esos idiomas.
+- `--objetivo 11000`: más palabras por idioma.
+- `--cargar`: además carga en Supabase; necesita `psql` y `DATABASE_URL`.
+- Con `OPENAI_API_KEY` definida también calcula los *embeddings*; sin ella los omite.
+
+Ese comando ejecuta por ti las etapas que siguen; también pueden lanzarse una a una:
+
+```bash
+python -m pip install -r scripts/lexico/requirements.txt
 python scripts/lexico/exportar_frecuencias.py --idioma fr --salida datos/lexico/fr/frecuencias.jsonl
 npm run lexico -- todo --idioma fr
 ```
 
-Chino:
-```bash
-mkdir -p datos/lexico/zh
-curl -L -o datos/lexico/zh/complete.json https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/complete.min.json
-npm run lexico -- todo --idioma zh
-```
-
-Carga en Supabase (en orden; se puede repetir):
+Carga en Supabase (en orden: primero `carga-*`, después `embeddings-*`; se puede repetir):
 ```bash
 for f in datos/lexico/*/carga-*.sql datos/lexico/*/embeddings-*.sql; do psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f "$f"; done
+```
+En Windows (PowerShell):
+```powershell
+Get-ChildItem datos\lexico\*\carga-*.sql, datos\lexico\*\embeddings-*.sql | ForEach-Object { psql $env:DATABASE_URL -v ON_ERROR_STOP=1 -f $_.FullName }
 ```
 
 Las fuentes opcionales se añaden en la etapa `candidatos`:

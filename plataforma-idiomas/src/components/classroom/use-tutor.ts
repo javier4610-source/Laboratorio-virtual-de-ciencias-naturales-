@@ -45,30 +45,89 @@ export interface SessionStats {
   errorsResolved: number;
 }
 
-/** Versión estática (GitHub Pages): no hay /api, Lía corre en el navegador. */
+/** Versión estática (GitHub Pages): no hay /api propia. */
 export const STATIC_SITE = process.env.NEXT_PUBLIC_STATIC === "1";
+/**
+ * Servidor con la IA real para la versión estática (p. ej. https://academia-lia.onrender.com).
+ * Sin él, o si no responde, Lía corre en el navegador en modo demostración.
+ */
+const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");
+/** Un servidor gratuito dormido tarda en despertar: margen amplio para el primer turno. */
+const START_TIMEOUT_MS = 90_000;
+/** En qué motor vive cada conversación de la versión estática. */
+const conversationBackend = new Map<string, "remote" | "local">();
 
-async function* tutorEvents(request: TutorRequest, signal: AbortSignal): AsyncGenerator<TutorStreamEvent> {
-  if (STATIC_SITE) {
-    const { runLocalTutor } = await import("@/lib/tutor/local-tutor");
-    yield* runLocalTutor(request, signal);
-    return;
-  }
-  const res = await fetch("/api/tutor", {
+/** Despierta el servidor de IA en cuanto se abre la página (los gratuitos se duermen). */
+export function warmUpTutorServer() {
+  if (STATIC_SITE && API_URL) fetch(`${API_URL}/api/estado`, { cache: "no-store" }).catch(() => {});
+}
+
+async function* serverEvents(url: string, request: TutorRequest, signal: AbortSignal): AsyncGenerator<TutorStreamEvent> {
+  const res = await fetch(url, {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify(request),
     signal,
   });
-  if (res.status === 401) {
+  if (res.status === 401 && !STATIC_SITE) {
     window.location.href = "/login";
     return;
   }
   if (!res.ok || !res.body) {
     const msg = ((await res.json().catch(() => ({}))) as { error?: string }).error;
-    throw new Error(msg ?? "Lía no está disponible ahora mismo.");
+    throw Object.assign(new Error(msg ?? "Lía no está disponible ahora mismo."), { status: res.status });
   }
   yield* readEvents(res.body);
+}
+
+async function* localEvents(request: TutorRequest, signal: AbortSignal): AsyncGenerator<TutorStreamEvent> {
+  const { runLocalTutor } = await import("@/lib/tutor/local-tutor");
+  for await (const ev of runLocalTutor(request, signal)) {
+    if (ev.type === "meta") conversationBackend.set(ev.conversation.conversationId, "local");
+    yield ev;
+  }
+}
+
+async function* tutorEvents(request: TutorRequest, signal: AbortSignal): AsyncGenerator<TutorStreamEvent> {
+  if (!STATIC_SITE) {
+    yield* serverEvents("/api/tutor", request, signal);
+    return;
+  }
+  const backend = request.kind === "start" ? (API_URL ? "remote" : "local") : (conversationBackend.get(request.conversationId) ?? "local");
+  if (backend === "local") {
+    yield* localEvents(request, signal);
+    return;
+  }
+  if (request.kind !== "start") {
+    yield* serverEvents(`${API_URL}/api/tutor`, request, signal);
+    return;
+  }
+  // Inicio: si el servidor de IA no contesta (dormido, caído, sin red), la sesión sigue en el navegador.
+  const timeout = new AbortController();
+  const timer = setTimeout(() => timeout.abort(), START_TIMEOUT_MS);
+  signal.addEventListener("abort", () => timeout.abort(), { once: true });
+  let started = false;
+  try {
+    for await (const ev of serverEvents(`${API_URL}/api/tutor`, request, timeout.signal)) {
+      if (ev.type === "meta") {
+        started = true;
+        clearTimeout(timer);
+        conversationBackend.set(ev.conversation.conversationId, "remote");
+      }
+      yield ev;
+    }
+  } catch (err) {
+    if (started || signal.aborted) throw err;
+    const limited = (err as { status?: number }).status === 429;
+    yield {
+      type: "notice",
+      engine: "demo",
+      message: limited ? (err as Error).message : "La tutora IA no está disponible ahora mismo; esta sesión la responde el modo demostración.",
+    };
+    yield* localEvents(request, signal);
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 let localId = 0;

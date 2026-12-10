@@ -1,0 +1,31 @@
+# Plano de Render para la plataforma de idiomas con IA real, abierta (sin cuentas).
+# En Render: New → Blueprint → este repositorio → «Blueprint Path»: plataforma-idiomas/render.yaml
+# Render pedirá ANTHROPIC_API_KEY: se escribe allí (nunca en el código ni en un chat).
+services:
+  - type: web
+    name: academia-lia-idiomas
+    runtime: node
+    plan: free
+    region: oregon
+    rootDir: plataforma-idiomas
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/estado
+    autoDeploy: true
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # La web de GitHub Pages puede usar esta IA.
+      - key: ALLOWED_ORIGINS
+        value: https://javier4610-source.github.io
+      # Protección del gasto en una plataforma abierta (ver src/lib/server/limits.ts).
+      - key: TUTOR_DAILY_LIMIT
+        value: "2000"
+      - key: TUTOR_LIMIT_PER_HOUR
+        value: "60"
+      - key: TUTOR_LIMIT_PER_DAY
+        value: "300"

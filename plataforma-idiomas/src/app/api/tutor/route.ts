@@ -29,6 +29,8 @@ import { runDemoTurn, streamDemoTurn } from "@/lib/tutor/engine-demo";
 import { CefrLevel, TargetLanguage, type TutorTurn } from "@/lib/tutor/schema";
 import { scenarioBySlug } from "@/lib/roleplay/scenarios";
 import { buildTurnInput, currentAttempt } from "@/lib/tutor/turn-input";
+import { clientIp, takeAiTurn, takeTurn } from "@/lib/server/limits";
+import { corsHeaders, originRejected, preflight } from "@/lib/server/cors";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -55,14 +57,23 @@ const RequestSchema = z.discriminatedUnion("kind", [
 
 const MAX_REGENERATIONS = 1;
 
+export const OPTIONS = preflight;
+
 export async function POST(req: Request) {
+  const cors = corsHeaders(req);
+  const fail = (error: string, status: number) => Response.json({ error }, { status, headers: cors });
+  if (originRejected(req)) return fail("Origen no permitido", 403);
   const body = RequestSchema.safeParse(await req.json().catch(() => null));
-  if (!body.success) return Response.json({ error: "Petición no válida" }, { status: 400 });
+  if (!body.success) return fail("Petición no válida", 400);
 
   const auth = await getAuthContext();
-  if (!auth.ok) return Response.json({ error: "Inicia sesión para hablar con Lía" }, { status: 401 });
+  if (!auth.ok) return fail("Inicia sesión para hablar con Lía", 401);
   const { store, userId } = auth;
-  const engine: EngineName = claudeConfigured() ? "claude" : "demo";
+  // Plataforma abierta: límite por persona (IP) y tope diario de turnos con IA.
+  const limited = takeTurn(clientIp(req));
+  if (limited) return fail(limited, 429);
+  const aiBudgetLeft = claudeConfigured() ? takeAiTurn() : true;
+  const engine: EngineName = claudeConfigured() && aiBudgetLeft ? "claude" : "demo";
 
   let conv: ConversationRecord | null;
   let learnerText = "";
@@ -77,14 +88,14 @@ export async function POST(req: Request) {
     sessionStart = true;
   } else {
     conv = await store.get(r.conversationId, userId);
-    if (!conv) return Response.json({ error: "Conversación no encontrada" }, { status: 404 });
+    if (!conv) return fail("La conversación ya no existe (el servidor se reinició). Empieza una nueva.", 404);
     if (r.kind === "message") {
       learnerText = r.text;
       modality = r.modality;
       sttConfidence = r.sttConfidence;
     } else {
       if (!conv.state.pending.length || !conv.lastLearnerText) {
-        return Response.json({ error: "No hay ninguna corrección pendiente" }, { status: 409 });
+        return fail("No hay ninguna corrección pendiente", 409);
       }
       learnerText = conv.lastLearnerText;
       requestedAnswer = true;
@@ -106,6 +117,9 @@ export async function POST(req: Request) {
           open = false;
         }
       };
+      if (!aiBudgetLeft) {
+        send({ type: "notice", engine: "demo", message: "Hoy se ha agotado la práctica con IA de la plataforma; Lía responde en modo demostración hasta mañana." });
+      }
       try {
         await runTurn({ conv: conversation, store, engine, learnerText, sessionStart, requestedAnswer, modality, sttConfidence, send, signal: req.signal });
       } catch (err) {
@@ -130,7 +144,7 @@ export async function POST(req: Request) {
   });
 
   return new Response(stream, {
-    headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "no-store", "x-accel-buffering": "no" },
+    headers: { ...cors, "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "no-store", "x-accel-buffering": "no" },
   });
 }
 

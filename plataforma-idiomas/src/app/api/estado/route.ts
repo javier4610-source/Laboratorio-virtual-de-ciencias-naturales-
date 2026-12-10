@@ -6,10 +6,14 @@
 import { claudeCredentialSource, recentClaudeFailure, TUTOR_MODEL } from "@/lib/tutor/engine-claude";
 import { openaiConfigured } from "@/lib/server/openai";
 import { supabaseConfigured } from "@/lib/supabase/config";
+import { limitsSummary } from "@/lib/server/limits";
+import { corsHeaders, preflight } from "@/lib/server/cors";
 
 export const dynamic = "force-dynamic";
 
-export function GET() {
+export const OPTIONS = preflight;
+
+export function GET(req: Request) {
   const source = claudeCredentialSource();
   const failure = recentClaudeFailure();
   return Response.json({
@@ -21,6 +25,7 @@ export function GET() {
     },
     voz: openaiConfigured() ? "OpenAI (servidor)" : "navegador (Web Speech API)",
     cuentas: supabaseConfigured ? "Supabase" : "sin cuentas (memoria del servidor)",
+    limites: limitsSummary(),
     node: process.version,
-  });
+  }, { headers: { ...corsHeaders(req), "cache-control": "no-store" } });
 }

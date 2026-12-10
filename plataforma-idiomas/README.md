@@ -15,6 +15,7 @@ Proyecto independiente dentro de este repositorio (no comparte código ni build 
 | 7 · Simulador de roleplay | ✅ | [`docs/07-simulador-roleplay.md`](docs/07-simulador-roleplay.md) · [`src/lib/roleplay/`](src/lib/roleplay) · `/roleplay` |
 | 8 · Laboratorio de pronunciación | ✅ | [`docs/08-laboratorio-pronunciacion.md`](docs/08-laboratorio-pronunciacion.md) · [`src/lib/pronunciation/`](src/lib/pronunciation) · `/pronunciacion` |
 | 9 · Versión estática (GitHub Pages) | ✅ | [`docs/09-version-estatica-github-pages.md`](docs/09-version-estatica-github-pages.md) · [`src/app/_static/`](src/app/_static) · [`src/lib/tutor/local-tutor.ts`](src/lib/tutor/local-tutor.ts) · `npm run build:estatico` |
+| 10 · IA real abierta (sin cuentas) | ✅ | [`docs/10-ia-real-abierta.md`](docs/10-ia-real-abierta.md) · [`render.yaml`](render.yaml) · [`src/lib/server/limits.ts`](src/lib/server/limits.ts) · `npm run verificar:abierta` |
 
 ## Ejecutar el aula
 

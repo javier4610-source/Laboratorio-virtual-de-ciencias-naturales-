@@ -18,8 +18,8 @@ funciona entera en el navegador:
 | Gramática | Completa (contenido y corrección son locales). |
 | Pronunciación | Completa: voz y reconocimiento del navegador, tonos con el micrófono. |
 
-No incluye: cuentas, sincronización entre dispositivos, Lía con IA real ni voz de servidor. Para eso
-hay que desplegar la versión con servidor (`npm run build && npm start`, ver la guía de despliegue).
+Con la variable `IDIOMAS_API_URL` la web usa la IA real de un servidor (ver
+[`10-ia-real-abierta.md`](10-ia-real-abierta.md)); sin ella, Lía responde en modo demostración.
 
 ## Cómo se compila
 

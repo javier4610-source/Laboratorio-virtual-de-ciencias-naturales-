@@ -57,6 +57,9 @@ jobs:
           cp -r out ../dist/idiomas
         env:
           REPO: ${{ github.event.repository.name }}
+          # Servidor con la IA real (variable del repositorio IDIOMAS_API_URL, p. ej. https://academia-lia-idiomas.onrender.com).
+          # Vacía: la tutora responde en modo demostración dentro del navegador.
+          NEXT_PUBLIC_API_URL: ${{ vars.IDIOMAS_API_URL }}
           NEXT_TELEMETRY_DISABLED: '1'
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'

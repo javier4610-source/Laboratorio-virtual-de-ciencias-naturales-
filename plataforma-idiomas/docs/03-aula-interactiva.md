@@ -90,7 +90,17 @@ Pinyin por carácter sobre cada hanzi (`<ruby>`), colores de tono (1.º–4.º y
 | `npm run build` (Next 16, Turbopack) | correcto |
 | `npm run verificar:tutor` | ejemplos del prompt válidos contra el contrato |
 | `npm run verificar:demo` | demo válida en EN/FR/ES/ZH: saludo, respuestas, error con pista, 2.º intento con forma correcta, reintento correcto |
-| `npm run verificar:db` | migraciones 0001–0009 + prueba de humo |
+| `npm run verificar:db` | migraciones 0001–0010 + prueba de humo |
+| `npm run verificar:claude` | camino real de Claude contra una API simulada: streaming, petición (esquema, `fallbacks`, caché), salida cortada → regeneración, credencial inválida → aviso y modo demostración |
 | `npm run test:e2e` (Playwright, modo demo) | 3 pruebas: flujo error → pista → reintento → éxito con traducción; «Ver respuesta» en chino; karaoke activo al reproducir |
 
 **No verificado aquí** (requiere credenciales reales): llamadas a Claude, a la voz de OpenAI y a Supabase.
+
+## Si el servidor no funciona
+
+1. **Ejecuta los comandos dentro de `plataforma-idiomas/`.** En la raíz del repositorio, `npm run dev` arranca el Laboratorio Virtual, que es otro proyecto.
+2. **Node 20.9 o superior** (`node -v`). Next.js 16 no arranca con versiones anteriores.
+3. Tras cambiar `.env.local` o hacer `ant auth login`, **reinicia** `npm run dev`.
+4. Abre **http://localhost:3000/api/estado**. Indica qué motor usa la tutora y de dónde sale la credencial (sin mostrarla), el último fallo de la IA con su causa, la voz y las cuentas.
+5. Si la IA falla (credencial caducada, modelo no disponible, red, límite de uso), el aula muestra un aviso con la causa y **sigue funcionando en modo demostración**. Vuelve a intentar con Claude pasado un minuto. Los errores de un turno muestran también su detalle técnico.
+6. Con Supabase configurado, `/aula` exige iniciar sesión (enlace mágico). Para probar sin cuentas, deja vacías las variables `NEXT_PUBLIC_SUPABASE_*`.

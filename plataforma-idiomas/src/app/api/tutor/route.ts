@@ -93,10 +93,20 @@ export async function POST(req: Request) {
   }
   const conversation = conv;
 
+  // Si el estudiante sale de la página a mitad de turno, el flujo se cierra: el turno
+  // sigue (para guardarse en la conversación) pero ya no se envía nada.
+  let open = true;
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
       const enc = new TextEncoder();
-      const send = (e: TutorStreamEvent) => controller.enqueue(enc.encode(encodeEvent(e)));
+      const send = (e: TutorStreamEvent) => {
+        if (!open) return;
+        try {
+          controller.enqueue(enc.encode(encodeEvent(e)));
+        } catch {
+          open = false;
+        }
+      };
       try {
         await runTurn({ conv: conversation, store, engine, learnerText, sessionStart, requestedAnswer, modality, sttConfidence, send, signal: req.signal });
       } catch (err) {
@@ -110,8 +120,13 @@ export async function POST(req: Request) {
           detail: err instanceof TutorRefusalError ? undefined : err instanceof Error ? err.message : String(err),
         });
       } finally {
-        controller.close();
+        if (open) {
+          try { controller.close(); } catch {}
+        }
       }
+    },
+    cancel() {
+      open = false;
     },
   });
 

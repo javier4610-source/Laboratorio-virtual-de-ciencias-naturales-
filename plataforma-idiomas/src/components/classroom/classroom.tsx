@@ -9,7 +9,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
-import { AlertCircle, BookOpen, BookmarkCheck, BookmarkPlus, GraduationCap, Layers, Moon, Plus, Sun } from "lucide-react";
+import { AlertCircle, BookOpen, BookOpenCheck, BookmarkCheck, BookmarkPlus, GraduationCap, Layers, Moon, Plus, Sun } from "lucide-react";
 import type { CefrLevel, TargetLanguage, TutorTurn, Utterance } from "@/lib/tutor/schema";
 import type { EngineName } from "@/lib/tutor/protocol";
 import { useSpeech, type SpeechRate } from "@/lib/speech/use-speech";
@@ -252,6 +252,9 @@ function Header({
           )}
           <Button asChild variant="ghost" size="sm">
             <Link href={`/vocabulario?lang=${language}&nivel=${level}`} data-testid="trainer-link"><Layers /> Vocabulario</Link>
+          </Button>
+          <Button asChild variant="ghost" size="sm">
+            <Link href={`/gramatica?lang=${language}`} data-testid="grammar-link"><BookOpenCheck /> Gramática</Link>
           </Button>
           <Button variant="outline" size="sm" onClick={onNew}>
             <Plus /> Nueva conversación

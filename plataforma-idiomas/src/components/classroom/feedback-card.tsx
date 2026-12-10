@@ -4,7 +4,9 @@
  *   (a) validación del esfuerzo · (b) dónde está el error · (c) la regla · (d) reintento.
  * Las correcciones y la respuesta modelo solo aparecen en el turno final validado.
  */
-import { CheckCircle2, Eye, Lightbulb, RotateCcw, Sparkles } from "lucide-react";
+import Link from "next/link";
+import { BookOpenCheck, CheckCircle2, Eye, Lightbulb, RotateCcw, Sparkles } from "lucide-react";
+import { grammarPoint } from "@/lib/grammar/content";
 import type { DeepPartial } from "@/lib/tutor/protocol";
 import type { DetectedError, Feedback, Utterance } from "@/lib/tutor/schema";
 import { Button } from "@/components/ui/button";
@@ -79,6 +81,15 @@ export function FeedbackCard({ feedback, final, feedbackLanguage, awaitingRetry,
               <Lightbulb className="mt-0.5 size-4 shrink-0 text-primary" />
               <span>{e.hint}</span>
             </p>
+          )}
+          {final && grammarPoint(e.rule_code) && (
+            <Link
+              href={`/gramatica?lang=${grammarPoint(e.rule_code)!.language}&punto=${encodeURIComponent(e.rule_code!)}`}
+              className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline"
+              data-testid="practice-rule-link"
+            >
+              <BookOpenCheck className="size-4" /> Practicar esta regla
+            </Link>
           )}
           {final && e.correction && (
             <p className="mt-2 flex items-center gap-2 text-sm" data-testid="feedback-correction">

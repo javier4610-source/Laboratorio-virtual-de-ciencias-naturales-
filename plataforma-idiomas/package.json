@@ -21,7 +21,8 @@
     "verificar:entrenador-db": "bash supabase/tests/probar_entrenador.sh",
     "predev": "node scripts/comprobar-dependencias.mjs",
     "prebuild": "node scripts/comprobar-dependencias.mjs",
-    "prestart": "node scripts/comprobar-dependencias.mjs"
+    "prestart": "node scripts/comprobar-dependencias.mjs",
+    "verificar:gramatica": "tsx scripts/verificar-gramatica.ts"
   },
   "engines": {
     "node": ">=20.9"

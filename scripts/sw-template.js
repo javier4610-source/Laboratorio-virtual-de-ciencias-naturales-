@@ -13,15 +13,36 @@ const DEFERRED = __DEFERRED__;
 const CACHE = `lvcn-${VERSION}`;
 const RUNTIME = 'lvcn-runtime';
 
+/* La plataforma de idiomas (Academia Lía) se publica en ./idiomas/, dentro del alcance de este service worker:
+ * sus páginas y archivos no se tocan (van a la red). Las versiones antiguas del service worker sí respondían en
+ * ./idiomas/ con el laboratorio; si al instalarse esta versión hay una pestaña abierta ahí, se activa sin esperar
+ * al aviso de actualización y recarga esa pestaña para que muestre la plataforma de idiomas. */
+const LANGUAGES_APP = new URL('./idiomas/', self.registration.scope).href;
+const languageTabs = async () =>
+  (await self.clients.matchAll({ type: 'window', includeUncontrolled: true })).filter((c) => c.url.startsWith(LANGUAGES_APP));
+let reloadLanguageTabs = false;
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)));
+  event.waitUntil((async () => {
+    await caches.open(CACHE).then((cache) => cache.addAll(PRECACHE));
+    if ((await languageTabs()).length) {
+      reloadLanguageTabs = true;
+      await self.skipWaiting();
+    }
+  })());
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil((async () => {
+  const activated = (async () => {
     for (const key of await caches.keys()) if (key.startsWith('lvcn-') && key !== CACHE && key !== RUNTIME) await caches.delete(key);
     await self.clients.claim();
-  })());
+  })();
+  event.waitUntil(activated);
+  // La recarga se pide sin esperarla: su petición espera a que termine la activación.
+  if (reloadLanguageTabs) {
+    reloadLanguageTabs = false;
+    activated.then(languageTabs).then((tabs) => tabs.forEach((tab) => tab.navigate(tab.url).catch(() => {}))).catch(() => {});
+  }
 });
 
 /** Segunda fase de la precarga: descarga en serie los archivos grandes que aún no estén en ninguna caché. */
@@ -49,6 +70,8 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   // Solo recursos propios: el servidor de informes y otros orígenes van directo a la red.
   if (url.origin !== self.location.origin) return;
+  // La plataforma de idiomas tiene su propia compilación: siempre de la red.
+  if (url.href.startsWith(LANGUAGES_APP)) return;
 
   if (request.mode === 'navigate') {
     event.respondWith((async () => {

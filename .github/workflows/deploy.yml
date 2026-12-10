@@ -28,6 +28,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            plataforma-idiomas/package-lock.json
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
@@ -41,6 +44,23 @@ jobs:
         run: |
           npx playwright install --with-deps chromium
           npm run test:e2e
+      # Plataforma de idiomas (Academia Lía): versión estática, sin servidor, publicada en /idiomas/.
+      # Se añade después de las pruebas del laboratorio para no alterar su presupuesto ni su service worker.
+      - name: Plataforma de idiomas (versión estática)
+        working-directory: plataforma-idiomas
+        # La dirección de GitHub Pages va en minúsculas (…github.io/<repositorio en minúsculas>/idiomas/).
+        run: |
+          export NEXT_BASE_PATH="/$(echo "$REPO" | tr '[:upper:]' '[:lower:]')/idiomas"
+          npm ci
+          npm run build:estatico
+          rm -rf ../dist/idiomas
+          cp -r out ../dist/idiomas
+        env:
+          REPO: ${{ github.event.repository.name }}
+          # Servidor con la IA real (variable del repositorio IDIOMAS_API_URL, p. ej. https://academia-lia-idiomas.onrender.com).
+          # Vacía: la tutora responde en modo demostración dentro del navegador.
+          NEXT_PUBLIC_API_URL: ${{ vars.IDIOMAS_API_URL }}
+          NEXT_TELEMETRY_DISABLED: '1'
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

@@ -1,0 +1,43 @@
+# Fase 6 · Práctica de gramática
+
+Ruta: **`/gramatica`** (también `/gramatica?lang=fr&punto=fr.avoir.age` para abrir un punto concreto).
+
+## Qué hace
+
+1. **Vista general.** Los puntos gramaticales del idioma, agrupados por nivel MCER, con una barra de
+   dominio (mejor sesión, % de ejercicios resueltos a la primera). Un punto está dominado con ≥ 80 %.
+2. **Ficha del punto.** Título, la regla en ≤ 3 oraciones, la estructura y ejemplos con la voz de Lía
+   (0.75× / 1× / 1.25×), traducción conmutable y pinyin en chino.
+3. **Ejercicios** (cuatro tipos): elegir la opción, completar el hueco, ordenar las palabras y corregir
+   una frase con un error.
+4. **Retroalimentación en cuatro pasos**, la misma pedagogía que en el aula:
+   - (a) valida el esfuerzo («¡Casi! Vas muy bien encaminado.»);
+   - (b) señala el fragmento exacto que falla (diferencia por palabras; por caracteres en chino);
+   - (c) explica la regla en el idioma de explicación, o la nota del error típico si se reconoce;
+   - (d) pide otro intento. En el segundo, con una pista («empieza por «à…»»); al tercero se revela la respuesta.
+5. **Resumen** con la puntuación, las frases para repasar y el progreso guardado en el navegador
+   (`localStorage`, clave `gramatica:v1:<idioma>`).
+
+## Contenido
+
+`src/lib/grammar/content/{fr,en,es,zh}.ts`: 20 puntos (A0–B1) y 115 ejercicios. Los `code` coinciden con
+`grammar_points.code` y con los `rule_code` que cita Lía, así que **cada corrección del aula muestra
+«Practicar esta regla»**, que abre la ficha del punto.
+
+Para añadir un punto: crea el objeto `GrammarPoint` en el archivo del idioma (explicaciones `es` y `en`,
+ejercicios con `mistakes` para los errores típicos) y ejecuta `npm run verificar:gramatica`, que comprueba:
+
+- que cada ejercicio tenga respuestas válidas;
+- que las palabras de «ordenar» formen la respuesta;
+- que cada error típico se reconozca y no sea una respuesta correcta;
+- que todos los `rule_code` del catálogo tengan su práctica.
+
+## Pruebas
+
+```bash
+npm run verificar:gramatica
+```
+
+```bash
+npx playwright test e2e/gramatica.e2e.ts --trace off
+```

@@ -13,6 +13,7 @@ import { GrammarPractice } from "@/components/grammar/practice";
 import { PronunciationLab } from "@/components/pronunciation/lab";
 import { ScenarioPicker } from "@/components/roleplay/scenario-picker";
 import { Trainer } from "@/components/vocabulary/trainer";
+import { AvatarStudio } from "@/components/avatar/studio";
 import { scenarioBySlug } from "@/lib/roleplay/scenarios";
 import { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 
@@ -61,4 +62,10 @@ export const PronunciacionStatic = withParams(function Pronunciacion() {
 export const VocabularioStatic = withParams(function Vocabulario() {
   const { language, level } = useParams();
   return <Trainer mode="local" serverTts={false} initialLanguage={language} initialLevel={level ?? "A1"} />;
+});
+
+export const AvatarStatic = withParams(function Avatar() {
+  const p = useSearchParams();
+  const lang = TargetLanguage.safeParse(p.get("lang"));
+  return <AvatarStudio language={lang.success ? lang.data : undefined} />;
 });

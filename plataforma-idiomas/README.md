@@ -18,6 +18,7 @@ Proyecto independiente dentro de este repositorio (no comparte código ni build 
 | 10 · IA real abierta (sin cuentas) | ✅ | [`docs/10-ia-real-abierta.md`](docs/10-ia-real-abierta.md) · [`render.yaml`](render.yaml) · [`src/lib/server/limits.ts`](src/lib/server/limits.ts) · `npm run verificar:abierta` |
 | 11 · Más contenido | ✅ | más de 1100 palabras por idioma (100 de base + más de 1000 de A1 a C2 con emoji, se abren según tu nivel) · 10 puntos de gramática por idioma (A0–B2, 230 ejercicios) · 7 escenas de roleplay (estación, restaurante, farmacia y reclamación B2 nuevas) |
 | 12 · Interfaz renovada | ✅ | [`docs/11-diseno-interfaz.md`](docs/11-diseno-interfaz.md) · [`src/components/brand/`](src/components/brand) · barra común, colores por nivel e idioma, ilustraciones SVG propias, portada nueva |
+| 13 · Avatares y escenas interactivas | ✅ | [`docs/12-avatares-y-escenas-interactivas.md`](docs/12-avatares-y-escenas-interactivas.md) · [`src/components/avatar/`](src/components/avatar) · Lía con retrato propio que parpadea y mueve la boca al hablar, estudio `/avatar` para crear el tuyo, escenario con decorado, frases sugeridas, pistas y celebración por objetivo |
 
 ## Ejecutar el aula
 

@@ -8,7 +8,12 @@
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Check, Circle, Drama, Flag, RotateCcw } from "lucide-react";
+import { Check, Circle, Drama, Flag, Lightbulb, PartyPopper, RotateCcw, Sparkles } from "lucide-react";
+import { AvatarPortrait } from "@/components/avatar/portrait";
+import { TutorStage } from "@/components/avatar/stage";
+import { useStudentAvatar } from "@/lib/avatar/store";
+import { DEFAULT_STUDENT, LIA, type Mood } from "@/lib/avatar/types";
+import { phraseFor, suggestionsFor } from "@/lib/roleplay/hints";
 import { AppBar } from "@/components/brand/app-bar";
 import { explain } from "@/lib/grammar/types";
 import type { Scenario } from "@/lib/roleplay/scenarios";
@@ -121,6 +126,29 @@ export function Classroom({ capabilities, initialLanguage, initialLevel, scenari
   const objectivesMet = new Set(finalTurns.flatMap((t) => t.pedagogy.objectives_met));
   const sceneEnded = !!scenario && finalTurns.at(-1)?.pedagogy.next_action === "end_scenario";
   const sceneTurns = Math.max(0, finalTurns.length - 1);
+  const pending = scenario ? scenario.objectives.filter((o) => !objectivesMet.has(o.id)).map((o) => o.id) : [];
+
+  // Celebración cuando se cumple un objetivo nuevo.
+  const [celebration, setCelebration] = useState<{ key: number; label: string } | null>(null);
+  const metCount = useRef(0);
+  useEffect(() => {
+    if (!scenario) return;
+    if (objectivesMet.size > metCount.current) {
+      const newest = scenario.objectives.filter((o) => objectivesMet.has(o.id)).at(-1);
+      if (newest) setCelebration({ key: Date.now(), label: explain(newest.description, explainIn) });
+    }
+    metCount.current = objectivesMet.size;
+  }, [objectivesMet.size, scenario, explainIn, objectivesMet]);
+  useEffect(() => {
+    if (!celebration) return;
+    const t = setTimeout(() => setCelebration(null), 2600);
+    return () => clearTimeout(t);
+  }, [celebration]);
+
+  const liaSpeaking = speech.state.key !== null;
+  const liaMood: Mood = celebration || sceneEnded ? "happy" : tutor.busy ? "thinking" : "neutral";
+  const studentMood: Mood = celebration ? "happy" : tutor.awaitingRetry ? "thinking" : "neutral";
+  const [student] = useStudentAvatar();
 
   return (
     <TooltipProvider>
@@ -142,7 +170,16 @@ export function Classroom({ capabilities, initialLanguage, initialLevel, scenari
 
         <div className="mx-auto grid w-full max-w-6xl flex-1 grid-cols-1 gap-6 overflow-hidden px-4 lg:grid-cols-[minmax(0,1fr)_300px]">
           {/* Conversación */}
-          <main className="flex min-h-0 flex-col">
+          <main className="relative flex min-h-0 flex-col">
+            {celebration && <Celebration key={celebration.key} label={celebration.label} />}
+            <TutorStage
+              compact
+              className="mt-3 shrink-0 lg:hidden"
+              backdrop={scenario?.domain ?? "aula"}
+              speaking={liaSpeaking}
+              mood={liaMood}
+              studentMood={studentMood}
+            />
             {tutor.serverNotice && (
               <div role="status" data-testid="server-notice" className="mt-4 flex items-start gap-2 rounded-xl border border-warning/40 bg-warning/10 px-4 py-3 text-sm">
                 <AlertCircle className="mt-0.5 size-4 shrink-0 text-warning" />
@@ -159,7 +196,7 @@ export function Classroom({ capabilities, initialLanguage, initialLevel, scenari
             <div ref={scrollRef} className="flex-1 space-y-6 overflow-y-auto py-6 pr-1" aria-live="polite" data-testid="chat">
               {tutor.items.map((item) =>
                 item.kind === "learner" ? (
-                  <LearnerBubble key={item.id} text={item.text} modality={item.modality} errors={item.errors} language={language} />
+                  <LearnerBubble key={item.id} text={item.text} modality={item.modality} errors={item.errors} language={language} avatar={<AvatarPortrait config={student ?? DEFAULT_STUDENT} size={36} className="mt-1 ring-2 ring-background" />} />
                 ) : (
                   <TutorMessage
                     key={item.id}
@@ -202,6 +239,17 @@ export function Classroom({ capabilities, initialLanguage, initialLevel, scenari
                   La escena ha terminado: repítela para practicar otra vez o elige otra situación.
                 </p>
               ) : (
+                <>
+                {scenario && (
+                  <SceneHelpers
+                    scenario={scenario}
+                    language={language}
+                    pending={pending}
+                    explainIn={explainIn}
+                    disabled={tutor.busy}
+                    onPick={(p) => composerRef.current?.fill(p.replace(/…+/g, ""))}
+                  />
+                )}
                 <Composer
                   ref={composerRef}
                   disabled={tutor.busy || !tutor.conversation}
@@ -215,8 +263,9 @@ export function Classroom({ capabilities, initialLanguage, initialLevel, scenari
                   }}
                   onNotice={setNotice}
                 />
+                </>
               )}
-              <p className="mt-2 text-center text-xs text-muted-foreground">
+              <p className="mt-2 hidden text-center text-xs text-muted-foreground sm:block">
                 Enter para enviar · Mayús+Enter para nueva línea · Pasa el cursor sobre una palabra para ver su significado
               </p>
             </div>
@@ -224,6 +273,13 @@ export function Classroom({ capabilities, initialLanguage, initialLevel, scenari
 
           {/* Panel lateral */}
           <aside className="hidden min-h-0 space-y-4 overflow-y-auto py-6 lg:block" aria-label="Ajustes y progreso">
+            <TutorStage
+              backdrop={scenario?.domain ?? "aula"}
+              speaking={liaSpeaking}
+              mood={liaMood}
+              studentMood={studentMood}
+              caption={scenario ? explain(scenario.tutorRole, explainIn) : tutor.busy ? "Pensando…" : liaSpeaking ? "Escuchando a Lía" : "¿Hablamos?"}
+            />
             {scenario && <PhrasesPanel scenario={scenario} language={language} onPick={(p) => composerRef.current?.fill(p.replace(/…+/g, ""))} />}
             <SettingsPanel settings={settings} update={updateSettings} language={language} level={level} />
             <SessionPanel stats={tutor.stats} attempt={tutor.awaitingRetry ? tutor.control : null} />
@@ -324,9 +380,13 @@ function TutorMessage({
 
   return (
     <article className="flex gap-3" data-testid="tutor-message" data-status={item.status}>
-      <div aria-hidden className="bg-brand-gradient mt-1 grid size-9 shrink-0 place-items-center rounded-full font-serif text-base font-semibold text-white shadow-md ring-2 ring-background">
-        L
-      </div>
+      <AvatarPortrait
+        config={LIA}
+        size={40}
+        speaking={playingThis || speechState.key === `${item.id}:model`}
+        mood={item.status === "streaming" ? "thinking" : "neutral"}
+        className="mt-1 shadow-md ring-2 ring-background"
+      />
       <div className="min-w-0 flex-1 space-y-3">
         <p className="text-sm font-semibold">
           Lía {item.isReveal && <span className="font-normal text-muted-foreground">· respuesta</span>}
@@ -558,25 +618,36 @@ function VocabularyPanel({
 // Roleplay
 
 function ScenarioBrief({ scenario, explainIn, met, turns }: { scenario: Scenario; explainIn: string; met: Set<string>; turns: number }) {
+  // En el móvil se pliega para dejar sitio a la conversación.
+  const [expanded, setExpanded] = useState(false);
   return (
-    <section className="mt-4 rounded-xl border border-border bg-card p-4 shadow-sm" data-testid="scenario-brief">
+    <section className="mt-3 shrink-0 rounded-xl border border-border bg-card p-3 shadow-sm sm:mt-4 sm:p-4" data-testid="scenario-brief">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h1 className="font-serif text-xl font-semibold tracking-tight">{explain(scenario.title, explainIn)}</h1>
         <span className="text-xs tabular-nums text-muted-foreground" data-testid="scenario-turns">
           Turno {Math.min(turns, scenario.maxTurns)} / {scenario.maxTurns}
         </span>
       </div>
-      <p className="mt-1 text-sm text-muted-foreground">
+      <p className={cn("mt-1 text-sm text-muted-foreground sm:block", !expanded && "hidden")}>
         {explain(scenario.setting, explainIn)} Lía: <strong className="font-medium text-foreground">{explain(scenario.tutorRole, explainIn)}</strong>
         {" · "}Tú: <strong className="font-medium text-foreground">{explain(scenario.learnerRole, explainIn)}</strong>
       </p>
-      <ol className="mt-3 flex flex-wrap gap-2" aria-label="Objetivos de la escena">
+      <div className="mt-3 flex items-center gap-3">
+        <div className="h-2 flex-1 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Objetivos cumplidos" aria-valuemin={0} aria-valuemax={scenario.objectives.length} aria-valuenow={met.size} data-testid="scenario-progress">
+          <div className="bg-brand-gradient h-full rounded-full transition-[width] duration-700" style={{ width: `${(100 * scenario.objectives.filter((o) => met.has(o.id)).length) / scenario.objectives.length}%` }} />
+        </div>
+        <span className="text-xs font-medium tabular-nums text-muted-foreground">{scenario.objectives.filter((o) => met.has(o.id)).length}/{scenario.objectives.length}</span>
+        <button type="button" className="text-xs font-medium text-primary sm:hidden" aria-expanded={expanded} onClick={() => setExpanded((e) => !e)}>
+          {expanded ? "Ocultar" : "Objetivos"}
+        </button>
+      </div>
+      <ol className={cn("mt-3 flex-wrap gap-2 sm:flex", expanded ? "flex" : "hidden")} aria-label="Objetivos de la escena">
         {scenario.objectives.map((o) => {
           const done = met.has(o.id);
           return (
             <li
               key={o.id}
-              className={cn("flex items-center gap-1.5 rounded-full px-3 py-1 text-sm", done ? "bg-success/10 text-success" : "bg-muted text-muted-foreground")}
+              className={cn("flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs transition-colors sm:px-3 sm:py-1 sm:text-sm", done && "pop-in", done ? "bg-success/10 text-success" : "bg-muted text-muted-foreground")}
               data-testid="scenario-objective"
               data-met={done}
             >
@@ -637,5 +708,72 @@ function PhrasesPanel({ scenario, language, onPick }: { scenario: Scenario; lang
       </ul>
       <p className="mt-2 text-xs text-muted-foreground">Toca una frase para empezar a escribirla. Completa los «…».</p>
     </Panel>
+  );
+}
+
+// ---------------------------------------------------------------------------
+
+const CONFETTI = ["#6366f1", "#ec4899", "#f59e0b", "#10b981", "#0ea5e9", "#f43f5e"];
+
+function Celebration({ label }: { label: string }) {
+  return (
+    <div className="pointer-events-none absolute inset-x-0 top-0 z-20 flex justify-center" data-testid="objective-celebration">
+      <div className="confeti" aria-hidden>
+        {Array.from({ length: 28 }, (_, i) => (
+          <i key={i} style={{ left: `${(i * 37) % 100}%`, background: CONFETTI[i % CONFETTI.length], animationDelay: `${(i % 7) * 0.08}s` }} />
+        ))}
+      </div>
+      <p role="status" className="pop-in mt-4 flex items-center gap-2 rounded-full bg-success px-4 py-2 text-sm font-semibold text-white shadow-lg">
+        <PartyPopper className="size-4" /> ¡Objetivo cumplido! {label}
+      </p>
+    </div>
+  );
+}
+
+/** Frases sugeridas (un clic las pone en el cuadro de texto) y una pista para el objetivo siguiente. */
+function SceneHelpers({ scenario, language, pending, explainIn, disabled, onPick }: {
+  scenario: Scenario; language: TargetLanguage; pending: string[]; explainIn: string; disabled: boolean; onPick: (p: string) => void;
+}) {
+  const [hint, setHint] = useState<string | null>(null);
+  const next = scenario.objectives.find((o) => o.id === pending[0]);
+  useEffect(() => setHint(null), [pending[0]]); // eslint-disable-line react-hooks/exhaustive-deps
+  const suggestions = suggestionsFor(scenario, language, pending);
+  if (!suggestions.length && !next) return null;
+  return (
+    <div className="mb-2 space-y-2" data-testid="scene-helpers">
+      <div className="-mx-1 flex items-center gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:thin] sm:flex-wrap sm:overflow-visible sm:pb-0">
+        <span className="flex shrink-0 items-center gap-1 text-xs font-medium text-muted-foreground"><Sparkles className="size-3.5" /> Prueba a decir:</span>
+        {suggestions.map((p) => (
+          <button
+            key={p}
+            type="button"
+            disabled={disabled}
+            onClick={() => onPick(p)}
+            lang={language}
+            data-testid="suggestion-chip"
+            className={cn("shrink-0 whitespace-nowrap rounded-full border border-border bg-card px-3 py-1 text-sm shadow-sm transition-colors hover:border-primary hover:bg-primary/5 disabled:opacity-50", language === "zh" && "font-cjk")}
+          >
+            {p}
+          </button>
+        ))}
+        {next && (
+          <button
+            type="button"
+            onClick={() => setHint(phraseFor(scenario, language, next.id) ?? suggestions[0] ?? null)}
+            className="ml-auto flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-sm font-medium text-amber-700 hover:bg-warning/10 dark:text-amber-300"
+            data-testid="hint-button"
+            aria-expanded={!!hint}
+          >
+            <Lightbulb className="size-4" /> Pista
+          </button>
+        )}
+      </div>
+      {hint && next && (
+        <p className="pop-in rounded-lg border border-warning/30 bg-warning/10 px-3 py-2 text-sm" role="status" data-testid="hint-text">
+          Siguiente objetivo: <strong>{explain(next.description, explainIn)}</strong>. Por ejemplo:{" "}
+          <button type="button" className="font-medium underline underline-offset-2" lang={language} onClick={() => onPick(hint)}>{hint}</button>
+        </p>
+      )}
+    </div>
   );
 }

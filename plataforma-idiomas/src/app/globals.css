@@ -27,11 +27,11 @@
   --learner: oklch(0.45 0.13 268);
   --learner-foreground: oklch(0.99 0 0);
   /* Tonos del mandarín (convención extendida en diccionarios: 1 rojo, 2 naranja, 3 verde, 4 azul) */
-  --tone-1: oklch(0.55 0.2 25);
-  --tone-2: oklch(0.62 0.16 60);
-  --tone-3: oklch(0.55 0.15 150);
-  --tone-4: oklch(0.5 0.17 255);
-  --tone-5: oklch(0.55 0.01 265);
+  --tone-1: oklch(0.5 0.2 25);
+  --tone-2: oklch(0.52 0.15 60);
+  --tone-3: oklch(0.47 0.14 150);
+  --tone-4: oklch(0.47 0.17 255);
+  --tone-5: oklch(0.5 0.01 265);
   /* Marca: índigo → violeta → coral */
   --brand-1: oklch(0.5 0.16 268);
   --brand-2: oklch(0.55 0.18 300);
@@ -157,7 +157,7 @@ rt {
 .tone-3 { color: var(--tone-3); }
 .tone-4 { color: var(--tone-4); }
 .tone-5 { color: var(--tone-5); }
-.tone-1 rt, .tone-2 rt, .tone-3 rt, .tone-4 rt, .tone-5 rt { color: inherit; opacity: 0.85; }
+.tone-1 rt, .tone-2 rt, .tone-3 rt, .tone-4 rt, .tone-5 rt { color: inherit; opacity: 1; }
 
 .token[data-active] { box-shadow: 0 2px 0 0 var(--highlight-foreground); }
 
@@ -247,3 +247,26 @@ rt {
 
 /* Marca de agua decorativa: va en ::after para que no cuente como texto */
 .watermark::after { content: attr(data-mark); color: var(--accent-c); opacity: 0.08; }
+
+/* ── Avatares ────────────────────────────────────────────────────── */
+.avatar .avatar-lid { transform-box: fill-box; transform-origin: 50% 0%; transform: scaleY(0); animation: parpadeo 5.4s infinite; }
+.avatar .avatar-idle { transform-box: view-box; transform-origin: 100px 190px; animation: balanceo 7s ease-in-out infinite; }
+.avatar .avatar-breathe { transform-box: view-box; transform-origin: 100px 200px; animation: respirar 4.5s ease-in-out infinite; }
+.avatar.avatar-speaking .avatar-idle { animation: asentir 1.6s ease-in-out infinite; }
+@keyframes parpadeo { 0%, 93%, 100% { transform: scaleY(0); } 95.5% { transform: scaleY(1); } }
+@keyframes balanceo { 0%, 100% { transform: rotate(-0.8deg); } 50% { transform: rotate(0.8deg); } }
+@keyframes asentir { 0%, 100% { transform: rotate(-1.2deg) translateY(0); } 50% { transform: rotate(1deg) translateY(1px); } }
+@keyframes respirar { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.012); } }
+
+/* Celebración al cumplir un objetivo */
+.confeti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.confeti i { position: absolute; top: -10%; width: 8px; height: 12px; border-radius: 2px; opacity: 0; animation: confeti 1.8s ease-out forwards; }
+@keyframes confeti { 0% { opacity: 1; transform: translateY(0) rotate(0); } 100% { opacity: 0; transform: translateY(260px) rotate(540deg); } }
+@keyframes saltar { 0% { transform: scale(0.6); opacity: 0; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); } }
+.pop-in { animation: saltar 0.45s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar .avatar-lid, .avatar .avatar-idle, .avatar .avatar-breathe, .avatar.avatar-speaking .avatar-idle { animation: none; }
+  .confeti { display: none; }
+  .pop-in { animation: none; }
+}

@@ -18,7 +18,7 @@ export interface ScenarioObjective {
 
 export interface Scenario {
   slug: string;
-  domain: "food" | "travel" | "work";
+  domain: "food" | "travel" | "transport" | "health" | "services" | "work";
   minLevel: CefrLevel;
   maxLevel: CefrLevel;
   maxTurns: number;
@@ -107,6 +107,106 @@ export const SCENARIOS: Scenario[] = [
       en: ["My name is… and I work as…", "I have worked for three years in…", "What are the working hours?"],
       es: ["Me llamo… y trabajo como…", "He trabajado tres años en…", "¿Cuál es el horario del puesto?"],
       zh: ["我叫……，现在在……工作。", "我在……工作了三年。", "这个工作的时间是怎么样的？"],
+    },
+  },
+  {
+    slug: "estacion",
+    domain: "transport",
+    minLevel: "A1",
+    maxLevel: "A2",
+    maxTurns: 8,
+    title: t("En la estación de tren", "At the train station"),
+    setting: t(
+      "La taquilla de una estación grande, un sábado por la mañana. Quieres viajar a otra ciudad.",
+      "The ticket office of a big station on a Saturday morning. You want to travel to another city.",
+    ),
+    tutorRole: t("Taquillera de la estación", "Station ticket clerk"),
+    learnerRole: t("Viajero que necesita un billete", "A traveller who needs a ticket"),
+    objectives: [
+      { id: "billete", description: t("Pide un billete para tu destino", "Ask for a ticket to your destination") },
+      { id: "hora", description: t("Pregunta a qué hora sale el tren", "Ask what time the train leaves") },
+      { id: "anden", description: t("Pregunta de qué andén sale", "Ask which platform it leaves from") },
+    ],
+    phrases: {
+      fr: ["Un billet pour Lyon, s'il vous plaît.", "À quelle heure part le train ?", "C'est quel quai ?"],
+      en: ["A ticket to Boston, please.", "What time does the train leave?", "Which platform is it?"],
+      es: ["Un billete para Sevilla, por favor.", "¿A qué hora sale el tren?", "¿De qué andén sale?"],
+      zh: ["我买一张去上海的票。", "火车几点开？", "在几号站台？"],
+    },
+  },
+  {
+    slug: "restaurante",
+    domain: "food",
+    minLevel: "A2",
+    maxLevel: "B1",
+    maxTurns: 10,
+    title: t("Cena en un restaurante", "Dinner at a restaurant"),
+    setting: t(
+      "Un restaurante familiar un viernes por la noche. Llegas sin reserva y tienes hambre.",
+      "A family restaurant on a Friday night. You arrive without a booking and you're hungry.",
+    ),
+    tutorRole: t("Camarero atento que recomienda platos", "Attentive waiter who recommends dishes"),
+    learnerRole: t("Cliente que quiere cenar", "A customer who wants dinner"),
+    objectives: [
+      { id: "mesa", description: t("Pide una mesa y di cuántos sois", "Ask for a table and say how many people") },
+      { id: "recomendar", description: t("Pide una recomendación", "Ask for a recommendation") },
+      { id: "pedir", description: t("Pide tu plato principal", "Order your main course") },
+    ],
+    phrases: {
+      fr: ["Une table pour deux, s'il vous plaît.", "Qu'est-ce que vous me conseillez ?", "Je vais prendre le poisson."],
+      en: ["A table for two, please.", "What do you recommend?", "I'll have the fish."],
+      es: ["Una mesa para dos, por favor.", "¿Qué me recomienda?", "De segundo quiero el pescado."],
+      zh: ["我们两个人，有位子吗？", "你推荐什么菜？", "我要一个宫保鸡丁。"],
+    },
+  },
+  {
+    slug: "farmacia",
+    domain: "health",
+    minLevel: "A2",
+    maxLevel: "B1",
+    maxTurns: 10,
+    title: t("En la farmacia", "At the pharmacy"),
+    setting: t(
+      "Una farmacia de barrio. No te encuentras bien y necesitas algo para aliviarte.",
+      "A neighbourhood pharmacy. You don't feel well and need something to help.",
+    ),
+    tutorRole: t("Farmacéutica que aconseja con cuidado", "Pharmacist who gives careful advice"),
+    learnerRole: t("Cliente con un malestar", "A customer who feels unwell"),
+    objectives: [
+      { id: "sintoma", description: t("Explica qué te pasa", "Explain what's wrong") },
+      { id: "medicamento", description: t("Pide algo para tu malestar", "Ask for something for it") },
+      { id: "dosis", description: t("Pregunta cuántas veces al día tomarlo", "Ask how many times a day to take it") },
+    ],
+    phrases: {
+      fr: ["J'ai mal à la tête depuis hier.", "Vous avez quelque chose contre la douleur ?", "Combien de fois par jour je dois le prendre ?"],
+      en: ["I've had a headache since yesterday.", "Do you have anything for the pain?", "How many times a day should I take it?"],
+      es: ["Me duele la cabeza desde ayer.", "¿Tiene algo para el dolor?", "¿Cuántas veces al día lo tomo?"],
+      zh: ["我头疼，从昨天开始。", "有没有止疼药？", "一天吃几次？"],
+    },
+  },
+  {
+    slug: "reclamacion",
+    domain: "services",
+    minLevel: "B2",
+    maxLevel: "C1",
+    maxTurns: 12,
+    title: t("Reclamación al servicio de atención al cliente", "Complaint to customer service"),
+    setting: t(
+      "Llamas al servicio de atención al cliente de una tienda en línea: el portátil que compraste ha dejado de funcionar.",
+      "You call an online shop's customer service: the laptop you bought has stopped working.",
+    ),
+    tutorRole: t("Agente de atención al cliente, educada pero firme", "Customer-service agent, polite but firm"),
+    learnerRole: t("Cliente que reclama", "A customer making a complaint"),
+    objectives: [
+      { id: "problema", description: t("Explica el problema con detalle", "Explain the problem in detail") },
+      { id: "pruebas", description: t("Da el número de pedido o la factura", "Give your order number or invoice") },
+      { id: "solucion", description: t("Pide un reembolso, un cambio o una reparación", "Ask for a refund, an exchange or a repair") },
+    ],
+    phrases: {
+      fr: ["J'ai acheté un ordinateur la semaine dernière et il ne s'allume plus.", "Mon numéro de commande est le 4521.", "Je souhaiterais être remboursé ou obtenir un échange."],
+      en: ["I bought a laptop last week and it doesn't turn on anymore.", "My order number is 4521.", "I would like a refund or a replacement."],
+      es: ["Compré un portátil la semana pasada y ya no se enciende.", "Mi número de pedido es el 4521.", "Me gustaría un reembolso o un cambio."],
+      zh: ["我上个星期买的电脑坏了，打不开。", "我的订单号是四五二一。", "我想退货或者换一台新的。"],
     },
   },
 ];

@@ -13,7 +13,7 @@ funciona entera en el navegador:
 | Sección | En la versión estática |
 | --- | --- |
 | Aula con Lía | Modo demostración: el mismo motor guionizado que usa el servidor sin clave, ejecutado en el navegador (`src/lib/tutor/local-tutor.ts`). Corrección en cuatro pasos, AFI/pinyin, karaoke. |
-| Roleplay | Las tres escenas, con objetivos y cierre. |
+| Roleplay | Las siete escenas, con objetivos y cierre. |
 | Vocabulario | Repetición espaciada FSRS guardada en este navegador (`localStorage`). |
 | Gramática | Completa (contenido y corrección son locales). |
 | Pronunciación | Completa: voz y reconocimiento del navegador, tonos con el micrófono. |

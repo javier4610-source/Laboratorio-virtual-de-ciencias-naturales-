@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test.describe("Simulador de roleplay (modo demostración)", () => {
   test("cafetería en francés: objetivos, corrección dentro de la escena y cierre", async ({ page }) => {
     await page.goto("/roleplay?lang=fr");
-    await expect(page.getByTestId("scenario-card")).toHaveCount(3);
+    await expect(page.getByTestId("scenario-card")).toHaveCount(7);
     await page.locator('[data-slug="cafeteria"]').getByTestId("scenario-start").click();
 
     await expect(page).toHaveURL(/escena=cafeteria/);

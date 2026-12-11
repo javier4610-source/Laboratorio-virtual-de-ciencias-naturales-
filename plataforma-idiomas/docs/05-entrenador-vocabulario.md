@@ -74,9 +74,13 @@ El usuario no puede modificar el estado de memoria por su cuenta: `UPDATE` sobre
 ### Sin cuentas (modo local)
 
 El entrenador funciona igual en el navegador con `LocalSrsStore` (localStorage, clave `vocabulario:v1:<idioma>`):
-mazo de demostración de **15 palabras A1 por idioma**, revisadas a mano (AFI amplio en-US, fr-FR, es-ES; pinyin
-numérico como fuente de los tonos; ejemplo con traducción en cada una), cupo de 10 nuevas al día y las mismas reglas
-de desbloqueo. Las palabras que se añaden desde el aula entran por delante de las del mazo.
+mazo de **100 palabras por idioma** (55 A1, 25 A2, 20 B1), revisadas a mano y ordenadas por temas (AFI amplio
+en-US, fr-FR, es-ES; pinyin numérico como fuente de los tonos; ejemplo con traducción en cada una), cupo de 10 nuevas
+al día y las mismas reglas de desbloqueo. **Solo se abren las palabras de tu nivel o inferiores** (A1 → 55, A2 → 80,
+B1 o más → 100); las tarjetas ya empezadas se conservan si bajas de nivel. Las palabras que se añaden desde el aula
+entran por delante de las del mazo. El mazo base está en `src/lib/srs/demo-deck.ts` y la ampliación por idioma en
+`src/lib/srs/decks/{fr,en,es,zh}.ts`: las palabras nuevas se añaden **al final**, porque el id de cada tarjeta es su
+posición.
 
 ## Archivos
 

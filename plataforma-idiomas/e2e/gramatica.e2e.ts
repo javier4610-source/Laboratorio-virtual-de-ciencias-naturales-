@@ -4,7 +4,7 @@ test.describe("Práctica de gramática", () => {
   test("sesión completa: cuatro pasos, pista, revelación y progreso guardado", async ({ page }) => {
     await page.goto("/gramatica?lang=fr");
     await expect(page.getByTestId("grammar-overview")).toBeVisible();
-    await expect(page.getByTestId("grammar-point-item")).toHaveCount(5);
+    await expect(page.getByTestId("grammar-point-item")).toHaveCount(10);
     await page.locator('[data-code="fr.articles.contraction_a"]').click();
 
     await expect(page.getByTestId("grammar-title")).toContainText("à + le = au");

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
-import { ArrowLeft, Briefcase, Coffee, GraduationCap, Hotel, Moon, Sun, Target } from "lucide-react";
+import { ArrowLeft, Briefcase, Coffee, GraduationCap, Headset, Hotel, Moon, Pill, Sun, Target, TrainFront, UtensilsCrossed } from "lucide-react";
 import type { TargetLanguage } from "@/lib/tutor/schema";
 import { LANGUAGES } from "@/lib/languages";
 import { explain } from "@/lib/grammar/types";
@@ -11,7 +11,11 @@ import { SCENARIOS, type Scenario } from "@/lib/roleplay/scenarios";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
-const ICON: Record<Scenario["domain"], typeof Coffee> = { food: Coffee, travel: Hotel, work: Briefcase };
+const ICON: Record<Scenario["domain"], typeof Coffee> = {
+  food: Coffee, travel: Hotel, transport: TrainFront, health: Pill, services: Headset, work: Briefcase,
+};
+/** Iconos propios de algunas escenas (si no, el del dominio). */
+const SCENE_ICON: Record<string, typeof Coffee> = { restaurante: UtensilsCrossed };
 
 export function ScenarioPicker({ initialLanguage }: { initialLanguage: TargetLanguage }) {
   const [language, setLanguage] = useState<TargetLanguage>(initialLanguage);
@@ -47,7 +51,7 @@ export function ScenarioPicker({ initialLanguage }: { initialLanguage: TargetLan
         </p>
         <ul className="mt-8 grid gap-4 md:grid-cols-3">
           {SCENARIOS.map((s) => {
-            const Icon = ICON[s.domain];
+            const Icon = SCENE_ICON[s.slug] ?? ICON[s.domain];
             return (
               <li key={s.slug} className="flex flex-col rounded-2xl border border-border bg-card p-5 shadow-sm" data-testid="scenario-card" data-slug={s.slug}>
                 <div className="flex items-center justify-between">

@@ -232,6 +232,18 @@ test("Almacén local: el chino desbloquea la tarjeta de tonos; sin ejemplo no ha
 });
 
 // ---------------------------------------------------------------------------
+test("Almacén local: las palabras nuevas respetan el nivel elegido", () => {
+  const store = new LocalSrsStore(new MemoryStorage());
+  const a1 = store.load("fr", "es", T0, "A1");
+  assert.equal(a1.stats.total, 55, "solo las A1 tienen tarjeta");
+  assert.ok(a1.cards.every((c) => c.word.level === "A1"));
+  assert.equal(a1.cards[0].word.lemma, "bonjour", "orden del mazo");
+  const b1 = store.load("fr", "es", T0, "B1");
+  assert.equal(b1.stats.total, DEMO_DECK_SIZE, "al subir a B1 entran A2 y B1");
+  const back = store.load("fr", "es", T0, "A1");
+  assert.ok(back.cards.every((c) => c.word.level === "A1"), "al bajar de nivel, las nuevas de B1 no salen");
+});
+
 test("Mazo de demostración: completo y coherente en los cuatro idiomas", () => {
   for (const lang of ["fr", "es", "en", "zh"] as TargetLanguage[]) {
     for (const explainIn of ["es", "en", "fr", "pt"]) {

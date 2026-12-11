@@ -29,6 +29,10 @@ Además, la escena añade:
 | `cafeteria` | A1–A2 | camarera | saludar · pedir · preguntar el precio / pedir la cuenta |
 | `hotel` | A2–B1 | recepcionista | reserva a tu nombre · número de noches · preguntar por el desayuno |
 | `entrevista` | B1–B2 | entrevistadora | presentarse · hablar de tu experiencia · preguntar por el puesto |
+| `estacion` | A1–A2 | taquillera | pedir un billete · preguntar la hora de salida · preguntar el andén |
+| `restaurante` | A2–B1 | camarero | pedir mesa · pedir una recomendación · pedir el plato principal |
+| `farmacia` | A2–B1 | farmacéutica | explicar el síntoma · pedir un medicamento · preguntar la dosis |
+| `reclamacion` | B2–C1 | agente de atención al cliente | explicar el problema · dar el número de pedido · pedir reembolso, cambio o reparación |
 
 ## Cómo funciona
 
@@ -58,7 +62,7 @@ Además, la escena añade:
 ## Añadir un escenario
 
 1. Añádelo a `SCENARIOS`, con `phrases` en los 4 idiomas.
-2. Añade su guion de demostración en `ROLEPLAY_DEMO`:
+2. Añade su guion de demostración en `ROLEPLAY_DEMO` (o en `demo-script-2.ts`, que se integra en él):
    - apertura;
    - `nudges` y `cues` por objetivo;
    - cierre en los 4 idiomas.

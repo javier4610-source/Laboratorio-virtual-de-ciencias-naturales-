@@ -20,7 +20,17 @@ Ruta: **`/gramatica`** (también `/gramatica?lang=fr&punto=fr.avoir.age` para ab
 
 ## Contenido
 
-`src/lib/grammar/content/{fr,en,es,zh}.ts`: 20 puntos (A0–B1) y 115 ejercicios. Los `code` coinciden con
+`src/lib/grammar/content/{fr,en,es,zh}.ts` y su ampliación `{fr,en,es,zh}-2.ts`: **40 puntos (10 por idioma, A0–B2) y
+230 ejercicios**, ordenados por nivel en la vista general.
+
+| Idioma | Puntos |
+|---|---|
+| Francés | à + le → au · la edad con avoir · concordancia del adjetivo · ne… pas (pas de) · futur proche · passé composé con être · imparfait o passé composé · le/la/les y lui/leur · subjonctif tras il faut que · si + imparfait → conditionnel |
+| Inglés | be para la edad · -s de tercera persona · a/an · presente continuo · comparativos · going to · pasado irregular · present perfect o past simple · primer condicional · pasiva |
+| Español | estar para estados · nombres en -ma · gustar · hay o está · pretérito regular · pronombres lo/la/le/se lo · por o para · indefinido o imperfecto · subjuntivo tras querer que · si + imperfecto de subjuntivo |
+| Chino | 吗 · 很 + adjetivo · clasificador 杯 · posesión con 的 · 了 · 在 (acción en curso) · 过 (experiencias) · 把 · comparaciones con 比 · 会 / 能 / 可以 |
+
+Los `code` coinciden con Los `code` coinciden con
 `grammar_points.code` y con los `rule_code` que cita Lía, así que **cada corrección del aula muestra
 «Practicar esta regla»**, que abre la ficha del punto.
 

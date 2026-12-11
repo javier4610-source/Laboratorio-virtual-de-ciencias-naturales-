@@ -48,9 +48,9 @@ jobs:
       # Se añade después de las pruebas del laboratorio para no alterar su presupuesto ni su service worker.
       - name: Plataforma de idiomas (versión estática)
         working-directory: plataforma-idiomas
-        # La dirección de GitHub Pages va en minúsculas (…github.io/<repositorio en minúsculas>/idiomas/).
+        # La dirección de GitHub Pages conserva las mayúsculas del repositorio (…github.io/<Repositorio>/idiomas/).
         run: |
-          export NEXT_BASE_PATH="/$(echo "$REPO" | tr '[:upper:]' '[:lower:]')/idiomas"
+          export NEXT_BASE_PATH="/$REPO/idiomas"
           npm ci
           npm run build:estatico
           rm -rf ../dist/idiomas

@@ -4,7 +4,7 @@ La plataforma completa necesita un servidor Node (rutas `/api`, cuentas con Supa
 Claude). GitHub Pages solo sirve archivos, así que se publica además una **versión estática** que
 funciona entera en el navegador:
 
-**https://javier4610-source.github.io/laboratorio-virtual-de-ciencias-naturales-/idiomas/**
+**https://javier4610-source.github.io/Laboratorio-virtual-de-ciencias-naturales-/idiomas/**
 
 (La raíz de ese sitio sigue siendo el Laboratorio Virtual de Ciencias Naturales.)
 

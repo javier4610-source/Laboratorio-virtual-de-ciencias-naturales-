@@ -2,7 +2,7 @@
 
 Proyecto independiente dentro de este repositorio (no comparte código ni build con el Laboratorio Virtual).
 
-**Probar en línea (sin instalar nada, modo demostración):** https://javier4610-source.github.io/laboratorio-virtual-de-ciencias-naturales-/idiomas/
+**Probar en línea (sin instalar nada, modo demostración):** https://javier4610-source.github.io/Laboratorio-virtual-de-ciencias-naturales-/idiomas/
 
 | Fase | Estado | Entregables |
 |---|---|---|

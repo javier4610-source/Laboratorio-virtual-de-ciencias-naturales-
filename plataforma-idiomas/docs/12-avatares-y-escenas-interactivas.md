@@ -75,3 +75,23 @@ la conversación.
 Se revisó la accesibilidad (axe, WCAG 2 A/AA) de `/avatar`, `/roleplay` y `/aula` en tema claro y
 oscuro, sin incidencias. En esta fase también se oscurecieron un poco los colores de los tonos del
 chino en tema claro, para que el pinyin tenga contraste suficiente.
+
+## Voz de Lía (0.14.1)
+
+Lía usa una voz femenina suave.
+
+- **Navegador** (`src/lib/speech/voices.ts`): los navegadores no dicen el género de cada voz, así que se
+  deduce del nombre (voces de Windows, Edge, Chrome, macOS/iOS y Android). Las voces se puntúan así:
+  - +100 si la voz es femenina;
+  - −100 si es masculina;
+  - +25 si es natural o neuronal;
+  - +5 si coincide la variante exacta del idioma.
+
+  La voz suena un 5 % más lenta, con un tono casi natural si es femenina. Si el dispositivo solo tiene
+  voces masculinas, el tono sube (1,35) y el aula lo avisa.
+- **Ajustes del aula → «Voz de Lía»**: lista las voces del idioma, con las femeninas primero, y tiene un
+  botón «Probar». La elección se guarda por idioma en este navegador (`voz:v1`) y vale para todos los
+  módulos.
+- **Servidor** (con `OPENAI_API_KEY`): voz `shimmer`, la femenina más suave, con instrucciones de tono
+  tranquilo y cálido.
+- `npm run verificar:voces` comprueba la elección con nombres reales de voces de cada sistema.

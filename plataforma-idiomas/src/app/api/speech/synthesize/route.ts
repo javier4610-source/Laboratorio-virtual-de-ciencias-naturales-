@@ -1,5 +1,5 @@
 /**
- * POST /api/speech/synthesize — voz neuronal de Lía (OpenAI TTS).
+ * POST /api/speech/synthesize — voz neuronal de Lía (OpenAI TTS, voz femenina suave «shimmer»).
  * 204 sin cuerpo = no hay proveedor configurado: el cliente usa la Web Speech API.
  *
  * Caché en memoria por (texto, voz, velocidad, idioma): la misma frase no se sintetiza
@@ -15,7 +15,7 @@ const Body = z.object({
   text: z.string().trim().min(1).max(600),
   lang: z.string().regex(/^[a-z]{2}-[A-Z]{2}$/),
   rate: z.union([z.literal(0.75), z.literal(1), z.literal(1.25)]),
-  voice: z.enum(["nova", "shimmer", "coral", "marin"]).default("nova"),
+  voice: z.enum(["nova", "shimmer", "coral", "marin"]).default("shimmer"),
 });
 
 const LANGUAGE_LABEL: Record<string, string> = { en: "English", fr: "French", es: "Spanish", zh: "Mandarin Chinese" };
@@ -40,7 +40,8 @@ export async function POST(req: Request) {
       speed: rate,
       response_format: "mp3",
       instructions:
-        `You are Lía, a warm, gentle and patient female language tutor. Speak ${LANGUAGE_LABEL[lang.slice(0, 2)] ?? ""} ` +
+        `You are Lía, a young adult woman and a warm, gentle, patient language tutor. Use a soft, calm, feminine voice ` +
+        `with a light, smiling tone, never deep, loud or harsh. Speak ${LANGUAGE_LABEL[lang.slice(0, 2)] ?? ""} ` +
         `with a native ${lang} accent, ${pace}. Sound friendly and encouraging, never rushed.`,
     });
     audio = await res.arrayBuffer();

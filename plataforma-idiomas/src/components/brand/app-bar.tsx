@@ -9,6 +9,9 @@ import { useTheme } from "next-themes";
 import { Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Wordmark } from "@/components/brand/logo";
+import { AvatarPortrait } from "@/components/avatar/portrait";
+import { useStudentAvatar } from "@/lib/avatar/store";
+import { DEFAULT_STUDENT } from "@/lib/avatar/types";
 import { accentStyle, MODULES, type ModuleKey } from "@/lib/modules";
 import type { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 import { cn } from "@/lib/utils";
@@ -18,6 +21,7 @@ export function AppBar({ language, level, inScene = false, className }: {
 }) {
   const pathname = usePathname() ?? "/";
   const { resolvedTheme, setTheme } = useTheme();
+  const [avatar] = useStudentAvatar();
   const current = MODULES.find((m) => pathname.replace(/\/$/, "").endsWith(`/${m.key}`))?.key as ModuleKey | undefined;
 
   return (
@@ -50,6 +54,17 @@ export function AppBar({ language, level, inScene = false, className }: {
             );
           })}
         </nav>
+        <Link
+          href={language ? `/avatar?lang=${language}` : "/avatar"}
+          aria-current={pathname.replace(/\/$/, "").endsWith("/avatar") ? "page" : undefined}
+          title={avatar ? `Tu avatar: ${avatar.name || "editar"}` : "Crea tu avatar"}
+          data-testid="avatar-link"
+          className="relative shrink-0 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          <span className="sr-only">{avatar ? "Editar tu avatar" : "Crear tu avatar"}</span>
+          <AvatarPortrait config={avatar ?? DEFAULT_STUDENT} size={34} className={cn("ring-2 ring-border", !avatar && "opacity-70 grayscale")} />
+          {!avatar && <span className="absolute -right-0.5 -top-0.5 size-2.5 rounded-full bg-brand-gradient ring-2 ring-background" aria-hidden />}
+        </Link>
         <Button variant="ghost" size="icon-sm" aria-label="Cambiar tema claro/oscuro" onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}>
           <Sun className="hidden dark:block" />
           <Moon className="dark:hidden" />

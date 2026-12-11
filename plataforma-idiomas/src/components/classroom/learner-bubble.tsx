@@ -6,7 +6,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { cn } from "@/lib/utils";
 import { CATEGORY_LABEL } from "./feedback-card";
 
-export function LearnerBubble({ text, modality, errors, language }: { text: string; modality: "text" | "voice"; errors: DetectedError[]; language: string }) {
+export function LearnerBubble({ text, modality, errors, language, avatar }: { text: string; modality: "text" | "voice"; errors: DetectedError[]; language: string; avatar?: React.ReactNode }) {
   // Tramos no solapados, ordenados por posición.
   const spans = errors
     .filter((e) => e.start >= 0 && text.slice(e.start, e.start + e.fragment.length) === e.fragment)
@@ -39,7 +39,7 @@ export function LearnerBubble({ text, modality, errors, language }: { text: stri
   if (cursor < text.length) parts.push(text.slice(cursor));
 
   return (
-    <div className="flex justify-end" data-testid="learner-message">
+    <div className="flex items-start justify-end gap-3" data-testid="learner-message">
       <div className="max-w-[85%] rounded-2xl rounded-br-md bg-learner px-4 py-2.5 text-[16px] leading-relaxed text-learner-foreground shadow-sm">
         <p lang={language} className={cn(language === "zh" && "font-cjk")}>{parts}</p>
         {modality === "voice" && (
@@ -48,6 +48,7 @@ export function LearnerBubble({ text, modality, errors, language }: { text: stri
           </p>
         )}
       </div>
+      {avatar}
     </div>
   );
 }

@@ -20,7 +20,7 @@ interface Backend {
 function localBackend(): Backend {
   const store = new LocalSrsStore(window.localStorage);
   return {
-    load: async (language, _level, explainIn) => store.load(language, explainIn),
+    load: async (language, level, explainIn) => store.load(language, explainIn, new Date(), level),
     review: async (language, card, grade) => store.review(language, card, grade),
   };
 }

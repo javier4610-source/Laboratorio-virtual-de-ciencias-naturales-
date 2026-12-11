@@ -4,7 +4,8 @@
  * Aplica las mismas reglas que la base de datos: límite diario de nuevas, desbloqueo
  * de tarjetas hermanas al graduarse el reconocimiento y registro de repasos.
  */
-import type { TargetLanguage } from "@/lib/tutor/schema";
+import type { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
+import { levelIndex } from "@/lib/tutor/prompt";
 import { demoWords } from "./demo-deck";
 import { newMemory, review as schedule } from "./scheduler";
 import { clozeTarget } from "./content";
@@ -39,6 +40,7 @@ interface StoredDeck {
 export const LOCAL_PARAMS: SchedulerParams = { ...DEFAULT_PARAMS, newCardsPerDay: 10 };
 const MATURE_DAYS = 21;
 const isCustom = (c: { senseId: string }) => c.senseId.startsWith("tutor-");
+const withinLevel = (w: WordContent | undefined, upTo?: CefrLevel) => !!w && (!upTo || levelIndex(w.level) <= levelIndex(upTo));
 
 export const localDay = (d: Date) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -76,10 +78,10 @@ export class LocalSrsStore {
     return map;
   }
 
-  private ensureRecognitionCards(deck: StoredDeck, words: Map<string, WordContent>, now: Date) {
+  private ensureRecognitionCards(deck: StoredDeck, words: Map<string, WordContent>, now: Date, upTo?: CefrLevel) {
     const withCards = new Set(deck.cards.map((c) => c.senseId));
-    for (const senseId of words.keys()) {
-      if (!withCards.has(senseId)) deck.cards.push(this.newCard(senseId, "recognition", now));
+    for (const [senseId, word] of words) {
+      if (!withCards.has(senseId) && (isCustom(word) || withinLevel(word, upTo))) deck.cards.push(this.newCard(senseId, "recognition", now));
     }
   }
 
@@ -87,10 +89,15 @@ export class LocalSrsStore {
     return { id: `${senseId}:${type}`, senseId, type, memory: newMemory(now), createdAt: now.toISOString() };
   }
 
-  load(language: TargetLanguage, explainIn: string, now = new Date()): QueueResponse {
+  /**
+   * Cola del día. Con `upTo` (nivel elegido) solo entran palabras NUEVAS de ese nivel o
+   * inferiores, en el orden del mazo (A1 → B1); los repasos pendientes salen siempre.
+   */
+  load(language: TargetLanguage, explainIn: string, now = new Date(), upTo?: CefrLevel): QueueResponse {
     const deck = this.read(language);
     const words = this.words(language, explainIn, deck);
-    this.ensureRecognitionCards(deck, words, now);
+    this.ensureRecognitionCards(deck, words, now, upTo);
+    const order = new Map([...words.keys()].map((id, i) => [id, i]));
     this.write(language, deck);
 
     const toCard = (c: StoredCard): TrainerCard | null => {
@@ -103,9 +110,9 @@ export class LocalSrsStore {
       .map(toCard).filter((c): c is TrainerCard => c !== null);
     const freshAllowance = this.freshAllowance(deck, now);
     const fresh = deck.cards
-      .filter((c) => c.memory.state === "new")
-      // Las palabras que el estudiante eligió en el aula van primero.
-      .sort((a, b) => Number(isCustom(b)) - Number(isCustom(a)) || a.createdAt.localeCompare(b.createdAt) || a.id.localeCompare(b.id))
+      .filter((c) => c.memory.state === "new" && (isCustom(c) || withinLevel(words.get(c.senseId), upTo)))
+      // Las palabras que el estudiante eligió en el aula van primero; después, el orden del mazo.
+      .sort((a, b) => Number(isCustom(b)) - Number(isCustom(a)) || (order.get(a.senseId) ?? 0) - (order.get(b.senseId) ?? 0) || a.id.localeCompare(b.id))
       .slice(0, freshAllowance)
       .map(toCard).filter((c): c is TrainerCard => c !== null);
 

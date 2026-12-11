@@ -1,5 +1,6 @@
 /**
- * Mazo de demostración (modo sin cuentas): 15 palabras A1 por idioma, revisadas a mano.
+ * Mazo local (modo sin cuentas): 100 palabras por idioma de A1 a B1, revisadas a mano
+ * (15 iniciales + ampliación temática en ./decks).
  * Con Supabase configurado el entrenador usa el banco léxico de la fase 4 en su lugar.
  *
  * AFI amplio sin barras (variantes en-US, fr-FR, es-ES); chino en pinyin numérico
@@ -8,10 +9,14 @@
 import type { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 import { numericToMarked, tonesOf } from "@/lib/lexico/pinyin";
 import type { WordContent } from "./types";
+import { EN_MORE } from "./decks/en";
+import { ES_MORE } from "./decks/es";
+import { FR_MORE } from "./decks/fr";
+import { ZH_MORE } from "./decks/zh";
 
 type Tr = Partial<Record<"es" | "en" | "fr", string[]>>;
 type ExTr = Partial<Record<"es" | "en" | "fr", string>>;
-interface DemoEntry {
+export interface DemoEntry {
   lemma: string;
   alt?: string;
   pos: string;
@@ -95,7 +100,14 @@ const ZH: DemoEntry[] = [
   { lemma: "茶", pos: "noun", phon: "cha2", tr: { es: ["té"], en: ["tea"] }, def: "用茶叶做的饮料。", ex: ["我喜欢喝绿茶。", "Wǒ xǐhuan hē lǜchá.", { es: "Me gusta beber té verde.", en: "I like drinking green tea." }, "茶"] },
 ];
 
-const DECKS: Record<TargetLanguage, DemoEntry[]> = { fr: FR, es: ES, en: EN, zh: ZH };
+// Las ampliaciones van DETRÁS de las 15 palabras iniciales: los identificadores (por posición)
+// no cambian y el progreso guardado en el navegador se conserva.
+const DECKS: Record<TargetLanguage, DemoEntry[]> = {
+  fr: [...FR, ...FR_MORE],
+  es: [...ES, ...ES_MORE],
+  en: [...EN, ...EN_MORE],
+  zh: [...ZH, ...ZH_MORE],
+};
 
 /** Traducciones en el idioma de explicación; si el mazo no lo tiene, español o inglés. */
 function pick<T>(map: Partial<Record<string, T>>, explainIn: string): T | undefined {
@@ -122,4 +134,4 @@ export function demoWords(language: TargetLanguage, explainIn: string): WordCont
   });
 }
 
-export const DEMO_DECK_SIZE = 15;
+export const DEMO_DECK_SIZE = 100;

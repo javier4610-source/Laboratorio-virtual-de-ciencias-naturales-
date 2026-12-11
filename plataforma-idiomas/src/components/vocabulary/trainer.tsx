@@ -256,7 +256,7 @@ function Overview({
           {stats.reviewsToday > 0 && <>Hoy: {stats.reviewsToday} repasos · </>}
           {stats.total} tarjetas en tu mazo ·{" "}
           {mode === "local"
-            ? "modo sin cuenta: mazo de demostración y progreso guardado en este navegador."
+            ? "100 palabras por idioma (A1 → B1) que se abren según tu nivel; el progreso se guarda en este navegador."
             : "palabras del banco léxico publicado, a tu nivel."}
         </p>
       </div>

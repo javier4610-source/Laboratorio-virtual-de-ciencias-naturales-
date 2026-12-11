@@ -9,11 +9,13 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useTheme } from "next-themes";
 import {
-  ArrowLeft, BookOpenCheck, Check, ChevronRight, Eye, GraduationCap, Languages, Lightbulb, Moon, RotateCcw,
-  Sparkles, Sun, Volume2, X,
+  ArrowLeft, BookOpenCheck, Check, ChevronRight, Eye, Languages, Lightbulb, RotateCcw,
+  Sparkles, Volume2, X,
 } from "lucide-react";
+import { AppBar } from "@/components/brand/app-bar";
+import { LevelBadge } from "@/components/brand/badges";
+import { BlocksIllustration, PageHero } from "@/components/brand/illustrations";
 import type { TargetLanguage, Utterance } from "@/lib/tutor/schema";
 import { useSpeech, type SpeechRate } from "@/lib/speech/use-speech";
 import { LANGUAGES, LEVELS } from "@/lib/languages";
@@ -164,16 +166,13 @@ function Header({
 }: {
   language: TargetLanguage; explainIn: ExplainIn; onLanguage: (l: TargetLanguage) => void; onExplainIn: (l: ExplainIn) => void;
 }) {
-  const { resolvedTheme, setTheme } = useTheme();
   const select = "h-9 rounded-lg border border-border bg-card px-2.5 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
   const explainOptions = ([{ code: "es", name: "Español" }, { code: "en", name: "English" }] as const).filter((l) => l.code !== language);
   return (
+    <>
+    <AppBar language={language} />
     <header className="border-b border-border bg-card/70 backdrop-blur">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-3 px-4 py-3">
-        <Link href="/" className="mr-2 flex items-center gap-2 font-serif text-lg font-semibold tracking-tight">
-          <GraduationCap className="size-5 text-primary" /> Academia Lía
-        </Link>
-        <span className="text-sm font-medium text-muted-foreground">Gramática</span>
         <label className="sr-only" htmlFor="g-lang">Idioma que estudias</label>
         <select id="g-lang" className={select} value={language} onChange={(e) => onLanguage(e.target.value as TargetLanguage)} data-testid="grammar-language">
           {Object.values(LANGUAGES).map((l) => <option key={l.code} value={l.code}>{l.name}</option>)}
@@ -186,14 +185,10 @@ function Header({
         </label>
         <div className="ml-auto flex items-center gap-2">
           <Button asChild variant="outline" size="sm"><Link href={`/vocabulario?lang=${language}`}>Vocabulario</Link></Button>
-          <Button asChild variant="outline" size="sm"><Link href={`/aula?lang=${language}`}><ArrowLeft /> Aula</Link></Button>
-          <Button variant="ghost" size="icon-sm" aria-label="Cambiar tema" onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}>
-            <Sun className="hidden dark:block" />
-            <Moon className="dark:hidden" />
-          </Button>
         </div>
       </div>
     </header>
+    </>
   );
 }
 
@@ -221,28 +216,38 @@ function Overview({
   return (
     <section className="space-y-8" data-testid="grammar-overview">
       <div>
-        <h1 className="font-serif text-3xl font-semibold tracking-tight">Práctica de gramática · {LANGUAGES[language].name}</h1>
-        <p className="mt-2 max-w-2xl text-muted-foreground">
-          Las mismas reglas que Lía corrige en el aula, con ejercicios guiados. Si fallas, te dice dónde está el error,
-          te explica la regla y te deja intentarlo otra vez. Un punto queda dominado con un {Math.round(MASTERY * 100)} % a la primera.
-        </p>
-        <p className="mt-3 text-sm text-muted-foreground" data-testid="grammar-mastered">
-          {mastered} de {points.length} puntos dominados · progreso guardado en este navegador.
-        </p>
+        <PageHero eyebrow="Gramática" title={<>Práctica de gramática · {LANGUAGES[language].name}</>} art={<BlocksIllustration />}>
+          <p>
+            Las mismas reglas que Lía corrige en el aula, con ejercicios guiados. Si fallas, te dice dónde está el error,
+            te explica la regla y te deja intentarlo otra vez. Un punto queda dominado con un {Math.round(MASTERY * 100)} % a la primera.
+          </p>
+        </PageHero>
+        <div className="mt-5 flex max-w-xl flex-col gap-2">
+          <div className="h-2 w-full overflow-hidden rounded-full bg-muted" aria-hidden>
+            <span className="bg-brand-gradient block h-full rounded-full transition-[width]" style={{ width: `${points.length ? (mastered / points.length) * 100 : 0}%` }} />
+          </div>
+          <p className="text-sm text-muted-foreground" data-testid="grammar-mastered">
+            {mastered} de {points.length} puntos dominados · progreso guardado en este navegador.
+          </p>
+        </div>
       </div>
       {levels.map((l) => (
-        <div key={l.value}>
-          <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted-foreground">{l.label}</h2>
+        <div key={l.value} className={`lvl-${l.value}`}>
+          <h2 className="mb-3 flex items-center gap-2 text-sm font-semibold tracking-wide text-muted-foreground uppercase">
+            <LevelBadge level={l.value} /> {l.label.split("·")[1]?.trim() ?? l.label}
+          </h2>
           <ul className="space-y-2">
             {points.filter((p) => p.level === l.value).map((p) => (
               <li key={p.code}>
                 <button
                   type="button"
                   onClick={() => onOpen(p.code)}
-                  className="group flex w-full items-center gap-4 rounded-xl border border-border bg-card p-4 text-left shadow-sm transition-colors hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="card-lift group relative flex w-full items-center gap-4 overflow-hidden rounded-xl border border-border bg-card p-4 pl-5 text-left shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   data-testid="grammar-point-item"
                   data-code={p.code}
                 >
+                  <span className="accent-bar absolute inset-y-0 left-0 w-1" aria-hidden />
+                  <span className="accent-chip grid size-10 shrink-0 place-items-center rounded-xl" aria-hidden><BookOpenCheck className="size-5" /></span>
                   <div className="min-w-0 flex-1">
                     <p className="font-medium">{explain(p.title, explainIn)}</p>
                     <p className="mt-0.5 truncate text-sm text-muted-foreground">{explain(p.summary, explainIn)}</p>
@@ -274,7 +279,7 @@ function PointSheet({
       <Button variant="ghost" size="sm" onClick={onBack} data-testid="grammar-back"><ArrowLeft /> Todos los puntos</Button>
       <header>
         <div className="flex flex-wrap items-center gap-2">
-          <Badge tone="accent">{point.level}</Badge>
+          <LevelBadge level={point.level} withName />
           {progress && (progress.best >= MASTERY ? <Badge tone="success"><Check className="size-3" /> Dominado</Badge> : <Badge>Mejor: {Math.round(progress.best * 100)} %</Badge>)}
         </div>
         <h1 className="mt-2 font-serif text-3xl font-semibold tracking-tight" data-testid="grammar-title">{explain(point.title, explainIn)}</h1>

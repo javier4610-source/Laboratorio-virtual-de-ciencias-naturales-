@@ -7,11 +7,11 @@
  * La retroalimentación sigue los cuatro pasos de Lía: ánimo · dónde · regla · otro intento.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
-import { useTheme } from "next-themes";
 import {
-  ArrowLeft, Check, Ear, GraduationCap, Lightbulb, Mic, Moon, RotateCcw, Sparkles, Square, Sun, Volume2, X,
+  Check, Ear, Lightbulb, Mic, RotateCcw, Sparkles, Square, Volume2, X,
 } from "lucide-react";
+import { AppBar } from "@/components/brand/app-bar";
+import { PageHero, SoundIllustration } from "@/components/brand/illustrations";
 import type { TargetLanguage, Utterance } from "@/lib/tutor/schema";
 import { useSpeech, type SpeechRate } from "@/lib/speech/use-speech";
 import { useDictation } from "@/lib/speech/use-dictation";
@@ -66,11 +66,12 @@ export function PronunciationLab({ serverTts, serverStt, initialLanguage }: Prop
     <div className="min-h-dvh bg-background">
       <LabHeader language={language} onLanguage={changeLanguage} />
       <main className="mx-auto max-w-4xl px-4 py-8">
-        <h1 className="font-serif text-3xl font-semibold tracking-tight">Laboratorio de pronunciación</h1>
-        <p className="mt-2 max-w-2xl text-muted-foreground">
-          Escucha el modelo de Lía, entrena el oído con pares mínimos y grábate: verás qué palabras se entienden
-          {lab.tones ? " y, en chino, la curva de cada tono" : ""}. El audio se analiza en tu navegador.
-        </p>
+        <PageHero eyebrow="Pronunciación" title="Laboratorio de pronunciación" art={<SoundIllustration />}>
+          <p>
+            Escucha el modelo de Lía, entrena el oído con pares mínimos y grábate: verás qué palabras se entienden
+            {lab.tones ? " y, en chino, la curva de cada tono" : ""}. El audio se analiza en tu navegador.
+          </p>
+        </PageHero>
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
           <Segmented<Section> label="Sección" value={section} onChange={(s) => { speech.stop(); setSection(s); }} options={sections} />
           <Segmented<SpeechRate>
@@ -102,28 +103,21 @@ export function PronunciationLab({ serverTts, serverStt, initialLanguage }: Prop
 // ---------------------------------------------------------------------------
 
 function LabHeader({ language, onLanguage }: { language: TargetLanguage; onLanguage: (l: TargetLanguage) => void }) {
-  const { resolvedTheme, setTheme } = useTheme();
   const select = "h-9 rounded-lg border border-border bg-card px-2.5 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
   return (
+    <>
+    <AppBar language={language} />
     <header className="border-b border-border bg-card/70 backdrop-blur">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-3 px-4 py-3">
-        <Link href="/" className="mr-2 flex items-center gap-2 font-serif text-lg font-semibold tracking-tight">
-          <GraduationCap className="size-5 text-primary" /> Academia Lía
-        </Link>
-        <span className="text-sm font-medium text-muted-foreground">Pronunciación</span>
         <label className="sr-only" htmlFor="p-lang">Idioma que estudias</label>
         <select id="p-lang" className={select} value={language} onChange={(e) => onLanguage(e.target.value as TargetLanguage)} data-testid="lab-language">
           {Object.values(LANGUAGES).map((l) => <option key={l.code} value={l.code}>{l.name}</option>)}
         </select>
         <div className="ml-auto flex items-center gap-2">
-          <Button asChild variant="outline" size="sm"><Link href={`/aula?lang=${language}`}><ArrowLeft /> Aula</Link></Button>
-          <Button variant="ghost" size="icon-sm" aria-label="Cambiar tema" onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}>
-            <Sun className="hidden dark:block" />
-            <Moon className="dark:hidden" />
-          </Button>
         </div>
       </div>
     </header>
+    </>
   );
 }
 

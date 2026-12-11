@@ -8,9 +8,11 @@
  * 1–4 = Otra vez · Difícil · Bien · Fácil.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
-import { useTheme } from "next-themes";
-import { ArrowLeft, Check, GraduationCap, Headphones, Loader2, Moon, RotateCcw, Sparkles, Sun, Volume2, X } from "lucide-react";
+import { Check, Headphones, Loader2, RotateCcw, Sparkles, Volume2, X } from "lucide-react";
+import { AppBar } from "@/components/brand/app-bar";
+import { LevelBadge } from "@/components/brand/badges";
+import { FlashcardsIllustration } from "@/components/brand/illustrations";
+import { accentStyle } from "@/lib/modules";
 import type { CefrLevel, TargetLanguage, Utterance } from "@/lib/tutor/schema";
 import { useSpeech, type SpeechRate } from "@/lib/speech/use-speech";
 import { EXPLANATION_LANGUAGES, LANGUAGES, LEVELS } from "@/lib/languages";
@@ -179,15 +181,12 @@ function TrainerHeader({
   language: TargetLanguage; level: CefrLevel; explainIn: string; mode: TrainerMode;
   onLanguage: (l: TargetLanguage) => void; onLevel: (l: CefrLevel) => void; onExplainIn: (l: string) => void;
 }) {
-  const { resolvedTheme, setTheme } = useTheme();
   const select = "h-9 rounded-lg border border-border bg-card px-2.5 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
   return (
+    <>
+    <AppBar language={language} level={level} />
     <header className="border-b border-border bg-card/70 backdrop-blur">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-3 px-4 py-3">
-        <Link href="/" className="mr-2 flex items-center gap-2 font-serif text-lg font-semibold tracking-tight">
-          <GraduationCap className="size-5 text-primary" /> Academia Lía
-        </Link>
-        <span className="text-sm font-medium text-muted-foreground">Vocabulario</span>
         <label className="sr-only" htmlFor="v-lang">Idioma que estudias</label>
         <select id="v-lang" className={select} value={language} onChange={(e) => onLanguage(e.target.value as TargetLanguage)} data-testid="trainer-language">
           {Object.values(LANGUAGES).map((l) => <option key={l.code} value={l.code}>{l.name}</option>)}
@@ -203,14 +202,10 @@ function TrainerHeader({
           </select>
         </label>
         <div className="ml-auto flex items-center gap-2">
-          <Button asChild variant="outline" size="sm"><Link href={`/aula?lang=${language}&nivel=${level}`}><ArrowLeft /> Aula</Link></Button>
-          <Button variant="ghost" size="icon-sm" aria-label="Cambiar tema" onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}>
-            <Sun className="hidden dark:block" />
-            <Moon className="dark:hidden" />
-          </Button>
         </div>
       </div>
     </header>
+    </>
   );
 }
 
@@ -220,23 +215,28 @@ function Overview({
   stats: NonNullable<ReturnType<typeof useTrainer>["stats"]>; queueSize: number; mode: TrainerMode; notice: string | null; onStart: () => void;
 }) {
   const tiles = [
-    { label: "Para repasar", value: stats.due, hint: "vencidas hoy" },
-    { label: "Nuevas", value: stats.fresh, hint: "disponibles hoy" },
-    { label: "Aprendiendo", value: stats.learning, hint: "en pasos cortos" },
-    { label: "Consolidadas", value: stats.mature, hint: "intervalo ≥ 21 días" },
+    { label: "Para repasar", value: stats.due, hint: "vencidas hoy", icon: RotateCcw, accent: "var(--lang-es)" },
+    { label: "Nuevas", value: stats.fresh, hint: "disponibles hoy", icon: Sparkles, accent: "var(--brand-2)" },
+    { label: "Aprendiendo", value: stats.learning, hint: "en pasos cortos", icon: Loader2, accent: "var(--lvl-B1)" },
+    { label: "Consolidadas", value: stats.mature, hint: "intervalo ≥ 21 días", icon: Check, accent: "var(--lvl-A1)" },
   ];
   return (
     <section className="space-y-6" data-testid="trainer-overview">
-      <div>
-        <h1 className="font-serif text-3xl font-semibold tracking-tight">Repaso espaciado</h1>
-        <p className="mt-2 max-w-2xl text-muted-foreground">
-          Cada palabra vuelve justo antes de que la olvides (FSRS-6, objetivo de retención del 90 %). Empiezas por el
-          significado; cuando lo dominas se desbloquean la escritura, la escucha{mode === "local" ? "" : ", el contexto"} y, en chino, los tonos.
-        </p>
+      <div className="bg-hero grid items-center gap-6 overflow-hidden rounded-3xl border border-border bg-card p-6 shadow-sm md:grid-cols-[1fr_auto] md:p-8">
+        <div>
+          <p className="text-sm font-semibold tracking-[0.16em] text-primary uppercase">Vocabulario</p>
+          <h1 className="mt-1 font-serif text-3xl font-semibold tracking-tight md:text-4xl">Repaso espaciado</h1>
+          <p className="mt-3 max-w-2xl text-muted-foreground">
+            Cada palabra vuelve justo antes de que la olvides (FSRS-6, objetivo de retención del 90 %). Empiezas por el
+            significado; cuando lo dominas se desbloquean la escritura, la escucha{mode === "local" ? "" : ", el contexto"} y, en chino, los tonos.
+          </p>
+        </div>
+        <FlashcardsIllustration className="hidden w-60 md:block" />
       </div>
       <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {tiles.map((t) => (
-          <div key={t.label} className="rounded-xl border border-border bg-card p-4 shadow-sm">
+          <div key={t.label} style={accentStyle(t.accent)} className="relative overflow-hidden rounded-2xl border border-border bg-card p-4 shadow-sm">
+            <span className="accent-chip absolute top-4 right-4 grid size-8 place-items-center rounded-lg" aria-hidden><t.icon className="size-4" /></span>
             <dt className="text-sm text-muted-foreground">{t.label}</dt>
             <dd className="mt-1 font-serif text-3xl font-semibold tabular-nums" data-testid={`stat-${t.label}`}>{t.value}</dd>
             <dd className="text-xs text-muted-foreground">{t.hint}</dd>
@@ -400,7 +400,7 @@ function StudyCard({ card, pool, params, showPhonetics, busy, speak, speakingKey
     <article className="rounded-2xl border border-border bg-card shadow-sm" data-testid="study-card" data-card-type={card.type}>
       <div className="flex items-center justify-between border-b border-border px-5 py-3">
         <Badge tone="accent" data-testid="card-type">{CARD_TYPE_LABEL[card.type]}</Badge>
-        <span className="text-xs text-muted-foreground">{w.level} · {grammar}{card.memory.state === "new" ? " · nueva" : ""}</span>
+        <span className="flex items-center gap-1.5 text-xs text-muted-foreground"><LevelBadge level={w.level} /> {grammar}{card.memory.state === "new" ? " · nueva" : ""}</span>
       </div>
 
       <div className="px-6 py-8 text-center">

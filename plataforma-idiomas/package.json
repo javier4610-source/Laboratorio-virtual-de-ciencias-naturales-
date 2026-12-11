@@ -1,7 +1,7 @@
 {
   "name": "plataforma-idiomas",
   "private": true,
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "Academia digital de idiomas (EN · FR · ES · ZH), A0 → C2, con tutora IA «Lía».",
   "type": "module",
   "scripts": {

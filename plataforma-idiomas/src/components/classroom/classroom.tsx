@@ -8,11 +8,11 @@
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { useTheme } from "next-themes";
-import { AudioLines, Check, Circle, Drama, Flag, RotateCcw } from "lucide-react";
+import { Check, Circle, Drama, Flag, RotateCcw } from "lucide-react";
+import { AppBar } from "@/components/brand/app-bar";
 import { explain } from "@/lib/grammar/types";
 import type { Scenario } from "@/lib/roleplay/scenarios";
-import { AlertCircle, BookOpen, BookOpenCheck, BookmarkCheck, BookmarkPlus, GraduationCap, Layers, Moon, Plus, Sun } from "lucide-react";
+import { AlertCircle, BookOpen, BookmarkCheck, BookmarkPlus, Layers, Plus } from "lucide-react";
 import type { CefrLevel, TargetLanguage, TutorTurn, Utterance } from "@/lib/tutor/schema";
 import type { EngineName } from "@/lib/tutor/protocol";
 import { useSpeech, type SpeechRate } from "@/lib/speech/use-speech";
@@ -244,15 +244,12 @@ function Header({
   onLanguage: (l: TargetLanguage) => void; onLevel: (l: CefrLevel) => void; onExplainIn: (l: string) => void; onNew: () => void;
   scenario: Scenario | null;
 }) {
-  const { resolvedTheme, setTheme } = useTheme();
   const select = "h-9 rounded-lg border border-border bg-card px-2.5 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
   return (
+    <>
+    <AppBar language={language} level={level} inScene={!!scenario} />
     <header className="border-b border-border bg-card/70 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3">
-        <Link href="/" className="mr-2 flex items-center gap-2 font-serif text-lg font-semibold tracking-tight">
-          <GraduationCap className="size-5 text-primary" /> Academia Lía
-        </Link>
-        {scenario && <span className="text-sm font-medium text-muted-foreground">Roleplay</span>}
         <label className="sr-only" htmlFor="lang">Idioma que estudias</label>
         <select id="lang" className={select} value={language} onChange={(e) => onLanguage(e.target.value as TargetLanguage)} data-testid="language-select">
           {Object.values(LANGUAGES).map((l) => (
@@ -285,46 +282,19 @@ function Header({
           ) : (
             <Badge tone="accent" data-testid="engine-badge">Tutora IA</Badge>
           )}
-          <Button asChild variant="ghost" size="sm">
-            <Link href={`/vocabulario?lang=${language}&nivel=${level}`} data-testid="trainer-link"><Layers /> Vocabulario</Link>
-          </Button>
-          <Button asChild variant="ghost" size="sm">
-            <Link href={`/gramatica?lang=${language}`} data-testid="grammar-link"><BookOpenCheck /> Gramática</Link>
-          </Button>
-          <Button asChild variant="ghost" size="sm">
-            <Link href={`/pronunciacion?lang=${language}`} data-testid="pronunciation-link"><AudioLines /> Pronunciación</Link>
-          </Button>
           {scenario ? (
-            <>
-              <Button asChild variant="ghost" size="sm">
-                <Link href={`/roleplay?lang=${language}`} data-testid="scenarios-link"><Drama /> Escenas</Link>
-              </Button>
-              <Button variant="outline" size="sm" onClick={onNew} data-testid="restart-scene">
-                <RotateCcw /> Repetir escena
-              </Button>
-            </>
+            <Button variant="outline" size="sm" onClick={onNew} data-testid="restart-scene">
+              <RotateCcw /> Repetir escena
+            </Button>
           ) : (
-            <>
-              <Button asChild variant="ghost" size="sm">
-                <Link href={`/roleplay?lang=${language}`} data-testid="roleplay-link"><Drama /> Roleplay</Link>
-              </Button>
-              <Button variant="outline" size="sm" onClick={onNew}>
-                <Plus /> Nueva conversación
-              </Button>
-            </>
+            <Button variant="outline" size="sm" onClick={onNew}>
+              <Plus /> Nueva conversación
+            </Button>
           )}
-          <Button
-            variant="ghost"
-            size="icon-sm"
-            aria-label="Cambiar tema claro/oscuro"
-            onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
-          >
-            <Sun className="hidden dark:block" />
-            <Moon className="dark:hidden" />
-          </Button>
         </div>
       </div>
     </header>
+    </>
   );
 }
 
@@ -354,7 +324,7 @@ function TutorMessage({
 
   return (
     <article className="flex gap-3" data-testid="tutor-message" data-status={item.status}>
-      <div aria-hidden className="mt-1 grid size-9 shrink-0 place-items-center rounded-full bg-primary font-serif text-base font-semibold text-primary-foreground shadow-sm">
+      <div aria-hidden className="bg-brand-gradient mt-1 grid size-9 shrink-0 place-items-center rounded-full font-serif text-base font-semibold text-white shadow-md ring-2 ring-background">
         L
       </div>
       <div className="min-w-0 flex-1 space-y-3">

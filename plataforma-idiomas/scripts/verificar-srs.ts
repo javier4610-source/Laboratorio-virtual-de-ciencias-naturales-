@@ -10,7 +10,20 @@ import { formatInterval, newMemory, pgIntervalsToSteps, preview, retrievability,
 import { checkAnswer, checkTones } from "../src/lib/srs/answer";
 import { afterReview, nextCard, startSession } from "../src/lib/srs/session";
 import { LocalSrsStore, type KeyValueStorage } from "../src/lib/srs/local-store";
-import { demoWords, DEMO_DECK_SIZE } from "../src/lib/srs/demo-deck";
+import { demoWords, DEMO_DECK_SIZE, registerBigDeck } from "../src/lib/srs/demo-deck";
+import { LEVELS, parseCompact } from "../src/lib/srs/decks/mil/parse";
+import frA from "../src/lib/srs/decks/mil/fr-a";
+import frB from "../src/lib/srs/decks/mil/fr-b";
+import frC from "../src/lib/srs/decks/mil/fr-c";
+import enA from "../src/lib/srs/decks/mil/en-a";
+import enB from "../src/lib/srs/decks/mil/en-b";
+import enC from "../src/lib/srs/decks/mil/en-c";
+import esA from "../src/lib/srs/decks/mil/es-a";
+import esB from "../src/lib/srs/decks/mil/es-b";
+import esC from "../src/lib/srs/decks/mil/es-c";
+import zhA from "../src/lib/srs/decks/mil/zh-a";
+import zhB from "../src/lib/srs/decks/mil/zh-b";
+import zhC from "../src/lib/srs/decks/mil/zh-c";
 import { cardFromRow, clozeTarget, distractors, splitCloze, tonesFromMarked, type CardDetailRow } from "../src/lib/srs/content";
 import { hanCount } from "../src/lib/lexico/pinyin";
 import { DEFAULT_PARAMS, type TrainerCard } from "../src/lib/srs/types";
@@ -300,6 +313,49 @@ test("Contenido: huecos, distractores y filas de la base de datos", () => {
   assert.deepEqual(tonesFromMarked("péngyou"), [2]);
   assert.equal(tonesFromMarked("péngyou", 2), null);
   assert.deepEqual(tonesFromMarked("xiè xie"), [4, 5]);
+});
+
+// ---------------------------------------------------------------------------
+// Va al final: registrar la ampliación cambia demoWords() para el resto del proceso.
+test("Ampliación: más de 1000 palabras nuevas por idioma, de A1 a C2, sin repetir", () => {
+  const SRC: Record<TargetLanguage, string[]> = {
+    fr: [frA, frB, frC], en: [enA, enB, enC], es: [esA, esB, esC], zh: [zhA, zhB, zhC],
+  };
+  for (const lang of ["fr", "en", "es", "zh"] as TargetLanguage[]) {
+    const base = demoWords(lang, lang === "es" ? "en" : "es");
+    const big = parseCompact(lang, SRC[lang].join("\n"));
+    assert.ok(big.length >= 1000, `${lang}: solo ${big.length} palabras nuevas`);
+    for (const lv of LEVELS) {
+      assert.ok(big.filter((e) => e.level === lv).length >= 50, `${lang}: pocas palabras en ${lv}`);
+    }
+    const key = (e: { lemma: string; pos: string }) => `${e.lemma.toLowerCase()}|${e.pos}`;
+    const seen = new Set(base.map(key));
+    for (const e of big) {
+      assert.ok(!seen.has(key(e)), `${lang}: «${e.lemma}» (${e.pos}) repetida`);
+      seen.add(key(e));
+      assert.ok(!/[/\[\]]/.test(e.phon), `${lang}/${e.lemma}: fonética con barras`);
+      assert.ok(Object.values(e.tr).every((t) => t && t.length > 0), `${lang}/${e.lemma}: sin traducción`);
+    }
+    registerBigDeck(lang, big);
+    for (const explainIn of ["es", "en", "fr"]) {
+      if (explainIn === lang) continue;
+      const words = demoWords(lang, explainIn);
+      assert.equal(words.length, DEMO_DECK_SIZE + big.length, lang);
+      assert.equal(words[DEMO_DECK_SIZE].senseId, `demo-${lang}-${DEMO_DECK_SIZE + 1}`, "los ids siguen tras la base");
+      for (const w of words.slice(DEMO_DECK_SIZE)) {
+        assert.ok(w.translations.length > 0, `${lang}/${w.lemma}: sin traducción (${explainIn})`);
+        if (lang === "zh") {
+          assert.equal(w.tones?.length, hanCount(w.lemma), `${lang}/${w.lemma}: tonos ≠ caracteres`);
+          assert.ok(w.tones!.every((t) => t >= 1 && t <= 5), `${lang}/${w.lemma}: tono fuera de rango`);
+        }
+      }
+    }
+  }
+  // Con la ampliación, el nivel C2 abre todo el mazo.
+  const store = new LocalSrsStore(new MemoryStorage());
+  const total = demoWords("fr", "es").length;
+  assert.equal(store.load("fr", "es", T0, "C2").stats.total, total);
+  assert.ok(new LocalSrsStore(new MemoryStorage()).load("fr", "es", T0, "A2").stats.total < total, "A2 no abre las palabras de C1/C2");
 });
 
 console.log(`\nEntrenador de vocabulario verificado (${passed} pruebas).`);

@@ -32,6 +32,23 @@
   --tone-3: oklch(0.55 0.15 150);
   --tone-4: oklch(0.5 0.17 255);
   --tone-5: oklch(0.55 0.01 265);
+  /* Marca: índigo → violeta → coral */
+  --brand-1: oklch(0.5 0.16 268);
+  --brand-2: oklch(0.55 0.18 300);
+  --brand-3: oklch(0.7 0.15 30);
+  /* Niveles del MCER: del verde de los primeros pasos al dorado de la maestría */
+  --lvl-A0: oklch(0.55 0.04 230);
+  --lvl-A1: oklch(0.56 0.14 155);
+  --lvl-A2: oklch(0.56 0.12 190);
+  --lvl-B1: oklch(0.55 0.15 245);
+  --lvl-B2: oklch(0.5 0.17 275);
+  --lvl-C1: oklch(0.52 0.19 315);
+  --lvl-C2: oklch(0.6 0.15 60);
+  /* Idiomas */
+  --lang-en: oklch(0.52 0.15 255);
+  --lang-fr: oklch(0.5 0.17 285);
+  --lang-es: oklch(0.56 0.16 42);
+  --lang-zh: oklch(0.55 0.2 25);
 }
 
 .dark {
@@ -62,6 +79,20 @@
   --tone-3: oklch(0.75 0.14 150);
   --tone-4: oklch(0.72 0.14 250);
   --tone-5: oklch(0.7 0.01 265);
+  --brand-1: oklch(0.72 0.13 268);
+  --brand-2: oklch(0.74 0.14 300);
+  --brand-3: oklch(0.8 0.12 35);
+  --lvl-A0: oklch(0.75 0.04 230);
+  --lvl-A1: oklch(0.76 0.14 155);
+  --lvl-A2: oklch(0.76 0.11 190);
+  --lvl-B1: oklch(0.75 0.13 245);
+  --lvl-B2: oklch(0.74 0.14 275);
+  --lvl-C1: oklch(0.75 0.15 315);
+  --lvl-C2: oklch(0.8 0.13 70);
+  --lang-en: oklch(0.74 0.13 255);
+  --lang-fr: oklch(0.74 0.14 285);
+  --lang-es: oklch(0.78 0.14 50);
+  --lang-zh: oklch(0.74 0.17 25);
 }
 
 @theme inline {
@@ -159,3 +190,60 @@ rt {
 }
 
 @keyframes aparecer { to { opacity: 1; } }
+
+
+/* ── Identidad visual ─────────────────────────────────────────────── */
+.text-brand-gradient {
+  background: linear-gradient(100deg, var(--brand-1), var(--brand-2) 55%, var(--brand-3));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+/* Fondo de marca: los mismos tonos intensos en claro y oscuro, para que el texto blanco contraste */
+.bg-brand-gradient { background: linear-gradient(135deg, oklch(0.47 0.16 268), oklch(0.5 0.19 300) 60%, oklch(0.6 0.17 25)); }
+.bg-hero {
+  background:
+    radial-gradient(60rem 30rem at 85% -10%, color-mix(in oklch, var(--brand-2) 16%, transparent), transparent 70%),
+    radial-gradient(40rem 24rem at -10% 20%, color-mix(in oklch, var(--brand-1) 14%, transparent), transparent 70%),
+    radial-gradient(30rem 20rem at 60% 110%, color-mix(in oklch, var(--brand-3) 12%, transparent), transparent 70%);
+}
+.bg-dots {
+  background-image: radial-gradient(color-mix(in oklch, var(--foreground) 9%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Color de acento por nivel o idioma: la clase fija --accent-c y los componentes lo usan */
+.lvl-A0 { --accent-c: var(--lvl-A0); } .lvl-A1 { --accent-c: var(--lvl-A1); } .lvl-A2 { --accent-c: var(--lvl-A2); }
+.lvl-B1 { --accent-c: var(--lvl-B1); } .lvl-B2 { --accent-c: var(--lvl-B2); }
+.lvl-C1 { --accent-c: var(--lvl-C1); } .lvl-C2 { --accent-c: var(--lvl-C2); }
+.lang-en { --accent-c: var(--lang-en); } .lang-fr { --accent-c: var(--lang-fr); }
+.lang-es { --accent-c: var(--lang-es); } .lang-zh { --accent-c: var(--lang-zh); }
+.accent-chip {
+  color: color-mix(in oklch, var(--accent-c) 70%, var(--foreground));
+  background: color-mix(in oklch, var(--accent-c) 12%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--accent-c) 28%, transparent);
+}
+.accent-solid { background: var(--accent-c); color: white; }
+.dark .accent-solid { color: oklch(0.18 0.02 265); }
+.accent-text { color: color-mix(in oklch, var(--accent-c) 85%, var(--foreground)); }
+.accent-soft { background: color-mix(in oklch, var(--accent-c) 10%, transparent); }
+.accent-ring { box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--accent-c) 30%, transparent); }
+.accent-bar { background: linear-gradient(90deg, var(--accent-c), color-mix(in oklch, var(--accent-c) 40%, transparent)); }
+
+/* Tarjeta con elevación suave que reacciona al pasar el ratón */
+.card-lift { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px -18px color-mix(in oklch, var(--accent-c, var(--brand-1)) 45%, transparent);
+  border-color: color-mix(in oklch, var(--accent-c, var(--brand-1)) 40%, var(--border));
+}
+
+/* Ilustraciones: flotación lenta */
+@keyframes flotar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.float-slow { animation: flotar 6s ease-in-out infinite; }
+.float-slower { animation: flotar 8s ease-in-out infinite; animation-delay: -2s; }
+@media (prefers-reduced-motion: reduce) {
+  .float-slow, .float-slower { animation: none; }
+  .card-lift, .card-lift:hover { transition: none; transform: none; }
+}
+
+/* Marca de agua decorativa: va en ::after para que no cuente como texto */
+.watermark::after { content: attr(data-mark); color: var(--accent-c); opacity: 0.08; }

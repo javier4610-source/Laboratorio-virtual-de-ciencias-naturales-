@@ -82,6 +82,29 @@ entran por delante de las del mazo. El mazo base está en `src/lib/srs/demo-deck
 `src/lib/srs/decks/{fr,en,es,zh}.ts`: las palabras nuevas se añaden **al final**, porque el id de cada tarjeta es su
 posición.
 
+#### Ampliación grande (más de 1000 palabras nuevas por idioma, A1 → C2)
+
+Encima de esas 100 palabras, cada idioma tiene una ampliación de **más de 1000 palabras** repartidas por niveles, cada
+una con su emoji o símbolo (se ve en el anverso y en la respuesta):
+
+| Idioma | Nuevas | A1 | A2 | B1 | B2 | C1 | C2 |
+|---|---|---|---|---|---|---|---|
+| Francés | 1039 | 155 | 254 | 250 | 200 | 116 | 64 |
+| Inglés | 1003 | 154 | 235 | 224 | 202 | 109 | 79 |
+| Español | 1007 | 153 | 237 | 233 | 200 | 110 | 74 |
+| Chino | 1031 | 160 | 245 | 241 | 192 | 115 | 78 |
+
+Están en `src/lib/srs/decks/mil/<idioma>-{a,b,c}.ts` en un formato compacto de una línea por palabra
+(`lema|categoría|fonética|traducciones 1|traducciones 2|emoji`, con cabeceras `# A1` … `# C2`; lo lee `parse.ts`).
+Se descargan **bajo demanda**, solo el idioma que estudias (`ensureBigDeck()` en `demo-deck.ts`), y sus ids siguen tras
+la base (`demo-fr-101`, `demo-fr-102`…), así que también aquí solo se añade al final. No llevan ejemplo, así que no
+generan tarjeta de huecos; sí de escritura, escucha y, en chino, tonos. El chino usa como guía los niveles HSK 3.0
+(1 → A1, 2 → A2, 3 → B1, 4 → B2, 5-6 → C1, 7-9 → C2), con pinyin en tonos de citación (一 = yi1, 不 = bu4) revisado
+contra la lista oficial. Las nuevas entran **por nivel** (todas las A1 de la base y de la ampliación antes que las A2…),
+y el nivel se elige en la barra superior del entrenador. `verificar:srs` comprueba que cada idioma supera las 1000,
+que no se repite ningún lema con la base, que todas tienen traducción y que los tonos del chino cuadran con los
+caracteres.
+
 ## Archivos
 
 | Archivo | Contenido |

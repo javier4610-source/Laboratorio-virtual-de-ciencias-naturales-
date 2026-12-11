@@ -91,13 +91,15 @@ export class LocalSrsStore {
 
   /**
    * Cola del día. Con `upTo` (nivel elegido) solo entran palabras NUEVAS de ese nivel o
-   * inferiores, en el orden del mazo (A1 → B1); los repasos pendientes salen siempre.
+   * inferiores, de A1 hacia arriba y en el orden del mazo dentro de cada nivel; los repasos pendientes salen siempre.
    */
   load(language: TargetLanguage, explainIn: string, now = new Date(), upTo?: CefrLevel): QueueResponse {
     const deck = this.read(language);
     const words = this.words(language, explainIn, deck);
     this.ensureRecognitionCards(deck, words, now, upTo);
-    const order = new Map([...words.keys()].map((id, i) => [id, i]));
+    // Orden de las nuevas: por nivel (A1 → C2) y, dentro del nivel, el del mazo; así la base y la
+    // ampliación grande se mezclan en lugar de esperar a terminar las 100 palabras de la base.
+    const order = new Map([...words].map(([id, w], i) => [id, levelIndex(w.level) * 100_000 + i]));
     this.write(language, deck);
 
     const toCard = (c: StoredCard): TrainerCard | null => {

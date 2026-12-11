@@ -7,7 +7,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 import { LocalSrsStore } from "@/lib/srs/local-store";
 import { afterReview, nextCard, remaining, startSession, type SessionState } from "@/lib/srs/session";
-import { demoWords } from "@/lib/srs/demo-deck";
+import { demoWords, ensureBigDeck } from "@/lib/srs/demo-deck";
 import type { DeckStats, Grade, QueueResponse, ReviewResult, SchedulerParams, TrainerCard, WordContent } from "@/lib/srs/types";
 
 export type TrainerMode = "local" | "cuenta";
@@ -20,8 +20,14 @@ interface Backend {
 function localBackend(): Backend {
   const store = new LocalSrsStore(window.localStorage);
   return {
-    load: async (language, level, explainIn) => store.load(language, explainIn, new Date(), level),
-    review: async (language, card, grade) => store.review(language, card, grade),
+    load: async (language, level, explainIn) => {
+      await ensureBigDeck(language);
+      return store.load(language, explainIn, new Date(), level);
+    },
+    review: async (language, card, grade) => {
+      await ensureBigDeck(language);
+      return store.review(language, card, grade);
+    },
   };
 }
 

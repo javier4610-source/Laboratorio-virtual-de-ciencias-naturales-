@@ -53,6 +53,8 @@ export interface WordContent {
   translations: string[];
   definition: string | null;
   example: CardExample | null;
+  /** Símbolo o emoji que ilustra la palabra (opcional). */
+  emoji?: string | null;
 }
 
 export interface TrainerCard {

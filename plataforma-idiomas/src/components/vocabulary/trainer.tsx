@@ -192,14 +192,10 @@ function TrainerHeader({
         <select id="v-lang" className={select} value={language} onChange={(e) => onLanguage(e.target.value as TargetLanguage)} data-testid="trainer-language">
           {Object.values(LANGUAGES).map((l) => <option key={l.code} value={l.code}>{l.name}</option>)}
         </select>
-        {mode === "cuenta" && (
-          <>
-            <label className="sr-only" htmlFor="v-level">Nivel de las palabras nuevas</label>
-            <select id="v-level" className={select} value={level} onChange={(e) => onLevel(e.target.value as CefrLevel)}>
-              {LEVELS.map((l) => <option key={l.value} value={l.value}>{l.label}</option>)}
-            </select>
-          </>
-        )}
+        <label className="sr-only" htmlFor="v-level">Nivel de las palabras nuevas</label>
+        <select id="v-level" className={select} value={level} onChange={(e) => onLevel(e.target.value as CefrLevel)} data-testid="trainer-level">
+          {LEVELS.map((l) => <option key={l.value} value={l.value}>{l.label}</option>)}
+        </select>
         <label className="flex items-center gap-1.5 text-sm text-muted-foreground">
           <span className="hidden sm:inline">Traducciones en</span>
           <select className={select} value={explainIn} onChange={(e) => onExplainIn(e.target.value)} data-testid="trainer-explain">
@@ -256,7 +252,7 @@ function Overview({
           {stats.reviewsToday > 0 && <>Hoy: {stats.reviewsToday} repasos · </>}
           {stats.total} tarjetas en tu mazo ·{" "}
           {mode === "local"
-            ? "100 palabras por idioma (A1 → B1) que se abren según tu nivel; el progreso se guarda en este navegador."
+            ? "más de 1000 palabras por idioma (A1 → C2) que se abren según tu nivel; el progreso se guarda en este navegador."
             : "palabras del banco léxico publicado, a tu nivel."}
         </p>
       </div>
@@ -452,6 +448,7 @@ function StudyCard({ card, pool, params, showPhonetics, busy, speak, speakingKey
 
         {card.type === "recall" && (
           <>
+            {w.emoji && <div className="mb-2 text-6xl leading-none" aria-hidden data-testid="word-emoji">{w.emoji}</div>}
             <p className="text-sm text-muted-foreground">¿Cómo se dice en {LANGUAGES[w.language].name.toLowerCase()}?</p>
             <h2 className="mt-2 font-serif text-4xl font-semibold" data-testid="recall-prompt">{w.translations.join(" · ") || w.definition}</h2>
             {grammar && <p className="mt-1 text-sm text-muted-foreground">{grammar}</p>}
@@ -561,7 +558,10 @@ function StudyCard({ card, pool, params, showPhonetics, busy, speak, speakingKey
                 <AudioButton onClick={sayWord} k={`${card.id}:word`} label="Escuchar la palabra" />
               </div>
             )}
-            <p className="text-xl font-medium" data-testid="answer-translation">{w.translations.join(" · ")}</p>
+            <p className="flex items-center gap-3 text-xl font-medium" data-testid="answer-translation">
+              {w.emoji && <span className="text-4xl leading-none" aria-hidden>{w.emoji}</span>}
+              <span>{w.translations.join(" · ")}</span>
+            </p>
             {w.definition && <p className="mt-1 text-sm text-muted-foreground" lang={w.language}>{w.definition}</p>}
             {w.example && card.type !== "cloze" && (
               <div className="mt-4 rounded-lg bg-muted/60 px-4 py-3">

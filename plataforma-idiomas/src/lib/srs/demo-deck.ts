@@ -13,6 +13,7 @@ import { EN_MORE } from "./decks/en";
 import { ES_MORE } from "./decks/es";
 import { FR_MORE } from "./decks/fr";
 import { ZH_MORE } from "./decks/zh";
+import type { CompactEntry } from "./decks/mil/parse";
 
 type Tr = Partial<Record<"es" | "en" | "fr", string[]>>;
 type ExTr = Partial<Record<"es" | "en" | "fr", string>>;
@@ -114,24 +115,56 @@ function pick<T>(map: Partial<Record<string, T>>, explainIn: string): T | undefi
   return map[explainIn] ?? map.es ?? map.en ?? map.fr;
 }
 
+/** Ampliación grande ya cargada (ver decks/mil), por idioma. */
+const BIG: Partial<Record<TargetLanguage, CompactEntry[]>> = {};
+let bigLoader: ((language: TargetLanguage) => Promise<CompactEntry[]>) | null = null;
+
+/** Carga (una sola vez) la ampliación grande del idioma: las palabras van DETRÁS del mazo base. */
+export async function ensureBigDeck(language: TargetLanguage): Promise<number> {
+  if (!BIG[language]) {
+    bigLoader ??= (await import("./decks/mil")).loadBigDeck;
+    BIG[language] = await bigLoader(language);
+  }
+  return BIG[language]!.length;
+}
+
+/** Solo para pruebas y scripts: registra la ampliación sin importación dinámica. */
+export function registerBigDeck(language: TargetLanguage, entries: CompactEntry[]) {
+  BIG[language] = entries;
+}
+
 export function demoWords(language: TargetLanguage, explainIn: string): WordContent[] {
-  return DECKS[language].map((e, i) => {
-    const zh = language === "zh";
-    return {
-      senseId: `demo-${language}-${String(i + 1).padStart(2, "0")}`,
-      language,
-      lemma: e.lemma,
-      lemmaAlt: e.alt ?? null,
-      pos: e.pos,
-      gender: e.gender ?? null,
-      level: e.level ?? "A1",
-      phonetic: zh ? numericToMarked(e.phon) : e.phon,
-      tones: zh ? tonesOf(e.phon) : null,
-      translations: pick(e.tr, explainIn) ?? [],
-      definition: e.def,
-      example: { text: e.ex[0], phonetic: e.ex[1], translation: pick(e.ex[2], explainIn) ?? "", target: e.ex[3] },
-    };
-  });
+  const zh = language === "zh";
+  const base: WordContent[] = DECKS[language].map((e, i) => ({
+    senseId: `demo-${language}-${String(i + 1).padStart(2, "0")}`,
+    language,
+    lemma: e.lemma,
+    lemmaAlt: e.alt ?? null,
+    pos: e.pos,
+    gender: e.gender ?? null,
+    level: e.level ?? "A1",
+    phonetic: zh ? numericToMarked(e.phon) : e.phon,
+    tones: zh ? tonesOf(e.phon) : null,
+    translations: pick(e.tr, explainIn) ?? [],
+    definition: e.def,
+    example: { text: e.ex[0], phonetic: e.ex[1], translation: pick(e.ex[2], explainIn) ?? "", target: e.ex[3] },
+  }));
+  const big: WordContent[] = (BIG[language] ?? []).map((e, i) => ({
+    senseId: `demo-${language}-${String(DECKS[language].length + i + 1).padStart(2, "0")}`,
+    language,
+    lemma: e.lemma,
+    lemmaAlt: null,
+    pos: e.pos,
+    gender: e.gender ?? null,
+    level: e.level,
+    phonetic: zh ? numericToMarked(e.phon) : e.phon,
+    tones: zh ? tonesOf(e.phon) : null,
+    translations: pick(e.tr, explainIn) ?? [],
+    definition: null,
+    example: null,
+    emoji: e.emoji ?? null,
+  }));
+  return [...base, ...big];
 }
 
 export const DEMO_DECK_SIZE = 100;

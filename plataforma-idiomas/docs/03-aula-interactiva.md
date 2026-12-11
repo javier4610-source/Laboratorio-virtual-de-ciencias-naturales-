@@ -18,7 +18,7 @@ npm run dev                  # http://localhost:3000 → «Empezar a practicar»
 | Servicio | Variable(s) | Sin configurar |
 |---|---|---|
 | Tutora (Claude) | `ant auth login` o `ANTHROPIC_API_KEY`; `TUTOR_MODEL` (por defecto `claude-opus-5-5`), `TUTOR_EFFORT` (por defecto `low`) | **Modo demostración**: tutora guionizada y determinista en los 4 idiomas, con los mismos errores, pistas y escalada que la real |
-| Voz neuronal (TTS) y dictado (STT) | `OPENAI_API_KEY` (`gpt-4o-mini-tts`, voz `nova`; `gpt-4o-transcribe`) | Voz femenina del navegador (Web Speech API) y reconocimiento de voz del navegador cuando existe |
+| Voz neuronal (TTS) y dictado (STT) | `OPENAI_API_KEY` (`gpt-4o-mini-tts`, voz femenina suave `shimmer`; `gpt-4o-transcribe`) | Voz femenina del navegador (Web Speech API) y reconocimiento de voz del navegador cuando existe |
 | Cuentas y persistencia | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` | Almacén en memoria del servidor, sin inicio de sesión |
 
 `TUTOR_ENGINE=demo` fuerza la demostración aunque haya credenciales (lo usan las pruebas E2E).

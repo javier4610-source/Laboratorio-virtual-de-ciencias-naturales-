@@ -36,6 +36,7 @@ import { UtteranceView } from "./utterance-view";
 import { FeedbackCard } from "./feedback-card";
 import { LearnerBubble } from "./learner-bubble";
 import { Composer, type ComposerHandle } from "./composer";
+import { VoicePicker } from "./voice-picker";
 
 export interface Capabilities {
   engine: EngineName;
@@ -502,6 +503,7 @@ function SettingsPanel({ settings, update, language, level }: { settings: Classr
           ]}
         />
       </div>
+      <VoicePicker language={language} />
       {language === "zh" && settings.toneColors && (
         <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-xs" aria-label="Leyenda de tonos">
           <span className="tone-1">1.º alto</span>

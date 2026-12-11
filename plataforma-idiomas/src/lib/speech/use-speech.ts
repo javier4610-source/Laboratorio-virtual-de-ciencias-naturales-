@@ -3,14 +3,15 @@
  * Reproducción de la voz de Lía con resaltado palabra a palabra.
  *
  * Cadena de proveedores (se baja de nivel automáticamente):
- *   1. neural  → /api/speech/synthesize (OpenAI TTS «nova»), tiempos estimados por sílabas
+ *   1. neural  → /api/speech/synthesize (OpenAI TTS «shimmer», voz femenina suave), tiempos estimados por sílabas
  *              sobre la duración real del audio.
- *   2. browser → Web Speech API con voz femenina del idioma; eventos «boundary» para el
+ *   2. browser → Web Speech API con la voz femenina más natural del idioma (ver voices.ts); eventos «boundary» para el
  *              resaltado y, si el motor no los emite (habitual en chino), tiempos estimados.
  *   3. silent  → sin voz disponible: el resaltado avanza igualmente (lectura guiada).
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Utterance } from "@/lib/tutor/schema";
+import { pitchFor, preferredVoiceName, rankVoices } from "./voices";
 import { estimateDurationMs, estimateTimings, tokenAt, tokenIndexForChar, tokenOffsets } from "./timing";
 
 export type SpeechMode = "neural" | "browser" | "silent";
@@ -32,12 +33,9 @@ export interface SpeechState {
 
 const IDLE: SpeechState = { key: null, utterance: -1, token: -1, mode: null };
 
-// Nombres de voces femeninas habituales en los motores del sistema (macOS, Windows, Chrome, Android).
-const FEMALE_HINTS = /female|mujer|femme|女|samantha|ava|allison|susan|zira|aria|jenny|emma|amélie|amelie|audrey|aurélie|denise|hortense|julie|marie|monica|mónica|paulina|helena|laura|lucia|elvira|dalia|tingting|ting-ting|mei-jia|meijia|sin-ji|xiaoxiao|huihui|yaoyao|hanhan|google français|google español|google us english|google 普通话/i;
-
 let neuralAvailable: boolean | null = null; // se descubre en la primera petición
 
-async function voicesFor(variant: string): Promise<SpeechSynthesisVoice[]> {
+export async function loadVoices(): Promise<SpeechSynthesisVoice[]> {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return [];
   let voices = speechSynthesis.getVoices();
   if (!voices.length) {
@@ -48,11 +46,16 @@ async function voicesFor(variant: string): Promise<SpeechSynthesisVoice[]> {
     });
     voices = speechSynthesis.getVoices();
   }
-  const lang = variant.slice(0, 2).toLowerCase();
-  const exact = voices.filter((v) => v.lang.replace("_", "-").toLowerCase() === variant.toLowerCase());
-  const same = voices.filter((v) => v.lang.toLowerCase().startsWith(lang));
-  const pool = exact.length ? exact : same;
-  return [...pool].sort((a, b) => Number(FEMALE_HINTS.test(b.name)) - Number(FEMALE_HINTS.test(a.name)));
+  return voices;
+}
+
+/** Voces del idioma con la elegida por el estudiante (si existe) y después la más femenina y natural. */
+async function voicesFor(variant: string): Promise<SpeechSynthesisVoice[]> {
+  const ranked = rankVoices(await loadVoices(), variant);
+  const chosen = preferredVoiceName(variant);
+  const i = chosen ? ranked.findIndex((v) => v.name === chosen) : -1;
+  if (i > 0) ranked.unshift(...ranked.splice(i, 1));
+  return ranked;
 }
 
 export function useSpeech({ serverTts }: { serverTts: boolean }) {
@@ -150,8 +153,10 @@ export function useSpeech({ serverTts }: { serverTts: boolean }) {
         const utter = new SpeechSynthesisUtterance(u.text);
         utter.lang = req.variant;
         utter.voice = voices[0];
-        utter.rate = req.rate;
-        utter.pitch = 1.05;
+        // Suave: un punto más lenta y con el tono ajustado a la voz disponible.
+        utter.rate = req.rate * 0.95;
+        utter.pitch = pitchFor(voices[0]);
+        utter.volume = 0.95;
         let sawBoundary = false;
         let finished = false;
         const finish = () => {

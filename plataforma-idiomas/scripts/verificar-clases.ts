@@ -53,8 +53,12 @@ async function main() {
         if (lang === "zh") {
           for (const x of [...l.lines, ...l.exercises]) {
             const han = x.text.match(HAN)?.length ?? 0;
-            const syl = (x.pinyin ?? "").replace(/[^\p{L}\s]/gu, " ").trim().split(/\s+/).filter(Boolean).length;
+            const syls = (x.pinyin ?? "").replace(/[^\p{L}\s]/gu, " ").trim().split(/\s+/).filter(Boolean);
+            // Erhua: «哪儿» = «nǎr» (una sílaba para dos caracteres).
+            const erhua = syls.filter((y) => /r$/.test(y) && !/^[eēéěè]r$/.test(y)).length;
+            const syl = syls.length + erhua;
             assert.ok(han > 0, `${where}: «${x.text}» sin caracteres`);
+            assert.ok(erhua <= (x.text.match(/儿/g)?.length ?? 0), `${where}: erhua sin 儿 «${x.text}»`);
             assert.equal(syl, han, `${where}: pinyin con ${syl} sílabas para ${han} caracteres «${x.text}»`);
           }
         }

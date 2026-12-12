@@ -2,7 +2,7 @@
 /** Selector de escenas del simulador de roleplay. */
 import { useState } from "react";
 import Link from "next/link";
-import { Briefcase, Coffee, Headset, Hotel, Pill, Target, TrainFront, UtensilsCrossed } from "lucide-react";
+import { Briefcase, Coffee, Handshake, Headset, Hotel, House, Pill, Presentation, Stethoscope, Target, TrainFront, UtensilsCrossed } from "lucide-react";
 import { AppBar } from "@/components/brand/app-bar";
 import type { TargetLanguage } from "@/lib/tutor/schema";
 import { LANGUAGES } from "@/lib/languages";
@@ -26,7 +26,9 @@ const DOMAIN: Record<Scenario["domain"], { label: string; accent: string }> = {
   work: { label: "Trabajo", accent: "var(--lvl-B2)" },
 };
 /** Iconos propios de algunas escenas (si no, el del dominio). */
-const SCENE_ICON: Record<string, typeof Coffee> = { restaurante: UtensilsCrossed };
+const SCENE_ICON: Record<string, typeof Coffee> = {
+  restaurante: UtensilsCrossed, medico: Stethoscope, piso: House, negociacion: Handshake, debate: Presentation,
+};
 
 type FilterKey = "all" | "A" | "B" | "C";
 const FILTERS: { key: FilterKey; label: string; test: (s: Scenario) => boolean }[] = [

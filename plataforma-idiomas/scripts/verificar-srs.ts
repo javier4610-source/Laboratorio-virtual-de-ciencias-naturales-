@@ -24,6 +24,18 @@ import esC from "../src/lib/srs/decks/mil/es-c";
 import zhA from "../src/lib/srs/decks/mil/zh-a";
 import zhB from "../src/lib/srs/decks/mil/zh-b";
 import zhC from "../src/lib/srs/decks/mil/zh-c";
+import frD from "../src/lib/srs/decks/mil/fr-d";
+import frE from "../src/lib/srs/decks/mil/fr-e";
+import frF from "../src/lib/srs/decks/mil/fr-f";
+import enD from "../src/lib/srs/decks/mil/en-d";
+import enE from "../src/lib/srs/decks/mil/en-e";
+import enF from "../src/lib/srs/decks/mil/en-f";
+import esD from "../src/lib/srs/decks/mil/es-d";
+import esE from "../src/lib/srs/decks/mil/es-e";
+import esF from "../src/lib/srs/decks/mil/es-f";
+import zhD from "../src/lib/srs/decks/mil/zh-d";
+import zhE from "../src/lib/srs/decks/mil/zh-e";
+import zhF from "../src/lib/srs/decks/mil/zh-f";
 import { cardFromRow, clozeTarget, distractors, splitCloze, tonesFromMarked, type CardDetailRow } from "../src/lib/srs/content";
 import { hanCount } from "../src/lib/lexico/pinyin";
 import { DEFAULT_PARAMS, type TrainerCard } from "../src/lib/srs/types";
@@ -317,17 +329,25 @@ test("Contenido: huecos, distractores y filas de la base de datos", () => {
 
 // ---------------------------------------------------------------------------
 // Va al final: registrar la ampliación cambia demoWords() para el resto del proceso.
-test("Ampliación: más de 1000 palabras nuevas por idioma, de A1 a C2, sin repetir", () => {
+test("Ampliación: 1.ª tanda (+1000) y 2.ª tanda (+2000) por idioma, de A1 a C2, sin repetir", () => {
   const SRC: Record<TargetLanguage, string[]> = {
     fr: [frA, frB, frC], en: [enA, enB, enC], es: [esA, esB, esC], zh: [zhA, zhB, zhC],
   };
+  const SRC2: Record<TargetLanguage, string[]> = {
+    fr: [frD, frE, frF], en: [enD, enE, enF], es: [esD, esE, esF], zh: [zhD, zhE, zhF],
+  };
   for (const lang of ["fr", "en", "es", "zh"] as TargetLanguage[]) {
     const base = demoWords(lang, lang === "es" ? "en" : "es");
-    const big = parseCompact(lang, SRC[lang].join("\n"));
-    assert.ok(big.length >= 1000, `${lang}: solo ${big.length} palabras nuevas`);
+    const w1 = parseCompact(lang, SRC[lang].join("\n"), 1);
+    const w2 = parseCompact(lang, SRC2[lang].join("\n"), 2);
+    assert.ok(w1.length >= 1000, `${lang}: solo ${w1.length} palabras en la 1.ª tanda`);
+    assert.ok(w2.length >= 2000, `${lang}: solo ${w2.length} palabras en la 2.ª tanda`);
     for (const lv of LEVELS) {
-      assert.ok(big.filter((e) => e.level === lv).length >= 50, `${lang}: pocas palabras en ${lv}`);
+      assert.ok(w1.filter((e) => e.level === lv).length >= 50, `${lang}: pocas palabras en ${lv} (1.ª)`);
+      assert.ok(w2.filter((e) => e.level === lv).length >= 150, `${lang}: pocas palabras en ${lv} (2.ª)`);
     }
+    assert.ok(w2.every((e) => e.wave === 2) && w1.every((e) => e.wave === 1), `${lang}: tanda mal marcada`);
+    const big = [...w1, ...w2];
     const key = (e: { lemma: string; pos: string }) => `${e.lemma.toLowerCase()}|${e.pos}`;
     const seen = new Set(base.map(key));
     for (const e of big) {

@@ -90,18 +90,23 @@ export function moduleById(language: TargetLanguage, id: string | null | undefin
 const courseLevel = (l: CefrLevel): CefrLevel => (l === "A0" ? "A1" : l);
 
 /**
- * Vocabulario del módulo: las palabras del nivel, en el orden del mazo (agrupado por temas),
- * repartidas en 6 tramos consecutivos.
+ * Vocabulario del módulo. Las palabras del nivel vienen de tres fuentes (mazo inicial y las dos
+ * tandas de la ampliación, cada una ordenada por temas de lo básico a lo complejo). Cada fuente se
+ * reparte en 6 tramos consecutivos y equilibrados, y el módulo n reúne el tramo n de cada una:
+ * así las palabras nuevas se distribuyen por todos los módulos del nivel.
  */
 export function moduleWords(words: WordContent[], mod: Pick<CourseModule, "level" | "index">): WordContent[] {
-  // Primero la ampliación (ordenada por temas, de lo más básico a lo más complejo) y después
-  // las palabras del mazo inicial de ese nivel.
   const isBase = (w: WordContent) => Number(w.senseId.split("-").pop()) <= DEMO_DECK_SIZE;
   const inLevel = words.filter((w) => courseLevel(w.level) === mod.level);
-  const ofLevel = [...inLevel.filter((w) => !isBase(w)), ...inLevel.filter(isBase)];
-  // Tramos equilibrados (difieren como mucho en una palabra).
-  const at = (i: number) => Math.floor((i * ofLevel.length) / MODULES_PER_LEVEL);
-  return ofLevel.slice(at(mod.index - 1), at(mod.index));
+  const sources = [
+    inLevel.filter((w) => !isBase(w) && (w.wave ?? 1) === 1),
+    inLevel.filter((w) => !isBase(w) && (w.wave ?? 1) !== 1),
+    inLevel.filter(isBase),
+  ];
+  return sources.flatMap((src) => {
+    const at = (i: number) => Math.floor((i * src.length) / MODULES_PER_LEVEL);
+    return src.slice(at(mod.index - 1), at(mod.index));
+  });
 }
 
 // ── Ejercicios generados (deterministas por módulo) ──────────────────────
@@ -136,8 +141,13 @@ export interface ListeningItem {
   answer: string;
 }
 
-/** 6 palabras y 3 frases: oír y elegir el significado entre 4 opciones. */
-export function listeningItems(language: TargetLanguage, mod: CourseModule, words: WordContent[]): ListeningItem[] {
+/**
+ * 6 palabras, las 3 frases de gramática y 3 frases del módulo: oír y elegir el significado
+ * entre 4 opciones. `bank` son las frases de todos los módulos (ver sentences/).
+ */
+export function listeningItems(
+  language: TargetLanguage, mod: CourseModule, words: WordContent[], bank: Record<string, CourseExample[]> = {},
+): ListeningItem[] {
   const rnd = seeded(`${language}:${mod.id}`);
   const meaning = (w: WordContent) => w.translations[0] ?? "";
   const pool = words.filter((w) => meaning(w));
@@ -170,7 +180,60 @@ export function listeningItems(language: TargetLanguage, mod: CourseModule, word
       answer: e.translation,
     });
   });
+  const own = bank[mod.id] ?? [];
+  const otherSentences = sameLevel.flatMap((m) => (bank[m.id] ?? []).map((e) => e.translation));
+  shuffle(own.map((e, i) => ({ e, i })), rnd)
+    .slice(0, 3)
+    .forEach(({ e, i }) => {
+      const others = shuffle(otherSentences.filter((t) => t !== e.translation), rnd).slice(0, 3);
+      if (others.length < 3) return;
+      items.push({
+        id: `f-${mod.id}-${i}`,
+        kind: "sentence",
+        audio: e.text,
+        phonetic: e.pinyin ?? "",
+        tones: null,
+        options: shuffle([e.translation, ...others], rnd),
+        answer: e.translation,
+      });
+    });
   return items;
+}
+
+/**
+ * Marca en una frase las palabras del vocabulario del módulo. Devuelve los trozos de texto
+ * con `hit` = traducción de la palabra encontrada (o null).
+ */
+export function highlightWords(text: string, words: WordContent[], language: TargetLanguage): { text: string; hit: string | null }[] {
+  const dict = new Map<string, string>();
+  for (const w of words) dict.set(w.lemma.toLowerCase(), w.translations[0] ?? "");
+  const out: { text: string; hit: string | null }[] = [];
+  const push = (t: string, hit: string | null) => {
+    const last = out[out.length - 1];
+    if (last && !last.hit && !hit) last.text += t;
+    else out.push({ text: t, hit });
+  };
+  if (language === "zh") {
+    const max = Math.max(1, ...[...dict.keys()].map((k) => [...k].length));
+    const chars = [...text];
+    for (let i = 0; i < chars.length; ) {
+      let len = Math.min(max, chars.length - i);
+      for (; len > 0; len--) {
+        const piece = chars.slice(i, i + len).join("");
+        if (dict.has(piece)) break;
+      }
+      if (len > 0) { push(chars.slice(i, i + len).join(""), dict.get(chars.slice(i, i + len).join(""))!); i += len; }
+      else { push(chars[i], null); i += 1; }
+    }
+    return out;
+  }
+  for (const part of text.split(/(\p{L}[\p{L}'’-]*)/u)) {
+    if (!part) continue;
+    const key = part.toLowerCase();
+    const hit = dict.get(key) ?? (key.includes("'") ? dict.get(key.split(/['’]/).pop()!) : undefined);
+    push(part, /\p{L}/u.test(part) && hit !== undefined ? hit : null);
+  }
+  return out;
 }
 
 // ── Conversación: comparar lo dicho con el modelo ─────────────────────────

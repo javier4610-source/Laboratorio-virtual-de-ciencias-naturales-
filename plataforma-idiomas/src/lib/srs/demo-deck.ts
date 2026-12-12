@@ -163,6 +163,7 @@ export function demoWords(language: TargetLanguage, explainIn: string): WordCont
     definition: null,
     example: null,
     emoji: e.emoji ?? null,
+    wave: e.wave ?? null,
   }));
   return [...base, ...big];
 }

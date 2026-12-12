@@ -1,8 +1,9 @@
-/** Verifica el curso: 6 módulos por nivel en los 4 idiomas, vocabulario, ejemplos y ejercicios. */
+/** Verifica el curso: 6 módulos por nivel en los 4 idiomas, vocabulario (dos tandas), frases, ejemplos y ejercicios. */
 import assert from "node:assert/strict";
-import { COURSE_LEVELS, courseModules, listeningItems, moduleWords, normalizeAnswer, verdict } from "../src/lib/course";
+import { COURSE_LEVELS, courseModules, highlightWords, listeningItems, moduleWords, normalizeAnswer, verdict } from "../src/lib/course";
+import { loadSentences } from "../src/lib/course/sentences";
+import { loadBigDeck } from "../src/lib/srs/decks/mil";
 import { demoWords, registerBigDeck } from "../src/lib/srs/demo-deck";
-import { parseCompact } from "../src/lib/srs/decks/mil/parse";
 import { GRAMMAR } from "../src/lib/grammar/content";
 import type { TargetLanguage } from "../src/lib/tutor/schema";
 
@@ -10,8 +11,11 @@ const LANGS: TargetLanguage[] = ["fr", "en", "es", "zh"];
 
 async function main() {
   for (const lang of LANGS) {
-    const parts = await Promise.all(["a", "b", "c"].map((p) => import(`../src/lib/srs/decks/mil/${lang}-${p}.ts`)));
-    registerBigDeck(lang, parts.flatMap((m) => parseCompact(lang, m.default)));
+    const big = await loadBigDeck(lang);
+    assert.ok(big.filter((e) => e.wave === 2).length >= 2000, `${lang}: falta la 2.ª tanda`);
+    registerBigDeck(lang, big);
+    const bank = await loadSentences(lang);
+    let hits = 0;
     const words = demoWords(lang, lang === "es" ? "en" : "es");
     const mods = courseModules(lang);
     assert.equal(mods.length, 36, `${lang}: 36 módulos`);
@@ -33,22 +37,35 @@ async function main() {
         const w = moduleWords(words, m);
         minWords = Math.min(minWords, w.length);
         assert.ok(w.length >= 10, `${lang} ${m.id}: solo ${w.length} palabras`);
-        const items = listeningItems(lang, m, w);
-        assert.equal(items.length, 9, `${lang} ${m.id}: 9 ejercicios de escucha`);
+        // Las dos tandas y la base se reparten por todos los módulos.
+        assert.ok(w.some((x) => x.wave === 2), `${lang} ${m.id}: sin palabras de la 2.ª tanda`);
+        const sentences = bank[m.id] ?? [];
+        assert.equal(sentences.length, 8, `${lang} ${m.id}: 8 frases completas`);
+        for (const f of sentences) {
+          assert.ok(f.text.length > 3 && f.translation, `${lang} ${m.id}: frase incompleta`);
+          if (lang === "zh") assert.ok(f.pinyin && /[一-鿿]/.test(f.text), `${m.id}: frase sin pinyin`);
+          const parts = highlightWords(f.text, words, lang);
+          assert.equal(parts.map((p) => p.text).join(""), f.text, `${lang} ${m.id}: el resaltado altera la frase`);
+          hits += parts.filter((p) => p.hit).length;
+        }
+        const items = listeningItems(lang, m, w, bank);
+        assert.equal(items.length, 12, `${lang} ${m.id}: 12 ejercicios de escucha`);
+        assert.equal(items.filter((i) => i.id.startsWith("f-")).length, 3, `${lang} ${m.id}: 3 frases en la escucha`);
         for (const it of items) {
           assert.ok(it.options.includes(it.answer));
           assert.equal(new Set(it.options).size, it.options.length, `${lang} ${m.id}: opciones repetidas`);
           assert.ok(it.options.length >= 3);
         }
         // Mismo módulo → mismos ejercicios (deterministas).
-        assert.deepEqual(listeningItems(lang, m, w).map((i) => i.id), items.map((i) => i.id));
+        assert.deepEqual(listeningItems(lang, m, w, bank).map((i) => i.id), items.map((i) => i.id));
       }
     }
     // Todo el vocabulario del nivel cae en algún módulo, sin solaparse.
     const all = mods.flatMap((m) => moduleWords(words, m).map((w) => w.senseId));
     assert.equal(new Set(all).size, all.length, `${lang}: palabras repetidas entre módulos`);
     assert.equal(all.length, words.length, `${lang}: palabras fuera del curso`);
-    console.log(`${lang}: 36 módulos, ${all.length} palabras (mín. ${minWords} por módulo)`);
+    assert.ok(hits > 36 * 8, `${lang}: las frases apenas usan el vocabulario (${hits})`);
+    console.log(`${lang}: 36 módulos, ${all.length} palabras (mín. ${minWords} por módulo), 288 frases, ${hits} palabras enlazadas`);
   }
   assert.equal(verdict("Je suis Ana, je suis etudiante", "Je suis Ana, je suis étudiante.", "fr"), "correct");
   assert.equal(verdict("je suis ana etudiante", "Je suis Ana, je suis étudiante.", "fr"), "close");

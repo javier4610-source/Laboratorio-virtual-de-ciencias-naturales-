@@ -19,6 +19,11 @@ export const STATIC_GRAMMAR: Record<TargetLanguage, GrammarEntry[]> = {
     { code: "fr.imparfait.vs_passe_compose", title: "Imparfait o passé composé", level: "B1" },
     { code: "fr.pronoms.cod_coi", title: "Pronombres le/la/les y lui/leur", level: "B1" },
     { code: "fr.conditionnel.si", title: "Si + imparfait → conditionnel", level: "B2" },
+    { code: "fr.discours_indirect", title: "Estilo indirecto en pasado", level: "B2" },
+    { code: "fr.mise_en_relief", title: "Puesta de relieve: c'est… qui / que", level: "C1" },
+    { code: "fr.subjonctif.conjonctions", title: "Subjuntivo tras conjunciones", level: "C1" },
+    { code: "fr.participe.accord_avoir", title: "Concordancia del participio con «avoir»", level: "C2" },
+    { code: "fr.subjonctif.imparfait", title: "Imperfecto y pluscuamperfecto de subjuntivo", level: "C2" },
   ],
   zh: [
     { code: "zh.measure_words.bei", title: "Clasificador 杯 para bebidas", level: "A1" },
@@ -31,6 +36,11 @@ export const STATIC_GRAMMAR: Record<TargetLanguage, GrammarEntry[]> = {
     { code: "zh.experience.guo", title: "Experiencias con 过", level: "A2" },
     { code: "zh.comparison.bi", title: "Comparaciones con 比", level: "B1" },
     { code: "zh.modal.hui_neng_keyi", title: "会, 能 y 可以", level: "B1" },
+    { code: "zh.passive.bei", title: "Pasiva con 被", level: "B2" },
+    { code: "zh.concession.jishi_wulun", title: "即使…也… y 无论…都…", level: "C1" },
+    { code: "zh.rhetorical.nandao", title: "Preguntas retóricas con 难道 y 何必", level: "C1" },
+    { code: "zh.classical.wenyan", title: "Estructuras del chino clásico (之, 于, 以)", level: "C2" },
+    { code: "zh.refutation.yuqi_buru", title: "固然…但… y 与其…不如…", level: "C2" },
   ],
   en: [
     { code: "en.be.age", title: "Age with «to be»", level: "A1" },
@@ -43,6 +53,11 @@ export const STATIC_GRAMMAR: Record<TargetLanguage, GrammarEntry[]> = {
     { code: "en.future.going_to", title: "Plans with «going to»", level: "A2" },
     { code: "en.conditional.first", title: "First conditional", level: "B1" },
     { code: "en.passive.present_past", title: "The passive", level: "B2" },
+    { code: "en.conditional.third_wish", title: "Third conditional and «wish»", level: "B2" },
+    { code: "en.inversion", title: "Inversion for emphasis", level: "C1" },
+    { code: "en.conditional.mixed", title: "Mixed conditionals", level: "C1" },
+    { code: "en.subjunctive.formal", title: "The formal subjunctive", level: "C2" },
+    { code: "en.ellipsis.so_do_so", title: "Ellipsis and substitution (so, do so)", level: "C2" },
   ],
   es: [
     { code: "es.ser_estar.states", title: "Estar for states and feelings", level: "A1" },
@@ -55,6 +70,11 @@ export const STATIC_GRAMMAR: Record<TargetLanguage, GrammarEntry[]> = {
     { code: "es.por_para", title: "«Por» or «para»", level: "B1" },
     { code: "es.preterito.vs_imperfecto", title: "Preterite or imperfect", level: "B1" },
     { code: "es.condicional.si_imperfecto", title: "Si + imperfect subjunctive → conditional", level: "B2" },
+    { code: "es.estilo_indirecto", title: "Reported speech in the past", level: "B2" },
+    { code: "es.subjuntivo.temporal", title: "Subjunctive in time clauses", level: "C1" },
+    { code: "es.se.valores", title: "The uses of «se»", level: "C1" },
+    { code: "es.correlacion_tiempos", title: "Complex sequence of tenses", level: "C2" },
+    { code: "es.atenuacion", title: "Hedging, litotes and politeness", level: "C2" },
   ],
 };
 

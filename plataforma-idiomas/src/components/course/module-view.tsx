@@ -12,7 +12,7 @@ import {
 import { AvatarPortrait } from "@/components/avatar/portrait";
 import { LevelBadge } from "@/components/brand/badges";
 import { Button } from "@/components/ui/button";
-import { highlightWords, listeningItems, verdict, type CourseExample, type CourseModule, type ListeningItem, type SpokenVerdict } from "@/lib/course";
+import { highlightWords, isColloquial, listeningItems, verdict, type CourseExample, type CourseModule, type ListeningItem, type SpokenVerdict } from "@/lib/course";
 import type { SentenceBank } from "@/lib/course/sentences";
 import type { LessonBank } from "@/lib/course/lessons";
 import { LessonsStep } from "./lessons-step";
@@ -232,29 +232,44 @@ function VocabularyStep({ language, words, speakingKey, onSay }: {
   onSay: (key: string, text: string, phonetic?: string, tones?: number[] | null) => void;
 }) {
   if (!words) return <Loading />;
+  const plain = words.filter((w) => !isColloquial(w));
+  const colloquial = words.filter(isColloquial);
+  const item = (w: WordContent, coll = false) => (
+    <li key={w.senseId} className="flex items-center gap-3 rounded-xl border border-border bg-background/60 p-3" data-testid="module-word" data-colloquial={coll ? "true" : undefined}>
+      <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-muted text-xl" aria-hidden>{w.emoji ?? (coll ? "💬" : "•")}</span>
+      <span className="min-w-0 flex-1">
+        <span lang={language} className={cn("block font-semibold", !coll && "truncate", language === "zh" && "font-cjk text-lg")}>{w.lemma}</span>
+        <span className={cn("block text-xs text-muted-foreground", !coll && "truncate")}>{language === "zh" ? w.phonetic : `/${w.phonetic}/`} · {w.translations.slice(0, 2).join(", ")}</span>
+      </span>
+      <PlayButton playing={speakingKey === `w:${w.senseId}`} label={`Escuchar «${w.lemma}»`} onClick={() => onSay(`w:${w.senseId}`, w.lemma, w.phonetic, w.tones)} />
+    </li>
+  );
   return (
     <div>
       <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 className="font-serif text-2xl font-semibold">Vocabulario del módulo</h2>
-          <p className="text-sm text-muted-foreground">{words.length} palabras. Pulsa el altavoz para oírlas.</p>
+          <p className="text-sm text-muted-foreground">{plain.length} palabras{colloquial.length ? ` y ${colloquial.length} expresiones coloquiales` : ""}. Pulsa el altavoz para oírlas.</p>
         </div>
         <Link href={`/vocabulario?lang=${language}&nivel=${words[0]?.level === "A0" ? "A1" : (words[0]?.level ?? "A1")}`} className="text-sm font-medium text-primary hover:underline">
           Repasar con tarjetas →
         </Link>
       </div>
       <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3" data-testid="module-words">
-        {words.map((w) => (
-          <li key={w.senseId} className="flex items-center gap-3 rounded-xl border border-border bg-background/60 p-3" data-testid="module-word">
-            <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-muted text-xl" aria-hidden>{w.emoji ?? "•"}</span>
-            <span className="min-w-0 flex-1">
-              <span lang={language} className={cn("block truncate font-semibold", language === "zh" && "font-cjk text-lg")}>{w.lemma}</span>
-              <span className="block truncate text-xs text-muted-foreground">{language === "zh" ? w.phonetic : `/${w.phonetic}/`} · {w.translations.slice(0, 2).join(", ")}</span>
-            </span>
-            <PlayButton playing={speakingKey === `w:${w.senseId}`} label={`Escuchar «${w.lemma}»`} onClick={() => onSay(`w:${w.senseId}`, w.lemma, w.phonetic, w.tones)} />
-          </li>
-        ))}
+        {plain.map((w) => item(w))}
       </ul>
+      {colloquial.length > 0 && (
+        <section className="mt-6" aria-labelledby="coloquial-title" data-testid="module-colloquial">
+          <h3 id="coloquial-title" className="font-serif text-xl font-semibold">Expresiones coloquiales y jerga</h3>
+          <p className="mb-3 text-sm text-muted-foreground">
+            Lo que se oye en la calle, entre amigos y en redes. Úsalas en contextos informales; las marcadas como
+            «malsonante» o «vulgar» conviene entenderlas, pero no decirlas en cualquier sitio.
+          </p>
+          <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+            {colloquial.map((w) => item(w, true))}
+          </ul>
+        </section>
+      )}
     </div>
   );
 }

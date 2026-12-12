@@ -90,18 +90,23 @@ export function moduleById(language: TargetLanguage, id: string | null | undefin
 const courseLevel = (l: CefrLevel): CefrLevel => (l === "A0" ? "A1" : l);
 
 /**
- * Vocabulario del módulo. Las palabras del nivel vienen de tres fuentes (mazo inicial y las dos
- * tandas de la ampliación, cada una ordenada por temas de lo básico a lo complejo). Cada fuente se
+ * Vocabulario del módulo. Las palabras del nivel vienen de cuatro fuentes (mazo inicial, las dos
+ * tandas de la ampliación y las expresiones coloquiales, cada una ordenada por temas de lo básico a lo complejo). Cada fuente se
  * reparte en 6 tramos consecutivos y equilibrados, y el módulo n reúne el tramo n de cada una:
  * así las palabras nuevas se distribuyen por todos los módulos del nivel.
  */
+/** Expresión coloquial o de jerga (3.ª tanda de la ampliación). */
+export const isColloquial = (w: Pick<WordContent, "wave">) => w.wave === 3;
+
 export function moduleWords(words: WordContent[], mod: Pick<CourseModule, "level" | "index">): WordContent[] {
   const isBase = (w: WordContent) => Number(w.senseId.split("-").pop()) <= DEMO_DECK_SIZE;
   const inLevel = words.filter((w) => courseLevel(w.level) === mod.level);
   const sources = [
     inLevel.filter((w) => !isBase(w) && (w.wave ?? 1) === 1),
-    inLevel.filter((w) => !isBase(w) && (w.wave ?? 1) !== 1),
+    inLevel.filter((w) => !isBase(w) && w.wave === 2),
     inLevel.filter(isBase),
+    // Expresiones coloquiales y jerga (3.ª tanda): van al final de la lista del módulo.
+    inLevel.filter((w) => !isBase(w) && w.wave === 3),
   ];
   return sources.flatMap((src) => {
     const at = (i: number) => Math.floor((i * src.length) / MODULES_PER_LEVEL);

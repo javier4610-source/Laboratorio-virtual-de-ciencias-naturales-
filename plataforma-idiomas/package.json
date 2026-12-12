@@ -31,7 +31,8 @@
     "verificar:abierta": "tsx scripts/verificar-plataforma-abierta.ts",
     "verificar:voces": "tsx scripts/verificar-voces.ts",
     "verificar:curso": "tsx scripts/verificar-curso.ts",
-    "verificar:clases": "tsx scripts/verificar-clases.ts"
+    "verificar:clases": "tsx scripts/verificar-clases.ts",
+    "generar:pron-clases": "python3 scripts/generar-pron-clases.py"
   },
   "engines": {
     "node": ">=20.9"

@@ -23,6 +23,8 @@ export interface LessonLine {
   speaker: string;
   text: string;
   pinyin: string | null;
+  /** Pronunciación en AFI (inglés, francés y español; generada en lessons/pron). */
+  ipa: string | null;
   translation: string;
 }
 
@@ -34,6 +36,7 @@ export interface LessonNote {
 export interface LessonExercise {
   text: string;
   pinyin: string | null;
+  ipa: string | null;
   translation: string;
 }
 
@@ -112,7 +115,7 @@ export function parseLessons(language: TargetLanguage, raw: string): LessonBank 
     if (line.startsWith("?")) {
       const f = fields(line.slice(1));
       if (f.length !== want || f.some((x) => !x)) fail(`ejercicio con ${f.length} campos`, line);
-      lesson.exercises.push(language === "zh" ? { text: f[0], pinyin: f[1], translation: f[2] } : { text: f[0], pinyin: null, translation: f[1] });
+      lesson.exercises.push(language === "zh" ? { text: f[0], pinyin: f[1], ipa: null, translation: f[2] } : { text: f[0], pinyin: null, ipa: null, translation: f[1] });
       continue;
     }
     const colon = line.indexOf(":");
@@ -126,6 +129,7 @@ export function parseLessons(language: TargetLanguage, raw: string): LessonBank 
       speaker,
       text: f[0],
       pinyin: language === "zh" ? f[1] : null,
+      ipa: null,
       translation: f[want - 1],
     });
   }
@@ -140,9 +144,36 @@ const LOADERS: Record<TargetLanguage, () => Promise<{ default: string }>> = {
   zh: () => import("./zh"),
 };
 
+/** Pronunciación en AFI de las clases (el chino lleva pinyin en el propio texto). */
+const PRON_LOADERS: Partial<Record<TargetLanguage, () => Promise<{ default: string }>>> = {
+  fr: () => import("./pron/fr"),
+  en: () => import("./pron/en"),
+  es: () => import("./pron/es"),
+};
+
+/** Añade a cada línea y ejercicio su AFI. Filas: «A1-1.1:3|AFI» (línea 3) o «A1-1.1:e2|AFI» (ejercicio 2). */
+export function attachPronunciation(bank: LessonBank, raw: string): LessonBank {
+  const map = new Map<string, string>();
+  for (const row of raw.split("\n")) {
+    const bar = row.indexOf("|");
+    if (bar > 0) map.set(row.slice(0, bar).trim(), row.slice(bar + 1).trim());
+  }
+  for (const lessons of Object.values(bank)) {
+    for (const l of lessons) {
+      for (const line of l.lines) line.ipa = map.get(`${l.id}:${line.n}`) ?? null;
+      l.exercises.forEach((e, i) => { e.ipa = map.get(`${l.id}:e${i + 1}`) ?? null; });
+    }
+  }
+  return bank;
+}
+
 const CACHE: Partial<Record<TargetLanguage, LessonBank>> = {};
 export async function loadLessons(language: TargetLanguage): Promise<LessonBank> {
-  if (!CACHE[language]) CACHE[language] = parseLessons(language, (await LOADERS[language]()).default);
+  if (!CACHE[language]) {
+    const [text, pron] = await Promise.all([LOADERS[language](), PRON_LOADERS[language]?.()]);
+    const bank = parseLessons(language, text.default);
+    CACHE[language] = pron ? attachPronunciation(bank, pron.default) : bank;
+  }
   return CACHE[language]!;
 }
 

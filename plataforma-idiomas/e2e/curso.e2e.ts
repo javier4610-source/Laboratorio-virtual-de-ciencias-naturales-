@@ -24,6 +24,13 @@ test.describe("Curso guiado por módulos", () => {
     await page.getByTestId("dialogue-translation").click();
     await expect(page.getByTestId("line-translation")).toHaveCount(0);
     await page.getByTestId("dialogue-translation").click();
+    // Pronunciación (AFI) bajo cada línea, que también se puede ocultar.
+    await expect(page.getByTestId("line-ipa")).toHaveCount(await page.getByTestId("dialogue-line").count());
+    await expect(page.getByTestId("line-ipa").first()).toContainText("/");
+    await page.getByTestId("dialogue-pron").click();
+    await expect(page.getByTestId("line-ipa")).toHaveCount(0);
+    await page.getByTestId("dialogue-pron").click();
+    await expect(page.getByTestId("exercise-ipa").first()).toBeVisible();
     await expect(page.getByTestId("lesson-notes")).toBeVisible();
     await page.getByTestId("exercise-reveal").first().click();
     await expect(page.getByTestId("exercise-answer").first()).toBeVisible();
@@ -129,5 +136,8 @@ test.describe("Curso guiado por módulos", () => {
     await expect(page.getByTestId("dialogue-line").first()).toBeVisible();
     expect(await page.getByTestId("dialogue-line").count()).toBeGreaterThanOrEqual(8);
     await expect(page.getByTestId("line-translation").first()).toBeVisible();
+    await expect(page.getByTestId("line-ipa").first()).toBeVisible();
+    await page.goto("/curso?lang=en&m=A1-1");
+    await expect(page.getByTestId("line-ipa").first()).toBeVisible();
   });
 });

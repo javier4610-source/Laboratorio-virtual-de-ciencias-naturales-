@@ -77,7 +77,7 @@ export function useDialogue(variant: string) {
   /** Lee un texto suelto (ejercicios) con una voz femenina. */
   const say = useCallback(
     (key: string, text: string, rate: DialogueRate = 1) =>
-      play(key, [{ n: 0, speaker: "_", text, pinyin: null, translation: "" }], { _: "f" }, rate),
+      play(key, [{ n: 0, speaker: "_", text, pinyin: null, ipa: null, translation: "" }], { _: "f" }, rate),
     [play],
   );
 

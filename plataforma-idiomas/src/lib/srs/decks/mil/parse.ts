@@ -13,7 +13,7 @@ export interface CompactEntry {
   tr: Partial<Record<"es" | "en" | "fr", string[]>>;
   level: CefrLevel;
   emoji?: string;
-  /** Tanda de la ampliación (1: primeras ≈1000 palabras, 2: las ≈2000 siguientes). */
+  /** Tanda de la ampliación (1: primeras ≈1000 palabras, 2: las ≈2000 siguientes, 3: ≈1000 expresiones coloquiales y jerga). */
   wave?: number;
 }
 

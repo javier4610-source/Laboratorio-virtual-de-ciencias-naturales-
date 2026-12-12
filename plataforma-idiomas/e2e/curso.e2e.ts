@@ -7,12 +7,50 @@ test.describe("Curso guiado por módulos", () => {
     for (const l of ["A1", "A2", "B1", "B2", "C1", "C2"]) await expect(page.getByTestId(`course-level-${l}`)).toBeVisible();
     await expect(page.getByTestId("course-module-card")).toHaveCount(6);
 
-    // Abrir el módulo 1 de A1 y recorrer los cinco pasos.
+    // Abrir el módulo 1 de A1 y recorrer los seis pasos.
     await page.locator('[data-testid="course-module-card"][data-module="A1-1"]').click();
     await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-1");
     await expect(page).toHaveURL(/m=A1-1/);
-    expect(await page.getByTestId("module-word").count()).toBeGreaterThanOrEqual(10);
     await expect(page.getByTestId("module-prev")).toHaveCount(0);
+
+    // Paso 1: clases tipo Assimil (dos diálogos + repaso con segunda ola).
+    await expect(page.getByTestId("module-lessons")).toBeVisible();
+    await expect(page.getByTestId("lesson-tab")).toHaveCount(3);
+    await expect(page.getByTestId("lesson-number")).toContainText("Lección 1");
+    await expect(page.getByTestId("dialogue-line").first()).toBeVisible();
+    expect(await page.getByTestId("dialogue-line").count()).toBeGreaterThanOrEqual(6);
+    await expect(page.getByTestId("dialogue-play")).toBeVisible();
+    await expect(page.getByTestId("line-translation").first()).toBeVisible();
+    await page.getByTestId("dialogue-translation").click();
+    await expect(page.getByTestId("line-translation")).toHaveCount(0);
+    await page.getByTestId("dialogue-translation").click();
+    await expect(page.getByTestId("lesson-notes")).toBeVisible();
+    await page.getByTestId("exercise-reveal").first().click();
+    await expect(page.getByTestId("exercise-answer").first()).toBeVisible();
+    await page.getByTestId("gap-reveal").click();
+    const firstGap = page.getByTestId("gap-input").first();
+    expect((await firstGap.inputValue()).length).toBeGreaterThan(0);
+    await expect(page.getByTestId("lesson-prev")).toBeDisabled();
+
+    // Clase siguiente / anterior, también cruzando de módulo.
+    await page.getByTestId("lesson-next").click();
+    await expect(page.getByTestId("lesson-number")).toContainText("Lección 2");
+    await expect(page).toHaveURL(/clase=2/);
+    await page.getByTestId("lesson-next").click();
+    await expect(page.getByTestId("lesson-review")).toBeVisible();
+    await expect(page.getByTestId("wave-item").first()).toBeVisible();
+    expect(await page.getByTestId("wave-item").count()).toBeGreaterThanOrEqual(3);
+    await page.getByTestId("lesson-next").click();
+    await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-2");
+    await expect(page.getByTestId("lesson-number")).toContainText("Lección 4");
+    await page.getByTestId("lesson-prev").click();
+    await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-1");
+    await expect(page.getByTestId("lesson-review")).toBeVisible();
+
+    // Paso 2: vocabulario.
+    await page.getByTestId("step-next").click();
+    await expect(page.getByTestId("module-word").first()).toBeVisible();
+    expect(await page.getByTestId("module-word").count()).toBeGreaterThanOrEqual(10);
 
     // Frases completas del nivel, con el vocabulario enlazado y traducciones plegables.
     await page.getByTestId("step-next").click();
@@ -76,5 +114,20 @@ test.describe("Curso guiado por módulos", () => {
     await page.getByTestId("course-step-frases").click();
     await expect(page.getByTestId("module-sentence")).toHaveCount(8);
     await expect(page.getByTestId("sentence-word").first()).toBeVisible();
+  });
+
+  test("las clases de chino muestran pinyin y las de español traducen al inglés", async ({ page }) => {
+    await page.goto("/curso?lang=zh&m=A1-1");
+    await expect(page.getByTestId("module-lessons")).toBeVisible();
+    await expect(page.getByTestId("line-pinyin").first()).toBeVisible();
+    await page.getByTestId("dialogue-pinyin").click();
+    await expect(page.getByTestId("line-pinyin")).toHaveCount(0);
+    await page.goto("/curso?lang=zh&m=C2-6&clase=3");
+    await expect(page.getByTestId("lesson-number")).toContainText("Lección 108");
+    await expect(page.getByTestId("lesson-next")).toBeDisabled();
+    await page.goto("/curso?lang=es&m=B2-3");
+    await expect(page.getByTestId("dialogue-line").first()).toBeVisible();
+    expect(await page.getByTestId("dialogue-line").count()).toBeGreaterThanOrEqual(8);
+    await expect(page.getByTestId("line-translation").first()).toBeVisible();
   });
 });

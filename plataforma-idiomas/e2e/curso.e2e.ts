@@ -7,12 +7,22 @@ test.describe("Curso guiado por módulos", () => {
     for (const l of ["A1", "A2", "B1", "B2", "C1", "C2"]) await expect(page.getByTestId(`course-level-${l}`)).toBeVisible();
     await expect(page.getByTestId("course-module-card")).toHaveCount(6);
 
-    // Abrir el módulo 1 de A1 y recorrer los cuatro pasos.
+    // Abrir el módulo 1 de A1 y recorrer los cinco pasos.
     await page.locator('[data-testid="course-module-card"][data-module="A1-1"]').click();
     await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-1");
     await expect(page).toHaveURL(/m=A1-1/);
     expect(await page.getByTestId("module-word").count()).toBeGreaterThanOrEqual(10);
     await expect(page.getByTestId("module-prev")).toHaveCount(0);
+
+    // Frases completas del nivel, con el vocabulario enlazado y traducciones plegables.
+    await page.getByTestId("step-next").click();
+    await expect(page.getByTestId("module-sentences")).toBeVisible();
+    await expect(page.getByTestId("module-sentence")).toHaveCount(8);
+    await expect(page.getByTestId("sentence-word").first()).toBeVisible();
+    await expect(page.getByTestId("sentence-translation").first()).toBeVisible();
+    await page.getByTestId("sentences-toggle").click();
+    await expect(page.getByTestId("sentence-translation")).toHaveCount(0);
+    await page.getByTestId("sentences-toggle").click();
 
     await page.getByTestId("step-next").click();
     await expect(page.getByTestId("grammar-explanation")).toBeVisible();
@@ -63,5 +73,8 @@ test.describe("Curso guiado por módulos", () => {
     await page.goto("/curso?lang=zh&m=B1-2");
     await page.getByTestId("course-step-gramatica").click();
     await expect(page.getByTestId("grammar-example")).toHaveCount(3);
+    await page.getByTestId("course-step-frases").click();
+    await expect(page.getByTestId("module-sentence")).toHaveCount(8);
+    await expect(page.getByTestId("sentence-word").first()).toBeVisible();
   });
 });

@@ -55,6 +55,8 @@ export interface WordContent {
   example: CardExample | null;
   /** Símbolo o emoji que ilustra la palabra (opcional). */
   emoji?: string | null;
+  /** Ampliación local: tanda a la que pertenece (para repartirla entre los módulos del curso). */
+  wave?: number | null;
 }
 
 export interface TrainerCard {

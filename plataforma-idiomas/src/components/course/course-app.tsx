@@ -17,6 +17,7 @@ import type { WordContent } from "@/lib/srs/types";
 import type { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 import { cn } from "@/lib/utils";
 import { ModuleView } from "./module-view";
+import { loadSentences, type SentenceBank } from "@/lib/course/sentences";
 
 const LANGS: TargetLanguage[] = ["en", "fr", "es", "zh"];
 
@@ -31,13 +32,16 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, server
   const [level, setLevel] = useState<CefrLevel>(moduleById(initialLanguage, initialModule)?.level ?? startLevel);
   const [moduleId, setModuleId] = useState<string | null>(moduleById(initialLanguage, initialModule)?.id ?? null);
   const [words, setWords] = useState<WordContent[] | null>(null);
+  const [bank, setBank] = useState<SentenceBank | null>(null);
   const explainIn = LANGUAGES[language].defaultNative;
   const { progress, markDone, setLast, setListening } = useCourseProgress(language);
 
   useEffect(() => {
     let alive = true;
     setWords(null);
+    setBank(null);
     void ensureBigDeck(language).then(() => alive && setWords(demoWords(language, explainIn)));
+    void loadSentences(language).then((b) => alive && setBank(b));
     return () => {
       alive = false;
     };
@@ -83,6 +87,8 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, server
             explainIn={explainIn}
             mod={current}
             words={words ? moduleWords(words, current) : null}
+            lexicon={words}
+            bank={bank}
             done={progress.done.includes(current.id)}
             prev={modules[current.order - 1] ?? null}
             next={modules[current.order + 1] ?? null}

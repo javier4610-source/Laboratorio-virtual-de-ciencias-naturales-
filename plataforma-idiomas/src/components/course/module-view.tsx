@@ -1,18 +1,19 @@
 "use client";
 /**
- * Un módulo del curso en cuatro pasos: Vocabulario → Gramática → Escucha → Conversación.
+ * Un módulo del curso en cinco pasos: Vocabulario → Frases → Gramática → Escucha → Conversación.
  * Abajo, «Módulo anterior» y «Módulo siguiente» (cruzan de nivel al llegar al final o al principio).
  */
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft, ArrowRight, BookOpenCheck, Check, CheckCircle2, ChevronLeft, ChevronRight, Headphones, Layers,
-  LayoutGrid, Lightbulb, Loader2, MessagesSquare, Mic, RotateCcw, Square, Volume2, X,
+  LayoutGrid, Lightbulb, Loader2, MessagesSquare, Mic, Quote, RotateCcw, Square, Volume2, X,
 } from "lucide-react";
 import { AvatarPortrait } from "@/components/avatar/portrait";
 import { LevelBadge } from "@/components/brand/badges";
 import { Button } from "@/components/ui/button";
-import { listeningItems, verdict, type CourseModule, type ListeningItem, type SpokenVerdict } from "@/lib/course";
+import { highlightWords, listeningItems, verdict, type CourseExample, type CourseModule, type ListeningItem, type SpokenVerdict } from "@/lib/course";
+import type { SentenceBank } from "@/lib/course/sentences";
 import { LIA } from "@/lib/avatar/types";
 import { LANGUAGES } from "@/lib/languages";
 import { useDictation } from "@/lib/speech/use-dictation";
@@ -21,9 +22,10 @@ import type { WordContent } from "@/lib/srs/types";
 import type { TargetLanguage, Utterance } from "@/lib/tutor/schema";
 import { cn } from "@/lib/utils";
 
-type StepKey = "vocabulario" | "gramatica" | "escucha" | "conversacion";
+type StepKey = "vocabulario" | "frases" | "gramatica" | "escucha" | "conversacion";
 const STEPS: { key: StepKey; label: string; icon: typeof Layers }[] = [
   { key: "vocabulario", label: "Vocabulario", icon: Layers },
+  { key: "frases", label: "Frases", icon: Quote },
   { key: "gramatica", label: "Gramática", icon: BookOpenCheck },
   { key: "escucha", label: "Escucha", icon: Headphones },
   { key: "conversacion", label: "Conversación", icon: MessagesSquare },
@@ -38,13 +40,17 @@ const utter = (text: string, phonetic = "", tones: number[] | null = null): Utte
 });
 
 export function ModuleView({
-  serverTts = false, language, explainIn, mod, words, done, prev, next, onOpen, onOverview, onComplete, onListeningScore,
+  serverTts = false, language, explainIn, mod, words, lexicon = null, bank = null, done, prev, next, onOpen, onOverview, onComplete, onListeningScore,
 }: {
   serverTts?: boolean;
   language: TargetLanguage;
   explainIn: string;
   mod: CourseModule;
   words: WordContent[] | null;
+  /** Vocabulario completo del idioma: enlaza en las frases cualquier palabra conocida. */
+  lexicon?: WordContent[] | null;
+  /** Frases de todos los módulos (null mientras se cargan). */
+  bank?: SentenceBank | null;
   done: boolean;
   prev: CourseModule | null;
   next: CourseModule | null;
@@ -70,7 +76,9 @@ export function ModuleView({
   };
   const stepIdx = STEPS.findIndex((s) => s.key === step);
 
-  // Al recorrer los cuatro pasos el módulo queda completado.
+  const sentences = bank ? (bank[mod.id] ?? []) : null;
+
+  // Al recorrer todos los pasos el módulo queda completado.
   useEffect(() => {
     if (visited.size === STEPS.length && !done) onComplete();
   }, [visited, done, onComplete]);
@@ -130,9 +138,10 @@ export function ModuleView({
 
       <section className="rounded-3xl border border-border bg-card p-5 shadow-sm md:p-6" aria-live="polite">
         {step === "vocabulario" && <VocabularyStep language={language} words={words} speakingKey={speech.state.key} onSay={say} />}
+        {step === "frases" && <SentencesStep language={language} sentences={sentences} words={lexicon ?? words ?? []} speakingKey={speech.state.key} onSay={say} />}
         {step === "gramatica" && <GrammarStep language={language} mod={mod} speakingKey={speech.state.key} onSay={say} />}
-        {step === "escucha" && (words ? <ListeningStep language={language} mod={mod} words={words} onSay={say} onScore={onListeningScore} /> : <Loading />)}
-        {step === "conversacion" && <ConversationStep language={language} mod={mod} explainIn={explainIn} onSay={say} />}
+        {step === "escucha" && (words ? <ListeningStep language={language} mod={mod} words={words} bank={bank ?? {}} onSay={say} onScore={onListeningScore} /> : <Loading />)}
+        {step === "conversacion" && <ConversationStep language={language} mod={mod} sentences={sentences ?? []} explainIn={explainIn} onSay={say} />}
 
         <div className="mt-6 flex items-center justify-between gap-2 border-t border-border pt-4">
           <Button variant="ghost" disabled={stepIdx === 0} onClick={() => go(STEPS[stepIdx - 1].key)} data-testid="step-prev">
@@ -224,7 +233,51 @@ function VocabularyStep({ language, words, speakingKey, onSay }: {
   );
 }
 
-// ── 2. Gramática ──────────────────────────────────────────────────────────
+// ── 2. Frases ─────────────────────────────────────────────────────────────
+function SentencesStep({ language, sentences, words, speakingKey, onSay }: {
+  language: TargetLanguage; sentences: CourseExample[] | null; words: WordContent[]; speakingKey: string | null;
+  onSay: (key: string, text: string, phonetic?: string) => void;
+}) {
+  const [showTr, setShowTr] = useState(true);
+  if (!sentences) return <Loading />;
+  return (
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <h2 className="font-serif text-2xl font-semibold">Frases del módulo</h2>
+          <p className="text-sm text-muted-foreground">
+            {sentences.length} oraciones completas con el vocabulario y la gramática de este nivel. Las palabras del módulo aparecen subrayadas.
+          </p>
+        </div>
+        <Button variant="outline" size="sm" onClick={() => setShowTr((v) => !v)} aria-pressed={!showTr} data-testid="sentences-toggle">
+          {showTr ? "Ocultar traducciones" : "Mostrar traducciones"}
+        </Button>
+      </div>
+      <ol className="space-y-2" data-testid="module-sentences">
+        {sentences.map((e, i) => (
+          <li key={i} className="flex items-start gap-3 rounded-xl border border-border bg-background/60 p-3" data-testid="module-sentence">
+            <PlayButton playing={speakingKey === `f:${i}`} label="Escuchar la frase" onClick={() => onSay(`f:${i}`, e.text, e.pinyin ?? "")} />
+            <span className="min-w-0">
+              <span lang={language} className={cn("block text-lg font-medium leading-snug", language === "zh" && "font-cjk")}>
+                {highlightWords(e.text, words, language).map((p, j) =>
+                  p.hit !== null ? (
+                    <span key={j} title={p.hit} className="accent-text underline decoration-2 underline-offset-4" data-testid="sentence-word">{p.text}</span>
+                  ) : (
+                    <span key={j}>{p.text}</span>
+                  ),
+                )}
+              </span>
+              {e.pinyin && <span className="block text-sm text-muted-foreground">{e.pinyin}</span>}
+              {showTr && <span className="block text-sm text-muted-foreground italic" data-testid="sentence-translation">{e.translation}</span>}
+            </span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+// ── 3. Gramática ──────────────────────────────────────────────────────────
 function GrammarStep({ language, mod, speakingKey, onSay }: {
   language: TargetLanguage; mod: CourseModule; speakingKey: string | null;
   onSay: (key: string, text: string, phonetic?: string) => void;
@@ -257,13 +310,13 @@ function GrammarStep({ language, mod, speakingKey, onSay }: {
   );
 }
 
-// ── 3. Escucha ────────────────────────────────────────────────────────────
-function ListeningStep({ language, mod, words, onSay, onScore }: {
-  language: TargetLanguage; mod: CourseModule; words: WordContent[];
+// ── 4. Escucha ────────────────────────────────────────────────────────────
+function ListeningStep({ language, mod, words, bank, onSay, onScore }: {
+  language: TargetLanguage; mod: CourseModule; words: WordContent[]; bank: SentenceBank;
   onSay: (key: string, text: string, phonetic?: string, tones?: number[] | null) => void;
   onScore: (score: number) => void;
 }) {
-  const items = useMemo(() => listeningItems(language, mod, words), [language, mod, words]);
+  const items = useMemo(() => listeningItems(language, mod, words, bank), [language, mod, words, bank]);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [correct, setCorrect] = useState(0);
@@ -350,15 +403,15 @@ function ListeningStep({ language, mod, words, onSay, onScore }: {
   );
 }
 
-// ── 4. Conversación ───────────────────────────────────────────────────────
+// ── 5. Conversación ───────────────────────────────────────────────────────
 const VERDICT: Record<SpokenVerdict, { text: string; cls: string }> = {
   correct: { text: "¡Perfecto!", cls: "border-success/40 bg-success/10 text-success" },
   close: { text: "¡Casi! Compara con el modelo.", cls: "border-warning/40 bg-warning/10" },
   retry: { text: "Inténtalo otra vez o escucha el modelo.", cls: "border-danger/40 bg-danger/10" },
 };
 
-function ConversationStep({ language, mod, explainIn, onSay }: {
-  language: TargetLanguage; mod: CourseModule; explainIn: string;
+function ConversationStep({ language, mod, sentences, explainIn, onSay }: {
+  language: TargetLanguage; mod: CourseModule; sentences: CourseExample[]; explainIn: string;
   onSay: (key: string, text: string, phonetic?: string) => void;
 }) {
   const info = LANGUAGES[language];
@@ -371,7 +424,7 @@ function ConversationStep({ language, mod, explainIn, onSay }: {
         </p>
       </div>
       <ol className="space-y-3">
-        {mod.grammar.examples.map((e, i) => (
+        {[...mod.grammar.examples, ...sentences.slice(0, 2)].map((e, i) => (
           <SpeakItem key={`${mod.id}-${i}`} language={language} prompt={e.translation} model={e.text} pinyin={e.pinyin} onSay={() => onSay(`c:${i}`, e.text, e.pinyin ?? "")} />
         ))}
       </ol>

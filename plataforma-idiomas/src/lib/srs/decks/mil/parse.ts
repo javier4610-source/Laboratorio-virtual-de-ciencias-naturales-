@@ -13,6 +13,8 @@ export interface CompactEntry {
   tr: Partial<Record<"es" | "en" | "fr", string[]>>;
   level: CefrLevel;
   emoji?: string;
+  /** Tanda de la ampliación (1: primeras ≈1000 palabras, 2: las ≈2000 siguientes). */
+  wave?: number;
 }
 
 export const TRANSLATION_LANGS: Record<TargetLanguage, ["es" | "en" | "fr", "es" | "en" | "fr"]> = {
@@ -41,7 +43,7 @@ const POS: Record<string, { pos: string; gender?: "masculine" | "feminine" }> = 
 
 export const LEVELS: CefrLevel[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
-export function parseCompact(language: TargetLanguage, text: string): CompactEntry[] {
+export function parseCompact(language: TargetLanguage, text: string, wave?: number): CompactEntry[] {
   const [l1, l2] = TRANSLATION_LANGS[language];
   const out: CompactEntry[] = [];
   let level: CefrLevel | null = null;
@@ -55,7 +57,7 @@ export function parseCompact(language: TargetLanguage, text: string): CompactEnt
     const p = POS[code];
     if (!lemma || !p || !phon || !t1 || !t2) throw new Error(`Línea incompleta (${language}): «${line}»`);
     const split = (s: string) => s.split(";").map((x) => x.trim()).filter(Boolean);
-    out.push({ lemma, pos: p.pos, gender: p.gender, phon, tr: { [l1]: split(t1), [l2]: split(t2) }, level, emoji: emoji || undefined });
+    out.push({ lemma, pos: p.pos, gender: p.gender, phon, tr: { [l1]: split(t1), [l2]: split(t2) }, level, emoji: emoji || undefined, wave });
   }
   return out;
 }

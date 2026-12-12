@@ -1,12 +1,12 @@
 "use client";
 /**
- * Un módulo del curso en cinco pasos: Vocabulario → Frases → Gramática → Escucha → Conversación.
+ * Un módulo del curso en seis pasos: Clases (método Assimil) → Vocabulario → Frases → Gramática → Escucha → Conversación.
  * Abajo, «Módulo anterior» y «Módulo siguiente» (cruzan de nivel al llegar al final o al principio).
  */
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
-  ArrowLeft, ArrowRight, BookOpenCheck, Check, CheckCircle2, ChevronLeft, ChevronRight, Headphones, Layers,
+  ArrowLeft, ArrowRight, BookOpen, BookOpenCheck, Check, CheckCircle2, ChevronLeft, ChevronRight, Headphones, Layers,
   LayoutGrid, Lightbulb, Loader2, MessagesSquare, Mic, Quote, RotateCcw, Square, Volume2, X,
 } from "lucide-react";
 import { AvatarPortrait } from "@/components/avatar/portrait";
@@ -14,6 +14,8 @@ import { LevelBadge } from "@/components/brand/badges";
 import { Button } from "@/components/ui/button";
 import { highlightWords, listeningItems, verdict, type CourseExample, type CourseModule, type ListeningItem, type SpokenVerdict } from "@/lib/course";
 import type { SentenceBank } from "@/lib/course/sentences";
+import type { LessonBank } from "@/lib/course/lessons";
+import { LessonsStep } from "./lessons-step";
 import { LIA } from "@/lib/avatar/types";
 import { LANGUAGES } from "@/lib/languages";
 import { useDictation } from "@/lib/speech/use-dictation";
@@ -22,8 +24,9 @@ import type { WordContent } from "@/lib/srs/types";
 import type { TargetLanguage, Utterance } from "@/lib/tutor/schema";
 import { cn } from "@/lib/utils";
 
-type StepKey = "vocabulario" | "frases" | "gramatica" | "escucha" | "conversacion";
+export type StepKey = "clases" | "vocabulario" | "frases" | "gramatica" | "escucha" | "conversacion";
 const STEPS: { key: StepKey; label: string; icon: typeof Layers }[] = [
+  { key: "clases", label: "Clases", icon: BookOpen },
   { key: "vocabulario", label: "Vocabulario", icon: Layers },
   { key: "frases", label: "Frases", icon: Quote },
   { key: "gramatica", label: "Gramática", icon: BookOpenCheck },
@@ -40,7 +43,7 @@ const utter = (text: string, phonetic = "", tones: number[] | null = null): Utte
 });
 
 export function ModuleView({
-  serverTts = false, language, explainIn, mod, words, lexicon = null, bank = null, done, prev, next, onOpen, onOverview, onComplete, onListeningScore,
+  serverTts = false, language, explainIn, mod, words, lexicon = null, bank = null, lessons = null, initialLesson = null, done, prev, next, onOpen, onOpenAt, onLessonChange, onOverview, onComplete, onListeningScore,
 }: {
   serverTts?: boolean;
   language: TargetLanguage;
@@ -51,16 +54,23 @@ export function ModuleView({
   lexicon?: WordContent[] | null;
   /** Frases de todos los módulos (null mientras se cargan). */
   bank?: SentenceBank | null;
+  /** Clases de todos los módulos (null mientras se cargan). */
+  lessons?: LessonBank | null;
+  /** Abre el módulo directamente en esta clase (0, 1 o 2 = repaso). */
+  initialLesson?: number | null;
   done: boolean;
   prev: CourseModule | null;
   next: CourseModule | null;
   onOpen: (m: CourseModule) => void;
+  onOpenAt?: (m: CourseModule, lesson: number) => void;
+  onLessonChange?: (lesson: number) => void;
   onOverview: () => void;
   onComplete: () => void;
   onListeningScore: (score: number) => void;
 }) {
-  const [step, setStep] = useState<StepKey>("vocabulario");
-  const [visited, setVisited] = useState<Set<StepKey>>(new Set(["vocabulario"]));
+  const [step, setStep] = useState<StepKey>("clases");
+  const [visited, setVisited] = useState<Set<StepKey>>(new Set(["clases"]));
+  const [lessonIdx, setLessonIdx] = useState(initialLesson ?? 0);
   const info = LANGUAGES[language];
   const speech = useSpeech({ serverTts });
   const say = useCallback(
@@ -109,7 +119,7 @@ export function ModuleView({
             </span>
           )}
         </div>
-        <ol className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4" aria-label="Pasos del módulo">
+        <ol className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6" aria-label="Pasos del módulo">
           {STEPS.map((s, i) => {
             const Icon = s.icon;
             const active = s.key === step;
@@ -137,6 +147,22 @@ export function ModuleView({
       </header>
 
       <section className="rounded-3xl border border-border bg-card p-5 shadow-sm md:p-6" aria-live="polite">
+        {step === "clases" && (
+          <LessonsStep
+            language={language}
+            mod={mod}
+            lessons={lessons ? (lessons[mod.id] ?? []) : null}
+            lexicon={lexicon ?? words ?? []}
+            lessonIdx={lessonIdx}
+            onLesson={(i) => {
+              setLessonIdx(i);
+              onLessonChange?.(i);
+            }}
+            prev={prev}
+            next={next}
+            onOpenAt={(m, i) => (onOpenAt ? onOpenAt(m, i) : onOpen(m))}
+          />
+        )}
         {step === "vocabulario" && <VocabularyStep language={language} words={words} speakingKey={speech.state.key} onSay={say} />}
         {step === "frases" && <SentencesStep language={language} sentences={sentences} words={lexicon ?? words ?? []} speakingKey={speech.state.key} onSay={say} />}
         {step === "gramatica" && <GrammarStep language={language} mod={mod} speakingKey={speech.state.key} onSay={say} />}

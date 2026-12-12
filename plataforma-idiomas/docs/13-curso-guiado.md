@@ -10,19 +10,20 @@ complejo, igual para los cuatro idiomas (inglés, francés, español y chino).
   comunicativo (por ejemplo, «Presentarse», «Contar el fin de semana», «Matizar una opinión») y un
   punto gramatical que va de las estructuras más sencillas (ser/estar, artículos, presente) a las más
   complejas (subjuntivo, voz pasiva, inversión, registros formales, partículas y complementos en chino).
-- **5 pasos por módulo**:
-  1. **Vocabulario**: las palabras del nivel repartidas en 6 bloques (entre 55 y 110 por módulo),
+- **6 pasos por módulo**:
+  1. **Clases**: tres clases con el método Assimil (ver la sección siguiente).
+  2. **Vocabulario**: las palabras del nivel repartidas en 6 bloques (entre 55 y 110 por módulo),
      con traducción, pronunciación y audio. Cada módulo recibe una parte equilibrada de las tres fuentes
      del nivel: la 1.ª ampliación (+1000 palabras), la 2.ª ampliación (+2000) y el mazo inicial.
-  2. **Frases**: 8 oraciones completas por módulo, escritas para el nivel y el punto gramatical del
+  3. **Frases**: 8 oraciones completas por módulo, escritas para el nivel y el punto gramatical del
      módulo (288 por idioma). Las palabras del vocabulario aparecen subrayadas y muestran su traducción
      al pasar el cursor; cada frase tiene audio, traducción (que se puede ocultar para practicar) y, en
      chino, pinyin.
-  3. **Gramática**: explicación breve, tres ejemplos con audio (y pinyin en chino) y, si existe,
+  4. **Gramática**: explicación breve, tres ejemplos con audio (y pinyin en chino) y, si existe,
      enlace a los ejercicios de `/gramatica`.
-  4. **Escucha**: 12 preguntas (6 palabras, 3 ejemplos gramaticales y 3 frases del módulo); se oye el
+  5. **Escucha**: 12 preguntas (6 palabras, 3 ejemplos gramaticales y 3 frases del módulo); se oye el
      audio y se elige la traducción. La puntuación se guarda.
-  5. **Conversación**: «¿Cómo dirías…?» con 5 frases (los 3 ejemplos y 2 frases del módulo): el
+  6. **Conversación**: «¿Cómo dirías…?» con 5 frases (los 3 ejemplos y 2 frases del módulo): el
      estudiante escribe o dice en voz alta la frase y se compara con el modelo (correcto, casi o
      inténtalo otra vez). Al final, enlace al aula con Lía en ese nivel.
 
@@ -41,6 +42,42 @@ en `src/lib/srs/decks/mil/{idioma}-{d,e,f}.ts`, con el mismo formato compacto qu
 depende de su posición. Las palabras también entran en el entrenador de `/vocabulario`, que las abre
 según el nivel del estudiante.
 
+## Clases tipo Assimil
+
+Cada módulo empieza con **tres clases**: dos de diálogo y una de repaso. Son **108 clases por idioma**
+(432 en total, 288 de ellas con diálogo). La metodología sigue la del método Assimil. Los diálogos y
+las notas son originales: no se copia el texto de ningún libro.
+
+- **Diálogo completo** de 6 a 14 líneas, con el vocabulario acumulado del nivel. Tiene entre 2 y 4
+  personajes y un tema cotidiano: saludos, familia, compras, viajes, trabajo, salud, noticias,
+  debates… Cada línea va numerada y lleva:
+  - su traducción, que se puede ocultar;
+  - en chino, el pinyin, que también se puede ocultar;
+  - un botón para oírla.
+- **Audio por diálogo y por línea.** «Escuchar el diálogo» lee la conversación entera. Cada personaje
+  tiene su propia voz (femenina o masculina según el reparto, con tono distinto si hay dos del mismo
+  tipo), y hay modo «Lento». Las voces son las del sistema (Web Speech), igual que en el resto de la
+  academia, así que funciona sin conexión a servicios externos.
+- **Notas numeradas**, que remiten a las líneas del diálogo: gramática, usos y cultura.
+- **Ejercicio 1 · ¿Qué significa?**: frases nuevas con las palabras de la clase; la traducción se
+  descubre con un botón.
+- **Ejercicio 2 · Completa**: huecos sacados del diálogo, con corrección tolerante a acentos.
+- **Clase 3 · Repaso y segunda ola**: reúne las notas de las dos clases. La «segunda ola» propone
+  traducir del español al idioma meta líneas de los diálogos ya estudiados.
+- **Ilustración propia** (SVG) por tema: 31 escenas, como café, estación, hospital o debate.
+- **Navegación**: los botones «Clase anterior» y «Clase siguiente» recorren las 108 clases y cruzan de
+  módulo y de nivel. La URL guarda la clase (`/curso?lang=fr&m=A1-1&clase=2`).
+
+Las traducciones y las notas están en español, salvo en el curso de español, donde están en inglés.
+
+| Archivo | Contenido |
+|---|---|
+| `src/lib/course/lessons/{en,fr,es,zh}.ts` | 72 diálogos por idioma, en texto. Cada clase se declara así: `## A1-1 · Título · tema`; el reparto con `@ Nombre=f`; las líneas con `Nombre: texto \| traducción` (en chino: `texto \| pinyin \| traducción`); las notas con `> 1,3: nota`; los ejercicios con `? frase \| traducción` |
+| `src/lib/course/lessons/index.ts` | Lectura del formato, carga diferida por idioma y generación de huecos |
+| `src/lib/speech/dialogue.ts`, `use-dialogue.ts` | Reparto de voces por personaje y reproducción encadenada |
+| `src/components/course/lessons-step.tsx`, `lesson-art.tsx` | Vista de la clase e ilustraciones |
+| `scripts/verificar-clases.ts` | `npm run verificar:clases`. Comprueba: 2 diálogos por módulo; reparto y número de líneas por nivel; notas con referencias válidas; ejercicios; en chino, una sílaba de pinyin por carácter; uso del vocabulario del nivel |
+
 ## Navegación
 
 - Botones **Paso anterior / Paso siguiente** dentro del módulo.
@@ -50,7 +87,7 @@ según el nivel del estudiante.
 - La dirección refleja el módulo (`/curso?lang=fr&nivel=A2&m=A2-3`), así que se puede compartir o
   guardar como marcador.
 
-Un módulo queda **completado** al visitar sus cinco pasos. El progreso se guarda en el navegador
+Un módulo queda **completado** al visitar sus seis pasos. El progreso se guarda en el navegador
 (`localStorage`, clave `curso:v1:<idioma>`) y el botón «Continuar» lleva al último módulo abierto.
 
 ## Archivos
@@ -63,4 +100,4 @@ Un módulo queda **completado** al visitar sus cinco pasos. El progreso se guard
 | `src/lib/course/progress.ts` | Progreso guardado |
 | `src/components/course/` | Vista general (`course-app.tsx`) y módulo (`module-view.tsx`) |
 | `scripts/verificar-curso.ts` | `npm run verificar:curso`: 36 módulos por idioma, 8 frases por módulo con vocabulario enlazado, ejemplos, códigos, vocabulario de las dos ampliaciones sin huecos ni repeticiones, 12 preguntas de escucha deterministas |
-| `e2e/curso.e2e.ts` | Prueba de interfaz: los cinco pasos (con las frases y su traducción plegable), escucha, conversación, siguiente/anterior y cambio de nivel |
+| `e2e/curso.e2e.ts` | Prueba de interfaz: las clases (diálogo, traducción, notas, ejercicios, repaso, clase siguiente/anterior cruzando de módulo, pinyin en chino), los seis pasos (con las frases y su traducción plegable), escucha, conversación, siguiente/anterior y cambio de nivel |

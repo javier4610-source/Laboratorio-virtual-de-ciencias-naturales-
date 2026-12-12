@@ -16,6 +16,7 @@ export default async function CursoPage({ searchParams }: { searchParams: Promis
       initialLanguage={language.success ? language.data : "en"}
       initialLevel={level.success ? level.data : null}
       initialModule={params.m ?? null}
+      initialLesson={params.clase ?? null}
     />
   );
 }

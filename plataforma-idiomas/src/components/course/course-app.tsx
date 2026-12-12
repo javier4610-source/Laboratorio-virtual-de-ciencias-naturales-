@@ -18,14 +18,17 @@ import type { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 import { cn } from "@/lib/utils";
 import { ModuleView } from "./module-view";
 import { loadSentences, type SentenceBank } from "@/lib/course/sentences";
+import { loadLessons, type LessonBank } from "@/lib/course/lessons";
 
 const LANGS: TargetLanguage[] = ["en", "fr", "es", "zh"];
 
-export function CourseApp({ initialLanguage, initialLevel, initialModule, serverTts = false }: {
+export function CourseApp({ initialLanguage, initialLevel, initialModule, initialLesson = null, serverTts = false }: {
   serverTts?: boolean;
   initialLanguage: TargetLanguage;
   initialLevel?: CefrLevel | null;
   initialModule?: string | null;
+  /** Clase del módulo (1, 2 o 3 = repaso), como en ?clase=2. */
+  initialLesson?: string | null;
 }) {
   const [language, setLanguage] = useState<TargetLanguage>(initialLanguage);
   const startLevel = initialLevel && COURSE_LEVELS.includes(initialLevel) ? initialLevel : "A1";
@@ -33,6 +36,9 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, server
   const [moduleId, setModuleId] = useState<string | null>(moduleById(initialLanguage, initialModule)?.id ?? null);
   const [words, setWords] = useState<WordContent[] | null>(null);
   const [bank, setBank] = useState<SentenceBank | null>(null);
+  const [lessons, setLessons] = useState<LessonBank | null>(null);
+  const parsedLesson = Number(initialLesson);
+  const [lesson, setLesson] = useState<number>(parsedLesson >= 1 && parsedLesson <= 3 ? parsedLesson - 1 : 0);
   const explainIn = LANGUAGES[language].defaultNative;
   const { progress, markDone, setLast, setListening } = useCourseProgress(language);
 
@@ -40,6 +46,8 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, server
     let alive = true;
     setWords(null);
     setBank(null);
+    setLessons(null);
+    void loadLessons(language).then((b) => alive && setLessons(b));
     void ensureBigDeck(language).then(() => alive && setWords(demoWords(language, explainIn)));
     void loadSentences(language).then((b) => alive && setBank(b));
     return () => {
@@ -52,16 +60,22 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, server
     const url = new URL(window.location.href);
     url.searchParams.set("lang", language);
     url.searchParams.set("nivel", level);
-    if (moduleId) url.searchParams.set("m", moduleId);
-    else url.searchParams.delete("m");
+    if (moduleId) {
+      url.searchParams.set("m", moduleId);
+      url.searchParams.set("clase", String(lesson + 1));
+    } else {
+      url.searchParams.delete("m");
+      url.searchParams.delete("clase");
+    }
     window.history.replaceState(null, "", url);
-  }, [language, level, moduleId]);
+  }, [language, level, moduleId, lesson]);
 
   const modules = courseModules(language);
   const current = moduleId ? moduleById(language, moduleId) : null;
 
   const open = useCallback(
-    (m: CourseModule) => {
+    (m: CourseModule, lessonIdx = 0) => {
+      setLesson(lessonIdx);
       setModuleId(m.id);
       setLevel(m.level);
       setLast(m.id);
@@ -89,6 +103,10 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, server
             words={words ? moduleWords(words, current) : null}
             lexicon={words}
             bank={bank}
+            lessons={lessons}
+            initialLesson={lesson}
+            onOpenAt={open}
+            onLessonChange={setLesson}
             done={progress.done.includes(current.id)}
             prev={modules[current.order - 1] ?? null}
             next={modules[current.order + 1] ?? null}

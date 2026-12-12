@@ -1,0 +1,1261 @@
+/** Francés · clases con diálogo (formato en index.ts). Traducciones y notas en español. */
+export default String.raw`
+#! ───────────── A1 ─────────────
+## A1-1 · Bonjour ! · saludo
+@ Léa=f Marc=m
+Léa: Bonjour ! Je suis Léa. Et vous ? | ¡Buenos días! Soy Léa. ¿Y usted?
+Marc: Bonjour, Léa. Moi, je suis Marc. | Buenos días, Léa. Yo soy Marc.
+Léa: Vous êtes professeur ici ? | ¿Es usted profesor aquí?
+Marc: Non, je suis étudiant. Et toi ? | No, soy estudiante. ¿Y tú?
+Léa: Moi aussi, je suis étudiante. | Yo también soy estudiante.
+Marc: Super ! Nous sommes dans la même classe. | ¡Genial! Estamos en la misma clase.
+Léa: Enchantée, Marc ! | ¡Encantada, Marc!
+Marc: Enchanté ! À bientôt ! | ¡Encantado! ¡Hasta pronto!
+> 1: «Je suis» = yo soy / estoy. El verbo «être» sirve para los dos verbos españoles: ser y estar.
+> 3,4: Se empieza con «vous» (usted) y, entre jóvenes, se pasa enseguida a «tu» (tú): «Et toi ?».
+> 5,7: El femenino suele añadir una «e»: étudiant → étudiante, enchanté → enchantée. Se oye la «t» de étudiante.
+? Je suis professeur. | Soy profesor.
+? Nous sommes étudiants. | Somos estudiantes.
+? Vous êtes Léa ? | ¿Es usted Léa?
+
+## A1-1 · Tu es d'où ? · cafe
+@ Inès=f Thomas=m
+Thomas: Salut ! Tu es nouvelle ici ? | ¡Hola! ¿Eres nueva aquí?
+Inès: Oui, je suis Inès. Je suis espagnole. | Sí, soy Inès. Soy española.
+Thomas: Ah, tu es de Madrid ? | Ah, ¿eres de Madrid?
+Inès: Non, je suis de Séville. Et toi, tu es français ? | No, soy de Sevilla. Y tú, ¿eres francés?
+Thomas: Oui, je suis de Lyon. Je suis serveur dans ce café. | Sí, soy de Lyon. Soy camarero en este café.
+Inès: C'est un joli café ! | ¡Es un café bonito!
+Thomas: Merci ! Tu es étudiante ? | ¡Gracias! ¿Eres estudiante?
+Inès: Oui, je suis à l'université. Je suis très contente d'être ici. | Sí, estoy en la universidad. Estoy muy contenta de estar aquí.
+> 1: «Salut» es un saludo informal (hola / adiós), solo con amigos o gente joven.
+> 2,4: Las nacionalidades se escriben con minúscula: espagnole, français. Femenino: français → française.
+> 5: En francés no se dice «soy de camarero»: la profesión va sin artículo, «je suis serveur».
+? Elle est espagnole. | Ella es española.
+? Il est de Lyon. | Él es de Lyon.
+? Tu es content ? | ¿Estás contento?
+
+## A1-2 · La famille de Paul · familia
+@ Paul=m Chloé=f
+Chloé: C'est une photo de ta famille ? | ¿Es una foto de tu familia?
+Paul: Oui. Voici mon père et ma mère. | Sí. Aquí están mi padre y mi madre.
+Chloé: Et la petite fille, c'est ta sœur ? | ¿Y la niña es tu hermana?
+Paul: Oui, c'est Emma. Elle a six ans. | Sí, es Emma. Tiene seis años.
+Chloé: Tu as aussi un frère ? | ¿Tienes también un hermano?
+Paul: Oui, j'ai un grand frère. Il a vingt ans. | Sí, tengo un hermano mayor. Tiene veinte años.
+Chloé: Vous avez un chien ? | ¿Tenéis un perro?
+Paul: Non, nous avons un chat. Il s'appelle Minou. | No, tenemos un gato. Se llama Minou.
+> 2: «Mon» y «ma» = mi. Se elige según el género del sustantivo: mon père, ma mère.
+> 4,6: La edad se dice con «avoir» (tener), como en español: «elle a six ans».
+> 6: «Un grand frère» = un hermano mayor; «un petit frère» = un hermano menor.
+? J'ai deux sœurs. | Tengo dos hermanas.
+? Mon père a cinquante ans. | Mi padre tiene cincuenta años.
+? Nous avons un chien. | Tenemos un perro.
+
+## A1-2 · Joyeux anniversaire ! · fiesta
+@ Julie=f Hugo=m
+Hugo: Joyeux anniversaire, Julie ! | ¡Feliz cumpleaños, Julie!
+Julie: Merci, Hugo ! Tu es gentil. | ¡Gracias, Hugo! Eres amable.
+Hugo: Tu as quel âge aujourd'hui ? | ¿Cuántos años cumples hoy?
+Julie: J'ai vingt-cinq ans. Et toi, tu as quel âge ? | Tengo veinticinco años. ¿Y tú, cuántos años tienes?
+Hugo: Moi, j'ai trente ans. Je suis vieux ! | Yo tengo treinta. ¡Soy viejo!
+Julie: Mais non ! Tu as faim ? Il y a un gâteau. | ¡Qué va! ¿Tienes hambre? Hay una tarta.
+Hugo: Oui, j'ai très faim ! Et j'ai soif aussi. | ¡Sí, tengo mucha hambre! Y también tengo sed.
+Julie: Voilà du jus d'orange. Bonne fête ! | Aquí tienes zumo de naranja. ¡Que disfrutes de la fiesta!
+> 3: «Tu as quel âge ?» = ¿qué edad tienes? Literalmente: «¿tienes qué edad?».
+> 6,7: Como en español, el hambre y la sed «se tienen»: avoir faim, avoir soif.
+> 6: «Il y a» = hay. Es una expresión fija y muy frecuente.
+? J'ai faim. | Tengo hambre.
+? Tu as quel âge ? | ¿Cuántos años tienes?
+? Il y a un gâteau. | Hay una tarta.
+
+## A1-3 · Mon nouvel appartement · casa
+@ Sarah=f Lucas=m
+Lucas: Alors, c'est ton nouvel appartement ? | Entonces, ¿este es tu piso nuevo?
+Sarah: Oui ! Voici le salon. Il y a un canapé et une table. | ¡Sí! Este es el salón. Hay un sofá y una mesa.
+Lucas: C'est lumineux. Et la cuisine ? | Es luminoso. ¿Y la cocina?
+Sarah: La cuisine est à droite. Elle est petite. | La cocina está a la derecha. Es pequeña.
+Lucas: Il y a combien de chambres ? | ¿Cuántos dormitorios hay?
+Sarah: Il y a une chambre et un bureau. | Hay un dormitorio y un despacho.
+Lucas: Et les toilettes ? | ¿Y el baño?
+Sarah: Les toilettes sont au fond du couloir, à côté de la salle de bains. | El aseo está al fondo del pasillo, al lado del cuarto de baño.
+> 2: «Le» (masculino), «la» (femenino), «les» (plural). El género no siempre coincide con el español: «le canapé», «la table».
+> 1: «Nouvel» es la forma de «nouveau» ante una vocal: un nouvel appartement.
+> 7,8: «Les toilettes» siempre va en plural en francés.
+? Voici la cuisine. | Esta es la cocina.
+? Il y a une table et deux chaises. | Hay una mesa y dos sillas.
+? La chambre est à gauche. | El dormitorio está a la izquierda.
+
+## A1-3 · Qu'est-ce que c'est ? · escuela
+@ Madame_Roux=f Nathan=m
+Madame_Roux: Nathan, qu'est-ce que c'est ? | Nathan, ¿qué es esto?
+Nathan: C'est un livre, madame. | Es un libro, señora.
+Madame_Roux: Très bien. Et ça ? | Muy bien. ¿Y eso?
+Nathan: Ce sont des crayons et une gomme. | Son unos lápices y una goma.
+Madame_Roux: Où est le cahier de Nathan ? | ¿Dónde está el cuaderno de Nathan?
+Nathan: Le cahier est sur la table, à côté de l'ordinateur. | El cuaderno está sobre la mesa, al lado del ordenador.
+Madame_Roux: Et ton sac ? | ¿Y tu mochila?
+Nathan: Euh… le sac est sous la chaise ! | Eh… ¡la mochila está debajo de la silla!
+> 1: «Qu'est-ce que c'est ?» = ¿qué es esto? Se pronuncia [kɛskəsɛ], casi como una sola palabra.
+> 2,4: «C'est un…» para una cosa; «ce sont des…» para varias. «Des» es el plural de «un / une».
+> 6,8: «Sur» = sobre, encima de; «sous» = debajo de. Ojo: suenan parecidos, pero «sous» tiene el sonido [u].
+? C'est une chaise. | Es una silla.
+? Ce sont des livres. | Son unos libros.
+? Le sac est sous la table. | La mochila está debajo de la mesa.
+
+## A1-4 · Ma nouvelle voisine · amistad
+@ Camille=f Antoine=m
+Antoine: Tu connais la nouvelle voisine ? | ¿Conoces a la nueva vecina?
+Camille: Oui, elle est très sympathique. | Sí, es muy simpática.
+Antoine: Elle est comment ? Grande, petite ? | ¿Cómo es? ¿Alta, baja?
+Camille: Elle est grande et brune, avec des yeux verts. | Es alta y morena, con los ojos verdes.
+Antoine: Et son mari ? | ¿Y su marido?
+Camille: Il est petit et blond. Il est très drôle. | Es bajo y rubio. Es muy gracioso.
+Antoine: Ils ont des enfants ? | ¿Tienen hijos?
+Camille: Oui, deux filles. Elles sont mignonnes et un peu timides. | Sí, dos hijas. Son monas y un poco tímidas.
+> 3: «Elle est comment ?» = ¿cómo es (ella)? Pregunta muy útil para pedir una descripción.
+> 4,6: El adjetivo concuerda: grand → grande, brun → brune, blond → blonde. En plural se añade «s»: mignonnes.
+> 6: «Drôle» = gracioso, divertido. Los adjetivos que ya acaban en «e» no cambian en femenino.
+? Il est grand et brun. | Él es alto y moreno.
+? Elles sont très sympathiques. | Ellas son muy simpáticas.
+? La voisine est petite et blonde. | La vecina es baja y rubia.
+
+## A1-4 · La robe bleue · compras
+@ Vendeuse=f Clara=f
+Vendeuse: Bonjour, je peux vous aider ? | Buenos días, ¿puedo ayudarla?
+Clara: Oui, je cherche une robe pour une fête. | Sí, busco un vestido para una fiesta.
+Vendeuse: Nous avons cette robe bleue. Elle est très élégante. | Tenemos este vestido azul. Es muy elegante.
+Clara: Elle est jolie, mais elle est un peu longue. | Es bonito, pero es un poco largo.
+Vendeuse: Et la robe rouge ? Elle est courte et légère. | ¿Y el vestido rojo? Es corto y ligero.
+Clara: Oh, elle est parfaite ! Elle coûte combien ? | ¡Oh, es perfecto! ¿Cuánto cuesta?
+Vendeuse: Quarante euros. | Cuarenta euros.
+Clara: Ce n'est pas cher. Je la prends ! | No es caro. ¡Me lo llevo!
+> 2,3: «La robe» es femenino en francés (el vestido en español): por eso «bleue, longue, courte, légère».
+> 5: Algunos femeninos cambian más: long → longue, léger → légère.
+> 8: «Je la prends» = me lo llevo (literalmente: lo tomo). «La» sustituye a «la robe».
+? La robe est bleue. | El vestido es azul.
+? Elle coûte combien ? | ¿Cuánto cuesta?
+? Ce n'est pas cher. | No es caro.
+
+## A1-5 · Une journée normale · rutina
+@ Élodie=f Karim=m
+Karim: Tu te lèves tôt le matin ? | ¿Te levantas temprano por la mañana?
+Élodie: Oui, je commence à travailler à huit heures. | Sí, empiezo a trabajar a las ocho.
+Karim: Tu manges quelque chose avant ? | ¿Comes algo antes?
+Élodie: Je mange une tartine et je bois un café. | Me como una tostada y me tomo un café.
+Karim: Et à midi ? | ¿Y al mediodía?
+Élodie: Je déjeune avec mes collègues. Nous mangeons au restaurant. | Como con mis compañeros. Comemos en el restaurante.
+Karim: Et le soir, tu regardes la télé ? | ¿Y por la noche, ves la tele?
+Élodie: Non, j'écoute de la musique et je parle avec mes amis. | No, escucho música y hablo con mis amigos.
+> 2,6,8: Los verbos en -er son los más regulares: je travaille, tu manges, nous mangeons, j'écoute. La -e, -es, -ent finales no se pronuncian.
+> 6: «Nous mangeons» lleva una «e» para conservar el sonido suave de la «g».
+> 4: «Je bois» viene de «boire» (beber), un verbo irregular muy útil.
+? Je travaille à huit heures. | Trabajo a las ocho.
+? Nous mangeons au restaurant. | Comemos en el restaurante.
+? Tu écoutes de la musique ? | ¿Escuchas música?
+
+## A1-5 · J'adore danser ! · ocio
+@ Manon=f Léo=m
+Léo: Qu'est-ce que tu aimes faire le week-end ? | ¿Qué te gusta hacer el fin de semana?
+Manon: J'adore danser ! Et toi ? | ¡Me encanta bailar! ¿Y a ti?
+Léo: Moi, je préfère jouer au foot avec mes copains. | Yo prefiero jugar al fútbol con mis amigos.
+Manon: Tu aimes le cinéma ? | ¿Te gusta el cine?
+Léo: Oui, j'aime beaucoup les films d'aventure. | Sí, me gustan mucho las películas de aventuras.
+Manon: Moi, je déteste les films d'horreur ! | ¡Yo odio las películas de terror!
+Léo: Alors, on regarde une comédie samedi ? | Entonces, ¿vemos una comedia el sábado?
+Manon: D'accord ! J'aime bien les comédies. | ¡De acuerdo! Me gustan bastante las comedias.
+> 1,2: «Aimer» = gustar / querer, pero la construcción es como en inglés: «j'aime», no «me gusta». Detrás, un infinitivo: j'adore danser.
+> 5,8: Escala: je déteste < je n'aime pas < j'aime bien < j'aime < j'adore.
+> 7: «On» = nosotros en la lengua hablada: «on regarde» = vemos.
+? J'aime beaucoup le cinéma. | Me gusta mucho el cine.
+? Tu préfères le foot ? | ¿Prefieres el fútbol?
+? On danse samedi ? | ¿Bailamos el sábado?
+
+## A1-6 · Je ne mange pas de viande · restaurante
+@ Serveur=m Alice=f
+Serveur: Bonsoir, vous avez choisi ? | Buenas noches, ¿han elegido?
+Alice: Oui, mais je ne mange pas de viande. | Sí, pero no como carne.
+Serveur: Il y a une salade de légumes ou du poisson. | Hay una ensalada de verduras o pescado.
+Alice: Je n'aime pas beaucoup le poisson. Je prends la salade. | No me gusta mucho el pescado. Tomo la ensalada.
+Serveur: Et comme boisson ? Du vin ? | ¿Y para beber? ¿Vino?
+Alice: Non merci, je ne bois pas d'alcool. Une eau, s'il vous plaît. | No, gracias, no bebo alcohol. Un agua, por favor.
+Serveur: Vous ne voulez pas de dessert ? | ¿No quiere postre?
+Alice: Non, ce n'est pas nécessaire. Merci ! | No, no hace falta. ¡Gracias!
+> 2,4: La negación rodea al verbo: ne + verbo + pas. Ante vocal, «ne» pasa a «n'»: je n'aime pas.
+> 2,6: Tras la negación, «du, de la, des, un» se convierten en «de» (o «d'»): pas de viande, pas d'alcool.
+> 6: Al hablar, los franceses suelen omitir el «ne»: «je bois pas». En la escritura se mantiene.
+? Je ne mange pas de poisson. | No como pescado.
+? Elle n'aime pas le vin. | A ella no le gusta el vino.
+? Nous ne voulons pas de dessert. | No queremos postre.
+
+## A1-6 · Un dimanche tranquille · naturaleza
+@ Gabriel=m Zoé=f
+Gabriel: Tu travailles aujourd'hui ? | ¿Trabajas hoy?
+Zoé: Non, je ne travaille pas le dimanche. | No, no trabajo los domingos.
+Gabriel: On va à la campagne ? Il ne pleut pas. | ¿Vamos al campo? No llueve.
+Zoé: Bonne idée ! Mais je n'ai pas de voiture. | ¡Buena idea! Pero no tengo coche.
+Gabriel: Ce n'est pas grave, on prend le train. | No pasa nada, cogemos el tren.
+Zoé: Je ne connais pas la région. C'est loin ? | No conozco la región. ¿Está lejos?
+Gabriel: Non, ce n'est pas loin. Il y a une rivière et une forêt. | No, no está lejos. Hay un río y un bosque.
+Zoé: Parfait. Aujourd'hui, pas de téléphone et pas de stress ! | Perfecto. Hoy, ¡nada de teléfono ni de estrés!
+> 2: «Le dimanche» = los domingos (cada domingo). «Dimanche», sin artículo, es este domingo.
+> 5: «Ce n'est pas grave» = no pasa nada, no es grave. Muy útil para tranquilizar a alguien.
+> 8: En frases exclamativas se puede usar solo «pas de…»: pas de stress !
+? Je ne travaille pas le samedi. | No trabajo los sábados.
+? Il n'a pas de voiture. | Él no tiene coche.
+? Ce n'est pas loin. | No está lejos.
+
+#! ───────────── A2 ─────────────
+## A2-1 · Ce week-end, on va à la mer · viaje
+@ Nadia=f Julien=m
+Julien: Qu'est-ce que tu vas faire ce week-end ? | ¿Qué vas a hacer este fin de semana?
+Nadia: Je vais partir à la mer avec ma sœur. | Voy a irme al mar con mi hermana.
+Julien: Super ! Vous allez prendre la voiture ? | ¡Genial! ¿Vais a coger el coche?
+Nadia: Non, nous allons prendre le train de huit heures. | No, vamos a coger el tren de las ocho.
+Julien: Et vous allez dormir où ? | ¿Y dónde vais a dormir?
+Nadia: Dans un petit hôtel près de la plage. On va se baigner, manger des fruits de mer… | En un hotelito cerca de la playa. Vamos a bañarnos, comer marisco…
+Julien: Il va faire beau, j'espère ! | ¡Espero que haga buen tiempo!
+Nadia: La météo dit qu'il va faire chaud. Et toi, tu vas rester à Paris ? | El tiempo dice que va a hacer calor. Y tú, ¿te vas a quedar en París?
+Julien: Oui, je vais travailler… mais dimanche, je vais aller au cinéma. | Sí, voy a trabajar… pero el domingo voy a ir al cine.
+> 1,2: Futuro próximo: «aller» en presente + infinitivo. Je vais partir = voy a irme. Igual que en español, pero sin «a».
+> 4: Conjugación de «aller»: je vais, tu vas, il va, nous allons, vous allez, ils vont.
+> 7,8: «Il va faire beau / chaud» = va a hacer buen tiempo / calor. El tiempo se expresa con «il fait».
+? Je vais prendre le train. | Voy a coger el tren.
+? Nous allons dormir à l'hôtel. | Vamos a dormir en el hotel.
+? Il va faire chaud demain. | Mañana va a hacer calor.
+
+## A2-1 · Un dîner entre amis · fiesta
+@ Sophie=f Malik=m
+Sophie: Samedi, je vais organiser un dîner chez moi. Tu viens ? | El sábado voy a organizar una cena en mi casa. ¿Vienes?
+Malik: Avec plaisir ! Qui va venir ? | ¡Con mucho gusto! ¿Quién va a venir?
+Sophie: Paul, Léa et ma voisine. On va être cinq. | Paul, Léa y mi vecina. Vamos a ser cinco.
+Malik: Qu'est-ce que tu vas préparer ? | ¿Qué vas a preparar?
+Sophie: Je vais faire un poulet au citron et une salade. | Voy a hacer un pollo al limón y una ensalada.
+Malik: Je vais apporter le dessert, alors. Une tarte aux pommes ? | Entonces yo voy a llevar el postre. ¿Una tarta de manzana?
+Sophie: Parfait ! Et Paul va acheter le vin. | ¡Perfecto! Y Paul va a comprar el vino.
+Malik: On va bien s'amuser. À quelle heure ? | Lo vamos a pasar bien. ¿A qué hora?
+Sophie: Vers vingt heures. Ne va pas être en retard ! | Hacia las ocho. ¡No vayas a llegar tarde!
+> 1: «Chez moi» = en mi casa. Chez + persona: chez Paul, chez le médecin.
+> 6: «Une tarte aux pommes» = tarta de manzana. «Au / aux» indican el ingrediente principal: poulet au citron.
+> 8: «S'amuser» = divertirse, pasarlo bien. Con futuro próximo: on va s'amuser.
+? Tu vas venir samedi ? | ¿Vas a venir el sábado?
+? Je vais apporter le dessert. | Voy a llevar el postre.
+? Ils vont acheter du vin. | Van a comprar vino.
+
+## A2-2 · Qu'est-ce que tu as fait ? · ocio
+@ Laura=f Bastien=m
+Laura: Salut Bastien ! Tu as passé un bon week-end ? | ¡Hola, Bastien! ¿Pasaste un buen fin de semana?
+Bastien: Oui, très bon. Samedi, j'ai joué au tennis avec mon frère. | Sí, muy bueno. El sábado jugué al tenis con mi hermano.
+Laura: Qui a gagné ? | ¿Quién ganó?
+Bastien: Lui, malheureusement ! Après, nous avons mangé une pizza. | ¡Él, por desgracia! Después comimos una pizza.
+Laura: Et dimanche ? | ¿Y el domingo?
+Bastien: J'ai fait le ménage et j'ai lu un roman. Et toi ? | Hice la limpieza y leí una novela. ¿Y tú?
+Laura: Moi, j'ai vu une exposition au musée et j'ai pris beaucoup de photos. | Yo vi una exposición en el museo y saqué muchas fotos.
+Bastien: Tu as aimé ? | ¿Te gustó?
+Laura: Oui, j'ai adoré ! Mais je n'ai pas dormi assez. | ¡Sí, me encantó! Pero no dormí lo suficiente.
+> 2,4: Passé composé = «avoir» en presente + participio: j'ai joué, nous avons mangé. Equivale a nuestro pretérito (jugué) y a menudo al perfecto (he jugado).
+> 6,7: Participios irregulares frecuentes: faire → fait, lire → lu, voir → vu, prendre → pris.
+> 9: En negativo, «ne… pas» rodea al auxiliar: je n'ai pas dormi.
+? J'ai joué au tennis. | Jugué al tenis.
+? Nous avons vu un film. | Vimos una película.
+? Elle n'a pas mangé. | Ella no comió.
+
+## A2-2 · Une soirée ratée · restaurante
+@ Agathe=f Rémi=m
+Rémi: Alors, ce restaurant hier soir, c'était bien ? | Entonces, ¿qué tal el restaurante de anoche?
+Agathe: Une catastrophe ! D'abord, nous avons attendu quarante minutes. | ¡Un desastre! Primero, esperamos cuarenta minutos.
+Rémi: Quarante minutes ! Vous avez réservé, non ? | ¡Cuarenta minutos! Reservasteis, ¿no?
+Agathe: Oui, j'ai téléphoné lundi. Ensuite, le serveur a oublié notre commande. | Sí, llamé el lunes. Luego, el camarero olvidó nuestro pedido.
+Rémi: Et la nourriture ? | ¿Y la comida?
+Agathe: Mon mari a commandé un steak, mais il a reçu du poisson ! | Mi marido pidió un filete, ¡pero recibió pescado!
+Rémi: Vous avez parlé au patron ? | ¿Hablasteis con el dueño?
+Agathe: Oui, il a présenté ses excuses et il a offert le dessert. | Sí, pidió disculpas y nos invitó al postre.
+Rémi: Bon, c'est déjà ça ! | Bueno, ¡algo es algo!
+> 2,4: Para ordenar un relato: d'abord (primero), ensuite (luego), après (después), enfin (por último).
+> 6,8: Más participios irregulares: recevoir → reçu, offrir → offert.
+> 9: «C'est déjà ça» = algo es algo. Expresión coloquial para consolarse.
+? Nous avons attendu une heure. | Esperamos una hora.
+? Il a oublié la commande. | Olvidó el pedido.
+? Tu as réservé une table ? | ¿Reservaste una mesa?
+
+## A2-3 · Je suis arrivée hier · transporte
+@ Clémence=f Yann=m
+Yann: Clémence ! Tu es rentrée de Lisbonne ? | ¡Clémence! ¿Has vuelto de Lisboa?
+Clémence: Oui, je suis arrivée hier soir. | Sí, llegué anoche.
+Yann: Tu es partie en avion ? | ¿Te fuiste en avión?
+Clémence: Non, je suis allée en train jusqu'à Madrid, puis en bus. | No, fui en tren hasta Madrid y luego en autobús.
+Yann: Quel voyage ! Tu es restée combien de temps ? | ¡Vaya viaje! ¿Cuánto tiempo te quedaste?
+Clémence: Dix jours. Je suis montée au château et je suis descendue à pied jusqu'au fleuve. | Diez días. Subí al castillo y bajé a pie hasta el río.
+Yann: Tu n'es pas tombée dans les escaliers ? Il y en a beaucoup ! | ¿No te caíste en las escaleras? ¡Hay muchas!
+Clémence: Non, mais je suis rentrée très fatiguée chaque soir ! | No, ¡pero volvía muy cansada cada noche!
+> 2,3,4: Algunos verbos de movimiento forman el passé composé con «être»: aller, venir, partir, arriver, rester, monter, descendre, tomber, rentrer…
+> 2,4,5: Con «être», el participio concuerda con el sujeto: elle est arrivée, je suis allée (si habla una mujer), ils sont partis.
+> 6: «À pied» = a pie; pero «en train, en bus, en avion».
+? Elle est partie lundi. | Ella se fue el lunes.
+? Nous sommes restés trois jours. | Nos quedamos tres días.
+? Il est tombé dans la rue. | Se cayó en la calle.
+
+## A2-3 · À la gare · transporte
+@ Guichetier=m Margaux=f
+Margaux: Bonjour, un aller-retour pour Bordeaux, s'il vous plaît. | Buenos días, un billete de ida y vuelta a Burdeos, por favor.
+Guichetier: Pour quand ? | ¿Para cuándo?
+Margaux: Je pars demain matin et je reviens vendredi. | Salgo mañana por la mañana y vuelvo el viernes.
+Guichetier: Il y a un train à 7 h 12. Il arrive à Bordeaux à 9 h 30. | Hay un tren a las 7:12. Llega a Burdeos a las 9:30.
+Margaux: Très bien. Hier, mon train est arrivé avec une heure de retard ! | Muy bien. ¡Ayer mi tren llegó con una hora de retraso!
+Guichetier: Je suis désolé, madame. Il y a eu des travaux sur la voie. | Lo siento, señora. Hubo obras en la vía.
+Margaux: Le train part de quel quai ? | ¿De qué andén sale el tren?
+Guichetier: Du quai numéro quatre. N'oubliez pas de valider votre billet. | Del andén número cuatro. No olvide validar su billete.
+> 1: «Un aller simple» = billete de ida; «un aller-retour» = de ida y vuelta.
+> 5: «Le train est arrivé»: «arriver» también va con «être» aunque el sujeto sea una cosa.
+> 6: «Il y a eu» = hubo / ha habido. Es el passé composé de «il y a».
+? Le train est parti à l'heure. | El tren salió puntual.
+? Je reviens vendredi. | Vuelvo el viernes.
+? Il y a eu un accident. | Hubo un accidente.
+
+## A2-4 · Plus cher, mais meilleur · compras
+@ Vendeur=m Élise=f
+Élise: Je cherche un vélo pour aller au travail. | Busco una bicicleta para ir al trabajo.
+Vendeur: Nous avons ces deux modèles. Le rouge est plus léger que le noir. | Tenemos estos dos modelos. La roja es más ligera que la negra.
+Élise: Et lequel est le moins cher ? | ¿Y cuál es la más barata?
+Vendeur: Le noir coûte cent euros de moins. Mais il est moins rapide. | La negra cuesta cien euros menos. Pero es menos rápida.
+Élise: Le rouge est aussi solide que le noir ? | ¿La roja es tan resistente como la negra?
+Vendeur: Il est même plus solide. C'est le meilleur vélo du magasin. | Es incluso más resistente. Es la mejor bici de la tienda.
+Élise: Il est plus cher, mais il est meilleur… Je prends le rouge ! | Es más cara, pero es mejor… ¡Me llevo la roja!
+Vendeur: Excellent choix. Voulez-vous aussi un casque ? | Excelente elección. ¿Quiere también un casco?
+> 2,4,5: Comparativo: plus… que (más… que), moins… que (menos… que), aussi… que (tan… como).
+> 6,7: «Bon» tiene un comparativo irregular: meilleur (mejor). Nunca se dice «plus bon».
+> 6: Superlativo: le / la / les + plus / moins + adjetivo: le plus cher, la moins chère, le meilleur.
+? Ce vélo est plus léger. | Esta bici es más ligera.
+? Elle est aussi grande que sa sœur. | Ella es tan alta como su hermana.
+? C'est le meilleur restaurant de la ville. | Es el mejor restaurante de la ciudad.
+
+## A2-4 · Ville ou campagne ? · ciudad
+@ Pauline=f Olivier=m
+Olivier: Tu préfères vivre en ville ou à la campagne ? | ¿Prefieres vivir en la ciudad o en el campo?
+Pauline: En ville ! C'est plus pratique. Il y a plus de magasins et de transports. | ¡En la ciudad! Es más práctico. Hay más tiendas y transporte.
+Olivier: Oui, mais la vie est plus chère et il y a moins d'espace. | Sí, pero la vida es más cara y hay menos espacio.
+Pauline: C'est vrai. Ton village est le plus calme de la région, non ? | Es verdad. Tu pueblo es el más tranquilo de la región, ¿no?
+Olivier: Exactement. L'air est meilleur et les gens sont plus gentils. | Exacto. El aire es mejor y la gente es más amable.
+Pauline: Mais tu as autant de travail qu'en ville ? | ¿Pero tienes tanto trabajo como en la ciudad?
+Olivier: Non, moins… C'est le plus grand problème. | No, menos… Ese es el mayor problema.
+Pauline: Tu vois ! Chaque endroit a ses avantages. | ¡Ya ves! Cada lugar tiene sus ventajas.
+> 2,3: Con sustantivos: plus de, moins de, autant de + sustantivo: plus de magasins, moins d'espace.
+> 6: «Autant de… que» = tanto… como (con sustantivos); «aussi… que» con adjetivos.
+> 4,7: El superlativo suele ir seguido de «de»: le plus calme de la région.
+? Il y a plus de bruit en ville. | Hay más ruido en la ciudad.
+? J'ai autant de livres que toi. | Tengo tantos libros como tú.
+? C'est le village le plus calme. | Es el pueblo más tranquilo.
+
+## A2-5 · Quand j'étais petit · recuerdos
+@ Grand-père=m Léna=f
+Léna: Papi, comment c'était quand tu étais petit ? | Abuelo, ¿cómo era cuando eras pequeño?
+Grand-père: On habitait dans une ferme. Il n'y avait pas de télévision. | Vivíamos en una granja. No había televisión.
+Léna: Pas de télé ! Qu'est-ce que vous faisiez le soir ? | ¡Sin tele! ¿Qué hacíais por la noche?
+Grand-père: On jouait aux cartes et ma mère racontait des histoires. | Jugábamos a las cartas y mi madre contaba historias.
+Léna: Et tu allais à l'école à pied ? | ¿E ibas al colegio a pie?
+Grand-père: Oui, l'école était à trois kilomètres. Je marchais avec mes cousins. | Sí, el colegio estaba a tres kilómetros. Caminaba con mis primos.
+Léna: Tu étais un bon élève ? | ¿Eras buen alumno?
+Grand-père: Pas vraiment… je préférais aider mon père avec les animaux ! | No mucho… ¡prefería ayudar a mi padre con los animales!
+> 1,2: El imperfecto (imparfait) describe el pasado y las costumbres: c'était, on habitait, il n'y avait pas.
+> 4,6: Se forma con la raíz de «nous» en presente + -ais, -ais, -ait, -ions, -iez, -aient: nous jouons → je jouais.
+> 1,7: «Être» es el único irregular: j'étais, tu étais, il était…
+? Quand j'étais petit, j'habitais à Lyon. | Cuando era pequeño, vivía en Lyon.
+? Nous jouions dans le jardin. | Jugábamos en el jardín.
+? Il n'y avait pas d'ordinateur. | No había ordenador.
+
+## A2-5 · Les vacances d'autrefois · recuerdos
+@ Hélène=f Marius=m
+Marius: Regarde cette vieille photo ! C'est toi ? | ¡Mira esta foto antigua! ¿Eres tú?
+Hélène: Oui ! Chaque été, nous partions en Bretagne chez ma tante. | ¡Sí! Cada verano nos íbamos a Bretaña a casa de mi tía.
+Marius: Elle avait une grande maison ? | ¿Tenía una casa grande?
+Hélène: Oui, une maison blanche avec un jardin plein de fleurs. | Sí, una casa blanca con un jardín lleno de flores.
+Marius: Et qu'est-ce que tu faisais toute la journée ? | ¿Y qué hacías todo el día?
+Hélène: Je me levais tard, j'allais à la plage, je pêchais avec mon oncle. | Me levantaba tarde, iba a la playa, pescaba con mi tío.
+Marius: Il faisait beau ? | ¿Hacía buen tiempo?
+Hélène: Pas toujours ! Il pleuvait souvent, mais nous étions heureux. | ¡No siempre! Llovía a menudo, pero éramos felices.
+> 2: «Chaque été» = cada verano. Las expresiones de hábito (chaque, toujours, souvent, d'habitude) piden imperfecto.
+> 6: Verbos pronominales en imperfecto: je me levais, tu te levais, il se levait.
+> 7,8: El tiempo en el pasado: il faisait beau, il pleuvait (de «pleuvoir»).
+? Chaque été, nous allions à la mer. | Cada verano íbamos al mar.
+? Il pleuvait souvent. | Llovía a menudo.
+? Je me levais tard. | Me levantaba tarde.
+
+## A2-6 · Chez le médecin · salud
+@ Docteur_Martin=f Ahmed=m
+Docteur_Martin: Bonjour, qu'est-ce qui ne va pas ? | Buenos días, ¿qué le pasa?
+Ahmed: J'ai mal à la gorge et j'ai de la fièvre depuis hier. | Me duele la garganta y tengo fiebre desde ayer.
+Docteur_Martin: Ouvrez la bouche, s'il vous plaît… Dites « ah ». | Abra la boca, por favor… Diga «a».
+Ahmed: Ah… C'est grave, docteur ? | Aaa… ¿Es grave, doctora?
+Docteur_Martin: Non, c'est une angine. Prenez ces médicaments trois fois par jour. | No, es una amigdalitis. Tome estos medicamentos tres veces al día.
+Ahmed: Je peux aller travailler ? | ¿Puedo ir a trabajar?
+Docteur_Martin: Non. Restez au lit deux jours et buvez beaucoup d'eau. | No. Quédese en cama dos días y beba mucha agua.
+Ahmed: D'accord. Merci, docteur. | De acuerdo. Gracias, doctora.
+Docteur_Martin: Et ne fumez pas, surtout ! | ¡Y sobre todo no fume!
+> 3,5,7: Imperativo de «vous»: la forma del presente sin el sujeto: ouvrez, prenez, restez, buvez.
+> 3: «Dire» tiene una forma irregular con «vous»: vous dites → dites.
+> 2: «Avoir mal à» + parte del cuerpo = doler: j'ai mal à la tête, j'ai mal au dos.
+? Prenez ce médicament. | Tome este medicamento.
+? Restez au lit. | Quédese en la cama.
+? J'ai mal à la tête. | Me duele la cabeza.
+
+## A2-6 · Tu devrais te reposer · amistad
+@ Charlotte=f Benoît=m
+Benoît: Je suis épuisé. Je dors mal et je travaille trop. | Estoy agotado. Duermo mal y trabajo demasiado.
+Charlotte: Fais une pause ! Prends quelques jours de vacances. | ¡Haz una pausa! Tómate unos días de vacaciones.
+Benoît: Impossible, j'ai trop de projets en ce moment. | Imposible, tengo demasiados proyectos ahora mismo.
+Charlotte: Alors, couche-toi plus tôt et ne regarde pas ton téléphone au lit. | Entonces acuéstate más temprano y no mires el móvil en la cama.
+Benoît: Tu as raison. Et le sport, ça aide ? | Tienes razón. ¿Y el deporte ayuda?
+Charlotte: Bien sûr ! Viens courir avec moi le dimanche matin. | ¡Claro! Ven a correr conmigo los domingos por la mañana.
+Benoît: D'accord, mais ne cours pas trop vite ! | De acuerdo, ¡pero no corras demasiado deprisa!
+Charlotte: Promis. Et surtout, n'oublie pas de manger correctement. | Prometido. Y sobre todo, no te olvides de comer bien.
+> 2,6: Imperativo de «tu»: los verbos en -er pierden la «s»: tu regardes → regarde; los otros la conservan: prends, viens.
+> 4: Con verbos pronominales, el pronombre va detrás y con guion: couche-toi. En negativo vuelve delante: ne te couche pas.
+> 4,7,8: Imperativo negativo: ne + verbo + pas: ne regarde pas, ne cours pas, n'oublie pas.
+? Repose-toi un peu. | Descansa un poco.
+? Ne travaille pas trop. | No trabajes demasiado.
+? Viens avec moi. | Ven conmigo.
+
+#! ───────────── B1 ─────────────
+## B1-1 · Le jour où j'ai perdu mon passeport · viaje
+@ Anaïs=f Thierry=m
+Thierry: Tu as l'air contrariée. Qu'est-ce qui s'est passé ? | Pareces disgustada. ¿Qué ha pasado?
+Anaïs: Hier, j'étais à l'aéroport et je faisais la queue pour embarquer… | Ayer estaba en el aeropuerto y hacía cola para embarcar…
+Thierry: Et alors ? | ¿Y entonces?
+Anaïs: Quand j'ai ouvert mon sac, mon passeport n'était plus là ! | ¡Cuando abrí el bolso, mi pasaporte ya no estaba!
+Thierry: Oh non ! Tu l'as cherché partout ? | ¡Oh, no! ¿Lo buscaste por todas partes?
+Anaïs: Oui. J'étais paniquée, je tremblais. Tout le monde me regardait. | Sí. Estaba aterrada, temblaba. Todo el mundo me miraba.
+Thierry: Et finalement ? | ¿Y al final?
+Anaïs: Un agent est arrivé : quelqu'un l'avait trouvé près du café et l'avait rapporté. | Llegó un agente: alguien lo había encontrado cerca de la cafetería y lo había devuelto.
+Thierry: Quelle chance ! Tu as pu prendre ton avion ? | ¡Qué suerte! ¿Pudiste coger el avión?
+Anaïs: Oui, de justesse. J'étais la dernière passagère à monter. | Sí, por los pelos. Fui la última pasajera en subir.
+> 2,4: El imperfecto pinta el decorado (j'étais, je faisais la queue); el passé composé cuenta lo que ocurre de repente (j'ai ouvert).
+> 6: Las descripciones de estados y emociones van en imperfecto: j'étais paniquée, je tremblais.
+> 8: «Avait trouvé» es pluscuamperfecto: una acción anterior a otra pasada.
+? J'attendais le bus quand il a commencé à pleuvoir. | Esperaba el autobús cuando empezó a llover.
+? Il faisait nuit et nous étions fatigués. | Era de noche y estábamos cansados.
+? Elle a ouvert la porte et elle a crié. | Abrió la puerta y gritó.
+
+## B1-1 · Une rencontre inattendue · amistad
+@ Fanny=f Xavier=m
+Fanny: Tu ne devineras jamais qui j'ai rencontré samedi ! | ¡No vas a adivinar nunca a quién me encontré el sábado!
+Xavier: Raconte ! | ¡Cuenta!
+Fanny: Je me promenais au marché, il faisait un temps magnifique… | Paseaba por el mercado, hacía un tiempo magnífico…
+Xavier: Oui, et ? | Sí, ¿y?
+Fanny: Soudain, quelqu'un m'a appelée. C'était Céline, ma meilleure amie du lycée ! | De repente, alguien me llamó. ¡Era Céline, mi mejor amiga del instituto!
+Xavier: Vous ne vous étiez pas vues depuis longtemps ? | ¿No os habíais visto desde hacía mucho?
+Fanny: Quinze ans ! Elle vivait au Canada et elle venait de rentrer en France. | ¡Quince años! Vivía en Canadá y acababa de volver a Francia.
+Xavier: Incroyable. Vous avez parlé longtemps ? | Increíble. ¿Hablasteis mucho rato?
+Fanny: Nous avons pris un café et nous avons discuté pendant trois heures ! | ¡Nos tomamos un café y estuvimos hablando tres horas!
+> 3,5: «Soudain» (de repente) introduce casi siempre un passé composé que interrumpe la escena en imperfecto.
+> 7: «Venir de» + infinitivo = acabar de: elle venait de rentrer = acababa de volver.
+> 9: Una acción con duración cerrada («pendant trois heures») va en passé composé.
+? Je me promenais quand il m'a appelé. | Paseaba cuando me llamó.
+? Elle venait de partir. | Acababa de irse.
+? Nous avons discuté pendant une heure. | Estuvimos hablando durante una hora.
+
+## B1-2 · Tu lui as dit ? · familia
+@ Maman=f Hugo=m
+Maman: Hugo, tu as acheté le cadeau pour ta grand-mère ? | Hugo, ¿has comprado el regalo para tu abuela?
+Hugo: Oui, je l'ai acheté ce matin. C'est un foulard. | Sí, lo compré esta mañana. Es un pañuelo.
+Maman: Très bien. Tu vas le lui donner dimanche ? | Muy bien. ¿Se lo vas a dar el domingo?
+Hugo: Oui, je vais le lui offrir au déjeuner. | Sí, se lo voy a regalar en la comida.
+Maman: Et tes cousins, tu les as invités à la fête ? | ¿Y tus primos? ¿Los has invitado a la fiesta?
+Hugo: Je leur ai envoyé un message hier, mais ils ne m'ont pas répondu. | Les mandé un mensaje ayer, pero no me han contestado.
+Maman: Appelle-les ce soir. Et la carte, tu l'as écrite ? | Llámalos esta noche. ¿Y la tarjeta, la has escrito?
+Hugo: Pas encore… Je vais l'écrire maintenant, promis ! | Todavía no… ¡La escribo ahora mismo, prometido!
+> 2,5,7: Pronombres de complemento directo: le, la, les (l' ante vocal): je l'ai acheté, tu les as invités.
+> 3,6: Pronombres de complemento indirecto: lui (a él / a ella), leur (a ellos): je leur ai envoyé un message.
+> 3,4: Con dos pronombres, el directo va primero ante «lui / leur»: je vais le lui donner = se lo voy a dar.
+? Je l'ai vu hier. | Lo vi ayer.
+? Tu lui as téléphoné ? | ¿Le llamaste?
+? Je vais le leur dire. | Se lo voy a decir.
+
+## B1-2 · Les clés de la voiture · casa
+@ Sylvie=f Patrick=m
+Patrick: Tu as vu mes clés ? Je ne les trouve pas. | ¿Has visto mis llaves? No las encuentro.
+Sylvie: Tu les avais dans ta main quand tu es rentré. | Las tenías en la mano cuando entraste.
+Patrick: Je les ai peut-être posées dans la cuisine… Non, elles n'y sont pas. | Quizá las dejé en la cocina… No, no están.
+Sylvie: Tu as demandé aux enfants ? | ¿Les has preguntado a los niños?
+Patrick: Je leur ai demandé, mais ils ne les ont pas vues. | Se lo he preguntado, pero no las han visto.
+Sylvie: Et ta veste ? Tu l'as regardée ? | ¿Y tu chaqueta? ¿La has mirado?
+Patrick: Ah ! Elles sont dans la poche. Je te remercie ! | ¡Ah! Están en el bolsillo. ¡Gracias!
+Sylvie: De rien. Tu me prêtes la voiture demain ? | De nada. ¿Me prestas el coche mañana?
+Patrick: Bien sûr, je te la prête. | Claro, te lo presto.
+> 3,5: Con «avoir», el participio concuerda con el complemento directo si va delante: je les ai posées (las llaves, femenino plural).
+> 7,8: Me, te, nous, vous sirven a la vez de directo e indirecto: je te remercie, tu me prêtes.
+> 9: Orden con dos pronombres: me / te / nous / vous van antes que le / la / les: je te la prête.
+? Je ne les trouve pas. | No las encuentro.
+? Il nous a prêté sa voiture. | Nos prestó su coche.
+? Tu me la donnes ? | ¿Me la das?
+
+## B1-3 · Il faut que tu viennes ! · fiesta
+@ Mélanie=f Grégoire=m
+Mélanie: Samedi, c'est le mariage de ma sœur. Il faut que tu viennes ! | El sábado es la boda de mi hermana. ¡Tienes que venir!
+Grégoire: Je voudrais bien, mais il faut que je finisse un rapport. | Me gustaría, pero tengo que terminar un informe.
+Mélanie: Tu peux le faire dimanche ! Ma sœur veut que tous mes amis soient là. | ¡Puedes hacerlo el domingo! Mi hermana quiere que todos mis amigos estén allí.
+Grégoire: Bon, d'accord. Qu'est-ce qu'il faut que je mette ? | Bueno, de acuerdo. ¿Qué tengo que ponerme?
+Mélanie: Un costume. Et il faut que tu sois à la mairie à quinze heures. | Un traje. Y tienes que estar en el ayuntamiento a las tres.
+Grégoire: Je voudrais que tu m'envoies l'adresse. | Me gustaría que me enviaras la dirección.
+Mélanie: Je te l'envoie tout de suite. J'aimerais aussi que tu fasses un petit discours… | Te la envío ahora mismo. También me gustaría que hicieras un pequeño discurso…
+Grégoire: Un discours ? Il faut que j'y réfléchisse ! | ¿Un discurso? ¡Tengo que pensármelo!
+> 1,2,5: «Il faut que» + subjuntivo = hay que / tengo que. Subjuntivos irregulares: venir → vienne, être → sois, faire → fasse.
+> 3,6,7: Tras «vouloir que», «aimer que», «je voudrais que» se usa el subjuntivo, como en español.
+> 6,7: Ojo: donde el español pone imperfecto de subjuntivo (enviaras), el francés hablado usa el presente: que tu m'envoies.
+? Il faut que tu partes. | Tienes que irte.
+? Je veux que vous soyez à l'heure. | Quiero que lleguéis puntuales.
+? Il faut que je fasse les courses. | Tengo que hacer la compra.
+
+## B1-3 · Avant l'examen · escuela
+@ Professeure=f Élève=m
+Élève: Madame, qu'est-ce qu'il faut que j'étudie pour l'examen ? | Profesora, ¿qué tengo que estudiar para el examen?
+Professeure: Il faut que tu revoies les chapitres quatre à sept. | Tienes que repasar los capítulos cuatro a siete.
+Élève: Et pour la rédaction, vous voulez qu'on écrive combien de mots ? | ¿Y para la redacción, cuántas palabras quiere que escribamos?
+Professeure: Environ trois cents. Je souhaite que vous preniez le temps de vous relire. | Unas trescientas. Deseo que os toméis el tiempo de releeros.
+Élève: J'ai peur de ne pas avoir le temps de tout faire. | Me da miedo no tener tiempo de hacerlo todo.
+Professeure: Il est important que tu dormes bien la veille. Ne panique pas. | Es importante que duermas bien la víspera. No te agobies.
+Élève: Il faut qu'on apporte un dictionnaire ? | ¿Tenemos que traer un diccionario?
+Professeure: Non, c'est interdit. Mais il faut que vous ayez deux stylos. | No, está prohibido. Pero hace falta que tengáis dos bolígrafos.
+> 2,4: Subjuntivo de verbos con dos raíces: voir → que je voie / que vous voyiez; prendre → que je prenne / que vous preniez.
+> 6: «Il est important que», «il est nécessaire que» también piden subjuntivo.
+> 5: Si el sujeto es el mismo, se usa el infinitivo: j'ai peur de ne pas avoir le temps (no «que je n'aie pas»).
+? Il est important que tu dormes. | Es importante que duermas.
+? Elle veut que nous écrivions. | Quiere que escribamos.
+? Il faut que vous ayez un stylo. | Hace falta que tengáis un bolígrafo.
+
+## B1-4 · Dans dix ans · trabajo
+@ Ludivine=f Kevin=m
+Ludivine: Comment tu imagines ta vie dans dix ans ? | ¿Cómo te imaginas tu vida dentro de diez años?
+Kevin: J'habiterai à la campagne et j'aurai un petit restaurant. | Viviré en el campo y tendré un pequeño restaurante.
+Ludivine: Un restaurant ! Tu feras la cuisine toi-même ? | ¡Un restaurante! ¿Cocinarás tú mismo?
+Kevin: Oui, et ma femme s'occupera des clients. Nous serons nos propres patrons. | Sí, y mi mujer se ocupará de los clientes. Seremos nuestros propios jefes.
+Ludivine: Ce sera beaucoup de travail. | Será mucho trabajo.
+Kevin: Je sais, mais je serai heureux. Et toi ? | Lo sé, pero seré feliz. ¿Y tú?
+Ludivine: Moi, je voyagerai. Je verrai l'Asie, l'Amérique du Sud… | Yo viajaré. Veré Asia, Sudamérica…
+Kevin: Tu viendras manger chez moi entre deux voyages ? | ¿Vendrás a comer a mi casa entre dos viajes?
+Ludivine: Promis ! Je t'apporterai des épices du monde entier. | ¡Prometido! Te traeré especias del mundo entero.
+> 2,7: Futuro simple = infinitivo + -ai, -as, -a, -ons, -ez, -ont: j'habiterai, je voyagerai.
+> 2,3,4,8: Raíces irregulares: avoir → aur-, faire → fer-, être → ser-, voir → verr-, venir → viendr-.
+> 1: «Dans dix ans» = dentro de diez años. «Il y a dix ans» = hace diez años.
+? Je serai médecin. | Seré médico.
+? Nous aurons une maison. | Tendremos una casa.
+? Tu viendras demain ? | ¿Vendrás mañana?
+
+## B1-4 · Les prévisions de la semaine · clima
+@ Présentatrice=f Gilles=m
+Présentatrice: Bonsoir. Demain, le soleil brillera sur tout le sud du pays. | Buenas noches. Mañana el sol brillará en todo el sur del país.
+Gilles: Et dans le nord, est-ce qu'il pleuvra ? | ¿Y en el norte, lloverá?
+Présentatrice: Oui, des averses tomberont en Normandie et le vent soufflera fort. | Sí, caerán chubascos en Normandía y el viento soplará fuerte.
+Gilles: Les températures baisseront ? | ¿Bajarán las temperaturas?
+Présentatrice: Légèrement. Il fera douze degrés à Lille et vingt-cinq à Marseille. | Ligeramente. Hará doce grados en Lille y veinticinco en Marsella.
+Gilles: Et pour le week-end ? Les gens voudront sortir. | ¿Y para el fin de semana? La gente querrá salir.
+Présentatrice: Bonne nouvelle : il fera beau partout. Vous pourrez aller à la plage ! | Buena noticia: hará buen tiempo en todas partes. ¡Podrán ir a la playa!
+Gilles: Quand saurons-nous s'il neigera en montagne ? | ¿Cuándo sabremos si nevará en la montaña?
+Présentatrice: Nous vous le dirons dans le bulletin de vendredi. | Se lo diremos en el boletín del viernes.
+> 2,8: Verbos del tiempo en futuro: pleuvoir → il pleuvra, neiger → il neigera, faire → il fera.
+> 6,7,8: Más raíces irregulares: vouloir → voudr-, pouvoir → pourr-, savoir → saur-.
+> 8: Tras «quand» con sentido futuro, el francés usa futuro (no subjuntivo como el español): quand il fera beau = cuando haga buen tiempo.
+? Il pleuvra demain. | Mañana lloverá.
+? Nous pourrons sortir. | Podremos salir.
+? Quand tu viendras, on ira au parc. | Cuando vengas, iremos al parque.
+
+## B1-5 · La maison où j'ai grandi · casa
+@ Inès=f Raphaël=m
+Raphaël: C'est quoi, cette photo ? | ¿Qué es esta foto?
+Inès: C'est la maison où j'ai grandi. Celle qui a les volets bleus. | Es la casa donde crecí. La que tiene las contraventanas azules.
+Raphaël: Elle est belle. Et la dame qui est devant ? | Es bonita. ¿Y la señora que está delante?
+Inès: C'est ma grand-mère, la personne que j'aimais le plus au monde. | Es mi abuela, la persona a la que más quería en el mundo.
+Raphaël: Et le jardin dont tu me parlais souvent ? | ¿Y el jardín del que me hablabas a menudo?
+Inès: Il est derrière. C'est l'endroit où je passais tous mes étés. | Está detrás. Es el sitio donde pasaba todos mis veranos.
+Raphaël: La maison appartient encore à ta famille ? | ¿La casa sigue siendo de tu familia?
+Inès: Non, c'est un couple dont les enfants sont mes amis qui l'a achetée. | No, la compró una pareja cuyos hijos son amigos míos.
+> 2,3: «Qui» es sujeto del verbo que sigue (la dame qui est devant); «que» es complemento directo (la personne que j'aimais).
+> 2,6: «Où» sirve para el lugar y también para el tiempo: le jour où je suis né.
+> 5,8: «Dont» sustituye a «de + nombre»: parler de quelque chose → le jardin dont tu parlais. También equivale a «cuyo».
+? C'est le livre que je lis. | Es el libro que leo.
+? Voici l'ami dont je t'ai parlé. | Aquí está el amigo del que te hablé.
+? C'est la ville où je suis né. | Es la ciudad donde nací.
+
+## B1-5 · Un collègue qui m'aide · trabajo
+@ Nathalie=f Stéphane=m
+Nathalie: Tu connais le nouveau, celui qui travaille au troisième étage ? | ¿Conoces al nuevo, el que trabaja en la tercera planta?
+Stéphane: Oui, c'est Mehdi. C'est un ingénieur que j'ai rencontré l'an dernier. | Sí, es Mehdi. Es un ingeniero al que conocí el año pasado.
+Nathalie: Il m'a aidée avec le projet dont je suis responsable. | Me ayudó con el proyecto del que soy responsable.
+Stéphane: C'est quelqu'un sur qui on peut compter. | Es alguien con quien se puede contar.
+Nathalie: Oui ! Et il a trouvé l'erreur que personne ne voyait. | ¡Sí! Y encontró el error que nadie veía.
+Stéphane: Ce qui m'impressionne, c'est sa patience. | Lo que me impresiona es su paciencia.
+Nathalie: Et ce dont il a besoin maintenant, c'est d'un bureau plus calme ! | ¡Y lo que necesita ahora es un despacho más tranquilo!
+Stéphane: Il y a la salle où on range les archives… | Está la sala donde guardamos los archivos…
+> 4: Tras una preposición, para personas se usa «qui»: sur qui, avec qui, pour qui.
+> 6,7: «Ce qui», «ce que», «ce dont» = lo que: ce qui m'impressionne (sujeto), ce dont il a besoin (avoir besoin de).
+> 1: «Celui qui / celle qui» = el que / la que.
+? C'est quelqu'un avec qui je travaille. | Es alguien con quien trabajo.
+? Ce qui me plaît, c'est le calme. | Lo que me gusta es la calma.
+? C'est ce dont j'ai besoin. | Es lo que necesito.
+
+## B1-6 · Tu en veux ? · comida
+@ Christine=f Fabien=m
+Fabien: Il reste du fromage ? | ¿Queda queso?
+Christine: Oui, il en reste un peu. Tu en veux ? | Sí, queda un poco. ¿Quieres?
+Fabien: Oui, j'en prends un morceau. Et du pain ? | Sí, cojo un trozo. ¿Y pan?
+Christine: Il n'y en a plus. Tu peux aller en acheter à la boulangerie ? | Ya no hay. ¿Puedes ir a comprar a la panadería?
+Fabien: J'y vais tout de suite. J'en achète combien ? | Voy ahora mismo. ¿Cuántos compro?
+Christine: Prends-en deux. Et passe à la pharmacie, j'y ai commandé des médicaments. | Coge dos. Y pasa por la farmacia, encargué allí unos medicamentos.
+Fabien: D'accord. Tu as besoin d'autre chose ? | De acuerdo. ¿Necesitas algo más?
+Christine: Non, je n'en ai pas besoin. Merci ! | No, no necesito nada más. ¡Gracias!
+> 2,3,4: «En» sustituye a un nombre con «du, de la, des» o con una cantidad: tu en veux ? / j'en achète deux.
+> 5,6: «Y» sustituye a un lugar (à, en, dans…): j'y vais = voy (allí).
+> 8: «En» también sustituye a «de + cosa»: avoir besoin de → j'en ai besoin.
+? J'en veux un peu. | Quiero un poco.
+? Nous y allons demain. | Vamos (allí) mañana.
+? Il n'y en a plus. | Ya no hay.
+
+## B1-6 · Tu penses à ton voyage ? · viaje
+@ Morgane=f Arthur=m
+Arthur: Tu penses encore à ton voyage au Maroc ? | ¿Sigues pensando en tu viaje a Marruecos?
+Morgane: J'y pense tous les jours ! J'y suis restée trois semaines. | ¡Pienso en él todos los días! Me quedé allí tres semanas.
+Arthur: Et tu as rapporté des souvenirs ? | ¿Y trajiste recuerdos?
+Morgane: J'en ai rapporté beaucoup : des tapis, des épices… | Traje muchos: alfombras, especias…
+Arthur: Tu as goûté le couscous traditionnel ? | ¿Probaste el cuscús tradicional?
+Morgane: J'en ai mangé presque tous les jours. Je m'en souviendrai toute ma vie ! | Comí casi todos los días. ¡Me acordaré toda la vida!
+Arthur: Tu comptes y retourner ? | ¿Piensas volver?
+Morgane: Oui, j'y retournerai l'année prochaine. Tu veux venir ? | Sí, volveré el año que viene. ¿Quieres venir?
+Arthur: Je n'en sais rien… Je vais y réfléchir ! | No sé… ¡Lo pensaré!
+> 1,2,9: «Y» sustituye a «à + cosa»: penser à → j'y pense; réfléchir à → je vais y réfléchir.
+> 6: «Se souvenir de» → je m'en souviens = me acuerdo (de ello).
+> 9: «Je n'en sais rien» = no tengo ni idea. Expresión fija muy frecuente.
+? J'y pense souvent. | Pienso en ello a menudo.
+? Je m'en souviens. | Me acuerdo.
+? Elle en a rapporté trois. | Trajo tres.
+
+#! ───────────── B2 ─────────────
+## B2-1 · Si je gagnais au loto… · ocio
+@ Valérie=f Jérôme=m
+Jérôme: Tu as joué au loto cette semaine ? | ¿Has jugado a la lotería esta semana?
+Valérie: Oui, comme toujours. Si je gagnais, j'arrêterais de travailler le jour même ! | Sí, como siempre. ¡Si ganara, dejaría de trabajar ese mismo día!
+Jérôme: Vraiment ? Moi, je continuerais, mais à mi-temps. | ¿De verdad? Yo seguiría, pero a media jornada.
+Valérie: Et qu'est-ce que tu ferais de tout cet argent ? | ¿Y qué harías con todo ese dinero?
+Jérôme: J'achèterais une maison pour mes parents et j'aiderais quelques associations. | Compraría una casa para mis padres y ayudaría a algunas asociaciones.
+Valérie: C'est généreux. Moi, si j'étais riche, je ferais le tour du monde en voilier. | Qué generoso. Yo, si fuera rica, daría la vuelta al mundo en velero.
+Jérôme: Tu n'aurais pas peur de t'ennuyer au bout d'un moment ? | ¿No te daría miedo aburrirte al cabo de un tiempo?
+Valérie: Pas du tout ! Et si je m'ennuyais, j'écrirais un livre sur mes aventures. | ¡En absoluto! Y si me aburriera, escribiría un libro sobre mis aventuras.
+Jérôme: À condition de gagner d'abord… | Siempre que ganes primero…
+> 2,6,8: Hipótesis: si + imparfait → conditionnel. Donde el español usa imperfecto de subjuntivo (si ganara), el francés usa imperfecto de indicativo (si je gagnais).
+> 2,5: Condicional = raíz del futuro + terminaciones del imperfecto: j'arrêterais, je ferais, j'aurais.
+> 9: «À condition de» + infinitivo = siempre que, a condición de.
+? Si j'avais le temps, je voyagerais. | Si tuviera tiempo, viajaría.
+? Qu'est-ce que tu ferais à ma place ? | ¿Qué harías en mi lugar?
+? S'il faisait beau, nous irions à la plage. | Si hiciera bueno, iríamos a la playa.
+
+## B2-1 · Et si on déménageait ? · casa
+@ Isabelle=f Damien=m
+Isabelle: Et si on déménageait à Bordeaux ? | ¿Y si nos mudáramos a Burdeos?
+Damien: À Bordeaux ? Qu'est-ce qui te donne cette idée ? | ¿A Burdeos? ¿De dónde sacas esa idea?
+Isabelle: On aurait un appartement plus grand pour le même prix, et les enfants auraient un jardin. | Tendríamos un piso más grande por el mismo precio, y los niños tendrían jardín.
+Damien: Oui, mais je devrais changer de travail. | Sí, pero yo tendría que cambiar de trabajo.
+Isabelle: Pas forcément. Si ton entreprise acceptait le télétravail, tu pourrais garder ton poste. | No necesariamente. Si tu empresa aceptara el teletrabajo, podrías mantener tu puesto.
+Damien: Je pourrais en parler à ma directrice, c'est vrai. | Podría hablarlo con mi directora, es verdad.
+Isabelle: Et nous serions plus près de la mer. | Y estaríamos más cerca del mar.
+Damien: Tu sais quoi ? Si elle disait oui, je serais prêt à essayer. | ¿Sabes qué? Si ella dijera que sí, estaría dispuesto a intentarlo.
+> 1: «Et si on + imparfait ?» sirve para proponer algo: et si on allait au cinéma ? = ¿y si fuéramos al cine?
+> 4,6: «Devoir» y «pouvoir» en condicional suavizan: je devrais (debería), je pourrais (podría).
+> 5,8: La frase con «si» puede ir delante o detrás: tu pourrais… si ton entreprise acceptait…
+? Et si on partait ce week-end ? | ¿Y si nos fuéramos este fin de semana?
+? Tu pourrais m'aider ? | ¿Podrías ayudarme?
+? Si elle venait, je serais content. | Si viniera, estaría contento.
+
+## B2-2 · J'aurais dû t'écouter · amistad
+@ Céline=f Lucas=m
+Lucas: Je n'ai pas eu le poste. J'aurais dû mieux préparer l'entretien. | No me dieron el puesto. Tendría que haber preparado mejor la entrevista.
+Céline: Je te l'avais dit… Tu aurais pu t'entraîner avec moi. | Te lo dije… Podrías haber practicado conmigo.
+Lucas: Je sais. Si je t'avais écoutée, j'aurais été moins stressé. | Lo sé. Si te hubiera hecho caso, habría estado menos nervioso.
+Céline: Qu'est-ce qui s'est mal passé exactement ? | ¿Qué salió mal exactamente?
+Lucas: Ils m'ont posé des questions techniques. Si j'avais révisé, j'aurais su répondre. | Me hicieron preguntas técnicas. Si hubiera repasado, habría sabido contestar.
+Céline: Ne te torture pas. Tout le monde aurait été nerveux. | No te tortures. Cualquiera habría estado nervioso.
+Lucas: Tu as raison. Mais j'aurais tellement aimé ce travail… | Tienes razón. Pero me habría gustado tanto ese trabajo…
+Céline: La prochaine fois, on se prépare ensemble. D'accord ? | La próxima vez nos preparamos juntos. ¿De acuerdo?
+> 1,2: «J'aurais dû» = tendría que haber / debería haber; «tu aurais pu» = podrías haber. Sirven para lamentar o reprochar.
+> 3,5: Irreal del pasado: si + plus-que-parfait → conditionnel passé: si j'avais révisé, j'aurais su.
+> 7: «J'aurais aimé» = me habría gustado. Expresa un deseo que no se cumplió.
+? J'aurais dû partir plus tôt. | Tendría que haberme ido antes.
+? Si j'avais su, je serais venu. | Si lo hubiera sabido, habría venido.
+? Tu aurais pu me prévenir. | Podrías haberme avisado.
+
+## B2-2 · Le train manqué · transporte
+@ Agnès=f Vincent=m
+Vincent: Alors, ce mariage à Lyon ? | ¿Y qué tal la boda en Lyon?
+Agnès: Je n'y suis jamais arrivée ! J'ai raté le train de onze heures. | ¡Nunca llegué! Perdí el tren de las once.
+Vincent: Comment c'est possible ? | ¿Cómo es posible?
+Agnès: Le réveil n'a pas sonné. Si je l'avais vérifié la veille, ça ne serait pas arrivé. | El despertador no sonó. Si lo hubiera comprobado la víspera, no habría pasado.
+Vincent: Tu aurais pu prendre le suivant. | Podrías haber cogido el siguiente.
+Agnès: Il était complet. J'aurais dû réserver une place sur deux trains. | Estaba lleno. Debería haber reservado plaza en dos trenes.
+Vincent: Et la mariée, elle l'a mal pris ? | ¿Y la novia se lo tomó mal?
+Agnès: Elle aurait préféré que je sois là, évidemment. Je lui ai envoyé des fleurs. | Habría preferido que estuviera allí, evidentemente. Le mandé flores.
+Vincent: À ta place, j'aurais pris une voiture de location ! | ¡Yo en tu lugar habría alquilado un coche!
+> 4: Verbos con «être» en el condicional pasado: ça ne serait pas arrivé, je serais venu.
+> 8: «Elle aurait préféré que» + subjuntivo: el francés hablado usa el subjuntivo presente o pasado, nunca el imperfecto.
+> 9: «À ta place» = en tu lugar. Muy útil para dar consejos sobre el pasado.
+? Ça ne serait pas arrivé. | No habría pasado.
+? À ta place, j'aurais refusé. | En tu lugar, habría dicho que no.
+? Nous aurions dû réserver. | Deberíamos haber reservado.
+
+## B2-3 · Je ne pense pas que ce soit une bonne idée · debate
+@ Corinne=f Frédéric=m
+Frédéric: La mairie veut fermer le centre-ville aux voitures. Je trouve ça génial. | El ayuntamiento quiere cerrar el centro a los coches. Me parece genial.
+Corinne: Moi, je ne pense pas que ce soit une bonne idée. | Yo no creo que sea buena idea.
+Frédéric: Pourquoi ? Je crois que l'air sera plus pur. | ¿Por qué? Creo que el aire será más limpio.
+Corinne: Peut-être, mais je doute que les commerçants soient d'accord. Ils vont perdre des clients. | Quizá, pero dudo que los comerciantes estén de acuerdo. Van a perder clientes.
+Frédéric: Je ne suis pas sûr qu'ils perdent tant que ça. Les piétons achètent davantage. | No estoy seguro de que pierdan tanto. Los peatones compran más.
+Corinne: Il est possible que tu aies raison, mais il faudrait des études sérieuses. | Es posible que tengas razón, pero harían falta estudios serios.
+Frédéric: Il y en a ! Strasbourg l'a fait il y a des années. | ¡Los hay! Estrasburgo lo hizo hace años.
+Corinne: Bon, je ne nie pas que ça puisse marcher. Mais il faut que ce soit progressif. | Bueno, no niego que pueda funcionar. Pero tiene que ser progresivo.
+> 2,3: «Je pense que / je crois que» + indicativo; en negativo, «je ne pense pas que / je ne crois pas que» + subjuntivo. Igual que en español.
+> 4,5: La duda y la incertidumbre piden subjuntivo: je doute que, je ne suis pas sûr que.
+> 6,8: «Il est possible que», «je ne nie pas que» + subjuntivo: que tu aies, que ça puisse.
+? Je ne crois pas qu'il vienne. | No creo que venga.
+? Je doute que ce soit vrai. | Dudo que sea verdad.
+? Il est possible qu'elle ait raison. | Es posible que tenga razón.
+
+## B2-3 · Un film qui divise · cultura
+@ Aurélie=f Sébastien=m
+Sébastien: Tu as vu le dernier film de Chabrol fils ? Tout le monde en parle. | ¿Has visto la última película de Chabrol hijo? Todo el mundo habla de ella.
+Aurélie: Oui. Franchement, je ne trouve pas qu'il mérite tant de prix. | Sí. Francamente, no me parece que merezca tantos premios.
+Sébastien: Ah bon ? Moi, j'ai trouvé que les acteurs étaient excellents. | ¿Ah, sí? A mí los actores me parecieron excelentes.
+Aurélie: Je ne dis pas qu'ils soient mauvais, mais le scénario est faible. | No digo que sean malos, pero el guion es flojo.
+Sébastien: Il me semble que c'est justement un film d'ambiance, pas d'intrigue. | Me parece que es precisamente una película de ambiente, no de trama.
+Aurélie: Admettons. Mais je doute que le public le comprenne. | Admitámoslo. Pero dudo que el público la entienda.
+Sébastien: Ça, c'est un autre débat. Il est rare qu'un film d'auteur ait autant de succès. | Ese es otro debate. Es raro que una película de autor tenga tanto éxito.
+Aurélie: On n'est pas d'accord, mais au moins on en discute ! | No estamos de acuerdo, ¡pero al menos lo discutimos!
+> 2,4: «Je ne trouve pas que», «je ne dis pas que» + subjuntivo: qu'il mérite, qu'ils soient.
+> 5: «Il me semble que» + indicativo (opinión afirmativa); «il semble que» suele llevar subjuntivo.
+> 6: «Admettons» = admitámoslo, supongamos. Sirve para conceder un punto antes de objetar.
+? Je ne trouve pas qu'il soit drôle. | No me parece que sea gracioso.
+? Il me semble que tu as raison. | Me parece que tienes razón.
+? Il est rare qu'elle se trompe. | Es raro que se equivoque.
+
+## B2-4 · Un tableau a été volé · noticias
+@ Journaliste=f Commissaire=m
+Journaliste: Commissaire, que s'est-il passé cette nuit au musée ? | Comisario, ¿qué ocurrió anoche en el museo?
+Commissaire: Un tableau de Monet a été volé vers trois heures du matin. | Un cuadro de Monet fue robado hacia las tres de la madrugada.
+Journaliste: Comment les voleurs sont-ils entrés ? | ¿Cómo entraron los ladrones?
+Commissaire: Une fenêtre du premier étage a été forcée. Les alarmes avaient été désactivées. | Forzaron una ventana del primer piso. Las alarmas habían sido desactivadas.
+Journaliste: Des suspects ont-ils été arrêtés ? | ¿Se ha detenido a algún sospechoso?
+Commissaire: Deux personnes sont actuellement interrogées par nos services. | Nuestros servicios están interrogando actualmente a dos personas.
+Journaliste: Le tableau sera-t-il retrouvé ? | ¿Se recuperará el cuadro?
+Commissaire: Toutes les frontières ont été prévenues. Il sera retrouvé, j'en suis convaincu. | Se ha avisado a todas las fronteras. Será recuperado, estoy convencido.
+> 2,4: Voz pasiva: «être» en el tiempo que se quiera + participio concordado: a été volé, ont été prévenues.
+> 6: El agente se introduce con «par»: interrogées par nos services.
+> 4,5: En español se prefiere a menudo la pasiva refleja («se forzó», «se ha detenido»); en francés la pasiva con «être» es más frecuente en la prensa.
+? La fenêtre a été forcée. | La ventana fue forzada.
+? Le voleur a été arrêté par la police. | El ladrón fue detenido por la policía.
+? Le musée sera fermé demain. | El museo estará cerrado mañana.
+
+## B2-4 · La nouvelle bibliothèque · ciudad
+@ Maire=f Habitant=m
+Habitant: Madame la maire, quand la bibliothèque sera-t-elle inaugurée ? | Señora alcaldesa, ¿cuándo se inaugurará la biblioteca?
+Maire: Elle sera ouverte au public le premier septembre. | Se abrirá al público el uno de septiembre.
+Habitant: Par qui le bâtiment a-t-il été conçu ? | ¿Quién diseñó el edificio?
+Maire: Il a été dessiné par une architecte de la région. | Lo diseñó una arquitecta de la región.
+Habitant: Et le projet a été financé comment ? | ¿Y cómo se financió el proyecto?
+Maire: Il a été payé en partie par l'État et en partie par la commune. | Lo pagó en parte el Estado y en parte el municipio.
+Habitant: On dit que les travaux ont été retardés. | Dicen que las obras se retrasaron.
+Maire: C'est exact. On a découvert des vestiges romains sous le chantier. | Es cierto. Se descubrieron restos romanos bajo la obra.
+> 1,3: En las preguntas formales, el sujeto se repite con un pronombre invertido: quand la bibliothèque sera-t-elle… ? La «t» evita el choque de vocales.
+> 4,6: «Par» introduce al agente; «de» se usa con verbos de sentimiento o estado: il est aimé de tous.
+> 7,8: «On» + voz activa es la alternativa más frecuente a la pasiva: on a découvert = se descubrieron.
+? Le pont a été construit en 1900. | El puente se construyó en 1900.
+? On a fermé la route. | Cerraron la carretera.
+? Ce livre a été écrit par une femme. | Este libro lo escribió una mujer.
+
+## B2-5 · Il m'a dit qu'il viendrait · trabajo
+@ Assistante=f Directeur=m
+Directeur: Vous avez eu des nouvelles de M. Garnier ? | ¿Ha tenido noticias del Sr. Garnier?
+Assistante: Oui, il a appelé ce matin. Il m'a dit qu'il serait en retard. | Sí, llamó esta mañana. Me dijo que llegaría tarde.
+Directeur: Il a précisé pourquoi ? | ¿Precisó por qué?
+Assistante: Il a expliqué que son vol avait été annulé et qu'il prendrait le train. | Explicó que su vuelo había sido cancelado y que cogería el tren.
+Directeur: Il vous a demandé de déplacer la réunion ? | ¿Le pidió que cambiara la reunión?
+Assistante: Il m'a demandé si nous pouvions la commencer à quinze heures. | Me preguntó si podíamos empezarla a las tres.
+Directeur: Et vous lui avez répondu quoi ? | ¿Y qué le contestó?
+Assistante: Je lui ai dit que je devais d'abord vous consulter. | Le dije que primero tenía que consultarle a usted.
+Directeur: Rappelez-le et dites-lui que c'est d'accord. | Llámele y dígale que de acuerdo.
+> 2,4: En estilo indirecto en pasado, los tiempos retroceden: futur → conditionnel (il viendra → il viendrait), passé composé → plus-que-parfait.
+> 6: Las preguntas sí/no se introducen con «si»: il m'a demandé si nous pouvions…
+> 5: «Demander de» + infinitivo para transmitir una orden: il m'a demandé de déplacer la réunion.
+? Elle m'a dit qu'elle viendrait. | Me dijo que vendría.
+? Il m'a demandé si j'étais libre. | Me preguntó si estaba libre.
+? Ils ont expliqué que le vol avait été annulé. | Explicaron que el vuelo había sido cancelado.
+
+## B2-5 · Ce que le voisin a raconté · amistad
+@ Colette=f Didier=m
+Colette: Tu sais ce que m'a raconté le voisin du dessus ? | ¿Sabes lo que me contó el vecino de arriba?
+Didier: Non, quoi ? | No, ¿qué?
+Colette: Il m'a dit qu'il avait gagné un concours de cuisine à la télévision ! | ¡Me dijo que había ganado un concurso de cocina en la tele!
+Didier: Sans blague ! Il t'a dit ce qu'il avait préparé ? | ¡No me digas! ¿Te dijo lo que había preparado?
+Colette: Il m'a expliqué qu'il avait fait un plat de sa grand-mère. | Me explicó que había hecho un plato de su abuela.
+Didier: Et il t'a demandé de garder le secret ? | ¿Y te pidió que guardaras el secreto?
+Colette: Au contraire ! Il m'a dit de le répéter à tout le monde, que l'émission passerait samedi. | ¡Al contrario! Me dijo que se lo contara a todo el mundo, que el programa se emitiría el sábado.
+Didier: Alors je regarderai. Il m'avait dit qu'il ne savait même pas faire cuire un œuf ! | Entonces lo veré. ¡A mí me había dicho que no sabía ni freír un huevo!
+> 1,4: «Ce que» introduce preguntas indirectas: qu'est-ce que… ? → il m'a dit ce que…
+> 7: Una orden en estilo indirecto: dire de + infinitivo: il m'a dit de le répéter = me dijo que lo repitiera.
+> 4: «Sans blague !» = ¡no me digas!, ¡en serio! Expresión coloquial de sorpresa.
+? Il m'a dit de partir. | Me dijo que me fuera.
+? Je ne sais pas ce qu'il veut. | No sé lo que quiere.
+? Elle a dit qu'elle avait fini. | Dijo que había terminado.
+
+## B2-6 · Le télétravail, pour ou contre ? · debate
+@ Modératrice=f Invité=m
+Modératrice: Le télétravail est-il une bonne chose pour les entreprises ? | ¿El teletrabajo es algo bueno para las empresas?
+Invité: Oui, car il réduit les coûts et améliore la qualité de vie des salariés. | Sí, porque reduce los costes y mejora la calidad de vida de los empleados.
+Modératrice: Pourtant, certains managers craignent une baisse de productivité. | Sin embargo, algunos jefes temen un descenso de la productividad.
+Invité: Bien que cette crainte soit compréhensible, les études montrent le contraire. | Aunque ese temor sea comprensible, los estudios muestran lo contrario.
+Modératrice: Et l'isolement ? Beaucoup de gens se sentent seuls. | ¿Y el aislamiento? Mucha gente se siente sola.
+Invité: C'est vrai. C'est pourquoi je défends un modèle hybride, puisque chacun y trouve son compte. | Es cierto. Por eso defiendo un modelo híbrido, ya que todos salen ganando.
+Modératrice: Malgré ces avantages, beaucoup d'entreprises reviennent au bureau. | A pesar de esas ventajas, muchas empresas vuelven a la oficina.
+Invité: En effet, mais c'est souvent par habitude plutôt que par nécessité. | En efecto, pero a menudo es por costumbre más que por necesidad.
+> 2,6: Causa: car (porque, más formal y siempre en medio de la frase), puisque (ya que, causa conocida), c'est pourquoi (por eso).
+> 3,4,7: Concesión: pourtant (sin embargo), bien que + subjuntivo (aunque), malgré + nombre (a pesar de).
+> 6: «Y trouver son compte» = salir ganando, encontrar ventaja en algo.
+? Bien qu'il soit tard, je continue. | Aunque sea tarde, sigo.
+? Malgré la pluie, nous sommes sortis. | A pesar de la lluvia, salimos.
+? Je reste, car j'ai du travail. | Me quedo, porque tengo trabajo.
+
+## B2-6 · Faut-il interdire les voitures ? · medioambiente
+@ Écologiste=f Chauffeur=m
+Écologiste: Les voitures polluent énormément ; c'est pourquoi il faudrait les limiter en ville. | Los coches contaminan muchísimo; por eso habría que limitarlos en la ciudad.
+Chauffeur: Je comprends, mais je suis chauffeur de taxi. Sans voiture, je n'ai pas de travail ! | Lo entiendo, pero soy taxista. ¡Sin coche, no tengo trabajo!
+Écologiste: Il ne s'agit pas de supprimer votre métier, puisque les taxis seraient autorisés. | No se trata de suprimir su oficio, ya que los taxis estarían autorizados.
+Chauffeur: Même si c'est le cas, les clients auraient moins de raisons de venir au centre. | Aun así, los clientes tendrían menos razones para venir al centro.
+Écologiste: Au contraire ! Grâce à la réduction du trafic, vous circuleriez plus vite. | ¡Al contrario! Gracias a la reducción del tráfico, circularía más rápido.
+Chauffeur: Admettons. Néanmoins, les livreurs et les artisans auraient de vrais problèmes. | Admitámoslo. No obstante, los repartidores y los artesanos tendrían verdaderos problemas.
+Écologiste: À cause de cela, on prévoit des horaires de livraison spécifiques. | Por eso se prevén horarios de reparto específicos.
+Chauffeur: Si c'est bien organisé, je ne m'y opposerai pas. | Si está bien organizado, no me opondré.
+> 5,7: «Grâce à» introduce una causa positiva; «à cause de», una causa negativa o neutra.
+> 4: «Même si» + indicativo = aunque, incluso si. A diferencia de «bien que», no lleva subjuntivo.
+> 6: «Néanmoins» = no obstante. Registro más culto que «pourtant» o «mais».
+? Grâce à toi, j'ai réussi. | Gracias a ti, lo conseguí.
+? Même s'il pleut, je viendrai. | Aunque llueva, vendré.
+? Le train est en retard à cause de la neige. | El tren lleva retraso por la nieve.
+
+#! ───────────── C1 ─────────────
+## C1-1 · En marchant le long de la Seine · ciudad
+@ Bérénice=f Augustin=m
+Augustin: Tu viens au bureau à pied, maintenant ? | ¿Ahora vienes a la oficina a pie?
+Bérénice: Oui, en marchant le long de la Seine. Ça me prend quarante minutes. | Sí, caminando junto al Sena. Me lleva cuarenta minutos.
+Augustin: C'est long ! Tu ne perds pas de temps ? | ¡Es mucho! ¿No pierdes el tiempo?
+Bérénice: Au contraire. En marchant, je réfléchis à mes dossiers et j'arrive l'esprit clair. | Al contrario. Mientras camino, pienso en mis asuntos y llego con la mente despejada.
+Augustin: Moi, ayant deux enfants à déposer à l'école, je n'ai guère le choix : c'est la voiture. | Yo, como tengo dos hijos que dejar en el colegio, apenas tengo elección: es el coche.
+Bérénice: Je comprends. Mais tu pourrais essayer le vélo en les emmenant le matin. | Lo entiendo. Pero podrías probar la bici llevándolos por la mañana.
+Augustin: Les rues étant ce qu'elles sont, je n'oserais pas. | Estando las calles como están, no me atrevería.
+Bérénice: C'est en essayant qu'on prend confiance ! Il y a des pistes cyclables partout désormais. | ¡Probando es como se coge confianza! Ahora hay carriles bici por todas partes.
+Augustin: Soit. N'ayant rien à perdre, je tenterai l'expérience un samedi. | De acuerdo. Como no tengo nada que perder, lo probaré un sábado.
+> 2,4,6: El gerundio (en + participio presente) expresa simultaneidad o manera: en marchant = caminando, mientras camino.
+> 5,7,9: El participio presente sin «en» expresa causa, sobre todo por escrito: ayant deux enfants = como tengo dos hijos.
+> 8: «C'est en… que» destaca el medio: c'est en forgeant qu'on devient forgeron (la práctica hace al maestro).
+? En lisant, on apprend beaucoup. | Leyendo, se aprende mucho.
+? N'ayant pas de voiture, il prend le bus. | Como no tiene coche, coge el autobús.
+? Elle chante en cuisinant. | Canta mientras cocina.
+
+## C1-1 · Le rapport annuel · negocios
+@ Directrice=f Analyste=m
+Directrice: Avez-vous relu le rapport annuel avant de l'envoyer au conseil ? | ¿Ha releído el informe anual antes de enviarlo al consejo?
+Analyste: Oui. Les chiffres concernant le dernier trimestre ont été vérifiés deux fois. | Sí. Las cifras relativas al último trimestre se han verificado dos veces.
+Directrice: Bien. Le chapitre traitant des investissements me semble un peu dense. | Bien. El capítulo que trata de las inversiones me parece algo denso.
+Analyste: J'ai essayé de le simplifier en ajoutant des graphiques. | He intentado simplificarlo añadiendo gráficos.
+Directrice: Très bonne idée. Et la partie portant sur les risques ? | Muy buena idea. ¿Y la parte relativa a los riesgos?
+Analyste: Ayant consulté le service juridique, j'ai reformulé deux paragraphes. | Tras consultar con el servicio jurídico, he reformulado dos párrafos.
+Directrice: Parfait. Le marché évoluant très vite, il faudra mettre ces données à jour en juin. | Perfecto. Como el mercado evoluciona muy rápido, habrá que actualizar estos datos en junio.
+Analyste: C'est noté. Je l'inscris dans le calendrier en vous envoyant la version finale. | Anotado. Lo apunto en el calendario al enviarle la versión final.
+> 2,3,5: El participio presente equivale a una relativa en el registro escrito: le chapitre traitant de = le chapitre qui traite de.
+> 6: «Ayant + participio» marca una acción anterior: ayant consulté = después de haber consultado.
+> 7: Construcción absoluta: le marché évoluant très vite = como el mercado evoluciona muy rápido.
+? Les documents concernant ce projet sont prêts. | Los documentos relativos a este proyecto están listos.
+? Ayant fini, il est parti. | Tras terminar, se fue.
+? Le temps pressant, nous avons décidé vite. | Como el tiempo apremiaba, decidimos rápido.
+
+## C1-2 · C'est elle qui a tout organisé · trabajo
+@ Responsable=f Collègue=m
+Collègue: Quel séminaire réussi ! C'est toi qui l'as organisé ? | ¡Qué seminario tan logrado! ¿Lo has organizado tú?
+Responsable: Non, ce n'est pas moi. C'est Juliette qui s'est occupée de tout. | No, no he sido yo. Ha sido Juliette quien se ha ocupado de todo.
+Collègue: Juliette ? La stagiaire ? | ¿Juliette? ¿La becaria?
+Responsable: Exactement. Ce que j'apprécie chez elle, c'est son sens du détail. | Exacto. Lo que aprecio de ella es su atención al detalle.
+Collègue: Et le conférencier, c'est elle qui l'a trouvé aussi ? | ¿Y el conferenciante, también lo encontró ella?
+Responsable: Oui. C'est grâce à son réseau que nous avons pu l'inviter. | Sí. Fue gracias a sus contactos como pudimos invitarlo.
+Collègue: Ce qui m'étonne, c'est qu'elle n'ait que vingt-deux ans ! | ¡Lo que me sorprende es que solo tenga veintidós años!
+Responsable: L'âge, ce n'est pas ce qui compte. Ce qui compte, c'est l'engagement. | La edad no es lo que cuenta. Lo que cuenta es el compromiso.
+Collègue: Il faudrait lui proposer un contrat, alors. | Entonces habría que ofrecerle un contrato.
+> 1,2,5: «C'est… qui» destaca el sujeto; «c'est… que», cualquier otro elemento: c'est grâce à son réseau que…
+> 4,7,8: «Ce que / ce qui…, c'est…» pone de relieve una idea: ce que j'apprécie, c'est son sens du détail.
+> 8: Dislocación: se adelanta el tema y se retoma con un pronombre: l'âge, ce n'est pas ce qui compte.
+? C'est lui qui a gagné. | Es él quien ganó.
+? C'est demain que nous partons. | Es mañana cuando nos vamos.
+? Ce qui me plaît, c'est sa franchise. | Lo que me gusta es su franqueza.
+
+## C1-2 · Cette ville, je l'adore · viaje
+@ Guide=f Touriste=m
+Guide: Alors, Marseille, vous en pensez quoi ? | Entonces, Marsella, ¿qué le parece?
+Touriste: Marseille, je l'adore ! Ce qui me frappe, c'est la lumière. | ¡Marsella me encanta! Lo que me llama la atención es la luz.
+Guide: La lumière, tous les peintres en parlent. Cézanne, lui, ne jurait que par elle. | La luz, todos los pintores hablan de ella. Cézanne, por su parte, solo juraba por ella.
+Touriste: Et le Vieux-Port, c'est là que tout a commencé ? | ¿Y el Puerto Viejo, fue allí donde todo empezó?
+Guide: Oui, c'est ici que les Grecs ont fondé la ville, il y a vingt-six siècles. | Sí, fue aquí donde los griegos fundaron la ciudad, hace veintiséis siglos.
+Touriste: Moi, ce que j'aimerais voir, c'est Notre-Dame-de-la-Garde. | Yo lo que me gustaría ver es Notre-Dame-de-la-Garde.
+Guide: La « Bonne Mère », les Marseillais l'appellent comme ça. On y monte demain. | La «Buena Madre», así la llaman los marselleses. Subimos mañana.
+Touriste: La bouillabaisse, on la goûte ce soir ? | La bullabesa, ¿la probamos esta noche?
+Guide: Évidemment ! Venir ici sans en manger, ce serait un crime ! | ¡Por supuesto! ¡Venir aquí sin comerla sería un crimen!
+> 2,7,8: En la lengua oral, el francés adelanta el tema y lo retoma con un pronombre: Marseille, je l'adore.
+> 3: «Lui» tónico refuerza el sujeto y marca contraste: Cézanne, lui, ne jurait que par elle.
+> 4,5: «C'est là que / c'est ici que» destaca un lugar.
+? Ce film, je l'ai vu trois fois. | Esa película la he visto tres veces.
+? C'est ici que je suis né. | Es aquí donde nací.
+? Moi, je préfère la mer. | Yo prefiero el mar.
+
+## C1-3 · Avant que tu partes · familia
+@ Mère=f Fils=m
+Mère: Avant que tu partes en Erasmus, il faut qu'on parle de quelques détails. | Antes de que te vayas de Erasmus, tenemos que hablar de algunos detalles.
+Fils: Je t'écoute, mais fais vite : je dois finir ma valise avant que le taxi arrive. | Te escucho, pero rápido: tengo que acabar la maleta antes de que llegue el taxi.
+Mère: Je t'ai versé de l'argent pour que tu puisses payer ton premier loyer. | Te he ingresado dinero para que puedas pagar tu primer alquiler.
+Fils: Merci, maman. Je te rembourserai dès que je trouverai un petit boulot. | Gracias, mamá. Te lo devolveré en cuanto encuentre un trabajillo.
+Mère: Pas question. En revanche, appelle-nous une fois par semaine, à moins que tu sois trop occupé. | Ni hablar. En cambio, llámanos una vez a la semana, a no ser que estés muy ocupado.
+Fils: Promis. Et je vous enverrai des photos jusqu'à ce que vous en ayez assez ! | Prometido. ¡Y os mandaré fotos hasta que os harteis!
+Mère: Ça n'arrivera jamais. Pars tranquille, pourvu que tu sois prudent. | Eso nunca pasará. Vete tranquilo, con tal de que seas prudente.
+Fils: Je le serai. Et ne pleure pas avant que je sois parti ! | Lo seré. ¡Y no llores antes de que me haya ido!
+> 1,2,8: «Avant que» + subjuntivo (como en español). Si el sujeto es el mismo, «avant de» + infinitivo: avant de partir.
+> 3,5,6,7: También piden subjuntivo: pour que (para que), à moins que (a no ser que), jusqu'à ce que (hasta que), pourvu que (con tal de que).
+> 4: Pero «dès que», «quand» y «après que» van con indicativo (futuro si la acción es futura): dès que je trouverai.
+? Je pars avant qu'il pleuve. | Me voy antes de que llueva.
+? Je t'explique pour que tu comprennes. | Te lo explico para que lo entiendas.
+? Attends jusqu'à ce qu'il revienne. | Espera hasta que vuelva.
+
+## C1-3 · Le chantier de la cuisine · casa
+@ Propriétaire=f Artisan=m
+Propriétaire: Combien de temps faudra-t-il pour refaire la cuisine ? | ¿Cuánto tiempo hará falta para rehacer la cocina?
+Artisan: Trois semaines, à condition que les meubles soient livrés à temps. | Tres semanas, siempre que los muebles se entreguen a tiempo.
+Propriétaire: Et pendant les travaux, nous pourrons rester dans la maison ? | ¿Y durante las obras podremos quedarnos en la casa?
+Artisan: Oui, bien que ce soit un peu bruyant. Nous travaillerons de sorte que vous ayez toujours de l'eau. | Sí, aunque sea un poco ruidoso. Trabajaremos de modo que siempre tengan agua.
+Propriétaire: Il faudra que je sois là quand vous commencerez ? | ¿Tendré que estar cuando empiecen?
+Artisan: Seulement le premier jour, afin que nous validions ensemble les plans. | Solo el primer día, a fin de validar juntos los planos.
+Propriétaire: Et si le chantier prend du retard ? | ¿Y si la obra se retrasa?
+Artisan: Je vous préviendrai dès que je le saurai, sans que vous ayez besoin de m'appeler. | Le avisaré en cuanto lo sepa, sin que tenga necesidad de llamarme.
+> 2,6: «À condition que», «afin que» (= pour que, más formal) + subjuntivo.
+> 4: «De sorte que» + subjuntivo expresa finalidad; con indicativo, consecuencia: il a crié de sorte que tout le monde l'a entendu.
+> 8: «Sans que» + subjuntivo = sin que. Si el sujeto es el mismo: «sans» + infinitivo.
+? Je viendrai à condition que tu m'invites. | Vendré con tal de que me invites.
+? Parle fort afin qu'on t'entende. | Habla alto para que te oigan.
+? Il est parti sans que je le voie. | Se fue sin que lo viera.
+
+## C1-4 · Il était une fois un meunier · libros
+@ Conteuse=f Enfant=m
+Enfant: Raconte-moi une histoire, s'il te plaît ! | ¡Cuéntame un cuento, por favor!
+Conteuse: Il était une fois un vieux meunier qui vivait au bord d'une rivière. | Érase una vez un viejo molinero que vivía a orillas de un río.
+Enfant: Il était gentil ? | ¿Era bueno?
+Conteuse: Très gentil, mais très pauvre. Un matin, il trouva une bourse pleine d'or devant sa porte. | Muy bueno, pero muy pobre. Una mañana encontró una bolsa llena de oro delante de su puerta.
+Enfant: Il la garda ? | ¿Se la quedó?
+Conteuse: Non. Il partit aussitôt et marcha jusqu'au château pour la rendre au roi. | No. Partió enseguida y caminó hasta el castillo para devolvérsela al rey.
+Enfant: Et le roi, qu'est-ce qu'il fit ? | ¿Y el rey, qué hizo?
+Conteuse: Le roi fut si touché qu'il lui donna la moitié de son royaume. | El rey se conmovió tanto que le dio la mitad de su reino.
+Enfant: Et ils vécurent heureux ? | ¿Y vivieron felices?
+Conteuse: Ils vécurent heureux… et le meunier eut beaucoup d'enfants. | Vivieron felices… y el molinero tuvo muchos hijos.
+> 4,6,8: El passé simple es el tiempo del relato escrito y literario: il trouva, il partit, il donna. En la conversación se usa el passé composé.
+> 4,6: Terminaciones: verbos en -er → -a, -èrent (il trouva, ils trouvèrent); en -ir/-re → -it, -irent (il partit).
+> 8,9,10: Formas irregulares: être → il fut, avoir → il eut, vivre → ils vécurent, faire → il fit.
+? Il ouvrit la porte. | Abrió la puerta.
+? Elle fut très surprise. | Se quedó muy sorprendida.
+? Ils partirent à l'aube. | Partieron al alba.
+
+## C1-4 · Le roman de mon grand-père · historia
+@ Éditrice=f Écrivain=m
+Éditrice: J'ai lu votre manuscrit. Pourquoi avoir choisi le passé simple ? | He leído su manuscrito. ¿Por qué ha elegido el passé simple?
+Écrivain: Parce que l'histoire se passe en 1914. Je voulais un ton de chronique. | Porque la historia transcurre en 1914. Quería un tono de crónica.
+Éditrice: C'est réussi. « Le 3 août, mon grand-père quitta son village et rejoignit son régiment. » | Está logrado. «El 3 de agosto, mi abuelo dejó su pueblo y se incorporó a su regimiento.»
+Écrivain: Oui, ce passage m'a demandé des semaines. Il fallut tout vérifier dans les archives. | Sí, ese pasaje me llevó semanas. Hubo que comprobarlo todo en los archivos.
+Éditrice: Les dialogues, eux, sont au présent. C'est voulu ? | Los diálogos, en cambio, están en presente. ¿Es intencionado?
+Écrivain: Tout à fait. Le passé simple raconte ; les dialogues font vivre les personnages. | Totalmente. El passé simple narra; los diálogos dan vida a los personajes.
+Éditrice: Le chapitre où il revint blessé est bouleversant. | El capítulo en el que vuelve herido es conmovedor.
+Écrivain: C'est le seul épisode que ma grand-mère me raconta elle-même. | Es el único episodio que mi abuela me contó en persona.
+Éditrice: Nous publierons le livre au printemps. | Publicaremos el libro en primavera.
+> 1,6: Hoy el passé simple solo aparece por escrito (novelas, cuentos, historia). Hay que reconocerlo, pero casi nunca se usa al hablar.
+> 3,7: Verbos irregulares: rejoindre → il rejoignit, revenir → il revint, falloir → il fallut.
+> 4,8: Fíjate en la mezcla: el escritor habla en passé composé (m'a demandé) y cita su texto en passé simple.
+? Il quitta son village. | Dejó su pueblo.
+? Elle revint le lendemain. | Volvió al día siguiente.
+? Il fallut attendre. | Hubo que esperar.
+
+## C1-5 · Pourquoi l'usine a fermé · noticias
+@ Syndicaliste=f Reporter=m
+Reporter: Pourquoi l'usine de textile a-t-elle fermé, selon vous ? | ¿Por qué cerró la fábrica textil, según usted?
+Syndicaliste: Elle a fermé faute d'investissements. La direction n'a rien modernisé depuis vingt ans. | Cerró por falta de inversiones. La dirección no ha modernizado nada en veinte años.
+Reporter: La direction, elle, invoque la concurrence étrangère. | La dirección, por su parte, alega la competencia extranjera.
+Syndicaliste: C'est un prétexte. Étant donné que les commandes augmentaient, rien ne justifiait la fermeture. | Es un pretexto. Dado que los pedidos aumentaban, nada justificaba el cierre.
+Reporter: Quelles en sont les conséquences pour la ville ? | ¿Cuáles son las consecuencias para la ciudad?
+Syndicaliste: Trois cents emplois ont disparu ; par conséquent, les commerces voisins souffrent aussi. | Han desaparecido trescientos empleos; por consiguiente, los comercios vecinos también sufren.
+Reporter: La région a-t-elle proposé des aides ? | ¿La región ha propuesto ayudas?
+Syndicaliste: Oui, si bien qu'un repreneur s'est manifesté. D'où notre espoir. | Sí, de modo que ha aparecido un comprador. De ahí nuestra esperanza.
+Reporter: Merci. Nous suivrons ce dossier de près. | Gracias. Seguiremos este asunto de cerca.
+> 2,4: Causa: faute de (por falta de), étant donné que / vu que (dado que), sous prétexte que (con el pretexto de que).
+> 6,8: Consecuencia: par conséquent (por consiguiente), si bien que (de modo que), d'où + nombre (de ahí).
+> 3: «La direction, elle, invoque…»: el pronombre tónico marca la oposición entre los dos puntos de vista.
+? Faute de temps, je n'ai pas fini. | Por falta de tiempo, no he terminado.
+? Il a plu, si bien que le match a été annulé. | Llovió, de modo que se anuló el partido.
+? Étant donné qu'il est malade, il reste chez lui. | Dado que está enfermo, se queda en casa.
+
+## C1-5 · La sécheresse de l'été · medioambiente
+@ Agricultrice=f Scientifique=m
+Agricultrice: Cette année, j'ai perdu la moitié de ma récolte à cause de la sécheresse. | Este año he perdido la mitad de mi cosecha por culpa de la sequía.
+Scientifique: Malheureusement, c'est une tendance. Les températures montent ; dès lors, les sols s'assèchent. | Por desgracia, es una tendencia. Las temperaturas suben; por tanto, los suelos se secan.
+Agricultrice: On nous dit d'économiser l'eau, mais nous en avons besoin pour vivre ! | Nos dicen que ahorremos agua, ¡pero la necesitamos para vivir!
+Scientifique: Justement. C'est pour cette raison qu'il faut changer de cultures. | Precisamente. Por esa razón hay que cambiar de cultivos.
+Agricultrice: Le maïs consomme trop, donc vous me conseillez autre chose ? | El maíz consume demasiado, así que ¿me aconseja otra cosa?
+Scientifique: Le sorgho, par exemple. Il résiste à la chaleur, de sorte que vous arroserez beaucoup moins. | El sorgo, por ejemplo. Resiste el calor, de modo que regará mucho menos.
+Agricultrice: Ça vaut la peine d'essayer, d'autant plus que les prix de l'eau vont augmenter. | Vale la pena intentarlo, tanto más cuanto que los precios del agua van a subir.
+Scientifique: Exactement. Ainsi, vous protégerez à la fois vos revenus et la nappe phréatique. | Exacto. Así, protegerá a la vez sus ingresos y el acuífero.
+> 2,8: «Dès lors» y «ainsi» (así) son conectores de consecuencia propios de un registro cuidado.
+> 7: «D'autant plus que» = tanto más cuanto que, sobre todo porque. Añade una causa que refuerza.
+> 4: «C'est pour cette raison que» = por esa razón. Variante de «c'est pourquoi».
+? Il fait chaud, donc j'ouvre la fenêtre. | Hace calor, así que abro la ventana.
+? Je reste, d'autant plus qu'il pleut. | Me quedo, sobre todo porque llueve.
+? Ainsi, tout le monde est content. | Así, todo el mundo está contento.
+
+## C1-6 · Il pleut des cordes · clima
+@ Léonie=f Maxime=m
+Maxime: Tu as vu le temps ? Il pleut des cordes ! | ¿Has visto el tiempo? ¡Llueve a cántaros!
+Léonie: Et moi qui voulais faire un pique-nique… C'est la fin des haricots ! | Y yo que quería hacer un pícnic… ¡Esto es el colmo!
+Maxime: Ne fais pas cette tête. On peut rester au chaud et regarder un film. | No pongas esa cara. Podemos quedarnos calentitos y ver una película.
+Léonie: Bof… J'en ai ras le bol de rester enfermée. | Bah… Estoy hasta las narices de estar encerrada.
+Maxime: Allez, ne te prends pas la tête. Je vais faire des crêpes. | Venga, no te agobies. Voy a hacer crepes.
+Léonie: Là, tu me prends par les sentiments ! | ¡Ahí me has pillado por mi punto débil!
+Maxime: Je savais que ça ferait mouche. | Sabía que daría en el blanco.
+Léonie: Mais je te préviens : si tu les rates, tu vas en entendre parler ! | Pero te aviso: ¡si te salen mal, me vas a oír!
+Maxime: Ne t'inquiète pas, j'ai plus d'un tour dans mon sac. | No te preocupes, tengo más de un as en la manga.
+> 1,2: Expresiones idiomáticas: il pleut des cordes (llueve a cántaros), c'est la fin des haricots (es el colmo, todo está perdido).
+> 4,5: Registro familiar: j'en ai ras le bol (estoy harta), se prendre la tête (comerse la cabeza). Evítalas en contextos formales.
+> 7,9: Faire mouche = dar en el blanco; avoir plus d'un tour dans son sac = tener recursos.
+? Il pleut des cordes. | Llueve a cántaros.
+? J'en ai ras le bol. | Estoy harto.
+? Ne te prends pas la tête. | No te agobies.
+
+## C1-6 · Le nouveau chef · trabajo
+@ Gaëlle=f Florian=m
+Florian: Alors, ce nouveau chef ? Il paraît qu'il ne mâche pas ses mots. | ¿Y el nuevo jefe? Dicen que no tiene pelos en la lengua.
+Gaëlle: C'est le moins qu'on puisse dire ! Dès la première réunion, il a mis les pieds dans le plat. | ¡Es lo menos que se puede decir! Desde la primera reunión, metió la pata.
+Florian: Qu'est-ce qu'il a dit ? | ¿Qué dijo?
+Gaëlle: Que l'équipe se reposait sur ses lauriers et qu'il allait remettre les pendules à l'heure. | Que el equipo se dormía en los laureles y que iba a poner las cosas en su sitio.
+Florian: Aïe. Et comment l'équipe l'a pris ? | Ay. ¿Y cómo se lo tomó el equipo?
+Gaëlle: Certains ont pris la mouche. Mais au fond, il n'a pas tort. | Algunos se picaron. Pero en el fondo, no le falta razón.
+Florian: Il faut lui laisser le temps de faire ses preuves. | Hay que darle tiempo para que demuestre lo que vale.
+Gaëlle: Oui. Rome ne s'est pas faite en un jour ! | Sí. ¡No se ganó Zamora en una hora!
+> 1,2: Ne pas mâcher ses mots = no tener pelos en la lengua; mettre les pieds dans le plat = meter la pata, abordar un tema delicado sin tacto.
+> 4,6: Se reposer sur ses lauriers = dormirse en los laureles; remettre les pendules à l'heure = poner las cosas claras; prendre la mouche = picarse.
+> 8: Los refranes rara vez se traducen palabra por palabra: Rome ne s'est pas faite en un jour = no se ganó Zamora en una hora.
+? Il ne mâche pas ses mots. | No tiene pelos en la lengua.
+? Elle a pris la mouche. | Se picó.
+? Il faut faire ses preuves. | Hay que demostrar lo que uno vale.
+
+#! ───────────── C2 ─────────────
+## C2-1 · Les fleurs que j'ai reçues · fiesta
+@ Correctrice=f Rédacteur=m
+Rédacteur: Pourriez-vous relire ce carton d'invitation avant l'impression ? | ¿Podría releer esta tarjeta de invitación antes de imprimirla?
+Correctrice: Bien sûr. « Les fleurs que vous m'avez envoyé » : il manque un « es » à envoyées. | Claro. «Las flores que me ha enviado»: falta «es» en envoyées.
+Rédacteur: Ah oui, le complément est placé avant le verbe, donc le participe s'accorde. | Ah, sí, el complemento va delante del verbo, así que el participio concuerda.
+Correctrice: Exactement. En revanche, ici : « Elle a envoyé des fleurs » — pas d'accord. | Exacto. En cambio, aquí: «Ha enviado flores», sin concordancia.
+Rédacteur: Et « les invités que j'ai vu arriver » ? | ¿Y «los invitados que he visto llegar»?
+Correctrice: Là, c'est subtil : ce sont les invités qui arrivent, donc on écrit « vus ». | Ahí es sutil: son los invitados quienes llegan, así que se escribe «vus».
+Rédacteur: Mais « la chanson que j'ai entendu chanter » ? | ¿Pero «la canción que he oído cantar»?
+Correctrice: La chanson ne chante pas, elle est chantée : participe invariable. | La canción no canta, es cantada: participio invariable.
+Rédacteur: Et avec « en » ? « Des fleurs, j'en ai reçu beaucoup. » | ¿Y con «en»? «Flores, he recibido muchas.»
+Correctrice: Avec « en », l'usage recommande l'invariabilité. Votre carton sera impeccable ! | Con «en», el uso recomienda la invariabilidad. ¡Su tarjeta quedará impecable!
+> 2,3,4: Con «avoir», el participio concuerda con el complemento directo solo si va delante: les fleurs que vous m'avez envoyées / vous avez envoyé des fleurs.
+> 5,6,7,8: Ante un infinitivo, concuerda si el complemento realiza la acción del infinitivo: les invités que j'ai vus arriver, pero la chanson que j'ai entendu chanter.
+> 9,10: Con el pronombre «en», el participio queda normalmente invariable.
+? Les lettres que j'ai écrites. | Las cartas que he escrito.
+? Je les ai vus partir. | Los he visto irse.
+? Des livres, j'en ai lu beaucoup. | Libros, he leído muchos.
+
+## C2-1 · Les heures que j'ai passées · recuerdos
+@ Professeure=f Étudiant=m
+Étudiant: Madame, pourquoi « les années qu'il a vécu » ne prend-il pas d'accord dans ce texte ? | Profesora, ¿por qué «los años que ha vivido» no concuerda en este texto?
+Professeure: Parce que « vécu » a ici un sens intransitif : il a vécu pendant ces années. | Porque «vécu» tiene aquí sentido intransitivo: vivió durante esos años.
+Étudiant: Mais dans « les dangers qu'il a vécus » ? | ¿Pero en «los peligros que ha vivido»?
+Professeure: Là, « vivre » est transitif : il a vécu des dangers. Donc on accorde. | Ahí «vivre» es transitivo: vivió peligros. Así que concuerda.
+Étudiant: C'est la même logique pour « coûter » et « valoir » ? | ¿Es la misma lógica para «coûter» y «valoir»?
+Professeure: Tout à fait : « les mille euros que ce sac a coûté », mais « les efforts que ce travail m'a coûtés ». | Exacto: «los mil euros que ha costado este bolso», pero «los esfuerzos que me ha costado este trabajo».
+Étudiant: Et avec les verbes pronominaux ? « Elles se sont lavé les mains » ? | ¿Y con los pronominales? «Se han lavado las manos»?
+Professeure: Pas d'accord, car le complément direct, « les mains », est placé après. | Sin concordancia, porque el complemento directo, «las manos», va detrás.
+Étudiant: Je crois que j'ai compris les règles que vous m'avez expliquées ! | ¡Creo que he entendido las reglas que me ha explicado!
+> 1,2,3,4: Vivre, coûter, valoir, peser: concordancia solo cuando son transitivos (tienen un complemento directo real).
+> 7,8: En los pronominales, se aplica la regla de «avoir»: elles se sont lavées, pero elles se sont lavé les mains.
+> 9: Les règles que vous m'avez expliquées: complemento directo antepuesto → concordancia.
+? Les heures que j'ai dormi. | Las horas que he dormido.
+? Elles se sont lavé les cheveux. | Se han lavado el pelo.
+? Les efforts qu'il a fournis. | Los esfuerzos que ha hecho.
+
+## C2-2 · Qu'il fût prince ou berger · libros
+@ Critique=f Poète=m
+Critique: Dans votre recueil, vous employez l'imparfait du subjonctif. N'est-ce pas un peu désuet ? | En su poemario usa el imperfecto de subjuntivo. ¿No es algo anticuado?
+Poète: Désuet, sans doute, mais d'une musique irremplaçable. « Qu'il fût prince ou berger, l'amour le rendait fou. » | Anticuado, sin duda, pero de una música insustituible. «Fuera príncipe o pastor, el amor lo volvía loco.»
+Critique: Vos lecteurs ne risquent-ils pas de trébucher ? | ¿No corren el riesgo sus lectores de tropezar?
+Poète: J'aurais craint qu'ils ne me comprissent pas, mais leurs lettres prouvent le contraire. | Habría temido que no me comprendieran, pero sus cartas demuestran lo contrario.
+Critique: Et le plus-que-parfait du subjonctif ? « Il eût fallu » ? | ¿Y el pluscuamperfecto de subjuntivo? «Il eût fallu»?
+Poète: Je l'utilise comme conditionnel passé littéraire : « il eût été préférable » pour « il aurait été préférable ». | Lo uso como condicional pasado literario: «il eût été préférable» por «il aurait été préférable».
+Critique: Cela vous place dans la lignée de Proust. | Eso lo sitúa en la estela de Proust.
+Poète: J'eusse aimé l'égaler ; je me contente de le lire. | Me habría gustado igualarlo; me conformo con leerlo.
+> 2,4: El imperfecto de subjuntivo (qu'il fût, qu'ils comprissent) solo aparece en la literatura; en la lengua actual se sustituye por el presente.
+> 5,6,8: El pluscuamperfecto de subjuntivo (il eût fallu, j'eusse aimé) puede funcionar como condicional pasado en estilo literario.
+> 4: «Ne» expletivo tras verbos de temor: craindre qu'il ne… No tiene valor negativo.
+? Qu'il fût riche ou pauvre, peu importait. | Fuera rico o pobre, poco importaba.
+? Il eût fallu partir plus tôt. | Habría sido necesario irse antes.
+? Je craignais qu'il ne vînt. | Temía que viniera.
+
+## C2-2 · La lettre de la marquise · historia
+@ Archiviste=f Chercheur=m
+Chercheur: Regardez cette lettre de 1752. La marquise écrit : « Je voulais qu'il vînt me voir avant l'hiver. » | Mire esta carta de 1752. La marquesa escribe: «Quería que viniera a verme antes del invierno.»
+Archiviste: C'est typique de l'époque. Aujourd'hui, on dirait « je voulais qu'il vienne ». | Es típico de la época. Hoy diríamos «je voulais qu'il vienne».
+Chercheur: Plus loin : « Bien qu'il eût promis, il ne parut point. » | Más adelante: «Aunque lo había prometido, no apareció.»
+Archiviste: Le plus-que-parfait du subjonctif après « bien que », très élégant. | El pluscuamperfecto de subjuntivo tras «bien que», muy elegante.
+Chercheur: Et cette tournure : « Eussé-je su sa trahison, je l'eusse chassé. » | Y este giro: «De haber sabido su traición, lo habría echado.»
+Archiviste: Une inversion hypothétique ! Cela équivaut à « si j'avais su, je l'aurais chassé ». | ¡Una inversión hipotética! Equivale a «si j'avais su, je l'aurais chassé».
+Chercheur: Ces formes ont disparu de l'oral, mais elles font tout le charme de ces archives. | Estas formas han desaparecido del oral, pero dan todo su encanto a estos archivos.
+Archiviste: Si vous publiez ces lettres, il faudra des notes pour les lecteurs modernes. | Si publica estas cartas, harán falta notas para los lectores modernos.
+> 1,2: Concordancia clásica: verbo principal en pasado → subjuntivo imperfecto (qu'il vînt). Hoy: subjuntivo presente (qu'il vienne).
+> 3: «Ne… point» = ne… pas en estilo literario o arcaico.
+> 5,6: Inversión hipotética literaria: eussé-je su = si j'avais su.
+? Je voulais qu'il vînt. | Quería que viniera.
+? Il ne parut point. | No apareció.
+? Eussé-je su, je serais parti. | De haberlo sabido, me habría ido.
+
+## C2-3 · Puisse-t-il réussir ! · cultura
+@ Ambassadrice=f Attaché=m
+Attaché: Madame l'ambassadrice, le discours de ce soir est-il prêt ? | Señora embajadora, ¿está listo el discurso de esta noche?
+Ambassadrice: Presque. Peut-être devrais-je ajouter un mot sur la coopération culturelle. | Casi. Quizá debería añadir unas palabras sobre la cooperación cultural.
+Attaché: Sans doute serait-ce apprécié par nos hôtes. | Sin duda nuestros anfitriones lo apreciarían.
+Ambassadrice: Je conclurai ainsi : « Puisse cette amitié durer encore longtemps. » | Concluiré así: «Ojalá esta amistad dure mucho tiempo más.»
+Attaché: Très élégant. Et pour l'accueil, que dira le ministre ? | Muy elegante. ¿Y para la bienvenida, qué dirá el ministro?
+Ambassadrice: Je l'ignore. Aussi ai-je demandé qu'on me transmette son texte. | Lo ignoro. Por eso he pedido que me transmitan su texto.
+Attaché: À peine l'aurez-vous reçu que je le ferai traduire. | En cuanto lo haya recibido, lo haré traducir.
+Ambassadrice: Parfait. Ainsi éviterons-nous toute répétition. | Perfecto. Así evitaremos cualquier repetición.
+> 2,3,6,8: Tras ciertos adverbios en cabeza de frase (peut-être, sans doute, aussi, ainsi, à peine), el registro culto invierte sujeto y verbo: peut-être devrais-je.
+> 6: «Aussi» al principio de frase significa «por eso», no «también».
+> 4: «Puisse» + sujeto expresa un deseo solemne: puisse-t-il réussir ! = ¡ojalá lo logre!
+? Peut-être viendra-t-il demain. | Quizá venga mañana.
+? Puissiez-vous être heureux ! | ¡Ojalá sean felices!
+? À peine était-il arrivé qu'il repartit. | Apenas había llegado cuando volvió a irse.
+
+## C2-3 · Une lettre au président du jury · escuela
+@ Doctorante=f Directeur=m
+Doctorante: Pourriez-vous relire ma lettre au président du jury ? Je crains que le ton ne soit trop familier. | ¿Podría releer mi carta al presidente del tribunal? Temo que el tono sea demasiado familiar.
+Directeur: Voyons. « Je voudrais savoir si vous pouvez venir. » C'est un peu direct. | Veamos. «Quisiera saber si puede venir.» Es algo directo.
+Doctorante: Que proposez-vous ? | ¿Qué propone?
+Directeur: « Je vous saurais gré de bien vouloir me faire savoir si votre emploi du temps vous permettrait d'être présent. » | «Le agradecería que tuviera a bien comunicarme si su agenda le permitiría estar presente.»
+Doctorante: Ah, c'est beaucoup plus soutenu. Et la formule finale ? | Ah, es mucho más elevado. ¿Y la fórmula final?
+Directeur: « Je vous prie d'agréer, Monsieur le Président, l'expression de ma haute considération. » | «Le ruego acepte, señor presidente, la expresión de mi alta consideración.»
+Doctorante: Est-ce que je dois écrire « Est-ce que vous viendrez » ou « Viendrez-vous » ? | ¿Debo escribir «Est-ce que vous viendrez» o «Viendrez-vous»?
+Directeur: Dans une lettre officielle, toujours l'inversion : « Viendrez-vous ? » | En una carta oficial, siempre la inversión: «Viendrez-vous?»
+> 4: «Je vous saurais gré de» = le agradecería que. Fórmula muy formal de petición escrita.
+> 6: Las fórmulas de cierre francesas son largas y fijas; se elige según el destinatario.
+> 7,8: La pregunta con inversión (viendrez-vous ?) es la propia del registro escrito y formal; «est-ce que» es neutra; la entonación sola, familiar.
+? Viendrez-vous à la réunion ? | ¿Vendrá a la reunión?
+? Je vous saurais gré de me répondre. | Le agradecería que me respondiera.
+? Je crains qu'il ne soit trop tard. | Temo que sea demasiado tarde.
+
+## C2-4 · La réduction des inégalités · debate
+@ Économiste=f Sociologue=m
+Économiste: La réduction des inégalités passe d'abord par l'accès à l'éducation. | La reducción de las desigualdades pasa ante todo por el acceso a la educación.
+Sociologue: Certes, mais l'amélioration du système scolaire ne suffit pas sans une revalorisation des salaires. | Ciertamente, pero la mejora del sistema escolar no basta sin una revalorización de los salarios.
+Économiste: L'augmentation brutale des salaires risquerait d'entraîner une hausse du chômage. | El aumento brusco de los salarios podría acarrear una subida del paro.
+Sociologue: C'est l'argument classique. Or, l'expérience des pays nordiques en montre la fragilité. | Es el argumento clásico. Ahora bien, la experiencia de los países nórdicos muestra su fragilidad.
+Économiste: La comparaison avec la Scandinavie suppose une similitude des structures fiscales. | La comparación con Escandinavia supone una similitud de las estructuras fiscales.
+Sociologue: D'où la nécessité d'une refonte de notre fiscalité. | De ahí la necesidad de una reforma de nuestra fiscalidad.
+Économiste: Sur ce point, je partage votre analyse : la simplification de l'impôt est indispensable. | En este punto comparto su análisis: la simplificación del impuesto es indispensable.
+Sociologue: Voilà au moins un terrain d'entente. | Al menos tenemos un terreno de entendimiento.
+> 1,2,3: La nominalización (réduire → la réduction, améliorer → l'amélioration) da un estilo abstracto y objetivo, típico del ensayo.
+> 4: «Or» = ahora bien. Introduce un dato que matiza o contradice el razonamiento.
+> 6: «D'où» + nombre: d'où la nécessité de… = de ahí la necesidad de…
+? La hausse des prix inquiète les ménages. | La subida de los precios preocupa a los hogares.
+? D'où la nécessité d'agir. | De ahí la necesidad de actuar.
+? Or, les chiffres disent le contraire. | Ahora bien, las cifras dicen lo contrario.
+
+## C2-4 · Le rapport sur l'intelligence artificielle · ciencia
+@ Chercheuse=f Député=m
+Député: Votre rapport recommande l'encadrement de l'intelligence artificielle. Concrètement ? | Su informe recomienda la regulación de la inteligencia artificial. ¿En concreto?
+Chercheuse: La transparence des algorithmes et la traçabilité des données constituent nos deux priorités. | La transparencia de los algoritmos y la trazabilidad de los datos son nuestras dos prioridades.
+Député: Les entreprises redoutent un ralentissement de l'innovation. | Las empresas temen una ralentización de la innovación.
+Chercheuse: Cette crainte, compréhensible, repose sur une confusion entre régulation et interdiction. | Ese temor, comprensible, se basa en una confusión entre regulación y prohibición.
+Député: Comment garantir l'application effective de ces règles ? | ¿Cómo garantizar la aplicación efectiva de esas normas?
+Chercheuse: Par la création d'une autorité indépendante, dotée d'un pouvoir de sanction. | Mediante la creación de una autoridad independiente, dotada de poder sancionador.
+Député: Et la protection de la vie privée ? | ¿Y la protección de la vida privada?
+Chercheuse: Elle découle directement de la limitation de la collecte des données. | Se deriva directamente de la limitación de la recogida de datos.
+Député: Votre argumentation me paraît solide. Je la défendrai à l'Assemblée. | Su argumentación me parece sólida. La defenderé en la Asamblea.
+> 2,6,8: Cadenas de sustantivos con «de»: la traçabilité des données, la limitation de la collecte des données. Son densas pero precisas.
+> 6: «Par» + nombre de acción sustituye a una subordinada: par la création de = creando.
+> 4: Los incisos entre comas (compréhensible) son frecuentes en el estilo argumentativo.
+? La protection des données est essentielle. | La protección de los datos es esencial.
+? Par la création d'emplois, la ville a changé. | Mediante la creación de empleo, la ciudad cambió.
+? Cette décision repose sur une analyse précise. | Esta decisión se basa en un análisis preciso.
+
+## C2-5 · Ce n'est pas mal du tout · cafe
+@ Romane=f Côme=m
+Côme: Alors, mon gâteau ? Sois franche. | ¿Qué tal mi tarta? Sé sincera.
+Romane: Ce n'est pas mauvais… | No está mala…
+Côme: « Pas mauvais » ? Autrement dit, c'est raté. | ¿«No está mala»? O sea, que está fatal.
+Romane: Mais non ! Je veux dire que ce n'est pas mal du tout. Il est juste un peu… original. | ¡Que no! Quiero decir que no está nada mal. Solo es un poco… original.
+Côme: « Original ». Le mot qu'on utilise quand on n'ose pas dire « bizarre ». | «Original». La palabra que se usa cuando no te atreves a decir «raro».
+Romane: Disons que le mélange chocolat-piment ne laisse pas indifférent. | Digamos que la mezcla de chocolate y guindilla no deja indiferente.
+Côme: Tu es d'une diplomatie remarquable. | Eres de una diplomacia admirable.
+Romane: Je ne te dirai pas que c'est le meilleur gâteau de ma vie, mais je ne le jetterai pas non plus. | No te diré que es la mejor tarta de mi vida, pero tampoco la voy a tirar.
+Côme: Va pour la prochaine fois : chocolat-vanille, sans surprise. | Vale, la próxima vez: chocolate y vainilla, sin sorpresas.
+> 2,4: La lítote dice menos para dar a entender más: ce n'est pas mauvais puede significar «está rico» o, según el tono, «no me entusiasma».
+> 5,6: Los eufemismos (original, ne laisse pas indifférent) suavizan una crítica.
+> 7: Ironía: d'une diplomatie remarquable = sé muy bien que me estás dorando la píldora.
+? Ce n'est pas bête. | No es mala idea.
+? Il n'est pas très doué. | No es muy hábil.
+? Je ne dis pas non. | No digo que no.
+
+## C2-5 · Une réunion un peu tendue · negocios
+@ Présidente=f Consultant=m
+Présidente: Votre proposition est… intéressante. Nous allons y réfléchir. | Su propuesta es… interesante. Lo pensaremos.
+Consultant: Je sens comme une réserve dans votre voix. | Noto cierta reserva en su voz.
+Présidente: Disons que le budget n'est pas tout à fait celui que nous envisagions. | Digamos que el presupuesto no es exactamente el que contemplábamos.
+Consultant: Si je comprends bien, il est un peu élevé ? | Si lo entiendo bien, ¿es algo elevado?
+Présidente: Il ne serait pas inutile de le revoir à la baisse, en effet. | No sería inútil revisarlo a la baja, en efecto.
+Consultant: Et le calendrier vous convient-il ? | ¿Y el calendario le conviene?
+Présidente: Il n'est pas impossible que nous ayons besoin d'un peu plus de souplesse. | No es imposible que necesitemos algo más de flexibilidad.
+Consultant: Autrement dit, il faut tout revoir. | Dicho de otro modo, hay que revisarlo todo.
+Présidente: Je n'irais pas jusque-là… mais une nouvelle version serait la bienvenue. | No iría tan lejos… pero una nueva versión sería bienvenida.
+> 1,3: En el mundo profesional, «intéressant» y «disons que» suelen anunciar un desacuerdo.
+> 5,7: La doble negación atenúa: il ne serait pas inutile (sería útil), il n'est pas impossible (es probable).
+> 9: «Je n'irais pas jusque-là» = no iría tan lejos. Matiza sin contradecir de frente.
+? Ce n'est pas impossible. | No es imposible.
+? Il ne serait pas inutile d'en parler. | Convendría hablarlo.
+? Je n'irais pas jusque-là. | No iría tan lejos.
+
+## C2-6 · Faut-il supprimer les notes ? · escuela
+@ Enseignante=f Parent=m
+Enseignante: Notre école envisage de supprimer les notes chiffrées. Qu'en pensez-vous ? | Nuestro colegio contempla suprimir las notas numéricas. ¿Qué opina?
+Parent: D'une part, je comprends l'intention : réduire le stress. D'autre part, les notes motivent certains élèves. | Por un lado, entiendo la intención: reducir el estrés. Por otro, las notas motivan a algunos alumnos.
+Enseignante: Certes, mais elles découragent aussi ceux qui sont en difficulté. | Cierto, pero también desaniman a quienes tienen dificultades.
+Parent: Il n'empêche que les parents ont besoin de repères clairs. | Aun así, los padres necesitan referencias claras.
+Enseignante: Justement, les compétences seraient évaluées de façon plus détaillée. | Precisamente, las competencias se evaluarían de forma más detallada.
+Parent: Encore faut-il que ce système soit lisible pour les familles. | Pero hace falta que ese sistema sea comprensible para las familias.
+Enseignante: Vous avez raison. Quoi qu'il en soit, nous organiserons une réunion d'information. | Tiene razón. Sea como sea, organizaremos una reunión informativa.
+Parent: Bref, je ne suis ni pour ni contre : tout dépendra de la mise en œuvre. | En resumen, no estoy ni a favor ni en contra: todo dependerá de la aplicación.
+> 2: «D'une part… d'autre part…» = por un lado… por otro. Estructura un argumento equilibrado.
+> 4,6: «Il n'empêche que» (aun así) y «encore faut-il que» + subjuntivo (pero hace falta que) introducen una objeción.
+> 7,8: «Quoi qu'il en soit» (sea como sea) y «bref» (en resumen) sirven para cerrar o reconducir el debate.
+? D'une part c'est cher, d'autre part c'est loin. | Por un lado es caro, por otro está lejos.
+? Il n'empêche qu'il a raison. | Aun así, tiene razón.
+? Quoi qu'il en soit, nous partirons. | Sea como sea, nos iremos.
+
+## C2-6 · Le tourisme de masse · medioambiente
+@ Élue=f Hôtelier=m
+Élue: Le tourisme de masse menace notre patrimoine. Il est temps d'instaurer des quotas. | El turismo de masas amenaza nuestro patrimonio. Es hora de establecer cupos.
+Hôtelier: Permettez-moi de nuancer : le tourisme fait vivre la moitié de la ville. | Permítame matizar: el turismo da de comer a la mitad de la ciudad.
+Élue: Je ne le conteste pas. Toujours est-il que les habitants quittent le centre. | No lo discuto. El caso es que los vecinos abandonan el centro.
+Hôtelier: À qui la faute ? Aux locations de courte durée, bien plus qu'aux hôtels. | ¿De quién es la culpa? De los alquileres de corta duración, mucho más que de los hoteles.
+Élue: Sur ce point, nous convergeons. Reste à savoir comment les réguler. | En este punto coincidimos. Queda por saber cómo regularlos.
+Hôtelier: En limitant le nombre de nuits par an, par exemple. Encore que ce soit difficile à contrôler. | Limitando el número de noches al año, por ejemplo. Aunque sea difícil de controlar.
+Élue: Admettons. Mais au-delà des chiffres, c'est l'âme de la ville qui est en jeu. | Admitámoslo. Pero más allá de las cifras, lo que está en juego es el alma de la ciudad.
+Hôtelier: Là-dessus, au moins, nous sommes d'accord. Reste à le traduire en actes. | En eso, al menos, estamos de acuerdo. Queda traducirlo en hechos.
+> 2: «Permettez-moi de nuancer» = permítame matizar. Fórmula cortés para discrepar.
+> 3,5,8: «Toujours est-il que» (el caso es que) y «reste à» + infinitivo (queda por) son marcadores típicos del debate culto.
+> 6: «Encore que» + subjuntivo = aunque, si bien. Añade una reserva a lo que se acaba de decir.
+? Toujours est-il qu'il n'est pas venu. | El caso es que no vino.
+? Reste à trouver une solution. | Queda por encontrar una solución.
+? Permettez-moi de nuancer. | Permítame matizar.
+`;

@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test.describe("Simulador de roleplay (modo demostración)", () => {
   test("cafetería en francés: objetivos, corrección dentro de la escena y cierre", async ({ page }) => {
     await page.goto("/roleplay?lang=fr");
-    await expect(page.getByTestId("scenario-card")).toHaveCount(7);
+    await expect(page.getByTestId("scenario-card")).toHaveCount(11);
     await page.locator('[data-slug="cafeteria"]').getByTestId("scenario-start").click();
 
     await expect(page).toHaveURL(/escena=cafeteria/);
@@ -56,6 +56,28 @@ test.describe("Simulador de roleplay (modo demostración)", () => {
     await expect(page.getByTestId("tutor-message").first()).toHaveAttribute("data-status", "final");
     const input = page.getByTestId("composer-input");
     const lines = ["我叫安娜，现在在银行工作。", "我在银行工作了三年。", "这个工作的时间是怎么样的？"];
+    for (const [i, text] of lines.entries()) {
+      await input.fill(text);
+      await page.getByTestId("send-button").click();
+      await expect(page.getByTestId("tutor-message")).toHaveCount(i + 2);
+      await expect(page.getByTestId("tutor-message").last()).toHaveAttribute("data-status", "final");
+    }
+    await expect(page.getByTestId("scene-score")).toContainText("3 de 3 objetivos");
+  });
+
+  test("debate en español (C1–C2): filtro por nivel y cierre al cumplir los objetivos", async ({ page }) => {
+    await page.goto("/roleplay?lang=es");
+    await page.getByTestId("scenario-filter-C").click();
+    await expect(page.getByTestId("scenario-card")).toHaveCount(3);
+    await page.locator('[data-slug="debate"]').getByTestId("scenario-start").click();
+    await expect(page.getByTestId("scenario-brief")).toContainText("Panel debate");
+    await expect(page.getByTestId("tutor-message").first()).toHaveAttribute("data-status", "final");
+    const input = page.getByTestId("composer-input");
+    const lines = [
+      "Estoy a favor de la semana de cuatro días, porque reduce el estrés.",
+      "Es cierto que algunos sectores tendrían dificultades, pero varios estudios demuestran lo contrario.",
+      "En definitiva, es una reforma que merece la pena probar.",
+    ];
     for (const [i, text] of lines.entries()) {
       await input.fill(text);
       await page.getByTestId("send-button").click();

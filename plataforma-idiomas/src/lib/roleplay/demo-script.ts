@@ -10,6 +10,7 @@
 import type { TargetLanguage, Utterance } from "@/lib/tutor/schema";
 import { line } from "./line";
 import { ROLEPLAY_DEMO_2 } from "./demo-script-2";
+import { ROLEPLAY_DEMO_3 } from "./demo-script-3";
 
 export interface RoleplayDemo {
   opening: Utterance[];
@@ -245,6 +246,7 @@ export const ROLEPLAY_DEMO: Record<string, Record<TargetLanguage, RoleplayDemo>>
   },
 
   ...ROLEPLAY_DEMO_2,
+  ...ROLEPLAY_DEMO_3,
 };
 
 /** Objetivos que la frase del estudiante cumple (solo entre los que faltan). */

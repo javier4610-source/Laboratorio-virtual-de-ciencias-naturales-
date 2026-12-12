@@ -14,6 +14,7 @@ import { PronunciationLab } from "@/components/pronunciation/lab";
 import { ScenarioPicker } from "@/components/roleplay/scenario-picker";
 import { Trainer } from "@/components/vocabulary/trainer";
 import { AvatarStudio } from "@/components/avatar/studio";
+import { CourseApp } from "@/components/course/course-app";
 import { scenarioBySlug } from "@/lib/roleplay/scenarios";
 import { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 
@@ -68,4 +69,9 @@ export const AvatarStatic = withParams(function Avatar() {
   const p = useSearchParams();
   const lang = TargetLanguage.safeParse(p.get("lang"));
   return <AvatarStudio language={lang.success ? lang.data : undefined} />;
+});
+
+export const CursoStatic = withParams(function Curso() {
+  const { language, level, get } = useParams();
+  return <CourseApp initialLanguage={language} initialLevel={level} initialModule={get("m")} />;
 });

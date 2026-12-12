@@ -25,7 +25,7 @@ export function AppBar({ language, level, inScene = false, className }: {
   const current = MODULES.find((m) => pathname.replace(/\/$/, "").endsWith(`/${m.key}`))?.key as ModuleKey | undefined;
 
   return (
-    <div className={cn("sticky top-0 z-30 border-b border-border bg-background/80 backdrop-blur-md", className)} data-testid="app-bar">
+    <div className={cn("sticky top-0 z-30 border-b border-border bg-background/80 backdrop-blur-md", className)} role="region" aria-label="Barra superior" data-testid="app-bar">
       <div className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-2">
         <Link href="/" className="mr-2 shrink-0 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" aria-label="Academia Lía · inicio">
           <Wordmark className="[&>span:last-child]:hidden sm:[&>span:last-child]:inline" />
@@ -38,7 +38,7 @@ export function AppBar({ language, level, inScene = false, className }: {
             return (
               <Link
                 key={m.key}
-                href={m.href(language, m.key === "aula" || m.key === "vocabulario" ? level : undefined)}
+                href={m.href(language, m.key === "aula" || m.key === "vocabulario" || m.key === "curso" ? level : undefined)}
                 style={accentStyle(m.accent)}
                 aria-current={active ? "page" : undefined}
                 title={m.label}

@@ -1,7 +1,7 @@
 {
   "name": "plataforma-idiomas",
   "private": true,
-  "version": "0.14.1",
+  "version": "0.15.0",
   "description": "Academia digital de idiomas (EN · FR · ES · ZH), A0 → C2, con tutora IA «Lía».",
   "type": "module",
   "scripts": {
@@ -29,7 +29,8 @@
     "verificar:pronunciacion": "tsx scripts/verificar-pronunciacion.ts",
     "build:estatico": "STATIC_EXPORT=1 next build",
     "verificar:abierta": "tsx scripts/verificar-plataforma-abierta.ts",
-    "verificar:voces": "tsx scripts/verificar-voces.ts"
+    "verificar:voces": "tsx scripts/verificar-voces.ts",
+    "verificar:curso": "tsx scripts/verificar-curso.ts"
   },
   "engines": {
     "node": ">=20.9"

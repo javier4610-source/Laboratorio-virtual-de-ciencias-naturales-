@@ -1,0 +1,67 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("Curso guiado por módulos", () => {
+  test("cada nivel se divide en 6 módulos y se avanza paso a paso y de módulo en módulo", async ({ page }) => {
+    await page.goto("/curso?lang=fr");
+    await expect(page.getByTestId("course-hero")).toBeVisible();
+    for (const l of ["A1", "A2", "B1", "B2", "C1", "C2"]) await expect(page.getByTestId(`course-level-${l}`)).toBeVisible();
+    await expect(page.getByTestId("course-module-card")).toHaveCount(6);
+
+    // Abrir el módulo 1 de A1 y recorrer los cuatro pasos.
+    await page.locator('[data-testid="course-module-card"][data-module="A1-1"]').click();
+    await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-1");
+    await expect(page).toHaveURL(/m=A1-1/);
+    expect(await page.getByTestId("module-word").count()).toBeGreaterThanOrEqual(10);
+    await expect(page.getByTestId("module-prev")).toHaveCount(0);
+
+    await page.getByTestId("step-next").click();
+    await expect(page.getByTestId("grammar-explanation")).toBeVisible();
+    await expect(page.getByTestId("grammar-example")).toHaveCount(3);
+
+    await page.getByTestId("step-next").click();
+    await expect(page.getByTestId("listening")).toBeVisible();
+    await page.getByTestId("listening-option").first().click();
+    await expect(page.getByTestId("listening-next")).toBeVisible();
+    await expect(page.locator('[data-testid="listening-option"][data-correct="true"]')).toHaveCount(1);
+
+    await page.getByTestId("step-next").click();
+    const item = page.getByTestId("speak-item").first();
+    await item.getByText("Ver la respuesta").click();
+    const model = (await item.getByTestId("speak-model").locator("span[lang]").textContent())!.trim();
+    await item.getByTestId("speak-input").fill(model);
+    await item.getByTestId("speak-check").click();
+    await expect(item.getByTestId("speak-verdict")).toHaveAttribute("data-verdict", "correct");
+    await expect(page.getByTestId("module-done")).toBeVisible();
+
+    // Siguiente / anterior entre módulos.
+    await page.getByTestId("module-next").click();
+    await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-2");
+    await page.getByTestId("module-prev").click();
+    await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-1");
+
+    // Al final de A1 el botón siguiente cruza al nivel A2.
+    await page.goto("/curso?lang=fr&m=A1-6");
+    await expect(page.getByTestId("module-next")).toContainText("nuevo nivel");
+    await page.getByTestId("module-next").click();
+    await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A2-1");
+    await page.getByTestId("module-prev").click();
+    await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "A1-6");
+
+    // El progreso se conserva.
+    await page.getByTestId("course-overview").click();
+    await page.getByTestId("course-level-A1").click();
+    await expect(page.locator('[data-testid="course-module-card"][data-module="A1-1"]')).toHaveAttribute("data-done", "true");
+    await expect(page.getByTestId("course-level-progress")).toContainText("1 de 6");
+  });
+
+  test("todos los idiomas tienen sus módulos, también el chino con pinyin", async ({ page }) => {
+    for (const lang of ["en", "es", "zh"]) {
+      await page.goto(`/curso?lang=${lang}&m=C2-6`);
+      await expect(page.getByTestId("course-module")).toHaveAttribute("data-module", "C2-6");
+      await expect(page.getByText("final del curso")).toBeVisible();
+    }
+    await page.goto("/curso?lang=zh&m=B1-2");
+    await page.getByTestId("course-step-gramatica").click();
+    await expect(page.getByTestId("grammar-example")).toHaveCount(3);
+  });
+});

@@ -3,11 +3,11 @@
  * `accent` es una variable CSS de globals.css (cambia con el tema claro/oscuro).
  */
 import type { LucideIcon } from "lucide-react";
-import { AudioLines, BookOpenCheck, Drama, Layers, MessagesSquare } from "lucide-react";
+import { AudioLines, BookOpenCheck, Drama, GraduationCap, Layers, MessagesSquare } from "lucide-react";
 import type { CSSProperties } from "react";
 import type { CefrLevel, TargetLanguage } from "@/lib/tutor/schema";
 
-export type ModuleKey = "aula" | "vocabulario" | "gramatica" | "pronunciacion" | "roleplay";
+export type ModuleKey = "curso" | "aula" | "vocabulario" | "gramatica" | "pronunciacion" | "roleplay";
 
 export interface ModuleInfo {
   key: ModuleKey;
@@ -29,6 +29,11 @@ const q = (language?: TargetLanguage, level?: CefrLevel) => {
 };
 
 export const MODULES: ModuleInfo[] = [
+  {
+    key: "curso", label: "Curso guiado", short: "Curso", icon: GraduationCap, accent: "var(--brand-2)", testId: "course-link",
+    description: "De A1 a C2 en 36 módulos por idioma: vocabulario, gramática, escucha y conversación, con «Anterior» y «Siguiente».",
+    href: (l, n) => `/curso${q(l, n)}`,
+  },
   {
     key: "aula", label: "Aula con Lía", short: "Aula", icon: MessagesSquare, accent: "var(--brand-1)", testId: "aula-link",
     description: "Conversa a tu nivel con la tutora: corrige en cuatro pasos, explica la regla y te deja intentarlo otra vez.",

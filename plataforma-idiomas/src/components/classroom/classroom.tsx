@@ -172,6 +172,7 @@ export function Classroom({ capabilities, initialLanguage, initialLevel, scenari
         <div className="mx-auto grid w-full max-w-6xl flex-1 grid-cols-1 gap-6 overflow-hidden px-4 lg:grid-cols-[minmax(0,1fr)_300px]">
           {/* Conversación */}
           <main className="relative flex min-h-0 flex-col">
+            {!scenario && <h1 className="sr-only">Aula de {info.name.toLowerCase()} con Lía · nivel {level}</h1>}
             {celebration && <Celebration key={celebration.key} label={celebration.label} />}
             <TutorStage
               compact

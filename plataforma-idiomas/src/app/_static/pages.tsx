@@ -73,5 +73,5 @@ export const AvatarStatic = withParams(function Avatar() {
 
 export const CursoStatic = withParams(function Curso() {
   const { language, level, get } = useParams();
-  return <CourseApp initialLanguage={language} initialLevel={level} initialModule={get("m")} />;
+  return <CourseApp initialLanguage={language} initialLevel={level} initialModule={get("m")} initialLesson={get("clase")} />;
 });

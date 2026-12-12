@@ -30,7 +30,8 @@
     "build:estatico": "STATIC_EXPORT=1 next build",
     "verificar:abierta": "tsx scripts/verificar-plataforma-abierta.ts",
     "verificar:voces": "tsx scripts/verificar-voces.ts",
-    "verificar:curso": "tsx scripts/verificar-curso.ts"
+    "verificar:curso": "tsx scripts/verificar-curso.ts",
+    "verificar:clases": "tsx scripts/verificar-clases.ts"
   },
   "engines": {
     "node": ">=20.9"

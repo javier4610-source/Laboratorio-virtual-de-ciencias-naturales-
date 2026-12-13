@@ -700,6 +700,11 @@ C1-1.1:6|ʒə kɔ̃pʁɑ̃ | mɛ ty puʁɛz esɛje lə velo ɑ̃ lez ɑ̃mnɑ̃ 
 C1-1.1:7|le ʁyz etɑ̃ sə kɛl sɔ̃ | ʒə nozʁɛ pa
 C1-1.1:8|sɛt ɑ̃n esɛjɑ̃ kɔ̃ pʁɑ̃ kɔ̃fjɑ̃s | il i a de pist siklabl paʁtu dezɔʁmɛ
 C1-1.1:9|swa | nɛjɑ̃ ʁjɛ̃n a pɛʁdʁ | ʒə tɑ̃tʁe lɛkspeʁjɑ̃s œ̃ samdi
+C1-1.1:x1|lə lɔ̃ də la sɛn
+C1-1.1:x2|lɛspʁi klɛʁ
+C1-1.1:x3|ʒə ne ɡɛʁ lə ʃwa
+C1-1.1:x4|sɛt ɑ̃n esɛjɑ̃ kɔ̃ pʁɑ̃ kɔ̃fjɑ̃s
+C1-1.1:x5|nɛjɑ̃ ʁjɛ̃n a pɛʁdʁ
 C1-1.1:e1|ɑ̃ lizɑ̃ | ɔ̃n apʁɑ̃ boku
 C1-1.1:e2|nɛjɑ̃ pa də vwatyʁ | il pʁɑ̃ lə bys
 C1-1.1:e3|ɛl ʃɑ̃t ɑ̃ kyizinɑ̃
@@ -711,6 +716,10 @@ C1-1.2:5|tʁɛ bɔn ide | e la paʁti pɔʁtɑ̃ syʁ le ʁisk
 C1-1.2:6|ɛjɑ̃ kɔ̃sylte lə sɛʁvis ʒyʁidik | ʒe ʁəfɔʁmyle dø paʁaɡʁaf
 C1-1.2:7|paʁfɛ | lə maʁʃe evolyɑ̃ tʁɛ vit | il fodʁa mɛtʁ se dɔnez a ʒuʁ ɑ̃ ʒyɛ̃
 C1-1.2:8|sɛ note | ʒə lɛ̃skʁi dɑ̃ lə kalɑ̃dʁie ɑ̃ vuz ɑ̃vwajɑ̃ la vɛʁsjɔ̃ final
+C1-1.2:x1|veʁifje dø fwa
+C1-1.2:x2|œ̃ pø dɑ̃s
+C1-1.2:x3|lə sɛʁvis ʒyʁidik
+C1-1.2:x4|sɛ note
 C1-1.2:e1|le dokymɑ̃ kɔ̃sɛʁnɑ̃ sə pʁoʒɛ sɔ̃ pʁɛ
 C1-1.2:e2|ɛjɑ̃ fini | il ɛ paʁti
 C1-1.2:e3|lə tɑ̃ pʁɛsɑ̃ | nuz avɔ̃ deside vit
@@ -723,6 +732,11 @@ C1-2.1:6|wi | sɛ ɡʁaːs a sɔ̃ ʁezo kə nuz avɔ̃ py lɛ̃vite
 C1-2.1:7|sə ki metɔn | sɛ kɛl nɛ kə vɛ̃tdøz ɑ̃
 C1-2.1:8|laːʒ | sə nɛ pa sə ki kɔ̃t | sə ki kɔ̃t | sɛ lɑ̃ɡaʒmɑ̃
 C1-2.1:9|il fodʁɛ lyi pʁopoze œ̃ kɔ̃tʁa | alɔʁ
+C1-2.1:x1|kɛl seminɛʁ ʁeysi
+C1-2.1:x2|sɛt ɔkype də tu
+C1-2.1:x3|sɔ̃ sɑ̃s dy detaj
+C1-2.1:x4|ɡʁaːs a sɔ̃ ʁezo
+C1-2.1:x5|sə ki kɔ̃t | sɛ
 C1-2.1:e1|sɛ lyi ki a ɡanje
 C1-2.1:e2|sɛ dəmɛ̃ kə nu paʁtɔ̃
 C1-2.1:e3|sə ki mə plɛ | sɛ sa fʁɑ̃ʃiz
@@ -735,6 +749,10 @@ C1-2.2:6|mwa | sə kə ʒɛmʁɛ vwaʁ | sɛ notʁdamdəlaɡaʁd
 C1-2.2:7|la bɔn mɛʁ | le maʁsɛjɛ lapɛl kɔm sa | ɔ̃n i mɔ̃t dəmɛ̃
 C1-2.2:8|la bujabɛs | ɔ̃ la ɡut sə swaʁ
 C1-2.2:9|evidamɑ̃ | vəniʁ isi sɑ̃z ɑ̃ mɑ̃ʒe | sə səʁɛt œ̃ kʁim
+C1-2.2:x1|vuz ɑ̃ pɑ̃se kwa
+C1-2.2:x2|nə ʒyʁɛ kə paʁ ɛl
+C1-2.2:x3|la bɔn mɛʁ
+C1-2.2:x4|sə səʁɛt œ̃ kʁim
 C1-2.2:e1|sə film | ʒə le vy tʁwa fwa
 C1-2.2:e2|sɛt isi kə ʒə syi ne
 C1-2.2:e3|mwa | ʒə pʁefɛʁ la mɛʁ
@@ -746,6 +764,10 @@ C1-3.1:5|pa kɛstjɔ̃ | ɑ̃ ʁəvɑ̃ʃ | apɛlnuz yn fwa paʁ səmɛn | a mw�
 C1-3.1:6|pʁomi | e ʒə vuz ɑ̃vɛʁe de foto ʒyska sə kə vuz ɑ̃n ɛjez ase
 C1-3.1:7|sa naʁivʁa ʒamɛ | paʁ tʁɑ̃kil | puʁvy kə ty swa pʁydɑ̃
 C1-3.1:8|ʒə lə səʁe | e nə plœʁ paz avɑ̃ kə ʒə swa paʁti
+C1-3.1:x1|fɛ vit
+C1-3.1:x2|œ̃ pəti bulo
+C1-3.1:x3|pa kɛstjɔ̃
+C1-3.1:x4|paʁ tʁɑ̃kil
 C1-3.1:e1|ʒə paʁz avɑ̃ kil pløv
 C1-3.1:e2|ʒə tɛksplik puʁ kə ty kɔ̃pʁɛn
 C1-3.1:e3|atɑ̃ ʒyska sə kil ʁəvjɛn
@@ -757,6 +779,10 @@ C1-3.2:5|il fodʁa kə ʒə swa la kɑ̃ vu kɔmɑ̃sʁe
 C1-3.2:6|sølmɑ̃ lə pʁəmje ʒuʁ | afɛ̃ kə nu validjɔ̃z ɑ̃sɑ̃bl le plɑ̃
 C1-3.2:7|e si lə ʃɑ̃tje pʁɑ̃ dy ʁətaʁ
 C1-3.2:8|ʒə vu pʁevjɛ̃dʁe dɛ kə ʒə lə soʁe | sɑ̃ kə vuz ɛje bəzwɛ̃ də maple
+C1-3.2:x1|ʁəfɛʁ la kyizin
+C1-3.2:x2|livʁez a tɑ̃
+C1-3.2:x3|œ̃ pø bʁyijɑ̃
+C1-3.2:x4|pʁɑ̃ dy ʁətaʁ
 C1-3.2:e1|ʒə vjɛ̃dʁe a kɔ̃disjɔ̃ kə ty mɛ̃vit
 C1-3.2:e2|paʁl fɔʁ afɛ̃ kɔ̃ tɑ̃tɑ̃d
 C1-3.2:e3|il ɛ paʁti sɑ̃ kə ʒə lə vwa
@@ -770,6 +796,9 @@ C1-4.1:7|e lə ʁwa | kɛs kil fi
 C1-4.1:8|lə ʁwa fy si tuʃe kil lyi dɔna la mwatje də sɔ̃ ʁwajom
 C1-4.1:9|e il vekyʁt øʁø
 C1-4.1:10|il vekyʁt øʁø | e lə mønje y boku dɑ̃fɑ̃
+C1-4.1:x1|il etɛt yn fwa
+C1-4.1:x2|yn buʁs plɛn dɔʁ
+C1-4.1:x3|il vekyʁt øʁø
 C1-4.1:e1|il uvʁi la pɔʁt
 C1-4.1:e2|ɛl fy tʁɛ syʁpʁiz
 C1-4.1:e3|il paʁtiʁt a lob
@@ -782,6 +811,11 @@ C1-4.2:6|tut a fɛ | lə pase sɛ̃pl ʁakɔ̃t | le djaloɡ fɔ̃ vivʁ le pɛ�
 C1-4.2:7|lə ʃapitʁ u il ʁəvɛ̃ blɛse ɛ bulvɛʁsɑ̃
 C1-4.2:8|sɛ lə sœl epizɔd kə ma ɡʁɑ̃mɛʁ mə ʁakɔ̃ta ɛlmɛm
 C1-4.2:9|nu pybliʁɔ̃ lə livʁ o pʁɛ̃tɑ̃
+C1-4.2:x1|œ̃ tɔ̃ də kʁonik
+C1-4.2:x2|sɛ ʁeysi
+C1-4.2:x3|sɛ vuly
+C1-4.2:x4|tut a fɛ
+C1-4.2:x5|bulvɛʁsɑ̃
 C1-4.2:e1|il kita sɔ̃ vilaʒ
 C1-4.2:e2|ɛl ʁəvɛ̃ lə lɑ̃dmɛ̃
 C1-4.2:e3|il faly atɑ̃dʁ
@@ -794,6 +828,10 @@ C1-5.1:6|tʁwa sɑ̃z ɑ̃plwaz ɔ̃ dispaʁy | paʁ kɔ̃sekɑ̃ | le kɔmɛʁs
 C1-5.1:7|la ʁeʒjɔ̃ atɛl pʁopoze dez ɛd
 C1-5.1:8|wi | si bjɛ̃ kœ̃ ʁəpʁənœʁ sɛ manifɛste | du notʁ ɛspwaʁ
 C1-5.1:9|mɛʁsi | nu syivʁɔ̃ sə dɔsje də pʁɛ
+C1-5.1:x1|fot dɛ̃vɛstismɑ̃
+C1-5.1:x2|sɛt œ̃ pʁetɛkst
+C1-5.1:x3|sɛ manifɛste
+C1-5.1:x4|syivʁɔ̃ sə dɔsje də pʁɛ
 C1-5.1:e1|fot də tɑ̃ | ʒə ne pa fini
 C1-5.1:e2|il a ply | si bjɛ̃ kə lə matʃ a ete anyle
 C1-5.1:e3|etɑ̃ dɔne kil ɛ malad | il ʁɛst ʃe lyi
@@ -805,6 +843,9 @@ C1-5.2:5|lə mais kɔ̃sɔm tʁo | dɔ̃k vu mə kɔ̃sɛjez otʁ ʃɔz
 C1-5.2:6|lə sɔʁɡo | paʁ ɛɡzɑ̃pl | il ʁezist a la ʃalœʁ | də sɔʁt kə vuz aʁozʁe boku mwɛ̃
 C1-5.2:7|sa vo la pɛn desɛje | dotɑ̃ ply kə le pʁi də lo vɔ̃t oɡmɑ̃te
 C1-5.2:8|ɛɡzaktəmɑ̃ | ɛ̃si | vu pʁoteʒʁez a la fwa vo ʁəvny e la nap fʁeatik
+C1-5.2:x1|a koz də la seʃʁɛs
+C1-5.2:x2|sa vo la pɛn desɛje
+C1-5.2:x3|la nap fʁeatik
 C1-5.2:e1|il fɛ ʃo | dɔ̃k ʒuvʁ la fənɛtʁ
 C1-5.2:e2|ʒə ʁɛst | dotɑ̃ ply kil plø
 C1-5.2:e3|ɛ̃si | tulmɔ̃d ɛ kɔ̃tɑ̃
@@ -817,6 +858,13 @@ C1-6.1:6|la | ty mə pʁɑ̃ paʁ le sɑ̃timɑ̃
 C1-6.1:7|ʒə savɛ kə sa fəʁɛ muʃ
 C1-6.1:8|mɛ ʒə tə pʁevjɛ̃ | si ty le ʁat | ty vaz ɑ̃n ɑ̃tɑ̃dʁ paʁle
 C1-6.1:9|nə tɛ̃kjɛt pa | ʒe ply dœ̃ tuʁ dɑ̃ mɔ̃ sak
+C1-6.1:x1|il plø de kɔʁd
+C1-6.1:x2|sɛ la fɛ̃ de aʁiko
+C1-6.1:x3|nə fɛ pa sɛt tɛt
+C1-6.1:x4|ʒɑ̃n e ʁa lə bɔl
+C1-6.1:x5|ty mə pʁɑ̃ paʁ le sɑ̃timɑ̃
+C1-6.1:x6|fəʁɛ muʃ
+C1-6.1:x7|ply dœ̃ tuʁ dɑ̃ mɔ̃ sak
 C1-6.1:e1|il plø de kɔʁd
 C1-6.1:e2|ʒɑ̃n e ʁa lə bɔl
 C1-6.1:e3|nə tə pʁɑ̃ pa la tɛt
@@ -828,6 +876,14 @@ C1-6.2:5|aj | e kɔmɑ̃ lekip la pʁi
 C1-6.2:6|sɛʁtɛ̃z ɔ̃ pʁi la muʃ | mɛz o fɔ̃ | il na pa tɔʁ
 C1-6.2:7|il fo lyi lɛse lə tɑ̃ də fɛʁ se pʁøv
 C1-6.2:8|wi | ʁɔm nə sɛ pa fɛt ɑ̃n œ̃ ʒuʁ
+C1-6.2:x1|il paʁɛ kil
+C1-6.2:x2|sɛ lə mwɛ̃ kɔ̃ pyis diʁ
+C1-6.2:x3|a mi le pje dɑ̃ lə pla
+C1-6.2:x4|sə ʁəpozɛ syʁ se loʁje
+C1-6.2:x5|ʁəmɛtʁ le pɑ̃dylz a lœʁ
+C1-6.2:x6|ɔ̃ pʁi la muʃ
+C1-6.2:x7|fɛʁ se pʁøv
+C1-6.2:x8|ʁɔm nə sɛ pa fɛt ɑ̃n œ̃ ʒuʁ
 C1-6.2:e1|il nə maːʃ pa se mo
 C1-6.2:e2|ɛl a pʁi la muʃ
 C1-6.2:e3|il fo fɛʁ se pʁøv
@@ -841,6 +897,10 @@ C2-1.1:7|mɛ la ʃɑ̃sɔ̃ kə ʒe ɑ̃tɑ̃dy ʃɑ̃te
 C2-1.1:8|la ʃɑ̃sɔ̃ nə ʃɑ̃t pa | ɛl ɛ ʃɑ̃te | paʁtisip ɛ̃vaʁjabl
 C2-1.1:9|e avɛk ɑ̃ | de flœʁ | ʒɑ̃n e ʁəsy boku
 C2-1.1:10|avɛk ɑ̃ | lyzaʒ ʁəkɔmɑ̃d lɛ̃vaʁjabilite | votʁ kaʁtɔ̃ səʁa ɛ̃pɛkabl
+C2-1.1:x1|sə kaʁtɔ̃ dɛ̃vitasjɔ̃
+C2-1.1:x2|sɛ sybtil
+C2-1.1:x3|lyzaʒ ʁəkɔmɑ̃d
+C2-1.1:x4|səʁa ɛ̃pɛkabl
 C2-1.1:e1|le lɛtʁ kə ʒe ekʁit
 C2-1.1:e2|ʒə lez e vy paʁtiʁ
 C2-1.1:e3|de livʁ | ʒɑ̃n e ly boku
@@ -853,6 +913,9 @@ C2-1.2:6|tut a fɛ | le mil øʁo kə sə sak a kute | mɛ lez efɔʁ kə sə t�
 C2-1.2:7|e avɛk le vɛʁb pʁonomino | ɛl sə sɔ̃ lave le mɛ̃
 C2-1.2:8|pa dakɔʁ | kaʁ lə kɔ̃plemɑ̃ diʁɛkt | le mɛ̃ | ɛ plase apʁɛ
 C2-1.2:9|ʒə kʁwa kə ʒe kɔ̃pʁi le ʁɛɡl kə vu mavez ɛksplike
+C2-1.2:x1|œ̃ sɑ̃s ɛ̃tʁɑ̃zitif
+C2-1.2:x2|la mɛm loʒik
+C2-1.2:x3|ʒe kɔ̃pʁi le ʁɛɡl
 C2-1.2:e1|lez œʁ kə ʒe dɔʁmi
 C2-1.2:e2|ɛl sə sɔ̃ lave le ʃəvø
 C2-1.2:e3|lez efɔʁ kil a fuʁni
@@ -864,6 +927,11 @@ C2-2.1:5|e lə plykəpaʁfɛ dy sybʒɔ̃ktif | il y faly
 C2-2.1:6|ʒə lytiliz kɔm kɔ̃disjɔnɛl pase liteʁɛʁ | il yt ete pʁefeʁabl puʁ il oʁɛt ete pʁefeʁabl
 C2-2.1:7|səla vu plas dɑ̃ la linje də pʁust
 C2-2.1:8|ʒys ɛme leɡale | ʒə mə kɔ̃tɑ̃t də lə liʁ
+C2-2.1:x1|œ̃ pø dezyɛ
+C2-2.1:x2|dyn myzik iʁɑ̃plasabl
+C2-2.1:x3|vo lɛktœʁ
+C2-2.1:x4|dɑ̃ la linje də pʁust
+C2-2.1:x5|ʒə mə kɔ̃tɑ̃t də lə liʁ
 C2-2.1:e1|kil fy ʁiʃ u povʁ | pø ɛ̃pɔʁtɛ
 C2-2.1:e2|il y faly paʁtiʁ ply toː
 C2-2.1:e3|ʒə kʁɛnjɛ kil nə vɛ̃
@@ -875,6 +943,10 @@ C2-2.2:5|e sɛt tuʁnyʁ | yseʒ sy sa tʁaizɔ̃ | ʒə lys ʃase
 C2-2.2:6|yn ɛ̃vɛʁsjɔ̃ ipotetik | səla ekivot a si ʒavɛ sy | ʒə loʁɛ ʃase
 C2-2.2:7|se fɔʁmz ɔ̃ dispaʁy də loʁal | mɛz ɛl fɔ̃ tu lə ʃaʁm də sez aʁʃiv
 C2-2.2:8|si vu pyblie se lɛtʁ | il fodʁa de not puʁ le lɛktœʁ modɛʁn
+C2-2.2:x1|sɛ tipik də lepok
+C2-2.2:x2|il nə paʁy pwɛ̃
+C2-2.2:x3|tʁɛz eleɡɑ̃
+C2-2.2:x4|tu lə ʃaʁm
 C2-2.2:e1|ʒə vulɛ kil vɛ̃
 C2-2.2:e2|il nə paʁy pwɛ̃
 C2-2.2:e3|yseʒ sy | ʒə səʁɛ paʁti
@@ -886,6 +958,11 @@ C2-3.1:5|tʁɛz eleɡɑ̃ | e puʁ lakœj | kə diʁa lə ministʁ
 C2-3.1:6|ʒə linjɔʁ | osi ɛʒ dəmɑ̃de kɔ̃ mə tʁɑ̃smɛt sɔ̃ tɛkst
 C2-3.1:7|a pɛn loʁevu ʁəsy kə ʒə lə fəʁe tʁadyiʁ
 C2-3.1:8|paʁfɛ | ɛ̃si evitʁɔ̃nu tut ʁepetisjɔ̃
+C2-3.1:x1|pøtɛtʁ dəvʁɛʒ
+C2-3.1:x2|sɑ̃ dut səʁɛs
+C2-3.1:x3|pyis sɛt amitje dyʁe
+C2-3.1:x4|ʒə linjɔʁ
+C2-3.1:x5|a pɛn loʁevu ʁəsy
 C2-3.1:e1|pøtɛtʁ vjɛ̃dʁatil dəmɛ̃
 C2-3.1:e2|pyisjevuz ɛtʁ øʁø
 C2-3.1:e3|a pɛn etɛtil aʁive kil ʁəpaʁti
@@ -897,6 +974,11 @@ C2-3.2:5|a | sɛ boku ply sutny | e la fɔʁmyl final
 C2-3.2:6|ʒə vu pʁi daɡʁee | məsjø lə pʁezidɑ̃ | lɛkspʁɛsjɔ̃ də ma ot kɔ̃sideʁasjɔ̃
 C2-3.2:7|ɛs kə ʒə dwaz ekʁiʁ ɛs kə vu vjɛ̃dʁe u vjɛ̃dʁevu
 C2-3.2:8|dɑ̃z yn lɛtʁ ɔfisjɛl | tuʒuʁ lɛ̃vɛʁsjɔ̃ | vjɛ̃dʁevu
+C2-3.2:x1|ʒə vu soʁɛ ɡʁe də
+C2-3.2:x2|bjɛ̃ vulwaʁ
+C2-3.2:x3|boku ply sutny
+C2-3.2:x4|ʒə vu pʁi daɡʁee
+C2-3.2:x5|lɛkspʁɛsjɔ̃ də ma ot kɔ̃sideʁasjɔ̃
 C2-3.2:e1|vjɛ̃dʁevuz a la ʁeynjɔ̃
 C2-3.2:e2|ʒə vu soʁɛ ɡʁe də mə ʁepɔ̃dʁ
 C2-3.2:e3|ʒə kʁɛ̃ kil nə swa tʁo taʁ
@@ -908,6 +990,11 @@ C2-4.1:5|la kɔ̃paʁɛzɔ̃ avɛk la skɑ̃dinavi sypɔz yn similityd de stʁyk
 C2-4.1:6|du la nesɛsite dyn ʁəfɔ̃t də notʁ fiskalite
 C2-4.1:7|syʁ sə pwɛ̃ | ʒə paʁtaʒ votʁ analiz | la sɛ̃plifikasjɔ̃ də lɛ̃poː ɛt ɛ̃dispɑ̃sabl
 C2-4.1:8|vwala o mwɛ̃z œ̃ tɛʁɛ̃ dɑ̃tɑ̃t
+C2-4.1:x1|pas dabɔʁ paʁ
+C2-4.1:x2|loɡmɑ̃tasjɔ̃ bʁytal
+C2-4.1:x3|sɛ laʁɡymɑ̃ klasik
+C2-4.1:x4|ʒə paʁtaʒ votʁ analiz
+C2-4.1:x5|œ̃ tɛʁɛ̃ dɑ̃tɑ̃t
 C2-4.1:e1|la os de pʁi ɛ̃kjɛt le menaʒ
 C2-4.1:e2|du la nesɛsite daʒiʁ
 C2-4.1:e3|ɔʁ | le ʃifʁ diz lə kɔ̃tʁɛʁ
@@ -920,6 +1007,11 @@ C2-4.2:6|paʁ la kʁeasjɔ̃ dyn otoʁite ɛ̃depɑ̃dɑ̃t | dote dœ̃ puvwaʁ
 C2-4.2:7|e la pʁotɛksjɔ̃ də la vi pʁive
 C2-4.2:8|ɛl dekul diʁɛktəmɑ̃ də la limitasjɔ̃ də la kɔlɛkt de dɔne
 C2-4.2:9|votʁ aʁɡymɑ̃tasjɔ̃ mə paʁɛ solid | ʒə la defɑ̃dʁe a lasɑ̃ble
+C2-4.2:x1|kɔ̃kʁɛtmɑ̃
+C2-4.2:x2|kɔ̃stity no dø pʁioʁite
+C2-4.2:x3|otoʁite ɛ̃depɑ̃dɑ̃t
+C2-4.2:x4|la vi pʁive
+C2-4.2:x5|mə paʁɛ solid
 C2-4.2:e1|la pʁotɛksjɔ̃ de dɔnez ɛt esɑ̃sjɛl
 C2-4.2:e2|paʁ la kʁeasjɔ̃ dɑ̃plwa | la vil a ʃɑ̃ʒe
 C2-4.2:e3|sɛt desizjɔ̃ ʁəpɔz syʁ yn analiz pʁesiz
@@ -932,6 +1024,12 @@ C2-5.1:6|dizɔ̃ kə lə melɑ̃ʒ ʃokolapimɑ̃ nə lɛs paz ɛ̃difeʁɑ̃
 C2-5.1:7|ty ɛ dyn diplomasi ʁəmaʁkabl
 C2-5.1:8|ʒə nə tə diʁe pa kə sɛ lə mɛjœʁ ɡato də ma vi | mɛ ʒə nə lə ʒɛtʁe pa nɔ̃ ply
 C2-5.1:9|va puʁ la pʁoʃɛn fwa | ʃokolavanij | sɑ̃ syʁpʁiz
+C2-5.1:x1|swa fʁɑ̃ʃ
+C2-5.1:x2|sə nɛ pa movɛ
+C2-5.1:x3|otʁəmɑ̃ di
+C2-5.1:x4|nə lɛs paz ɛ̃difeʁɑ̃
+C2-5.1:x5|dyn diplomasi ʁəmaʁkabl
+C2-5.1:x6|sɑ̃ syʁpʁiz
 C2-5.1:e1|sə nɛ pa bɛt
 C2-5.1:e2|il nɛ pa tʁɛ dwe
 C2-5.1:e3|ʒə nə di pa nɔ̃
@@ -944,6 +1042,12 @@ C2-5.2:6|e lə kalɑ̃dʁie vu kɔ̃vjɛ̃til
 C2-5.2:7|il nɛ paz ɛ̃pɔsibl kə nuz ɛjɔ̃ bəzwɛ̃ dœ̃ pø ply də suplɛs
 C2-5.2:8|otʁəmɑ̃ di | il fo tu ʁəvwaʁ
 C2-5.2:9|ʒə niʁɛ pa ʒyskla | mɛz yn nuvɛl vɛʁsjɔ̃ səʁɛ la bjɛ̃vny
+C2-5.2:x1|nuz alɔ̃z i ʁefleʃiʁ
+C2-5.2:x2|kɔm yn ʁezɛʁv
+C2-5.2:x3|pa tut a fɛ
+C2-5.2:x4|lə ʁəvwaʁ a la bɛs
+C2-5.2:x5|ʒə niʁɛ pa ʒyskla
+C2-5.2:x6|səʁɛ la bjɛ̃vny
 C2-5.2:e1|sə nɛ paz ɛ̃pɔsibl
 C2-5.2:e2|il nə səʁɛ paz inytil dɑ̃ paʁle
 C2-5.2:e3|ʒə niʁɛ pa ʒyskla
@@ -955,6 +1059,12 @@ C2-6.1:5|ʒystmɑ̃ | le kɔ̃petɑ̃s səʁɛt evalye də fasɔ̃ ply detaje
 C2-6.1:6|ɑ̃kɔʁ fotil kə sə sistɛm swa lizibl puʁ le famij
 C2-6.1:7|vuz ave ʁɛzɔ̃ | kwa kil ɑ̃ swa | nuz ɔʁɡanizʁɔ̃z yn ʁeynjɔ̃ dɛ̃fɔʁmasjɔ̃
 C2-6.1:8|bʁɛf | ʒə nə syi ni puʁ ni kɔ̃tʁ | tu depɑ̃dʁa də la miz ɑ̃n œvʁ
+C2-6.1:x1|dyn paʁ
+C2-6.1:x2|dotʁ paʁ
+C2-6.1:x3|il nɑ̃pɛʃ kə
+C2-6.1:x4|ɑ̃kɔʁ fotil kə
+C2-6.1:x5|kwa kil ɑ̃ swa
+C2-6.1:x6|bʁɛf
 C2-6.1:e1|dyn paʁ sɛ ʃɛʁ | dotʁ paʁ sɛ lwɛ̃
 C2-6.1:e2|il nɑ̃pɛʃ kil a ʁɛzɔ̃
 C2-6.1:e3|kwa kil ɑ̃ swa | nu paʁtiʁɔ̃
@@ -966,6 +1076,12 @@ C2-6.2:5|syʁ sə pwɛ̃ | nu kɔ̃vɛʁʒɔ̃ | ʁɛst a savwaʁ kɔmɑ̃ le ʁ
 C2-6.2:6|ɑ̃ limitɑ̃ lə nɔ̃bʁ də nyi paʁ ɑ̃ | paʁ ɛɡzɑ̃pl | ɑ̃kɔʁ kə sə swa difisil a kɔ̃tʁole
 C2-6.2:7|admɛtɔ̃ | mɛz odəla de ʃifʁ | sɛ laːm də la vil ki ɛt ɑ̃ ʒø
 C2-6.2:8|ladəsy | o mwɛ̃ | nu sɔm dakɔʁ | ʁɛst a lə tʁadyiʁ ɑ̃n akt
+C2-6.2:x1|pɛʁmɛtemwa də nyɑ̃se
+C2-6.2:x2|tuʒuʁz ɛtil kə
+C2-6.2:x3|a ki la fot
+C2-6.2:x4|ʁɛst a savwaʁ
+C2-6.2:x5|ɑ̃kɔʁ kə
+C2-6.2:x6|ɛt ɑ̃ ʒø
 C2-6.2:e1|tuʒuʁz ɛtil kil nɛ pa vəny
 C2-6.2:e2|ʁɛst a tʁuve yn solysjɔ̃
 C2-6.2:e3|pɛʁmɛtemwa də nyɑ̃se
@@ -1769,4 +1885,469 @@ B2-6.4:x8|ʒə noʁɛ pa mjø di
 B2-6.4:e1|ʒə syi puʁ | dotɑ̃ ply kə sɛ ɡʁatyi
 B2-6.4:e2|sɛʁt | il a ʁɛzɔ̃ | mɛ sɛ ʃɛʁ
 B2-6.4:e3|sə film ɛ nyl
+C1-1.3:1|alɔʁ | sə maʁatɔ̃ | ty a təny ʒysko bu
+C1-1.3:2|də ʒystɛs | ɑ̃n aʁivɑ̃ o tʁɑ̃sjɛm kilomɛtʁ | ʒe kʁy kə ʒalɛ mefɔ̃dʁe
+C1-1.3:3|lə famø myʁ | kɔmɑ̃ ty la fʁɑ̃ʃi
+C1-1.3:4|ɑ̃ sɛʁɑ̃ le dɑ̃z e ɑ̃ pɑ̃sɑ̃ a la liɲ daʁive | e lə pyblik ma pɔʁte
+C1-1.3:5|ɛjɑ̃ kuʁy lə səmi lɑ̃ dɛʁnje | ʒə sɛ sə kə sɛ | ɔ̃ na ply də ʒɑ̃b
+C1-1.3:6|ɛɡzaktəmɑ̃ | mɛ fʁɑ̃ʃisɑ̃ la liɲ ɑ̃ mwɛ̃ də katʁ œʁ | ʒetɛz oz ɑ̃ʒ
+C1-1.3:7|ʃapo | ty a dyː tɑ̃tʁɛne kɔm yn malad
+C1-1.3:8|si mwa | ɑ̃ kuʁɑ̃ katʁ fwa paʁ səmɛn | mɛ sa valɛ lə ku
+C1-1.3:9|lə pʁoʃɛ̃ | ɔ̃ lə kuʁ ɑ̃sɑ̃bl
+C1-1.3:x1|ty a təny ʒysko bu
+C1-1.3:x2|mefɔ̃dʁe
+C1-1.3:x3|lə famø myʁ
+C1-1.3:x4|ɑ̃ sɛʁɑ̃ le dɑ̃
+C1-1.3:x5|ɔ̃ na ply də ʒɑ̃b
+C1-1.3:x6|ʒetɛz oz ɑ̃ʒ
+C1-1.3:x7|ʃapo
+C1-1.3:x8|kɔm yn malad
+C1-1.3:e1|ɑ̃ kuʁɑ̃ ʃak ʒuʁ | ty pʁɔɡʁɛsʁa
+C1-1.3:e2|ɛl etɛt oz ɑ̃ʒ
+C1-1.3:e3|ɛjɑ̃ fini | il ɛ paʁti
+C1-1.4:1|la ʁeynjɔ̃ a ɑ̃kɔʁ dyʁe tʁwaz œʁ | ɔ̃ tuʁn ɑ̃ bukl
+C1-1.4:2|lə pʁɔblɛm | sɛ kə ʃakœ̃ paʁl ɑ̃ vulɑ̃ avwaʁ lə dɛʁnje mo
+C1-1.4:3|e ɑ̃ paʁtɑ̃ də zeʁo a ʃak fwa | ɔ̃ navɑ̃s pa dœ̃ pus
+C1-1.4:4|ʒə pʁopɔz yn ʃɔz | œ̃n ɔʁdʁ dy ʒuʁ ɑ̃vwaje la vɛj | kɔ̃pʁənɑ̃ tʁwa pwɛ̃ maksimɔm
+C1-1.4:5|bɔn ide | e kɛlkœ̃ ki ɡaʁd lə tɑ̃ | ɑ̃ kupɑ̃ sø ki setal
+C1-1.4:6|ty tə pɔʁt volɔ̃tɛʁ | ty ɛ lə ʁwa dy kʁonomɛtʁ
+C1-1.4:7|puʁkwa pa | mɛ ʒə tə pʁevjɛ̃ | ʒə nə fəʁe pa də kado
+C1-1.4:8|paʁfɛ | le ʃozz etɑ̃ sə kɛl sɔ̃ | ɔ̃ na ply ʁjɛ̃n a pɛʁdʁ
+C1-1.4:x1|ɔ̃ tuʁn ɑ̃ bukl
+C1-1.4:x2|avwaʁ lə dɛʁnje mo
+C1-1.4:x3|ɔ̃ navɑ̃s pa dœ̃ pus
+C1-1.4:x4|œ̃n ɔʁdʁ dy ʒuʁ
+C1-1.4:x5|sø ki setal
+C1-1.4:x6|ty tə pɔʁt volɔ̃tɛʁ
+C1-1.4:x7|ʒə nə fəʁe pa də kado
+C1-1.4:x8|le ʃozz etɑ̃ sə kɛl sɔ̃
+C1-1.4:e1|ɑ̃ paʁtɑ̃ toː | ɔ̃n evitʁa le buʃɔ̃
+C1-1.4:e2|il vø tuʒuʁz avwaʁ lə dɛʁnje mo
+C1-1.4:e3|ʒə mə pɔʁt volɔ̃tɛʁ
+C1-2.3:1|polin | sə kə ʒə nə kɔ̃pʁɑ̃ pa | sɛ puʁkwa ty minjoʁ dəpyi lœ̃di
+C1-2.3:2|sə ki ma blɛse | sɛ sə kə ty a di dəvɑ̃ tulmɔ̃d a la swaʁe
+C1-2.3:3|mwa | mɛ kɛskə ʒe di
+C1-2.3:4|kə me ɡato | setɛ dy fɛ mɛzɔ̃ vɛʁsjɔ̃ sypɛʁmaʁʃe
+C1-2.3:5|a | setɛt yn blaɡ | vwajɔ̃ | sɛ twa kə ʒə vizɛ | mɛ ʒɑ̃timɑ̃
+C1-2.3:6|ʒystmɑ̃ | sɛ sa ki ma vɛkse | tulmɔ̃d a ʁiɡole
+C1-2.3:7|ʒə syi dezole | ʒə nə vulɛ pa tə fʁwase | ʒe ete luʁ
+C1-2.3:8|bɔ̃ | sɛt ublie | mɛ la pʁoʃɛn fwa | sɛ twa ki fɛ lə dɛsɛʁ
+C1-2.3:9|maʁʃe kɔ̃kly | e sə səʁa dy vʁɛ fɛ mɛzɔ̃
+C1-2.3:x1|sə ki ma blɛse
+C1-2.3:x2|fɛ mɛzɔ̃
+C1-2.3:x3|vwajɔ̃
+C1-2.3:x4|ma vɛkse
+C1-2.3:x5|tə fʁwase
+C1-2.3:x6|ʒe ete luʁ
+C1-2.3:x7|sɛt ublie
+C1-2.3:x8|maʁʃe kɔ̃kly
+C1-2.3:e1|sɛ lyi ki a ɡanje
+C1-2.3:e2|sə kə ʒɛm | sɛ la mɛʁ
+C1-2.3:e3|ʒə nə vulɛ pa tə fʁwase
+C1-2.4:1|sɛt ɛkspozisjɔ̃ | ʒə latɑ̃dɛ dəpyi de mwa
+C1-2.4:2|e se twal | sɛ la pʁəmjɛʁ fwa kɛl kit latəlje də laʁtist
+C1-2.4:3|sə ki fʁap dɑ̃ble | sɛ sɛt palɛt də blø | ɔ̃n ɑ̃ pʁɑ̃ plɛ̃ lez jø
+C1-2.4:4|lə blø | ɛl ɑ̃n a fɛ sa sinjatyʁ | sə kɛl ʃɛʁʃ | sɛ la pʁofɔ̃dœʁ
+C1-2.4:5|e sə ɡʁɑ̃ fɔʁma | la | o fɔ̃ | sɛ səlyi dɔ̃ tulmɔ̃d paʁl
+C1-2.4:6|sɛ lyi | il a ete vɑ̃dy avɑ̃ mɛm luvɛʁtyʁ
+C1-2.4:7|sa nə metɔn pa | ɛl a lə vɑ̃ ɑ̃ pup
+C1-2.4:8|votʁ aʁtikl | sɛ kɑ̃ kil sɔʁ
+C1-2.4:9|dimɑ̃ʃ | e ɑ̃tʁ nu | il səʁa ditiʁɑ̃bik
+C1-2.4:x1|dɑ̃ble
+C1-2.4:x2|ɔ̃n ɑ̃ pʁɑ̃ plɛ̃ lez jø
+C1-2.4:x3|sa sinjatyʁ
+C1-2.4:x4|səlyi dɔ̃ tulmɔ̃d paʁl
+C1-2.4:x5|avɑ̃ mɛm luvɛʁtyʁ
+C1-2.4:x6|ɛl a lə vɑ̃ ɑ̃ pup
+C1-2.4:x7|ɑ̃tʁ nu
+C1-2.4:x8|ditiʁɑ̃bik
+C1-2.4:e1|sə film | ʒə le vy tʁwa fwa
+C1-2.4:e2|il a lə vɑ̃ ɑ̃ pup
+C1-2.4:e3|sɛ səlyi dɔ̃ ʒə te paʁle
+C1-3.3:1|jani | il fo kɔ̃ paʁl | ty lɛs tʁɛne ta vɛsɛl ʒyska sə kɛl mwazis
+C1-3.3:2|ɛɡzaʒɛʁ pa | ʒə la fɛ dɛ kə ʒe sɛ̃k minyt
+C1-3.3:3|sɛ̃k minyt kə ty na ʒamɛ | apaʁamɑ̃ | ʒə vø kɔ̃ fas œ̃ planiŋ avɑ̃ kə sa deʒenɛʁ
+C1-3.3:4|dakɔʁ | puʁvy kə sə swa ekitabl | ʒə nə vø pa mə tape le pubɛl tu le ʒuʁ
+C1-3.3:5|ʃakœ̃ sɔ̃ tuʁ | a mwɛ̃ kə ty pʁefɛʁ pɛje yn fam də menaʒ
+C1-3.3:6|avɛk kɛl aʁʒɑ̃ | bɔ̃ | ʒə fəʁe la vɛsɛl sɑ̃ kə ty ɛ bəzwɛ̃ də mə lə ʁaple
+C1-3.3:7|ʒə dəmɑ̃d a vwaʁ
+C1-3.3:8|ty va vwaʁ | ʒə səʁe œ̃ kolɔk modɛl
+C1-3.3:x1|lɛs tʁɛne
+C1-3.3:x2|ɛɡzaʒɛʁ pa
+C1-3.3:x3|avɑ̃ kə sa deʒenɛʁ
+C1-3.3:x4|mə tape le pubɛl
+C1-3.3:x5|ʃakœ̃ sɔ̃ tuʁ
+C1-3.3:x6|ʒə dəmɑ̃d a vwaʁ
+C1-3.3:x7|œ̃ kolɔk modɛl
+C1-3.3:e1|ʒə ʁɛst ʒyska sə kə ty ʁəvjɛn
+C1-3.3:e2|il ɛ paʁti sɑ̃ kə ʒə lə vwa
+C1-3.3:e3|a mwɛ̃ kə ty swa pʁɛse | ʁɛst dine
+C1-3.4:1|ɔ̃ paʁtiʁa a sɛ̃k œʁ | də sɔʁt kə nu swajɔ̃z o sɔmɛt avɑ̃ kə loʁaʒ eklat
+C1-3.4:2|a sɛ̃k œʁ | il fəʁa ɑ̃kɔʁ nyi nwaʁ
+C1-3.4:3|sɛ puʁ kə vu pyisje vwaʁ lə ləve dy solɛj lao | sa vo lə detuʁ
+C1-3.4:4|dakɔʁ | e si ʒə syiz a bu də sufl
+C1-3.4:5|ɔ̃ fəʁa de poz | a kɔ̃disjɔ̃ kə lə tɑ̃ lə pɛʁmɛt
+C1-3.4:6|e ɑ̃ ka də pepɛ̃
+C1-3.4:7|ʒe yn ʁadjo | puʁ kə lə ʁəfyʒ swa pʁevny kwa kil aʁiv
+C1-3.4:8|vu pɑ̃sez a tu | bɔ̃ | ʒə mɛ mɔ̃ ʁevɛj avɑ̃ də ʃɑ̃ʒe davi
+C1-3.4:x1|nyi nwaʁ
+C1-3.4:x2|sa vo lə detuʁ
+C1-3.4:x3|a bu də sufl
+C1-3.4:x4|ɑ̃ ka də pepɛ̃
+C1-3.4:x5|kwa kil aʁiv
+C1-3.4:x6|vu pɑ̃sez a tu
+C1-3.4:x7|avɑ̃ də ʃɑ̃ʒe davi
+C1-3.4:e1|ʒə tapɛl puʁ kə ty swaz o kuʁɑ̃
+C1-3.4:e2|kwa kil aʁiv | ʒə səʁe la
+C1-3.4:e3|sə myze vo lə detuʁ
+C1-4.3:1|ʁakɔ̃tmwa la leʒɑ̃d də la vil ɑ̃ɡluti
+C1-4.3:2|ʒadi | ɑ̃ bʁətaɲ | lə ʁwa ɡʁadlɔ̃ fi kɔ̃stʁyiʁ yn vil maɲifik o bɔʁ də la mɛʁ
+C1-4.3:3|ɛl saplɛ kɔmɑ̃
+C1-4.3:4|is | yn imɑ̃s diɡ la pʁoteʒɛ de vaɡ | e sœl lə ʁwa ɑ̃n avɛ la kle
+C1-4.3:5|e alɔʁ
+C1-4.3:6|yn nyi | sa fij day lyi vola la kle e uvʁi le pɔʁt | la mɛʁ sɑ̃ɡufʁa dɑ̃ la vil
+C1-4.3:7|ɔ nɔ̃ | e lə ʁwa
+C1-4.3:8|il sota syʁ sɔ̃ ʃəval e sɑ̃fyi | mɛ la vil dispaʁy su le flo
+C1-4.3:9|puʁ tuʒuʁ
+C1-4.3:10|ɔ̃ di kə | paʁ tɑ̃ kalm | ɔ̃n ɑ̃tɑ̃t ɑ̃kɔʁ sɔne se kloʃ
+C1-4.3:x1|la vil ɑ̃ɡluti
+C1-4.3:x2|ʒadi
+C1-4.3:x3|e alɔʁ
+C1-4.3:x4|sɑ̃ɡufʁa
+C1-4.3:x5|su le flo
+C1-4.3:x6|ɔ̃ di kə
+C1-4.3:x7|paʁ tɑ̃ kalm
+C1-4.3:e1|lə ʁwa fi kɔ̃stʁyiʁ œ̃ ʃato
+C1-4.3:e2|ɛl uvʁi la pɔʁt e sɔʁti
+C1-4.3:e3|ʒadi | isi | il i avɛt yn foʁɛ
+C1-4.4:1|madam | puʁkwa lə tɛkst syʁ maʁi kyʁi ɛtil o pase sɛ̃pl
+C1-4.4:2|paʁskə sɛt yn bjɔɡʁafi | le fɛ sɔ̃ kupe dy pʁezɑ̃ | ekute | ɛl naki a vaʁsovi ɑ̃ mil yisɑ̃ swasɑ̃tsɛt
+C1-4.4:3|naki | sa vjɛ̃ də nɛtʁ
+C1-4.4:4|ɛɡzaktəmɑ̃ | ɑ̃ mil yisɑ̃ katʁəvɛ̃ɔ̃z | ɛl vɛ̃t a paʁi e sɛ̃skʁivit a la sɔʁbɔn
+C1-4.4:5|ɛl navɛ paz œ̃ su | si ʒe bjɛ̃ kɔ̃pʁi
+C1-4.4:6|ɛl vivɛ su le twaz e paʁfwa | ɛl sevanwisɛ də fɛ̃ | mɛz ɛl tɛ̃ bɔ̃
+C1-4.4:7|e ɑ̃syit | ɛl ʁəsy dø pʁi nobɛl
+C1-4.4:8|wi | ɛl fy la pʁəmjɛʁ fam a ɑ̃ ʁəsəvwaʁ œ̃ | ʃapo ba
+C1-4.4:x1|si ʒe bjɛ̃ kɔ̃pʁi
+C1-4.4:x2|navɛ paz œ̃ su
+C1-4.4:x3|su le twa
+C1-4.4:x4|ɛl tɛ̃ bɔ̃
+C1-4.4:x5|la pʁəmjɛʁ fam a
+C1-4.4:x6|ʃapo ba
+C1-4.4:e1|il naki ɑ̃ mil yisɑ̃ dø
+C1-4.4:e2|ɛl ʁəsy yn lɛtʁ
+C1-4.4:e3|malɡʁe tu | il tɛ̃ bɔ̃
+C1-5.3:1|jɛʁ swaʁ | dø miljɔ̃ də fwajez ɔ̃t ete pʁive delɛktʁisite | kə sɛtil pase
+C1-5.3:2|la vaɡ də fʁwa a fɛt ɛksploze la dəmɑ̃d | si bjɛ̃ kə lə ʁezo a satyʁe
+C1-5.3:3|ɔ̃ puvɛ lɑ̃tisipe | nɔ̃
+C1-5.3:4|ɑ̃ paʁti | mɛz yn sɑ̃tʁal etɛt a laʁɛ puʁ mɛ̃tnɑ̃s | du la fʁaʒilite dy sistɛm
+C1-5.3:5|fotil kʁɛ̃dʁ də nuvɛl kupyʁ
+C1-5.3:6|lə ʁisk ɛɡzist | sɛ puʁkwa nu dəmɑ̃dɔ̃z oz yzaʒe də limite lə ʃofaʒ ɑ̃tʁ dizyit e vɛ̃ œʁ
+C1-5.3:7|vy le tɑ̃peʁatyʁ | sə nə səʁa paz yn paʁti də plɛziʁ
+C1-5.3:8|sɛʁt | mɛ ɡʁaːs a sez efɔʁ | ɔ̃n evitʁa lə piʁ
+C1-5.3:x1|pʁive delɛktʁisite
+C1-5.3:x2|la vaɡ də fʁwa
+C1-5.3:x3|a laʁɛ
+C1-5.3:x4|du la fʁaʒilite
+C1-5.3:x5|sə nə səʁa paz yn paʁti də plɛziʁ
+C1-5.3:x6|ɔ̃n evitʁa lə piʁ
+C1-5.3:e1|il a ply | si bjɛ̃ kə lə matʃ a ete anyle
+C1-5.3:e2|ɡʁaːs a twa | ʒe ʁeysi
+C1-5.3:e3|du mɔ̃ ʁətaʁ
+C1-5.4:1|vu dɔʁme mal | vuz ɛtz epyize e iʁitabl | dəpyi kɔ̃bjɛ̃ də tɑ̃
+C1-5.4:2|si mwa | a pø pʁɛ | o bulo | ɔ̃n ɛt ɑ̃ suzefɛktif | dɔ̃k ʒə fɛ lə tʁavaj də dø pɛʁsɔn
+C1-5.4:3|e vu nə laʃe ʒamɛ pʁiz
+C1-5.4:4|ʒamɛ | ʒə ʁepɔ̃z o mɛl lə swaʁ | su pʁetɛkst kə sɛt yʁʒɑ̃
+C1-5.4:5|vwala puʁkwa vuz ɛtz a bu | votʁ kɔʁ tiʁ la sɔnɛt dalaʁm
+C1-5.4:6|ʒə nə pø pa maʁɛte mɛ̃tnɑ̃ | ɔ̃n a œ̃ ɡʁo pʁoʒɛ
+C1-5.4:7|si vu kɔ̃tinye | vu ʁiske də kʁake | okɛl ka vu səʁez aʁɛte de mwa
+C1-5.4:8|vy su sɛt ɑ̃ɡl | bɔ̃ | ʒə vuz ekut | dɔktœʁ
+C1-5.4:x1|ɑ̃ suzefɛktif
+C1-5.4:x2|vu nə laʃe ʒamɛ pʁiz
+C1-5.4:x3|su pʁetɛkst kə
+C1-5.4:x4|vuz ɛtz a bu
+C1-5.4:x5|tiʁ la sɔnɛt dalaʁm
+C1-5.4:x6|kʁake
+C1-5.4:x7|okɛl ka
+C1-5.4:x8|vy su sɛt ɑ̃ɡl
+C1-5.4:e1|il fo savwaʁ laʃe pʁiz
+C1-5.4:e2|ɛl ɛ paʁti su pʁetɛkst kɛl etɛ malad
+C1-5.4:e3|ʒetɛz a bu
+C1-6.3:1|bɔ̃ʒuʁ | sə vjø tuʁndisk | vu lə vɑ̃de kɔ̃bjɛ̃
+C1-6.3:2|sɛ̃kɑ̃t øʁo | il maʁʃ kɔm syʁ de ʁulɛt
+C1-6.3:3|sɛ̃kɑ̃t | vu nə vu muʃe pa dy kud
+C1-6.3:4|sɛt yn pjɛs də kɔlɛksjɔ̃ | vu save | sa nə kuʁ pa le ʁy
+C1-6.3:5|ʒə vuz ɑ̃ dɔn tʁɑ̃t | e ɔ̃ nɑ̃ paʁl ply
+C1-6.3:6|tʁɑ̃t | vu vule ma ʁyin | kupɔ̃ la pwaʁ ɑ̃ dø | kaʁɑ̃t
+C1-6.3:7|tʁɑ̃tsɛ̃k | e ʒə pʁɑ̃z osi se dø vinil
+C1-6.3:8|vuz ɛt dyʁ ɑ̃n afɛʁ | ale | tope la
+C1-6.3:9|mɛʁsi | ma fam va diʁ kə ʒe ɑ̃kɔʁ aʃte œ̃ ni a pusjɛʁ
+C1-6.3:x1|kɔm syʁ de ʁulɛt
+C1-6.3:x2|vu nə vu muʃe pa dy kud
+C1-6.3:x3|sa nə kuʁ pa le ʁy
+C1-6.3:x4|e ɔ̃ nɑ̃ paʁl ply
+C1-6.3:x5|kupɔ̃ la pwaʁ ɑ̃ dø
+C1-6.3:x6|dyʁ ɑ̃n afɛʁ
+C1-6.3:x7|tope la
+C1-6.3:x8|œ̃ ni a pusjɛʁ
+C1-6.3:e1|tut a maʁʃe kɔm syʁ de ʁulɛt
+C1-6.3:e2|kupɔ̃ la pwaʁ ɑ̃ dø
+C1-6.3:e3|le bɔ̃ plɔ̃bje | sa nə kuʁ pa le ʁy
+C1-6.4:1|ʒə syi syʁ le nɛʁ | sɛ la pʁəmjɛʁ fwa kə ʒə din ʃe te paʁɑ̃
+C1-6.4:2|detɑ̃twa | il nə vɔ̃ pa tə mɑ̃ʒe | mɛz evit də paʁle politik avɛk mɔ̃ pɛʁ
+C1-6.4:3|puʁkwa
+C1-6.4:4|il mɔ̃t syʁ se ɡʁɑ̃ ʃəvo puʁ œ̃ ʁjɛ̃ | e ma mɛʁ | il fo lyi pase də la pɔmad syʁ sa kyizin
+C1-6.4:5|e si ʒə nɛm pa sə kɛl a pʁepaʁe
+C1-6.4:6|ty fɛ bɔn fiɡyʁ e ty ʁəpʁɑ̃ dy dɛsɛʁ | sɛ sɛ̃pl kɔm bɔ̃ʒuʁ
+C1-6.4:7|e tɔ̃ fʁɛʁ
+C1-6.4:8|lyi | il va tə ʃɛʁʃe de pu | nə tə lɛs pa fɛʁ | mɛ ʁɛst kul
+C1-6.4:9|sypɛʁ | ʒə vɛ maʁʃe syʁ dez ø tut la swaʁe
+C1-6.4:x1|ʒə syi syʁ le nɛʁ
+C1-6.4:x2|il nə vɔ̃ pa tə mɑ̃ʒe
+C1-6.4:x3|il mɔ̃t syʁ se ɡʁɑ̃ ʃəvo
+C1-6.4:x4|lyi pase də la pɔmad
+C1-6.4:x5|ty fɛ bɔn fiɡyʁ
+C1-6.4:x6|sɛ̃pl kɔm bɔ̃ʒuʁ
+C1-6.4:x7|tə ʃɛʁʃe de pu
+C1-6.4:x8|maʁʃe syʁ dez ø
+C1-6.4:e1|sɛ sɛ̃pl kɔm bɔ̃ʒuʁ
+C1-6.4:e2|il ɛ mɔ̃te syʁ se ɡʁɑ̃ ʃəvo
+C1-6.4:e3|ʒe maʁʃe syʁ dez ø tut la swaʁe
+C2-1.3:1|alɔʁ | sə manyskʁi | swaje sɑ̃ pitje
+C2-1.3:2|le fot kə ʒe ʁəlve sɔ̃ pø nɔ̃bʁøz | mɛ sɛʁtɛn sɔ̃ pjeʒøz
+C2-1.3:3|paʁ ɛɡzɑ̃pl
+C2-1.3:4|le lɛtʁ kil a ekʁi | il falɛt ekʁit | lə kɔ̃plemɑ̃ etɑ̃ plase avɑ̃
+C2-1.3:5|yn fot detuʁdəʁi | ʒə mɑ̃ mɔʁ le dwa
+C2-1.3:6|ply sybtil | la mɛzɔ̃ kil a fɛ kɔ̃stʁyiʁ | la | sɛt ɛ̃vaʁjabl
+C2-1.3:7|puʁkwa dɔ̃k
+C2-1.3:8|fɛ syivi dœ̃n ɛ̃finitif nə sakɔʁd ʒamɛ | sɛt yn ʁɛɡl ɑ̃ betɔ̃
+C2-1.3:9|vuz ɛtz yn pɛʁl | sɑ̃ vu | ʒoʁɛz ete la ʁize de kʁitik
+C2-1.3:x1|swaje sɑ̃ pitje
+C2-1.3:x2|sɛʁtɛn sɔ̃ pjeʒøz
+C2-1.3:x3|yn fot detuʁdəʁi
+C2-1.3:x4|ʒə mɑ̃ mɔʁ le dwa
+C2-1.3:x5|puʁkwa dɔ̃k
+C2-1.3:x6|yn ʁɛɡl ɑ̃ betɔ̃
+C2-1.3:x7|vuz ɛtz yn pɛʁl
+C2-1.3:x8|la ʁize de kʁitik
+C2-1.3:e1|le foto kə ʒe pʁiz sɔ̃ flw
+C2-1.3:e2|la ʁɔb kɛl a fɛ fɛʁ ɛ sypɛʁb
+C2-1.3:e3|il sɑ̃ mɔʁ le dwa
+C2-1.4:1|vɛ̃t ɑ̃ kɔ̃ nə setɛ pa ʁəvy | ty na pa pʁi yn ʁid
+C2-1.4:2|mɑ̃tœʁ | mɛ sa fɛ plɛziʁ | ty tə suvjɛ̃ de bɛtiz kɔ̃n a fɛtz ɑ̃ tɛʁminal
+C2-1.4:3|kɔmɑ̃ lez ublie | lez œʁ də kɔl kɔ̃n a ʁekɔlte
+C2-1.4:4|e la pʁɔf də filo kɔ̃n avɛ vy sɔʁtiʁ dy sinema avɛk lə pʁovizœʁ
+C2-1.4:5|lə skɑ̃dal dy sjɛkl | le ʁymœʁ kɔ̃ sɛ ʁakɔ̃te | a lepok
+C2-1.4:6|il sə sɔ̃ maʁje lane syivɑ̃t | ʒə tə sinjal
+C2-1.4:7|sɑ̃ blaɡ | ɔ̃n avɛt y dy ne | alɔʁ
+C2-1.4:8|bɔ̃ | ɔ̃ sə ʁəfɛt yn swaʁe kɔm o bɔ̃ vjø tɑ̃
+C2-1.4:9|bɑ̃ko | mɛ sɛt fwa | ɔ̃n evit lez œʁ də kɔl
+C2-1.4:x1|ty na pa pʁi yn ʁid
+C2-1.4:x2|sa fɛ plɛziʁ
+C2-1.4:x3|kɔmɑ̃ lez ublie
+C2-1.4:x4|lez œʁ də kɔl
+C2-1.4:x5|lə skɑ̃dal dy sjɛkl
+C2-1.4:x6|ʒə tə sinjal
+C2-1.4:x7|ɔ̃n avɛt y dy ne
+C2-1.4:x8|o bɔ̃ vjø tɑ̃
+C2-1.4:x9|bɑ̃ko
+C2-1.4:e1|le lɛtʁ kɔ̃ sɛt ekʁit sɔ̃ dɑ̃z yn bwat
+C2-1.4:e2|la ʃɑ̃tøz kə ʒe ɑ̃tɑ̃dy ʃɑ̃te etɛ ʒenjal
+C2-1.4:e3|kɔm o bɔ̃ vjø tɑ̃
+C2-2.3:1|ʁəlizemwa sə pasaʒ də mɔ̃ diskuʁ dadjø | ʒə vu pʁi
+C2-2.3:2|il yt ete vɛ̃ kə ʒə pʁetɑ̃dis avwaʁ tu ʁeysi sœl
+C2-2.3:3|tʁop ɑ̃pule
+C2-2.3:4|œ̃ tɑ̃tinɛ | lɛ̃paʁfɛ dy sybʒɔ̃ktif | dəvɑ̃ lə pɛʁsɔnɛl | ʁisk də fɛʁ suʁiʁ
+C2-2.3:5|sɛ vuly | ʒə vø kil sə suvjɛn dœ̃ patʁɔ̃ ki manjɛ la lɑ̃ɡ
+C2-2.3:6|alɔʁ ɡaʁdelə | mɛz ɑ̃ʃɛne avɛk yn tuʃ dymuʁ
+C2-2.3:7|paʁ ɛɡzɑ̃pl | ʒys ɛme kə vu maplasje ply suvɑ̃ paʁ mɔ̃ pʁenɔ̃
+C2-2.3:8|paʁfɛ | avɛk sa | vuz ale fɛʁ œ̃ taba
+C2-2.3:9|e vu | vu mə mɑ̃kʁe | sɑ̃ vu | ʒə səʁɛ ʁɛste dɑ̃ lə petʁɛ̃ ply dyn fwa
+C2-2.3:x1|mɔ̃ diskuʁ dadjø
+C2-2.3:x2|tʁop ɑ̃pule
+C2-2.3:x3|œ̃ tɑ̃tinɛ
+C2-2.3:x4|ki manjɛ la lɑ̃ɡ
+C2-2.3:x5|yn tuʃ dymuʁ
+C2-2.3:x6|vuz ale fɛʁ œ̃ taba
+C2-2.3:x7|vu mə mɑ̃kʁe
+C2-2.3:x8|dɑ̃ lə petʁɛ̃
+C2-2.3:e1|il y faly kil paʁti ply toː
+C2-2.3:e2|sə film a fɛt œ̃ taba
+C2-2.3:e3|ʒə syi dɑ̃ lə petʁɛ̃
+C2-2.4:1|puʁ latəlje dekʁityʁ | ɔ̃ dwa ekʁiʁ œ̃ pastiʃ dy ɡziks sjɛkl | ʒə sɛʃ kɔ̃plɛtmɑ̃
+C2-2.4:2|kɔmɑ̃se paʁ yn fʁaztip | kwakil fyː taʁ | la kɔ̃tɛs nə dɔʁmɛ pwɛ̃
+C2-2.4:3|kwakil fyː | lə sybʒɔ̃ktif ɛ̃paʁfɛ | sɛ la kle | alɔʁ
+C2-2.4:4|sɛt yn de kle | aʒute de fʁazz ɑ̃plz e kɛlkəz adʒɛktif bjɛ̃ ʃwazi
+C2-2.4:5|ɛl atɑ̃dɛ kil ʁəvɛ̃ | lə kœʁ batɑ̃ la ʃamad
+C2-2.4:6|ɛksɛlɑ̃ | vuz ave lə ku də mɛ̃
+C2-2.4:7|ʒə kʁɛ̃ dɑ̃ fɛʁ de tɔn | kɑ̃ mɛm
+C2-2.4:8|œ̃ pastiʃ sypɔʁt lɛɡzaʒeʁasjɔ̃ | nɛje pa pœʁ dɑ̃ ʁaʒute
+C2-2.4:x1|latəlje dekʁityʁ
+C2-2.4:x2|ʒə sɛʃ kɔ̃plɛtmɑ̃
+C2-2.4:x3|sɛ la kle
+C2-2.4:x4|kɛlkəz adʒɛktif bjɛ̃ ʃwazi
+C2-2.4:x5|batɑ̃ la ʃamad
+C2-2.4:x6|vuz ave lə ku də mɛ̃
+C2-2.4:x7|dɑ̃ fɛʁ de tɔn
+C2-2.4:x8|dɑ̃ ʁaʒute
+C2-2.4:e1|il atɑ̃dɛ kɛl ʁəvɛ̃
+C2-2.4:e2|ty ɑ̃ fɛ de tɔn
+C2-2.4:e3|ʒe seʃe a lɛɡzamɛ̃
+C2-3.3:1|mɛtʁ | vuz ave la paʁɔl
+C2-3.3:2|məsjø lə pʁezidɑ̃ | mɔ̃ kliɑ̃ ɛtil kupabl | ʁiɛ̃ nɛ mwɛ̃ syːʁ
+C2-3.3:3|le temwɛ̃ lɔ̃ puʁtɑ̃ fɔʁmɛlmɑ̃ ʁəkɔny
+C2-3.3:4|ɑ̃kɔʁ ytil faly kil vis kɛlkə ʃɔz dɑ̃ lɔbskyʁite | il fəzɛ nyi nwaʁ | sə swaʁla
+C2-3.3:5|vənezɑ̃n o fɛ | mɛtʁ
+C2-3.3:6|ʒi vjɛ̃ | ɛ̃si la polis natɛl ʁətʁuve okyn ɑ̃pʁɛ̃t
+C2-3.3:7|pøtɛtʁ atil pɔʁte de ɡɑ̃
+C2-3.3:8|pøtɛtʁ | mɛz ɔ̃ nə kɔ̃dan pa syʁ œ̃ pøtɛtʁ | lə dut dwa pʁofite a lakyze
+C2-3.3:9|la kuʁ sə ʁətiʁ puʁ delibeʁe
+C2-3.3:x1|mɛtʁ
+C2-3.3:x2|vuz ave la paʁɔl
+C2-3.3:x3|ʁiɛ̃ nɛ mwɛ̃ syːʁ
+C2-3.3:x4|vənezɑ̃n o fɛ
+C2-3.3:x5|ʒi vjɛ̃
+C2-3.3:x6|syʁ œ̃ pøtɛtʁ
+C2-3.3:x7|lə dut dwa pʁofite a lakyze
+C2-3.3:x8|sə ʁətiʁ puʁ delibeʁe
+C2-3.3:e1|pøtɛtʁ vjɛ̃dʁatil dəmɛ̃
+C2-3.3:e2|vənezɑ̃n o fɛ
+C2-3.3:e3|ɛ̃si atil tu pɛʁdy
+C2-3.4:1|madam | vu vəne dɛtʁ ely a lakademi fʁɑ̃sɛz | kɛl efɛ səla fɛtil
+C2-3.4:2|yn emosjɔ̃ pʁofɔ̃d | e œ̃ vɛʁtiʒ osi | ʒamɛ noʁɛʒ imaʒine sjeʒe su la kupɔl
+C2-3.4:3|kə ʁepɔ̃devuz a sø ki ʒyʒ lakademi pusjeʁøz
+C2-3.4:4|kil vjɛnt asiste a no seɑ̃s | ʁaʁmɑ̃ ɛʒ vy deba ply vif
+C2-3.4:5|ɔ̃ di puʁtɑ̃ kə lə diksjɔnɛʁ avɑ̃s a pa də tɔʁty
+C2-3.4:6|sɛ vʁɛ | e sɛ vuly | yn lɑ̃ɡ nə sə leʒifɛʁ paz a la vavit
+C2-3.4:7|e lez ɑ̃ɡlisism
+C2-3.4:8|nɔ̃ kə ʒə le ʁəʒɛt tus | mɛz a kwa bɔ̃ diʁ dɛdlajn kɑ̃t ɔ̃n a eʃeɑ̃s
+C2-3.4:9|mɛʁsi | e lɔ̃ɡ vi su la kupɔl
+C2-3.4:x1|kɛl efɛ səla fɛtil
+C2-3.4:x2|sjeʒe su la kupɔl
+C2-3.4:x3|pusjeʁøz
+C2-3.4:x4|a pa də tɔʁty
+C2-3.4:x5|a la vavit
+C2-3.4:x6|a kwa bɔ̃
+C2-3.4:x7|lɔ̃ɡ vi
+C2-3.4:e1|ʒamɛ nɛʒ vy yn ʃɔz paʁɛj
+C2-3.4:e2|a kwa bɔ̃n ɛ̃siste
+C2-3.4:e3|il a fɛ se dəvwaʁz a la vavit
+C2-4.3:1|la sɔʁti dez enɛʁʒi fɔsilz ɛtɛl kɔ̃patibl avɛk la kʁwasɑ̃s
+C2-4.3:2|a kuʁ tɛʁm | la miz ɑ̃n œvʁ də la tʁɑ̃zisjɔ̃ ɑ̃tʁɛnʁa de ku | mɛ linaksjɔ̃ kutʁɛ bjɛ̃ davɑ̃taʒ
+C2-4.3:3|lə finɑ̃smɑ̃ də sez ɛ̃vɛstismɑ̃ ʁɛst lə nø dy pʁɔblɛm
+C2-4.3:4|du ma pʁopozisjɔ̃ | la kʁeasjɔ̃ dœ̃ fɔ̃z øʁopeɛ̃ alimɑ̃te paʁ yn taks kaʁbɔn o fʁɔ̃tjɛʁ
+C2-4.3:5|yn tɛl məzyʁ sysitʁɛ la kolɛʁ də no paʁtənɛʁ kɔmɛʁsjo
+C2-4.3:6|lə ʁisk də ʁəpʁezajz ɛɡzist | ʒɑ̃ kɔ̃vjɛ̃ | mɛ la pʁotɛksjɔ̃ də notʁ ɛ̃dystʁi lɛɡziʒ
+C2-4.3:7|e laksɛptabilite sosjal | ɔ̃ sə suvjɛ̃ də la ʁevɔlt kɔ̃tʁ la taks syʁ lə kaʁbyʁɑ̃
+C2-4.3:8|sɛ lə talɔ̃ daʃij də tut ʁefɔʁm | la ʁədistʁibysjɔ̃ de ʁəsɛtz o menaʒ modɛstz ɛ la kɔ̃disjɔ̃ sin ka nɔ̃
+C2-4.3:x1|a kuʁ tɛʁm
+C2-4.3:x2|linaksjɔ̃ kutʁɛ bjɛ̃ davɑ̃taʒ
+C2-4.3:x3|lə nø dy pʁɔblɛm
+C2-4.3:x4|ʒɑ̃ kɔ̃vjɛ̃
+C2-4.3:x5|lə talɔ̃ daʃij
+C2-4.3:x6|la kɔ̃disjɔ̃ sin ka nɔ̃
+C2-4.3:x7|menaʒ modɛst
+C2-4.3:e1|la kɔ̃stʁyksjɔ̃ dy pɔ̃t a pʁi tʁwaz ɑ̃
+C2-4.3:e2|sɛ lə nø dy pʁɔblɛm
+C2-4.3:e3|ʒɑ̃ kɔ̃vjɛ̃ | sɛ ʃɛʁ
+C2-4.4:1|votʁ nɔt də sɛ̃tɛz fɛ kɛ̃z paʒ | ʒə ne pa lə tɑ̃ | dɔnemwa la sybstɑ̃tifik mwal
+C2-4.4:2|ɑ̃ dø mo | la bɛs de vɑ̃t sɛksplik paʁ la os de pʁi e lə vjɛjismɑ̃ də la ɡam
+C2-4.4:3|e vo ʁəkɔmɑ̃dasjɔ̃
+C2-4.4:4|lə ʒɛl de taʁif pɑ̃dɑ̃ œ̃n ɑ̃ e lə ʁənuvɛlmɑ̃ də tʁwa pʁodyi faʁ
+C2-4.4:5|lə ʒɛl de taʁif | sa va plɔ̃be no maʁʒ
+C2-4.4:6|tɑ̃poʁɛʁmɑ̃ | mɛ la ʁəkɔ̃kɛt de kliɑ̃ vo sə sakʁifis
+C2-4.4:7|mwɛ | e leʃeɑ̃sje
+C2-4.4:8|lɑ̃smɑ̃ ɑ̃ sɛptɑ̃bʁ | pʁəmje bilɑ̃ ɑ̃ ʒɑ̃vje | tut ɛt ɑ̃n anɛks | paʒ duz
+C2-4.4:9|bɔ̃ | vuz ave sy ale a lesɑ̃sjɛl | bɑ̃ko puʁ sɛptɑ̃bʁ
+C2-4.4:x1|la sybstɑ̃tifik mwal
+C2-4.4:x2|ɑ̃ dø mo
+C2-4.4:x3|pʁodyi faʁ
+C2-4.4:x4|sa va plɔ̃be no maʁʒ
+C2-4.4:x5|vo sə sakʁifis
+C2-4.4:x6|ɑ̃n anɛks
+C2-4.4:x7|ale a lesɑ̃sjɛl
+C2-4.4:e1|ɑ̃ dø mo | sɛt œ̃n eʃɛk
+C2-4.4:e2|alɔ̃z a lesɑ̃sjɛl
+C2-4.4:e3|lə vjɛjismɑ̃ də la popylasjɔ̃ ɛ̃kjɛt
+C2-5.3:1|alɔʁ | madam la kʁitik | votʁ vɛʁdikt
+C2-5.3:2|votʁ ɑ̃tʁe nɛ pa sɑ̃z ɛ̃teʁɛ | lə fwa ɡʁa nɛ pa dezaɡʁeabl
+C2-5.3:3|pa dezaɡʁeabl | ʒə vɛ mɑ̃ ʁəmɛtʁ | ʁasyʁevu
+C2-5.3:4|nə lə pʁəne pa mal | dɑ̃ ma buʃ | sɛ pʁɛskə œ̃ kɔ̃plimɑ̃
+C2-5.3:5|e lə pla pʁɛ̃sipal
+C2-5.3:6|lə tyʁbo etɛ | odasjø | dizɔ̃ kə la sos nə pasɛ paz inapɛʁsy
+C2-5.3:7|vuz ɛtz ɑ̃ tʁɛ̃ də mə diʁ kɛl etɛ ʁate
+C2-5.3:8|ʒə ne pa di sa | ʒə di kə lə tyʁbo navɛ pa bəzwɛ̃ dɛl
+C2-5.3:9|ʒə vwa | e lə dɛsɛʁ | vuz ale lasasine osi
+C2-5.3:10|o kɔ̃tʁɛʁ | ʒə ne ʁjɛ̃ mɑ̃ʒe dosi bɔ̃ dəpyi de lystʁ
+C2-5.3:x1|votʁ vɛʁdikt
+C2-5.3:x2|pa sɑ̃z ɛ̃teʁɛ
+C2-5.3:x3|ʒə vɛ mɑ̃ ʁəmɛtʁ
+C2-5.3:x4|nə lə pʁəne pa mal
+C2-5.3:x5|nə pasɛ paz inapɛʁsy
+C2-5.3:x6|vuz ɛtz ɑ̃ tʁɛ̃ də mə diʁ
+C2-5.3:x7|ʒə ne pa di sa
+C2-5.3:x8|dəpyi de lystʁ
+C2-5.3:e1|sə nɛ pa dezaɡʁeabl
+C2-5.3:e2|nə lə pʁɑ̃ pa mal
+C2-5.3:e3|ʒə nə le pa vy dəpyi de lystʁ
+C2-5.4:1|məsjø pəti | ʒə nə vu deʁɑ̃ʒ pa
+C2-5.4:2|pa dy tu | madam ʁu | ɑ̃tʁe dɔ̃k
+C2-5.4:3|ʒə vulɛ vu diʁ kə vuz avez yn tʁɛ ʒoli vwa | ɔ̃ lɑ̃tɑ̃ | tʁɛ distɛ̃ktəmɑ̃
+C2-5.4:4|ɔ | mɛʁsi | ʒə ʁepɛt puʁ la koʁal
+C2-5.4:5|a yn œʁ dy matɛ̃ | sɛt yn fɛʁvœʁ ki fɔʁs ladmiʁasjɔ̃
+C2-5.4:6|a | ʒə kɔ̃pʁɑ̃ lalyzjɔ̃ | vu nə dɔʁme pa | sɛ sa
+C2-5.4:7|ʒə niʁɛ pa ʒyska diʁ kə ʒə nə dɔʁ pa | mɛ ʒe ɑ̃tɑ̃dy la tʁavjata ɑ̃n ɑ̃tje
+C2-5.4:8|ʒə syi kɔ̃fy | ʒə ʃɑ̃tʁe lapʁɛmidi | dezɔʁmɛ
+C2-5.4:9|vuz ɛtz œ̃n amuʁ | e votʁ libjamo etɛ vʁɛmɑ̃ pa mal
+C2-5.4:x1|ʒə nə vu deʁɑ̃ʒ pa
+C2-5.4:x2|ɑ̃tʁe dɔ̃k
+C2-5.4:x3|tʁɛ distɛ̃ktəmɑ̃
+C2-5.4:x4|ki fɔʁs ladmiʁasjɔ̃
+C2-5.4:x5|ʒə kɔ̃pʁɑ̃ lalyzjɔ̃
+C2-5.4:x6|ʒə syi kɔ̃fy
+C2-5.4:x7|vʁɛmɑ̃ pa mal
+C2-5.4:e1|ʒe kɔ̃pʁi lalyzjɔ̃
+C2-5.4:e2|ʒə syi kɔ̃fyz | ʒə syiz ɑ̃ ʁətaʁ
+C2-5.4:e3|sə netɛ vʁɛmɑ̃ pa mal
+C2-6.3:1|sə swaʁ | yn kɛstjɔ̃ sɛ̃pl ɑ̃n apaʁɑ̃s | lə bɔnœʁ ɛtil œ̃ dʁwa
+C2-6.3:2|puʁ ma paʁ | ʒə diʁɛ kə nɔ̃ | lə bɔnœʁ sə kɔ̃stʁyi | il nə sə ʁeklam pa
+C2-6.3:3|swa | mɛz ɑ̃kɔʁ fotil ɑ̃n avwaʁ le mwajɛ̃ | œ̃ twa | œ̃ tʁavaj | la sɑ̃te
+C2-6.3:4|vu kɔ̃fɔ̃de lə bɔnœʁ e lə bjɛ̃nɛtʁ mateʁjɛl
+C2-6.3:5|pa dy tu | ʒə di sɛ̃pləmɑ̃ kə lœ̃ kɔ̃disjɔn ɑ̃ paʁti lotʁ
+C2-6.3:6|si ʒə pyi mə pɛʁmɛtʁ | la deklaʁasjɔ̃ dɛ̃depɑ̃dɑ̃s ameʁikɛn paʁl də puʁsyit dy bɔnœʁ
+C2-6.3:7|ʒystmɑ̃ | la puʁsyit | pa lə bɔnœʁ lyimɛm | nyɑ̃s də taj
+C2-6.3:8|bɔ̃ | nu vwala o mwɛ̃ dakɔʁ syʁ œ̃ pwɛ̃
+C2-6.3:9|syʁ sə | ʒə vu pʁopɔz yn poz | lə deba ʁəpʁɑ̃dʁa otuʁ dœ̃ vɛʁ
+C2-6.3:x1|ɑ̃n apaʁɑ̃s
+C2-6.3:x2|puʁ ma paʁ
+C2-6.3:x3|vu kɔ̃fɔ̃de
+C2-6.3:x4|si ʒə pyi mə pɛʁmɛtʁ
+C2-6.3:x5|nyɑ̃s də taj
+C2-6.3:x6|nu vwala o mwɛ̃ dakɔʁ
+C2-6.3:x7|syʁ sə
+C2-6.3:x8|otuʁ dœ̃ vɛʁ
+C2-6.3:e1|puʁ ma paʁ | ʒə ʁɛst
+C2-6.3:e2|si ʒə pyi mə pɛʁmɛtʁ | vu vu tʁɔ̃pe
+C2-6.3:e3|syʁ sə | ʒə vu lɛs
+C2-6.4:1|votʁ paʁkuʁz ɛt atipik | sɛ lə mwɛ̃ kɔ̃ pyis diʁ | puʁkwa sə pɔst
+C2-6.4:2|a vʁɛ diʁ | mɔ̃ paʁkuʁz ɛ ʒystmɑ̃ mɔ̃n atu | ʒe tuʃe a tu | la vɑ̃t | la loʒistik | lɛkspɔʁ
+C2-6.4:3|sɛʁtɛ̃z i vɛʁɛ də lɛ̃stabilite
+C2-6.4:4|ʒə lɑ̃tɑ̃ | səla di | ʃak etap ma apɔʁte yn kɔ̃petɑ̃s pʁesiz
+C2-6.4:5|e votʁ ply ɡʁɑ̃ defo
+C2-6.4:6|ʒə syiz ɛɡziʒɑ̃ | vwaʁ œ̃ bʁɛ̃ pɛʁfɛksjɔnist | ɑ̃ ʁəvɑ̃ʃ | ʒə sɛ deleɡe
+C2-6.4:7|la ʁepɔ̃s klasik
+C2-6.4:8|klasik | pøtɛtʁ | mɛ sɛ̃sɛʁ | puʁ tu vu diʁ | ʒi tʁavaj
+C2-6.4:9|bjɛ̃ | kwa kil advjɛn | nu vu ʁəkɔ̃taktəʁɔ̃ disi vɑ̃dʁədi
+C2-6.4:x1|votʁ paʁkuʁz ɛt atipik
+C2-6.4:x2|a vʁɛ diʁ
+C2-6.4:x3|mɔ̃n atu
+C2-6.4:x4|ʒe tuʃe a tu
+C2-6.4:x5|ʒə lɑ̃tɑ̃
+C2-6.4:x6|səla di
+C2-6.4:x7|œ̃ bʁɛ̃ pɛʁfɛksjɔnist
+C2-6.4:x8|puʁ tu vu diʁ
+C2-6.4:x9|kwa kil advjɛn
+C2-6.4:e1|a vʁɛ diʁ | ʒə nɑ̃ sɛ ʁjɛ̃
+C2-6.4:e2|sɛ ʃɛʁ | vwaʁ tʁɛ ʃɛʁ
+C2-6.4:e3|səla di | il a ʁɛzɔ̃
 `;

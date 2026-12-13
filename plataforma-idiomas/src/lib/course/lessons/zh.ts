@@ -223,7 +223,7 @@ export default String.raw`
 > 1,2: El tiempo va antes del verbo, nunca al final como en español: 我七点起床 (no «我起床七点»).
 > 3: «哪儿» (nǎr) es la forma del norte de 哪里. Aquí la «r» va unida a la sílaba anterior.
 ! 几点起床 | jǐ diǎn qǐ chuáng | ¿a qué hora te levantas?
-! 吃早饭 | zǎo fàn | desayunar
+! 吃早饭 | chī zǎo fàn | desayunar
 ! 在家工作 | zài jiā gōng zuò | trabajar desde casa
 ! 十二点见 | shí èr diǎn jiàn | ¡nos vemos a las doce!
 ? 我明天在家工作。 | wǒ míng tiān zài jiā gōng zuò | Mañana trabajo en casa.
@@ -350,7 +350,7 @@ export default String.raw`
 > 1,2,4: «在» + verbo = estar + gerundio: 我在学习 = estoy estudiando. A menudo se añade 呢 al final.
 > 7: «正在» refuerza la idea de «justo ahora».
 > 5,6: Negación: 没有 (no se usa 不在).
-! 喂 | wèi | ¿diga? (al teléfono)
+! 我怎么听到音乐 | wǒ zěn me tīng dào yīn yuè | ¿cómo es que oigo música?
 ! 我在学习呢 | wǒ zài xué xí ne | estoy estudiando
 ! 天气很好 | tiān qì hěn hǎo | hace muy buen tiempo
 ! 替我问爸爸好 | tì wǒ wèn bà ba hǎo | saluda a papá de mi parte
@@ -478,8 +478,8 @@ export default String.raw`
 > 2: «A离B远 / 近» = A está lejos / cerca de B: 火车站离这儿很远.
 > 4: Direcciones: 往前走 (seguir recto), 往左拐 (girar a la izquierda), 往右拐 (a la derecha).
 ! 请问 | qǐng wèn | perdone, ¿podría decirme…?
-! 怎么走 | me zǒu | ¿cómo se va?
-! 你最好 | zuì hǎo zuò | mejor que
+! 怎么走 | zěn me zǒu | ¿cómo se va?
+! 你最好 | nǐ zuì hǎo | mejor que
 ! 一直往前走 | yì zhí wǎng qián zǒu | siga todo recto
 ! 不客气 | bú kè qi | de nada
 ! 一路平安 | yí lù píng ān | ¡buen viaje!
@@ -501,7 +501,7 @@ export default String.raw`
 > 3: «左右» = más o menos, aproximadamente (detrás del número).
 > 5,7: «就» = ya, enseguida; «来得及» = llegar a tiempo.
 ! 去哪儿 | qù nǎr | ¿adónde va?
-! 三十公里左右 | shí gōng lǐ zuǒ yòu | unos treinta kilómetros
+! 三十公里左右 | sān shí gōng lǐ zuǒ yòu | unos treinta kilómetros
 ! 不堵车 | bù dǔ chē | no hay atasco
 ! 放心 | fàng xīn | tranquilo
 ! 安全第一 | ān quán dì yī | la seguridad es lo primero
@@ -882,7 +882,7 @@ export default String.raw`
 > 1,2: 来得及 (llegar a tiempo) / 来不及 (no dar tiempo).
 > 3,4,5: 打不到 (no conseguir coger), 找不到 (no encontrar), 记不住 (no poder recordar).
 > 7,8: 赶得上 / 赶不上 = llegar / no llegar a tiempo (a un tren, una función…).
-! 快点儿 | kuài diǎnr diàn | ¡date prisa!
+! 快点儿 | kuài diǎnr | ¡date prisa!
 ! 别急 | bié jí | tranquilo
 ! 下班时间 | xià bān shí jiān | hora de salida del trabajo
 ! 脑子转不过来了 | nǎo zi zhuàn bu guò lái le | la cabeza no me da para más
@@ -1157,7 +1157,7 @@ export default String.raw`
 > 1,3: «难道…吗？» = ¿acaso…?, ¿es que…? Pregunta retórica que expresa sorpresa o reproche.
 > 4: «哪有…？» = ¿dónde hay…? = no hay, de ninguna manera.
 > 6: «何必…呢？» = ¿para qué…?, no hace falta. «我这不就去了嘛» = ¡si ya voy!
-! 难道你不知道 | dào nǐ bù zhī dào huì | ¿acaso no sabes…?
+! 难道你不知道 | nán dào nǐ bù zhī dào | ¿acaso no sabes…?
 ! 跑客户 | pǎo kè hù | visitar clientes
 ! 哪有时间 | nǎ yǒu shí jiān | ¿de dónde saco tiempo?
 ! 算了 | suàn le | déjalo
@@ -1201,9 +1201,9 @@ export default String.raw`
 > 2,6: Gradación: 有点儿 (un poco, negativo), 挺…的 (bastante, coloquial), 相当 (bastante, considerablemente).
 > 2,4,7: Adverbios que matizan: 其实 (en realidad), 就是 (simplemente), 原来 (resulta que), 确实 (realmente).
 > 7,8: Partículas modales: 啊 (sorpresa), 吧 (busca acuerdo), 嘛 (evidencia).
-! 有点儿冷淡 | yǒu diǎnr lěng dàn qí | un poco frío
-! 挺好的 | hǎo de | bastante majo
-! 有点儿害羞 | yǒu diǎnr hài xiū nǐ | un poco tímido
+! 有点儿冷淡 | yǒu diǎnr lěng dàn | un poco frío
+! 挺好的 | tǐng hǎo de | bastante majo
+! 有点儿害羞 | yǒu diǎnr hài xiū | un poco tímido
 ! 原来是他啊 | yuán lái shì tā a | ¡así que era él!
 ! 人不可貌相 | rén bù kě mào xiàng | las apariencias engañan
 ? 其实他挺好的。 | qí shí tā tǐng hǎo de | En realidad es bastante majo.
@@ -1223,7 +1223,7 @@ export default String.raw`
 > 1,3,5: En la cortesía china, el anfitrión insiste varias veces en que el invitado coma más; rechazar al principio es lo normal.
 > 3,5: «嘛» suaviza una insistencia; «就» en «你就别客气了» añade calidez: ¡anda, no te cortes!
 > 6,7: «简直» = francamente, casi (intensificador); «…而已» = solo, nada más.
-! 别客气 | kè qi | ¡sírvete!, no te cortes
+! 别客气 | bié kè qi | ¡sírvete!, no te cortes
 ! 吃不下了 | chī bu xià le | no puedo comer más
 ! 特意给你做的 | tè yì gěi nǐ zuò de | lo hice especialmente para ti
 ! 家常菜而已 | jiā cháng cài ér yǐ | solo es comida casera
@@ -1376,9 +1376,9 @@ export default String.raw`
 > 6,8: 哪儿的话 (qué dices), 我尽量想办法 (haré lo posible) cierran la conversación sin cerrar la puerta.
 ! 帮我加个班 | bāng wǒ jiā gè bān | hacer horas extra por mí
 ! 有点儿不太方便 | yǒu diǎnr bú tài fāng biàn | me viene un poco mal
-! 要不这样 | bu zhè yàng wǒ | ¿y si hacemos esto?
+! 要不这样 | yào bu zhè yàng | ¿y si hacemos esto?
 ! 真不好意思麻烦你 | zhēn bù hǎo yì si má fan nǐ | siento mucho molestarte
-! 哪儿的话 | nǎr de huà tóng | ¡no hay de qué!
+! 哪儿的话 | nǎr de huà | ¡no hay de qué!
 ! 我尽量想办法 | wǒ jǐn liàng xiǎng bàn fǎ | intentaré buscar una solución
 ? 可能有点儿不太方便。 | kě néng yǒu diǎnr bú tài fāng biàn | Quizá me venga un poco mal.
 ? 要不这样吧。 | yào bu zhè yàng ba | ¿Y si hacemos esto?
@@ -1714,7 +1714,7 @@ export default String.raw`
 > 2: Número + clasificador + sustantivo: «两个包子». Con clasificadores se dice 两, no 二.
 > 6: «杯» es el clasificador para vasos y tazas.
 > 9: «找你三块» = te devuelvo tres. «慢走» = cuídate (al despedir a un cliente).
-! 早 | zǎo | ¡buenos días! (coloquial)
+! 要什么 | yào shén me | ¿qué quieres?
 ! 阿姨 | ā yí | señora (trato amable)
 ! 找你三块 | zhǎo nǐ sān kuài | te devuelvo tres
 ! 慢走 | màn zǒu | ¡que vaya bien!
@@ -1911,7 +1911,7 @@ export default String.raw`
 ! 太阳从西边出来了 | tài yáng cóng xī biān chū lái le | ¡esto sí que es raro!
 ! 我都忘了 | wǒ dōu wàng le | se me había olvidado por completo
 ! 真有心 | zhēn yǒu xīn | ¡qué detallista!
-! 嘘 | xū | ¡chis!
+! 别说了 | bié shuō le | ¡calla!
 ? 爸爸在厨房做饭。 | bà ba zài chú fáng zuò fàn | Papá está cocinando en la cocina.
 ? 他正在做红烧鱼。 | tā zhèng zài zuò hóng shāo yú | Está haciendo pescado guisado.
 ? 今天是结婚纪念日。 | jīn tiān shì jié hūn jì niàn rì | Hoy es el aniversario de boda.
@@ -2838,4 +2838,269 @@ export default String.raw`
 ? 一来影响注意力，二来容易攀比。 | yī lái yǐng xiǎng zhù yì lì èr lái róng yì pān bǐ | Por un lado afecta a la atención, por otro fomenta la comparación.
 ? 况且有些作业需要上网。 | kuàng qiě yǒu xiē zuò yè xū yào shàng wǎng | Además, algunos deberes requieren internet.
 ? 这个方案可行。 | zhè ge fāng àn kě xíng | Esta propuesta es viable.
+
+## C2-1 · 温故而知新 · libros
+@ 老教授=m 学生=f
+学生: 教授，我总觉得文言文离现代生活太远了。 | jiào shòu wǒ zǒng jué de wén yán wén lí xiàn dài shēng huó tài yuǎn le | Profesor, siempre me parece que el chino clásico está muy lejos de la vida actual.
+老教授: 非也。你今天说的话里，就藏着不少文言。 | fēi yě nǐ jīn tiān shuō de huà lǐ jiù cáng zhe bù shǎo wén yán | No es así. En lo que dices hoy se esconde mucho chino clásico.
+学生: 比如呢？ | bǐ rú ne | ¿Por ejemplo?
+老教授: "温故而知新"，"学而不思则罔"，都是《论语》里的。 | wēn gù ér zhī xīn xué ér bù sī zé wǎng dōu shì lún yǔ lǐ de | «Repasar lo viejo para aprender lo nuevo», «aprender sin reflexionar es inútil»: todo está en las Analectas.
+学生: 原来如此！我还以为是老师自己编的。 | yuán lái rú cǐ wǒ hái yǐ wéi shì lǎo shī zì jǐ biān de | ¡Así que era eso! Creía que se lo inventaban los profesores.
+老教授: 哈哈，古人之言，今人之用。读经典，可以知其然，亦知其所以然。 | hā hā gǔ rén zhī yán jīn rén zhī yòng dú jīng diǎn kě yǐ zhī qí rán yì zhī qí suǒ yǐ rán | Jaja, palabras de los antiguos, uso de los modernos. Leyendo los clásicos sabes qué es y también por qué.
+学生: 那我从何读起呢？ | nà wǒ cóng hé dú qǐ ne | ¿Y por dónde empiezo a leer?
+老教授: 先读《论语》，每日一则，持之以恒，必有所获。 | xiān dú lún yǔ měi rì yì zé chí zhī yǐ héng bì yǒu suǒ huò | Empieza por las Analectas, una máxima al día; si perseveras, sacarás provecho.
+> 2,6: Rasgos clásicos: «非也» = no es así; «之» = de; «亦» = también; «其» = su, ello.
+> 4: «而» une dos verbos; «则» = entonces. Son muy frecuentes en el registro culto.
+> 6,8: «知其然，亦知其所以然» = saber qué y también por qué. «持之以恒» = perseverar.
+! 非也 | fēi yě | no es así
+! 温故而知新 | wēn gù ér zhī xīn | repasar lo viejo para aprender lo nuevo
+! 学而不思则罔 | xué ér bù sī zé wǎng | aprender sin reflexionar es inútil
+! 知其然，亦知其所以然 | zhī qí rán yì zhī qí suǒ yǐ rán | saber qué y también por qué
+! 持之以恒 | chí zhī yǐ héng | perseverar
+? 文言离现代生活不远。 | wén yán lí xiàn dài shēng huó bù yuǎn | El chino clásico no está lejos de la vida actual.
+? 每日一则，持之以恒。 | měi rì yì zé chí zhī yǐ héng | Una máxima al día, con constancia.
+? 我从何读起呢？ | wǒ cóng hé dú qǐ ne | ¿Por dónde empiezo a leer?
+
+## C2-1 · 不亦说乎 · saludo
+@ 主持人=f 嘉宾=m
+主持人: 欢迎王先生光临本台，您的新书最近很受欢迎。 | huān yíng wáng xiān sheng guāng lín běn tái nín de xīn shū zuì jìn hěn shòu huān yíng | Bienvenido a nuestra cadena, señor Wang, su nuevo libro tiene mucho éxito.
+嘉宾: 承蒙厚爱，愧不敢当。 | chéng méng hòu ài kuì bù gǎn dāng | Gracias por tanto aprecio, no merezco tanto.
+主持人: 书名《学而时习之》，有何深意？ | shū míng xué ér shí xí zhī yǒu hé shēn yì | El libro se titula «Aprender y practicar a su tiempo», ¿qué significado profundo tiene?
+嘉宾: 出自《论语》："学而时习之，不亦说乎？"这里的"说"读作"悦"。 | chū zì lún yǔ xué ér shí xí zhī bú yì yuè hū zhè lǐ de shuō dú zuò yuè | Viene de las Analectas: «Aprender y practicar a su tiempo, ¿no es un placer?». Aquí «说» se lee «悦».
+主持人: 也就是说，学习本身就是一种快乐？ | yě jiù shì shuō xué xí běn shēn jiù shì yì zhǒng kuài lè | ¿Es decir, que aprender es en sí mismo una alegría?
+嘉宾: 正是。现代人学习多为考试，往往乐趣全无。 | zhèng shì xiàn dài rén xué xí duō wéi kǎo shì wǎng wǎng lè qù quán wú | Exacto. Hoy se estudia sobre todo para los exámenes, y a menudo sin ningún gusto.
+主持人: 您希望读者从书中得到什么？ | nín xī wàng dú zhě cóng shū zhōng dé dào shén me | ¿Qué espera que obtengan los lectores?
+嘉宾: 但愿读者能找回求知之乐，足矣。 | dàn yuàn dú zhě néng zhǎo huí qiú zhī zhī lè zú yǐ | Si los lectores recuperan el placer de saber, con eso me basta.
+> 2: «承蒙厚爱» = agradecido por su aprecio; «愧不敢当» = no merezco tanto. Fórmulas de modestia.
+> 4: «不亦…乎？» = ¿acaso no es…? Pregunta retórica clásica. En este texto, «说» se lee yuè.
+> 6,8: «多为» = mayoritariamente para; «足矣» = basta.
+! 承蒙厚爱 | chéng méng hòu ài | gracias por tanto aprecio
+! 愧不敢当 | kuì bù gǎn dāng | no merezco tanto
+! 有何深意 | yǒu hé shēn yì | ¿qué significado profundo tiene?
+! 不亦说乎 | bú yì yuè hū | ¿no es un placer?
+! 足矣 | zú yǐ | con eso basta
+? 学习本身就是一种快乐。 | xué xí běn shēn jiù shì yì zhǒng kuài lè | Aprender es en sí una alegría.
+? 有何深意？ | yǒu hé shēn yì | ¿Qué sentido profundo tiene?
+? 能找回求知之乐，足矣。 | néng zhǎo huí qiú zhī zhī lè zú yǐ | Si se recupera el placer de saber, basta.
+
+## C2-2 · 新闻编辑部 · noticias
+@ 主编=f 记者=m
+记者: 主编，这条稿子您看一下：高铁通车，市民出行更方便了。 | zhǔ biān zhè tiáo gǎo zi nín kàn yí xià gāo tiě tōng chē shì mín chū xíng gèng fāng biàn le | Jefa, mire esta noticia: inauguran el tren de alta velocidad y los ciudadanos se desplazan con más facilidad.
+主编: 标题太平淡。改成"高铁正式通车，两地进入一小时生活圈"。 | biāo tí tài píng dàn gǎi chéng gāo tiě zhèng shì tōng chē liǎng dì jìn rù yì xiǎo shí shēng huó quān | El titular es demasiado soso. Cámbialo a «Inaugurado oficialmente el tren de alta velocidad: las dos ciudades, a una hora».
+记者: 导语怎么写比较好？ | dǎo yǔ zěn me xiě bǐ jiào hǎo | ¿Cómo escribo la entradilla?
+主编: 时间、地点、事件一句话交代清楚，别拖泥带水。 | shí jiān dì diǎn shì jiàn yí jù huà jiāo dài qīng chu bié tuō ní dài shuǐ | Tiempo, lugar y suceso en una frase clara, sin rodeos.
+记者: "十二日上午，备受关注的京沪高铁新线正式开通运营"，可以吗？ | shí èr rì shàng wǔ bèi shòu guān zhù de jīng hù gāo tiě xīn xiàn zhèng shì kāi tōng yùn yíng kě yǐ ma | «En la mañana del día 12 entró oficialmente en servicio la esperada nueva línea Pekín-Shanghái», ¿vale?
+主编: 不错。再引用一位乘客的话，增加现场感。 | bú cuò zài yǐn yòng yí wèi chéng kè de huà zēng jiā xiàn chǎng gǎn | Bien. Cita además a un pasajero, para dar sensación de directo.
+记者: 明白，我马上补采访。 | míng bai wǒ mǎ shàng bǔ cǎi fǎng | Entendido, ahora mismo completo la entrevista.
+主编: 下午三点截稿，抓紧时间！ | xià wǔ sān diǎn jié gǎo zhuā jǐn shí jiān | El cierre es a las tres, ¡date prisa!
+> 2,5: Estilo periodístico: frases nominales largas y condensadas: «备受关注的京沪高铁新线».
+> 4: «拖泥带水» = arrastrar barro y agua: enrollarse, no ir al grano.
+> 8: «截稿» = hora de cierre de la edición.
+! 标题太平淡 | biāo tí tài píng dàn | el titular es demasiado soso
+! 一小时生活圈 | yì xiǎo shí shēng huó quān | a una hora de distancia
+! 拖泥带水 | tuō ní dài shuǐ | andarse con rodeos
+! 备受关注 | bèi shòu guān zhù | muy esperado, que concita gran atención
+! 截稿 | jié gǎo | hora de cierre
+? 标题太平淡了。 | biāo tí tài píng dàn le | El titular es demasiado soso.
+? 一句话交代清楚。 | yí jù huà jiāo dài qīng chu | Déjalo claro en una frase.
+? 下午三点截稿。 | xià wǔ sān diǎn jié gǎo | El cierre es a las tres de la tarde.
+
+## C2-2 · 经济报道 · negocios
+@ 主播=m 分析师=f
+主播: 据国家统计局最新数据，前三季度国内生产总值同比增长百分之五。 | jù guó jiā tǒng jì jú zuì xīn shù jù qián sān jì dù guó nèi shēng chǎn zǒng zhí tóng bǐ zēng zhǎng bǎi fēn zhī wǔ | Según los últimos datos de la Oficina Nacional de Estadística, el PIB de los tres primeros trimestres creció un cinco por ciento interanual.
+分析师: 这一增速符合预期，表明经济运行总体平稳。 | zhè yì zēng sù fú hé yù qī biǎo míng jīng jì yùn xíng zǒng tǐ píng wěn | Este ritmo de crecimiento cumple las previsiones e indica que la economía funciona de forma estable en general.
+主播: 消费方面表现如何？ | xiāo fèi fāng miàn biǎo xiàn rú hé | ¿Cómo se ha comportado el consumo?
+分析师: 消费对经济增长的贡献率持续提升，尤其是服务消费。 | xiāo fèi duì jīng jì zēng zhǎng de gòng xiàn lǜ chí xù tí shēng yóu qí shì fú wù xiāo fèi | La contribución del consumo al crecimiento sigue aumentando, sobre todo el de servicios.
+主播: 有观点认为，外需疲软仍是主要风险。 | yǒu guān diǎn rèn wéi wài xū pí ruǎn réng shì zhǔ yào fēng xiǎn | Hay quien opina que la debilidad de la demanda exterior sigue siendo el principal riesgo.
+分析师: 的确，需警惕外部不确定性带来的冲击。 | dí què xū jǐng tì wài bù bú què dìng xìng dài lái de chōng jī | Así es, hay que estar alerta ante el impacto de la incertidumbre exterior.
+主播: 对明年走势，您怎么判断？ | duì míng nián zǒu shì nín zěn me pàn duàn | ¿Qué prevé para la tendencia del año próximo?
+分析师: 稳中求进将是主基调，政策力度有望进一步加大。 | wěn zhōng qiú jìn jiāng shì zhǔ jī diào zhèng cè lì dù yǒu wàng jìn yí bù jiā dà | Avanzar con estabilidad será la tónica, y se espera que se refuercen las políticas.
+> 1: «同比» = interanual; «环比» = respecto al periodo anterior. Lenguaje de informe económico.
+> 2,4: Nominalización: «这一增速», «贡献率持续提升».
+> 8: «稳中求进» = progresar manteniendo la estabilidad; «有望» = se espera que.
+! 同比增长 | tóng bǐ zēng zhǎng | crecimiento interanual
+! 符合预期 | fú hé yù qī | cumplir las previsiones
+! 外需疲软 | wài xū pí ruǎn | debilidad de la demanda exterior
+! 需警惕 | xū jǐng tì | hay que estar alerta
+! 稳中求进 | wěn zhōng qiú jìn | progresar con estabilidad
+? 经济运行总体平稳。 | jīng jì yùn xíng zǒng tǐ píng wěn | La economía funciona de forma estable en general.
+? 增速符合预期。 | zēng sù fú hé yù qī | El crecimiento cumple las previsiones.
+? 政策力度有望加大。 | zhèng cè lì dù yǒu wàng jiā dà | Se espera que se refuercen las políticas.
+
+## C2-3 · 您真是贵人多忘事 · amistad
+@ 老周=m 小陈=f
+老周: 小陈，上次借你的那本书，看完了吧？ | xiǎo chén shàng cì jiè nǐ de nà běn shū kàn wán le ba | Xiao Chen, el libro que te presté la última vez, ya lo habrás terminado, ¿no?
+小陈: 哪本书？我借过您的书吗？ | nǎ běn shū wǒ jiè guo nín de shū ma | ¿Qué libro? ¿Le pedí yo un libro?
+老周: 您真是贵人多忘事啊，半年前借的。 | nín zhēn shì guì rén duō wàng shì a bàn nián qián jiè de | Usted sí que es una persona importante con mala memoria; lo cogiste hace medio año.
+小陈: 哎呀，您看我这记性！我回去找找。 | āi yā nín kàn wǒ zhè jì xìng wǒ huí qù zhǎo zhao | ¡Ay, mire qué memoria la mía! Voy a buscarlo.
+老周: 不急不急，反正我也就看了二十年而已。 | bù jí bù jí fǎn zhèng wǒ yě jiù kàn le èr shí nián ér yǐ | Sin prisa, total, solo hace veinte años que lo leo.
+小陈: 您这话说的，我听着脸都红了。 | nín zhè huà shuō de wǒ tīng zhe liǎn dōu hóng le | Con eso que dice, me pongo colorada.
+老周: 开个玩笑。不过那书是绝版的，你可得替我好好保管。 | kāi gè wán xiào bú guò nà shū shì jué bǎn de nǐ kě děi tì wǒ hǎo hǎo bǎo guǎn | Es broma. Pero ese libro está descatalogado, tienes que guardármelo bien.
+小陈: 一定一定，明天完璧归赵！ | yí dìng yí dìng míng tiān wán bì guī zhào | ¡Sin falta, mañana se lo devuelvo intacto!
+> 3: «贵人多忘事» = las personas importantes olvidan mucho: reproche irónico y cortés.
+> 5: Ironía: «不急不急，反正…而已» finge quitar importancia para dejar claro lo contrario.
+> 8: «完璧归赵» = devolver el jade intacto a Zhao: devolver algo en perfecto estado.
+! 贵人多忘事 | guì rén duō wàng shì | las personas importantes tienen mala memoria (ironía)
+! 您看我这记性 | nín kàn wǒ zhè jì xìng | ¡mire qué memoria la mía!
+! 不急不急 | bù jí bù jí | sin prisa, sin prisa
+! 您这话说的 | nín zhè huà shuō de | ¡vaya cosas dice!
+! 完璧归赵 | wán bì guī zhào | devolver algo intacto
+? 半年前借的。 | bàn nián qián jiè de | Lo cogiste hace medio año.
+? 我回去找找。 | wǒ huí qù zhǎo zhao | Voy a buscarlo.
+? 明天一定还给您。 | míng tiān yí dìng huán gěi nín | Mañana se lo devuelvo sin falta.
+
+## C2-3 · 改天再说吧 · trabajo
+@ 小王=m 李总=f
+小王: 李总，关于我加薪的事，您考虑得怎么样了？ | lǐ zǒng guān yú wǒ jiā xīn de shì nín kǎo lǜ de zěn me yàng le | Directora Li, sobre mi aumento de sueldo, ¿qué ha decidido?
+李总: 小王啊，你的能力大家有目共睹。 | xiǎo wáng a nǐ de néng lì dà jiā yǒu mù gòng dǔ | Xiao Wang, todos hemos visto lo capaz que eres.
+小王: 谢谢李总肯定。那……？ | xiè xie lǐ zǒng kěn dìng nà | Gracias por reconocerlo. Entonces…?
+李总: 只是公司今年情况比较特殊，这件事恐怕得从长计议。 | zhǐ shì gōng sī jīn nián qíng kuàng bǐ jiào tè shū zhè jiàn shì kǒng pà děi cóng cháng jì yì | Solo que este año la empresa está en una situación algo especial, y me temo que esto habrá que pensarlo con calma.
+小王: 我明白了。 | wǒ míng bai le | Entendido.
+李总: 你也别多想，好好干，机会总会有的。 | nǐ yě bié duō xiǎng hǎo hǎo gàn jī huì zǒng huì yǒu de | No le des muchas vueltas, trabaja bien, que siempre habrá oportunidades.
+小王: 那我就不打扰您了，改天再说吧。 | nà wǒ jiù bù dǎ rǎo nín le gǎi tiān zài shuō ba | Entonces no la molesto más, ya lo hablaremos otro día.
+李总: 好，有什么想法随时来找我。 | hǎo yǒu shén me xiǎng fǎ suí shí lái zhǎo wǒ | Bien, si tienes cualquier idea, ven a verme cuando quieras.
+> 2,4: Elogio antes de la negativa: «有目共睹» = todos lo han visto. «只是…» introduce el «pero».
+> 4: «从长计议» = pensarlo a largo plazo: forma cortés de aplazar o decir que no.
+> 7: «改天再说吧» = ya lo hablaremos otro día: cerrar el tema sin enfrentarse.
+! 有目共睹 | yǒu mù gòng dǔ | está a la vista de todos
+! 从长计议 | cóng cháng jì yì | pensarlo con calma (aplazar con cortesía)
+! 你也别多想 | nǐ yě bié duō xiǎng | no le des muchas vueltas
+! 改天再说吧 | gǎi tiān zài shuō ba | ya lo hablaremos otro día
+! 随时来找我 | suí shí lái zhǎo wǒ | ven a verme cuando quieras
+? 你的能力大家有目共睹。 | nǐ de néng lì dà jiā yǒu mù gòng dǔ | Todos han visto lo capaz que eres.
+? 这件事恐怕得从长计议。 | zhè jiàn shì kǒng pà děi cóng cháng jì yì | Me temo que esto hay que pensarlo con calma.
+? 有想法随时来找我。 | yǒu xiǎng fǎ suí shí lái zhǎo wǒ | Si tienes ideas, ven cuando quieras.
+
+## C2-4 · 猪八戒照镜子 · ocio
+@ 小林=m 丽莎=f
+丽莎: 小林，你昨天的直播效果怎么样？ | xiǎo lín nǐ zuó tiān de zhí bō xiào guǒ zěn me yàng | Xiaolin, ¿qué tal salió tu directo de ayer?
+小林: 别提了，网友说我是猪八戒照镜子——里外不是人。 | bié tí le wǎng yǒu shuō wǒ shì zhū bā jiè zhào jìng zi lǐ wài bú shì rén | Ni me hables, los internautas dicen que soy como el cerdo Bajie mirándose al espejo: quedo mal por todos lados.
+丽莎: 怎么回事？ | zěn me huí shì | ¿Qué pasó?
+小林: 我夸了这个品牌，被说收了广告费；批评它，又被粉丝骂。 | wǒ kuā le zhè ge pǐn pái bèi shuō shōu le guǎng gào fèi pī píng tā yòu bèi fěn sī mà | Elogié una marca y dijeron que me pagaban; la critiqué y me insultaron sus fans.
+丽莎: 那叫众口难调，你不可能让所有人满意。 | nà jiào zhòng kǒu nán tiáo nǐ bù kě néng ràng suǒ yǒu rén mǎn yì | Eso es que no se puede contentar a todos, es imposible que todo el mundo quede satisfecho.
+小林: 我现在是哑巴吃黄连——有苦说不出。 | wǒ xiàn zài shì yǎ ba chī huáng lián yǒu kǔ shuō bu chū | Ahora soy como el mudo que come amargo: sufro y no puedo decirlo.
+丽莎: 别灰心，路遥知马力，日久见人心。 | bié huī xīn lù yáo zhī mǎ lì rì jiǔ jiàn rén xīn | No te desanimes, con el tiempo se ve quién es quién.
+小林: 借你吉言……不，承你吉言！ | jiè nǐ jí yán bù chéng nǐ jí yán | Ojalá… digo, ¡que así sea!
+> 2,6: Xiehouyu: frase en dos partes. «猪八戒照镜子——里外不是人» = quedar mal con todos; «哑巴吃黄连——有苦说不出» = sufrir en silencio.
+> 5: «众口难调» = es difícil contentar todos los gustos.
+> 7: «路遥知马力，日久见人心» = en el camino largo se ve la fuerza del caballo; con el tiempo, el corazón de las personas.
+! 猪八戒照镜子——里外不是人 | zhū bā jiè zhào jìng zi lǐ wài bú shì rén | quedar mal con todos
+! 众口难调 | zhòng kǒu nán tiáo | no se puede contentar a todos
+! 哑巴吃黄连——有苦说不出 | yǎ ba chī huáng lián yǒu kǔ shuō bu chū | sufrir en silencio
+! 别灰心 | bié huī xīn | no te desanimes
+! 路遥知马力，日久见人心 | lù yáo zhī mǎ lì rì jiǔ jiàn rén xīn | con el tiempo se ve quién es quién
+? 我夸了这个品牌。 | wǒ kuā le zhè ge pǐn pái | Elogié esta marca.
+? 你不可能让所有人满意。 | nǐ bù kě néng ràng suǒ yǒu rén mǎn yì | No puedes contentar a todo el mundo.
+? 别灰心。 | bié huī xīn | No te desanimes.
+
+## C2-4 · 三个臭皮匠 · escuela
+@ 老师=f 小组长=m
+老师: 你们小组的方案做得怎么样了？ | nǐ men xiǎo zǔ de fāng àn zuò de zěn me yàng le | ¿Cómo va el proyecto de vuestro grupo?
+小组长: 卡住了，大家意见不统一。 | kǎ zhù le dà jiā yì jiàn bù tǒng yī | Estamos atascados, no hay acuerdo.
+老师: 三个臭皮匠，顶个诸葛亮。把每个人的想法都写出来。 | sān gè chòu pí jiàng dǐng gè zhū gě liàng bǎ měi gè rén de xiǎng fǎ dōu xiě chū lái | Tres zapateros juntos valen un Zhuge Liang. Escribid las ideas de cada uno.
+小组长: 可是有人老是打退堂鼓。 | kě shì yǒu rén lǎo shì dǎ tuì táng gǔ | Pero hay quien siempre se echa atrás.
+老师: 那就分工明确，各司其职。 | nà jiù fēn gōng míng què gè sī qí zhí | Entonces repartid bien las tareas, que cada uno se ocupe de lo suyo.
+小组长: 万一最后还是做不完呢？ | wàn yī zuì hòu hái shì zuò bu wán ne | ¿Y si al final no nos da tiempo?
+老师: 不怕慢，就怕站。一步一个脚印，总能做完。 | bú pà màn jiù pà zhàn yí bù yí gè jiǎo yìn zǒng néng zuò wán | No importa ir despacio, lo malo es pararse. Paso a paso, siempre se termina.
+小组长: 明白了，我们今晚就开个会。 | míng bai le wǒ men jīn wǎn jiù kāi gè huì | Entendido, esta noche nos reunimos.
+> 3: «三个臭皮匠，顶个诸葛亮» = tres zapateros valen tanto como el sabio Zhuge Liang: varias cabezas piensan mejor que una.
+> 4: «打退堂鼓» = tocar el tambor de retirada: echarse atrás.
+> 7: «不怕慢，就怕站» = no importa ir despacio, sino pararse.
+! 卡住了 | kǎ zhù le | estamos atascados
+! 三个臭皮匠，顶个诸葛亮 | sān gè chòu pí jiàng dǐng gè zhū gě liàng | varias cabezas piensan mejor que una
+! 打退堂鼓 | dǎ tuì táng gǔ | echarse atrás
+! 各司其职 | gè sī qí zhí | cada uno a lo suyo
+! 不怕慢，就怕站 | bú pà màn jiù pà zhàn | lo malo no es ir despacio, sino pararse
+! 一步一个脚印 | yí bù yí gè jiǎo yìn | paso a paso
+? 大家意见不统一。 | dà jiā yì jiàn bù tǒng yī | No hay acuerdo entre todos.
+? 把每个人的想法写出来。 | bǎ měi gè rén de xiǎng fǎ xiě chū lái | Escribid las ideas de cada uno.
+? 我们今晚开个会。 | wǒ men jīn wǎn kāi gè huì | Esta noche nos reunimos.
+
+## C2-5 · 改稿 · libros
+@ 作家=f 编辑=m
+编辑: 这一句"他非常高兴"，能不能换个更准确的词？ | zhè yí jù tā fēi cháng gāo xìng néng bu néng huàn ge gèng zhǔn què de cí | En esta frase, «estaba muy contento», ¿podrías usar una palabra más precisa?
+作家: 你觉得用"欣喜"还是"兴奋"？ | nǐ jué de yòng xīn xǐ hái shì xīng fèn | ¿Crees que es mejor «alegría serena» o «excitación»?
+编辑: 他是收到了失散多年的母亲的信，我觉得"欣慰"更贴切。 | tā shì shōu dào le shī sàn duō nián de mǔ qīn de xìn wǒ jué de xīn wèi gèng tiē qiè | Recibe la carta de su madre perdida hace años; creo que «consuelo» encaja mejor.
+作家: 有道理。"兴奋"偏外放，"欣慰"带着释然。 | yǒu dào li xīng fèn piān wài fàng xīn wèi dài zhe shì rán | Tiene sentido. «Excitación» es más expansivo; «consuelo» lleva alivio.
+编辑: 还有这里，"看"字用了五次。 | hái yǒu zhè lǐ kàn zì yòng le wǔ cì | Y aquí, has usado «mirar» cinco veces.
+作家: 可以换成"凝视"、"瞥"、"打量"，各有分寸。 | kě yǐ huàn chéng níng shì piē dǎ liàng gè yǒu fēn cùn | Puedo cambiarlo por «contemplar», «echar una ojeada», «examinar con la mirada»; cada uno tiene su matiz.
+编辑: 对，一字之差，意境全变。 | duì yí zì zhī chà yì jìng quán biàn | Eso, por una palabra cambia toda la atmósfera.
+作家: 字斟句酌，是写作的基本功啊。 | zì zhēn jù zhuó shì xiě zuò de jī běn gōng a | Sopesar cada palabra es lo básico de la escritura.
+> 3,4: Sinónimos con matices: «欣喜» (alegría), «兴奋» (excitación), «欣慰» (consuelo, satisfacción tranquila).
+> 6: Verbos de mirar: «凝视» (fijamente), «瞥» (de reojo), «打量» (de arriba abajo).
+> 8: «字斟句酌» = sopesar cada palabra y cada frase.
+! 更贴切 | gèng tiē qiè | encaja mejor
+! 带着释然 | dài zhe shì rán | con alivio
+! 各有分寸 | gè yǒu fēn cùn | cada uno tiene su matiz
+! 一字之差 | yí zì zhī chà | por una sola palabra
+! 字斟句酌 | zì zhēn jù zhuó | sopesar cada palabra
+? 这个词更准确。 | zhè ge cí gèng zhǔn què | Esta palabra es más precisa.
+? 他凝视着那封信。 | tā níng shì zhe nà fēng xìn | Contemplaba fijamente la carta.
+? 一字之差，意境全变。 | yí zì zhī chà yì jìng quán biàn | Por una palabra cambia toda la atmósfera.
+
+## C2-5 · 保护还是保存？ · medioambiente
+@ 研究员=m 记者=f
+记者: 您报告里写的是"保护湿地"，不是"保存湿地"，有什么讲究吗？ | nín bào gào lǐ xiě de shì bǎo hù shī dì bú shì bǎo cún shī dì yǒu shén me jiǎng jiū ma | En su informe pone «proteger» los humedales y no «conservar», ¿hay algún motivo?
+研究员: 当然有。"保存"是让东西原封不动，"保护"是主动防止它受到伤害。 | dāng rán yǒu bǎo cún shì ràng dōng xi yuán fēng bú dòng bǎo hù shì zhǔ dòng fáng zhǐ tā shòu dào shāng hài | Claro. «Conservar» es mantener algo tal cual; «proteger» es evitar activamente que sufra daño.
+记者: 那"维护"呢？ | nà wéi hù ne | ¿Y «mantener»?
+研究员: "维护"侧重于持续地保持良好状态，比如维护生态平衡。 | wéi hù cè zhòng yú chí xù de bǎo chí liáng hǎo zhuàng tài bǐ rú wéi hù shēng tài píng héng | «Mantener» se centra en sostener un buen estado de forma continua, como mantener el equilibrio ecológico.
+记者: 看来用词真是失之毫厘，谬以千里。 | kàn lái yòng cí zhēn shì shī zhī háo lí miù yǐ qiān lǐ | Parece que en el uso de las palabras un pequeño error lleva a una gran desviación.
+研究员: 没错，尤其是政策文件，一个词就可能影响执行。 | méi cuò yóu qí shì zhèng cè wén jiàn yí gè cí jiù kě néng yǐng xiǎng zhí xíng | Exacto, sobre todo en documentos de políticas, una palabra puede afectar a su aplicación.
+记者: 湿地目前面临的最大威胁是什么？ | shī dì mù qián miàn lín de zuì dà wēi xié shì shén me | ¿Cuál es la mayor amenaza que afrontan los humedales ahora?
+研究员: 开发过度，再加上污染，可谓雪上加霜。 | kāi fā guò dù zài jiā shàng wū rǎn kě wèi xuě shàng jiā shuāng | El desarrollo excesivo, y además la contaminación: llueve sobre mojado.
+> 2,4: Matices: «保存» (conservar tal cual), «保护» (proteger), «维护» (mantener, salvaguardar).
+> 5: «失之毫厘，谬以千里» = un error mínimo al principio lleva a un error enorme.
+> 8: «可谓» = puede decirse; «雪上加霜» = escarcha sobre la nieve: llover sobre mojado.
+! 有什么讲究吗 | yǒu shén me jiǎng jiū ma | ¿hay algún motivo especial?
+! 原封不动 | yuán fēng bú dòng | tal cual, intacto
+! 失之毫厘，谬以千里 | shī zhī háo lí miù yǐ qiān lǐ | un pequeño error lleva a uno enorme
+! 可谓 | kě wèi | puede decirse
+! 雪上加霜 | xuě shàng jiā shuāng | llover sobre mojado
+? 保护湿地很重要。 | bǎo hù shī dì hěn zhòng yào | Proteger los humedales es muy importante.
+? 我们要维护生态平衡。 | wǒ men yào wéi hù shēng tài píng héng | Debemos mantener el equilibrio ecológico.
+? 开发过度是最大的威胁。 | kāi fā guò dù shì zuì dà de wēi xié | El desarrollo excesivo es la mayor amenaza.
+
+## C2-6 · 人工智能能否取代翻译？ · tecnologia
+@ 正方=f 反方=m
+正方: 机器翻译日新月异，已能胜任大部分日常翻译，取代人工只是时间问题。 | jī qì fān yì rì xīn yuè yì yǐ néng shèng rèn dà bù fèn rì cháng fān yì qǔ dài rén gōng zhǐ shì shí jiān wèn tí | La traducción automática avanza a pasos agigantados y ya resuelve la mayor parte de la traducción cotidiana; sustituir a las personas es cuestión de tiempo.
+反方: 我方承认机器效率高，但翻译不仅是转换文字，更是传达文化。 | wǒ fāng chéng rèn jī qì xiào lǜ gāo dàn fān yì bù jǐn shì zhuǎn huàn wén zì gèng shì chuán dá wén huà | Mi parte reconoce que la máquina es eficiente, pero traducir no es solo convertir palabras, sino transmitir una cultura.
+正方: 可现在的模型连诗歌都能翻译了。 | kě xiàn zài de mó xíng lián shī gē dōu néng fān yì le | Pero los modelos actuales ya traducen hasta poesía.
+反方: 能翻译和翻译得好是两码事。请问对方辩友，机器能理解言外之意吗？ | néng fān yì hé fān yì de hǎo shì liǎng mǎ shì qǐng wèn duì fāng biàn yǒu jī qì néng lǐ jiě yán wài zhī yì ma | Poder traducir y traducir bien son dos cosas distintas. Pregunto a la parte contraria: ¿entiende la máquina lo que no se dice?
+正方: 随着技术进步，这一差距正在缩小。 | suí zhe jì shù jìn bù zhè yì chā jù zhèng zài suō xiǎo | Con el progreso técnico, esa distancia se está reduciendo.
+反方: 缩小不等于消失。况且法律、外交等领域，一字之误，后果不堪设想。 | suō xiǎo bù děng yú xiāo shī kuàng qiě fǎ lǜ wài jiāo děng lǐng yù yí zì zhī wù hòu guǒ bù kān shè xiǎng | Reducirse no es desaparecer. Además, en ámbitos como el derecho o la diplomacia, un error de una palabra tiene consecuencias inimaginables.
+正方: 那么人机协作不正是最佳方案吗？ | nà me rén jī xié zuò bú zhèng shì zuì jiā fāng àn ma | Entonces, ¿no es precisamente la colaboración entre humanos y máquinas la mejor solución?
+反方: 对方辩友这句话，恰恰证明了人工不可取代。 | duì fāng biàn yǒu zhè jù huà qià qià zhèng míng le rén gōng bù kě qǔ dài | Esas palabras de la parte contraria demuestran precisamente que el humano es insustituible.
+> 2: «我方承认…，但…» = concesión antes de la refutación, típica del debate formal.
+> 4,6: «两码事» = dos cosas distintas; «言外之意» = lo que se dice entre líneas; «不堪设想» = inimaginable (para mal).
+> 8: Volver el argumento del rival contra él: «恰恰证明了…».
+! 日新月异 | rì xīn yuè yì | avanzar a pasos agigantados
+! 只是时间问题 | zhǐ shì shí jiān wèn tí | es cuestión de tiempo
+! 两码事 | liǎng mǎ shì | dos cosas distintas
+! 言外之意 | yán wài zhī yì | lo que se dice entre líneas
+! 不堪设想 | bù kān shè xiǎng | inimaginable (consecuencias graves)
+? 我方承认机器效率高。 | wǒ fāng chéng rèn jī qì xiào lǜ gāo | Reconocemos que la máquina es eficiente.
+? 缩小不等于消失。 | suō xiǎo bù děng yú xiāo shī | Reducirse no es desaparecer.
+? 这是两码事。 | zhè shì liǎng mǎ shì | Son dos cosas distintas.
+
+## C2-6 · 城市该不该限车？ · medioambiente
+@ 市民代表=f 交通专家=m
+市民代表: 限号出行给上班族带来很大不便，此举是否得不偿失？ | xiàn hào chū xíng gěi shàng bān zú dài lái hěn dà bú biàn cǐ jǔ shì fǒu dé bù cháng shī | La restricción de matrículas causa grandes molestias a los trabajadores, ¿no sale más caro el remedio que la enfermedad?
+交通专家: 您的担心可以理解。然而数据表明，限行后拥堵指数下降了两成。 | nín de dān xīn kě yǐ lǐ jiě rán ér shù jù biǎo míng xiàn xíng hòu yōng dǔ zhǐ shù xià jiàng le liǎng chéng | Su preocupación es comprensible. Sin embargo, los datos muestran que tras la restricción el índice de atascos bajó un veinte por ciento.
+市民代表: 但治标不治本，车越来越多，问题迟早会反弹。 | dàn zhì biāo bú zhì běn chē yuè lái yuè duō wèn tí chí zǎo huì fǎn tán | Pero trata el síntoma y no la causa: hay cada vez más coches y el problema tarde o temprano volverá.
+交通专家: 这一点我不否认。所以限行只是权宜之计，关键在于发展公共交通。 | zhè yì diǎn wǒ bù fǒu rèn suǒ yǐ xiàn xíng zhǐ shì quán yí zhī jì guān jiàn zài yú fā zhǎn gōng gòng jiāo tōng | Eso no lo niego. Por eso la restricción es solo una medida provisional, la clave es desarrollar el transporte público.
+市民代表: 那地铁什么时候能修到郊区？ | nà dì tiě shén me shí hou néng xiū dào jiāo qū | ¿Y cuándo llegará el metro a las afueras?
+交通专家: 新线路已纳入规划，预计三年内建成。 | xīn xiàn lù yǐ nà rù guī huà yù jì sān nián nèi jiàn chéng | Las nuevas líneas ya están planificadas, se prevé terminarlas en tres años.
+市民代表: 三年？远水解不了近渴啊。 | sān nián yuǎn shuǐ jiě bu liǎo jìn kě a | ¿Tres años? Eso no resuelve el problema de ahora.
+交通专家: 所以近期我们会增开公交专线，双管齐下。 | suǒ yǐ jìn qī wǒ men huì zēng kāi gōng jiāo zhuān xiàn shuāng guǎn qí xià | Por eso a corto plazo añadiremos líneas de autobús exprés, atacando por dos frentes.
+> 1,3: «得不偿失» = salir más caro que lo que se gana; «治标不治本» = tratar el síntoma, no la raíz.
+> 2,4: Conceder y refutar: «您的担心可以理解。然而…», «这一点我不否认。所以…».
+> 7,8: «远水解不了近渴» = el agua lejana no calma la sed inmediata; «双管齐下» = actuar en dos frentes a la vez.
+! 得不偿失 | dé bù cháng shī | sale más caro el remedio que la enfermedad
+! 治标不治本 | zhì biāo bú zhì běn | tratar el síntoma, no la causa
+! 权宜之计 | quán yí zhī jì | medida provisional
+! 远水解不了近渴 | yuǎn shuǐ jiě bu liǎo jìn kě | lo lejano no resuelve lo urgente
+! 双管齐下 | shuāng guǎn qí xià | atacar por dos frentes
+? 您的担心可以理解。 | nín de dān xīn kě yǐ lǐ jiě | Su preocupación es comprensible.
+? 限行只是权宜之计。 | xiàn xíng zhǐ shì quán yí zhī jì | La restricción es solo una medida provisional.
+? 关键在于发展公共交通。 | guān jiàn zài yú fā zhǎn gōng gòng jiāo tōng | La clave es desarrollar el transporte público.
 `;

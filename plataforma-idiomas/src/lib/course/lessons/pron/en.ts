@@ -2091,10 +2091,13 @@ C1-2.4:1|ænd ðɪ əwˈɔrd fɔr bˈɛst dˌɑkjumˈɛntəri ɡˈoʊz tu | ɪl�
 C1-2.4:2|wˈaʊ | aɪ dʒˈɛnjuɪnli dˈɪdnt sˈi ðɪs kˈʌmɪŋ
 C1-2.4:3|ðə flˈɔr ɪz jˈɔrz
 C1-2.4:4|ɪt wʌz maɪ ɡrˈændmʌðər hˌu fˈɜrst pˌʊt ə kˈæmrə ɪn maɪ hˈændz | ðɪs ɪz fɔr hˈɜr
-C1-2.4:5|wˌʌt aɪ lˈɜrnd frʌm hɜr wʌz tə lˈɪsən bɪfˌɔr ju fˈɪlm
-C1-2.4:6|ðə pˈipəl hˌu mˌeɪd ðɪs fˈɪlm pˈɑsɪbəl ɑr ðə fˈɪʃərmˌɛn ʌv ɡælˈɪʃə | ɪts ðɛr stˈɔri | nˌɑt mˈaɪn
-C1-2.4:7|ðə rˈizən aɪ kˈɛpt ɡˈoʊɪŋ | θru fˈɔr jˈɪrz ænd nˈoʊ bˈʌdʒɪt | wʌz ðɛr kˈɜrɪdʒ
-C1-2.4:8|lˈeɪdiz ænd dʒˈɛntəlmən | ə wˈɛldɪzˈɜrvd wˈɪn
+C1-2.4:5|wˌʌt ə lˈʌvli trˈɪbjut
+C1-2.4:6|wˌʌt aɪ lˈɜrnd frʌm hɜr wʌz tə lˈɪsən bɪfˌɔr ju fˈɪlm
+C1-2.4:7|wˈaɪz wˈɜrdz
+C1-2.4:8|ðə pˈipəl hˌu mˌeɪd ðɪs fˈɪlm pˈɑsɪbəl ɑr ðə fˈɪʃərmˌɛn ʌv ɡælˈɪʃə | ɪts ðɛr stˈɔri | nˌɑt mˈaɪn
+C1-2.4:9|ænd sˌʌm ʌv ðˌɛm ɑr hˈɪr tənˈaɪt | ˈɑrnt ðeɪ
+C1-2.4:10|ðə rˈizən aɪ kˈɛpt ɡˈoʊɪŋ | θru fˈɔr jˈɪrz ænd nˈoʊ bˈʌdʒɪt | wʌz ðɛr kˈɜrɪdʒ
+C1-2.4:11|lˈeɪdiz ænd dʒˈɛntəlmən | ə wˈɛldɪzˈɜrvd wˈɪn
 C1-2.4:x1|ɡˈoʊz tu
 C1-2.4:x2|aɪ dʒˈɛnjuɪnli dˈɪdnt sˈi ðɪs kˈʌmɪŋ
 C1-2.4:x3|ðə flˈɔr ɪz jˈɔrz

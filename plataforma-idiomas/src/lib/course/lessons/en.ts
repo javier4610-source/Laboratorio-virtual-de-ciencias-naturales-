@@ -2839,13 +2839,16 @@ Presenter: And the award for best documentary goes to… Elena Ruiz! | Y el prem
 Director: Wow. I genuinely didn't see this coming. | Vaya. De verdad que no me lo esperaba.
 Presenter: The floor is yours. | Tiene la palabra.
 Director: It was my grandmother who first put a camera in my hands. This is for her. | Fue mi abuela quien me puso por primera vez una cámara en las manos. Esto es para ella.
+Presenter: What a lovely tribute. | ¡Qué homenaje tan bonito!
 Director: What I learned from her was to listen before you film. | Lo que aprendí de ella fue a escuchar antes de grabar.
+Presenter: Wise words. | Sabias palabras.
 Director: The people who made this film possible are the fishermen of Galicia. It's their story, not mine. | Las personas que hicieron posible esta película son los pescadores de Galicia. Es su historia, no la mía.
+Presenter: And some of them are here tonight, aren't they? | Y algunos están aquí esta noche, ¿verdad?
 Director: The reason I kept going, through four years and no budget, was their courage. | La razón por la que seguí adelante, durante cuatro años y sin presupuesto, fue su valentía.
 Presenter: Ladies and gentlemen, a well-deserved win! | ¡Señoras y señores, un premio muy merecido!
-> 4,6: «It was… who…» y «It's their story» enfatizan quién; el foco va detrás de «it was».
-> 5,7: «What I learned was…», «The reason (why) I kept going was…»: estructuras pseudoescindidas.
-> 2,3,8: «I didn't see this coming» = no me lo esperaba. «The floor is yours» = tiene la palabra. «Well-deserved» = muy merecido.
+> 4,8: «It was… who…» y «It's their story» enfatizan quién; el foco va detrás de «it was».
+> 6,10: «What I learned was…», «The reason (why) I kept going was…»: estructuras pseudoescindidas.
+> 2,3,11: «I didn't see this coming» = no me lo esperaba. «The floor is yours» = tiene la palabra. «Well-deserved» = muy merecido.
 ! goes to | es para
 ! I genuinely didn't see this coming | De verdad que no me lo esperaba
 ! The floor is yours | Tiene la palabra

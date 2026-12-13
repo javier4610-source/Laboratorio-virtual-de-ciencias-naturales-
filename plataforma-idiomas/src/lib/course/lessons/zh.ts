@@ -1537,4 +1537,251 @@ export default String.raw`
 ? 话虽如此，我还是担心。 | huà suī rú cǐ wǒ hái shì dān xīn | Aun así, sigo preocupado.
 ? 一旦开始，就不能停。 | yí dàn kāi shǐ jiù bù néng tíng | Una vez que empiece, no se puede parar.
 ? 既然如此，我们就同意吧。 | jì rán rú cǐ wǒ men jiù tóng yì ba | Siendo así, aceptemos.
+
+## A1-1 · 在咖啡馆 · cafe
+@ 小美=f 安娜=f
+小美: 你好！这儿有人吗？ | nǐ hǎo zhèr yǒu rén ma | ¡Hola! ¿Está ocupado este sitio?
+安娜: 没有人，请坐！ | méi yǒu rén qǐng zuò | No hay nadie, ¡siéntate!
+小美: 谢谢！我叫小美。你叫什么名字？ | xiè xie wǒ jiào xiǎo měi nǐ jiào shén me míng zi | ¡Gracias! Me llamo Xiaomei. ¿Cómo te llamas?
+安娜: 我叫安娜，我是西班牙人。 | wǒ jiào ān nà wǒ shì xī bān yá rén | Me llamo Ana, soy española.
+小美: 你是留学生吗？ | nǐ shì liú xué shēng ma | ¿Eres estudiante extranjera?
+安娜: 对，我是北京大学的留学生。你呢？ | duì wǒ shì běi jīng dà xué de liú xué shēng nǐ ne | Sí, estudio en la Universidad de Pekín. ¿Y tú?
+小美: 我也是学生！太巧了！ | wǒ yě shì xué shēng tài qiǎo le | ¡Yo también soy estudiante! ¡Qué casualidad!
+安娜: 是啊！很高兴认识你。 | shì a hěn gāo xìng rèn shi nǐ | ¡Sí! Encantada de conocerte.
+> 1,2: «这儿有人吗？» es la forma natural de preguntar si un asiento está libre.
+> 3,4: «你叫什么名字？» = ¿cómo te llamas?; se responde con «我叫…».
+> 7: «太巧了！» = ¡qué casualidad! Muy frecuente en la conversación.
+! 这儿有人吗 | zhèr yǒu rén ma | ¿está ocupado este sitio?
+! 请坐 | qǐng zuò | siéntate, por favor
+! 太巧了 | tài qiǎo le | ¡qué casualidad!
+? 我是西班牙人。 | wǒ shì xī bān yá rén | Soy español.
+? 你叫什么名字？ | nǐ jiào shén me míng zi | ¿Cómo te llamas?
+? 我也是学生。 | wǒ yě shì xué shēng | Yo también soy estudiante.
+
+## A1-1 · 网上的朋友 · tecnologia
+@ 马克=m 小雨=f
+马克: 喂，你好！你是小雨吗？ | wèi nǐ hǎo nǐ shì xiǎo yǔ ma | Hola, ¿eres Xiaoyu?
+小雨: 是我！你是马克吧？ | shì wǒ nǐ shì mǎ kè ba | ¡Soy yo! Tú eres Mark, ¿no?
+马克: 没错！我是马克，我是英国人。 | méi cuò wǒ shì mǎ kè wǒ shì yīng guó rén | ¡Exacto! Soy Mark, soy británico.
+小雨: 你是老师吗？ | nǐ shì lǎo shī ma | ¿Eres profesor?
+马克: 不是，我是医生。你呢？ | bú shì wǒ shì yī shēng nǐ ne | No, soy médico. ¿Y tú?
+小雨: 我是大学生，我学英语。 | wǒ shì dà xué shēng wǒ xué yīng yǔ | Soy universitaria, estudio inglés.
+马克: 我教你英语，你教我汉语，好不好？ | wǒ jiào nǐ yīng yǔ nǐ jiào wǒ hàn yǔ hǎo bù hǎo | Yo te enseño inglés y tú me enseñas chino, ¿vale?
+小雨: 好啊！一言为定！ | hǎo a yì yán wéi dìng | ¡Vale! ¡Trato hecho!
+> 2: «…吧？» pide confirmación: «你是马克吧？» = eres Mark, ¿verdad?
+> 3: «没错» = exacto, eso es.
+> 7: «好不好？» = ¿vale?, ¿te parece? Pregunta con afirmativo + negativo.
+! 是我 | shì wǒ | ¡soy yo!
+! 没错 | méi cuò | ¡exacto!
+! 好不好 | hǎo bù hǎo | ¿vale?, ¿te parece?
+? 我不是老师。 | wǒ bú shì lǎo shī | No soy profesor.
+? 你是英国人吗？ | nǐ shì yīng guó rén ma | ¿Eres británico?
+? 我学汉语。 | wǒ xué hàn yǔ | Estudio chino.
+
+## A1-2 · 这个多少钱？ · compras
+@ 顾客=f 老板=m
+顾客: 老板，这是什么？ | lǎo bǎn zhè shì shén me | Jefe, ¿qué es esto?
+老板: 这是茶，中国茶。 | zhè shì chá zhōng guó chá | Es té, té chino.
+顾客: 好喝吗？ | hǎo hē ma | ¿Está bueno?
+老板: 很好喝！你尝尝。 | hěn hǎo hē nǐ cháng chang | ¡Muy bueno! Pruébalo.
+顾客: 嗯，真香！这个多少钱？ | èn zhēn xiāng zhè ge duō shao qián | Mmm, ¡qué aroma! ¿Cuánto cuesta esto?
+老板: 五十块。 | wǔ shí kuài | Cincuenta yuanes.
+顾客: 太贵了！便宜一点儿吧？ | tài guì le pián yi yì diǎnr ba | ¡Qué caro! ¿Me lo deja más barato?
+老板: 好吧，四十块。 | hǎo ba sì shí kuài | Bueno, cuarenta.
+> 1: «老板» (jefe) es como se llama al dueño de una tienda.
+> 5: «多少钱？» = ¿cuánto cuesta? «块» es el yuan en lenguaje coloquial.
+> 7: «便宜一点儿吧？» es la frase clásica para regatear.
+! 你尝尝 | nǐ cháng chang | pruébalo
+! 真香 | zhēn xiāng | ¡qué rico huele!
+! 多少钱 | duō shao qián | ¿cuánto cuesta?
+! 便宜一点儿吧 | pián yi yì diǎnr ba | ¿me lo deja más barato?
+? 这是什么？ | zhè shì shén me | ¿Qué es esto?
+? 这个多少钱？ | zhè ge duō shao qián | ¿Cuánto cuesta esto?
+? 太贵了！ | tài guì le | ¡Qué caro!
+
+## A1-2 · 你几点上课？ · escuela
+@ 小林=m 丽莎=f
+小林: 丽莎，你今天有课吗？ | lì shā nǐ jīn tiān yǒu kè ma | Lisa, ¿tienes clase hoy?
+丽莎: 有，我有汉语课。 | yǒu wǒ yǒu hàn yǔ kè | Sí, tengo clase de chino.
+小林: 几点上课？ | jǐ diǎn shàng kè | ¿A qué hora empieza?
+丽莎: 十点。现在几点了？ | shí diǎn xiàn zài jǐ diǎn le | A las diez. ¿Qué hora es ahora?
+小林: 九点五十！ | jiǔ diǎn wǔ shí | ¡Las nueve y cincuenta!
+丽莎: 哎呀，来不及了！ | āi yā lái bu jí le | ¡Ay, no llego!
+小林: 别着急，教室在哪儿？ | bié zháo jí jiào shì zài nǎr | Tranquila, ¿dónde está el aula?
+丽莎: 在三楼。我走了，回头见！ | zài sān lóu wǒ zǒu le huí tóu jiàn | En el tercer piso. ¡Me voy, hasta luego!
+> 3,4: «几点？» = ¿a qué hora? / ¿qué hora es? «几» pregunta por números pequeños.
+> 6: «来不及了» = ya no da tiempo.
+> 8: «回头见» = hasta luego (coloquial).
+! 几点上课 | jǐ diǎn shàng kè | ¿a qué hora empieza la clase?
+! 哎呀 | āi yā | ¡ay!
+! 回头见 | huí tóu jiàn | ¡hasta luego!
+? 你今天有课吗？ | nǐ jīn tiān yǒu kè ma | ¿Tienes clase hoy?
+? 现在几点了？ | xiàn zài jǐ diǎn le | ¿Qué hora es?
+? 教室在哪儿？ | jiào shì zài nǎr | ¿Dónde está el aula?
+
+## A1-3 · 这家饭馆很好吃 · restaurante
+@ 王明=m 李丽=f
+王明: 这家饭馆怎么样？ | zhè jiā fàn guǎn zěn me yàng | ¿Qué tal este restaurante?
+李丽: 很好！菜很好吃，也不贵。 | hěn hǎo cài hěn hǎo chī yě bù guì | ¡Muy bien! La comida está muy rica y no es cara.
+王明: 人多不多？ | rén duō bu duō | ¿Hay mucha gente?
+李丽: 人很多，所以要早点儿来。 | rén hěn duō suǒ yǐ yào zǎo diǎnr lái | Mucha, por eso hay que venir pronto.
+王明: 服务员怎么样？ | fú wù yuán zěn me yàng | ¿Y los camareros?
+李丽: 服务员很热情。 | fú wù yuán hěn rè qíng | Los camareros son muy amables.
+王明: 太好了，我饿死了！ | tài hǎo le wǒ è sǐ le | ¡Genial, me muero de hambre!
+李丽: 我也是，快点菜吧！ | wǒ yě shì kuài diǎn cài ba | ¡Yo también, pidamos rápido!
+> 2: Con adjetivos no se usa 是: «菜很好吃». El 很 casi no añade significado.
+> 3: «多不多？» = ¿hay mucha o poca? Pregunta afirmativo + negativo.
+> 7: «饿死了» = me muero de hambre (exageración coloquial con «…死了»).
+! 饿死了 | è sǐ le | ¡me muero de hambre!
+! 我也是 | wǒ yě shì | yo también
+! 快点菜吧 | kuài diǎn cài ba | ¡pidamos ya!
+? 菜很好吃。 | cài hěn hǎo chī | La comida está muy rica.
+? 这家饭馆不贵。 | zhè jiā fàn guǎn bú guì | Este restaurante no es caro.
+? 人很多。 | rén hěn duō | Hay mucha gente.
+
+## A1-3 · 我的新房间 · casa
+@ 小雨=f 妈妈=f
+妈妈: 小雨，你的新房间怎么样？ | xiǎo yǔ nǐ de xīn fáng jiān zěn me yàng | Xiaoyu, ¿qué tal tu habitación nueva?
+小雨: 很大，也很亮。 | hěn dà yě hěn liàng | Muy grande y muy luminosa.
+妈妈: 床舒服吗？ | chuáng shū fu ma | ¿Es cómoda la cama?
+小雨: 很舒服。可是房间有点儿冷。 | hěn shū fu kě shì fáng jiān yǒu diǎnr lěng | Muy cómoda. Pero la habitación está un poco fría.
+妈妈: 冷吗？我给你买一个新被子。 | lěng ma wǒ gěi nǐ mǎi yí gè xīn bèi zi | ¿Fría? Te compro un edredón nuevo.
+小雨: 谢谢妈妈！您真好！ | xiè xie mā ma nín zhēn hǎo | ¡Gracias, mamá! ¡Qué buena eres!
+妈妈: 邻居怎么样？ | lín jū zěn me yàng | ¿Y los vecinos?
+小雨: 邻居很安静，挺好的。 | lín jū hěn ān jìng tǐng hǎo de | Los vecinos son muy tranquilos, está bastante bien.
+> 4: «有点儿» + adjetivo = un poco (con matiz negativo): «有点儿冷».
+> 6: «您» es el «usted» de respeto; aquí muestra cariño y respeto hacia la madre.
+> 8: «挺…的» = bastante: «挺好的».
+! 有点儿冷 | yǒu diǎnr lěng | un poco frío
+! 您真好 | nín zhēn hǎo | ¡qué bueno es usted!
+! 也很亮 | yě hěn liàng | y muy luminoso
+? 房间很大。 | fáng jiān hěn dà | La habitación es muy grande.
+? 床很舒服。 | chuáng hěn shū fu | La cama es muy cómoda.
+? 邻居很安静。 | lín jū hěn ān jìng | Los vecinos son muy tranquilos.
+
+## A1-4 · 我的小狗 · familia
+@ 大卫=m 王明=m
+大卫: 这是谁的狗？ | zhè shì shéi de gǒu | ¿De quién es este perro?
+王明: 是我的狗，它叫豆豆。 | shì wǒ de gǒu tā jiào dòu dou | Es mi perro, se llama Doudou.
+大卫: 真可爱！它几岁了？ | zhēn kě ài tā jǐ suì le | ¡Qué mono! ¿Cuántos años tiene?
+王明: 两岁了。它是我们家的宝贝。 | liǎng suì le tā shì wǒ men jiā de bǎo bèi | Dos. Es el tesoro de nuestra familia.
+大卫: 你家有几口人？ | nǐ jiā yǒu jǐ kǒu rén | ¿Cuántos sois en tu familia?
+王明: 四口人：爸爸、妈妈、姐姐和我。 | sì kǒu rén bà ba mā ma jiě jie hé wǒ | Cuatro: papá, mamá, mi hermana mayor y yo.
+大卫: 还有豆豆！ | hái yǒu dòu dou | ¡Y Doudou!
+王明: 哈哈，对，五口人！ | hā hā duì wǔ kǒu rén | ¡Jaja, sí, cinco!
+> 1,2: «的» marca la posesión: «我的狗», «谁的狗？».
+> 4: Con familia cercana a veces se omite 的: «我们家», «我妈妈».
+> 5: «几口人» se usa solo para contar los miembros de una familia.
+! 真可爱 | zhēn kě ài | ¡qué mono!
+! 宝贝 | bǎo bèi | tesoro (cariñoso)
+! 几口人 | jǐ kǒu rén | ¿cuántos sois en casa?
+! 哈哈 | hā hā | ¡jaja!
+? 这是谁的狗？ | zhè shì shéi de gǒu | ¿De quién es este perro?
+? 我家有四口人。 | wǒ jiā yǒu sì kǒu rén | En mi familia somos cuatro.
+? 它是我的狗。 | tā shì wǒ de gǒu | Es mi perro.
+
+## A1-4 · 这是你的包吗？ · transporte
+@ 司机=m 安娜=f
+司机: 小姐，这是你的包吗？ | xiǎo jiě zhè shì nǐ de bāo ma | Señorita, ¿es suya esta bolsa?
+安娜: 哪个包？ | nǎ ge bāo | ¿Qué bolsa?
+司机: 这个黑色的。 | zhè ge hēi sè de | Esta negra.
+安娜: 不是我的，我的包是红色的。 | bú shì wǒ de wǒ de bāo shì hóng sè de | No es mía, mi bolsa es roja.
+司机: 那这是谁的？ | nà zhè shì shéi de | ¿Entonces de quién es?
+安娜: 可能是那个先生的，他刚下车。 | kě néng shì nà ge xiān sheng de tā gāng xià chē | Quizá de aquel señor, acaba de bajar.
+司机: 哎，先生！你的包！ | āi xiān sheng nǐ de bāo | ¡Eh, señor! ¡Su bolsa!
+安娜: 他听见了，他回来了。 | tā tīng jiàn le tā huí lái le | Le ha oído, ya vuelve.
+> 3,4: «…的» puede sustituir al sustantivo: «黑色的» = el negro, «红色的» = el rojo.
+> 5: «那» al principio = entonces.
+> 7: «哎» llama la atención de alguien: ¡eh!
+! 哪个 | nǎ ge | ¿cuál?
+! 那这是谁的 | nà zhè shì shéi de | ¿entonces de quién es?
+! 哎，先生 | āi xiān sheng | ¡eh, señor!
+? 我的包是红色的。 | wǒ de bāo shì hóng sè de | Mi bolsa es roja.
+? 这不是我的。 | zhè bú shì wǒ de | Esto no es mío.
+? 他下车了。 | tā xià chē le | Se ha bajado.
+
+## A1-5 · 买早饭 · comida
+@ 小林=m 阿姨=f
+阿姨: 早！要什么？ | zǎo yào shén me | ¡Buenos días! ¿Qué quieres?
+小林: 阿姨，我要两个包子。 | ā yí wǒ yào liǎng gè bāo zi | Señora, quiero dos baozi.
+阿姨: 肉的还是菜的？ | ròu de hái shì cài de | ¿De carne o de verdura?
+小林: 一个肉的，一个菜的。 | yí gè ròu de yí gè cài de | Uno de carne y uno de verdura.
+阿姨: 要不要豆浆？ | yào bu yào dòu jiāng | ¿Quieres leche de soja?
+小林: 要一杯。一共多少钱？ | yào yì bēi yí gòng duō shao qián | Un vaso. ¿Cuánto es en total?
+阿姨: 一共七块。 | yí gòng qī kuài | Siete yuanes en total.
+小林: 给你十块。 | gěi nǐ shí kuài | Tome diez.
+阿姨: 找你三块，慢走！ | zhǎo nǐ sān kuài màn zǒu | Te devuelvo tres, ¡que vaya bien!
+> 2: Número + clasificador + sustantivo: «两个包子». Con clasificadores se dice 两, no 二.
+> 6: «杯» es el clasificador para vasos y tazas.
+> 9: «找你三块» = te devuelvo tres. «慢走» = cuídate (al despedir a un cliente).
+! 早 | zǎo | ¡buenos días! (coloquial)
+! 阿姨 | ā yí | señora (trato amable)
+! 找你三块 | zhǎo nǐ sān kuài | te devuelvo tres
+! 慢走 | màn zǒu | ¡que vaya bien!
+? 我要两个包子。 | wǒ yào liǎng gè bāo zi | Quiero dos baozi.
+? 一共七块。 | yí gòng qī kuài | Siete yuanes en total.
+? 要一杯豆浆。 | yào yì bēi dòu jiāng | Un vaso de leche de soja.
+
+## A1-5 · 生日派对 · fiesta
+@ 丽莎=f 小美=f
+丽莎: 明天是你的生日吧？ | míng tiān shì nǐ de shēng rì ba | Mañana es tu cumpleaños, ¿no?
+小美: 对！我请了十个朋友。 | duì wǒ qǐng le shí gè péng you | ¡Sí! He invitado a diez amigos.
+丽莎: 要买几个蛋糕？ | yào mǎi jǐ gè dàn gāo | ¿Cuántas tartas hay que comprar?
+小美: 一个大蛋糕就够了。 | yí gè dà dàn gāo jiù gòu le | Con una tarta grande basta.
+丽莎: 饮料呢？ | yǐn liào ne | ¿Y las bebidas?
+小美: 买二十瓶吧。 | mǎi èr shí píng ba | Compremos veinte botellas.
+丽莎: 没问题，交给我！ | méi wèn tí jiāo gěi wǒ | Sin problema, ¡déjamelo a mí!
+小美: 你真是我的好朋友！ | nǐ zhēn shì wǒ de hǎo péng you | ¡Eres una verdadera amiga!
+> 3: «几个» pregunta por una cantidad pequeña.
+> 4: «…就够了» = con … basta.
+> 6: «瓶» = clasificador de botellas. «二十瓶» = veinte botellas.
+! 就够了 | jiù gòu le | con eso basta
+! 饮料呢 | yǐn liào ne | ¿y las bebidas?
+! 交给我 | jiāo gěi wǒ | ¡déjamelo a mí!
+! 你真是我的好朋友 | nǐ zhēn shì wǒ de hǎo péng you | ¡eres un buen amigo de verdad!
+? 我请了十个朋友。 | wǒ qǐng le shí gè péng you | He invitado a diez amigos.
+? 买一个大蛋糕。 | mǎi yí gè dà dàn gāo | Compra una tarta grande.
+? 买二十瓶饮料。 | mǎi èr shí píng yǐn liào | Compra veinte botellas de bebida.
+
+## A1-6 · 明天下午见 · telefono
+@ 李丽=f 大卫=m
+李丽: 大卫，你明天下午有空吗？ | dà wèi nǐ míng tiān xià wǔ yǒu kòng ma | David, ¿tienes tiempo mañana por la tarde?
+大卫: 有空。有什么事？ | yǒu kòng yǒu shén me shì | Sí. ¿Qué pasa?
+李丽: 我们一起去书店，好吗？ | wǒ men yì qǐ qù shū diàn hǎo ma | ¿Vamos juntos a la librería?
+大卫: 好啊！几点见？ | hǎo a jǐ diǎn jiàn | ¡Vale! ¿A qué hora quedamos?
+李丽: 下午三点在学校门口见。 | xià wǔ sān diǎn zài xué xiào mén kǒu jiàn | A las tres de la tarde en la puerta de la escuela.
+大卫: 好的，不见不散！ | hǎo de bú jiàn bú sàn | Vale, ¡allí estaré!
+李丽: 别迟到啊！ | bié chí dào a | ¡No llegues tarde!
+大卫: 放心吧！ | fàng xīn ba | ¡Tranquila!
+> 5: Orden: tiempo + lugar + verbo: «下午三点在学校门口见».
+> 6: «不见不散» = no nos vamos hasta vernos: compromiso firme de acudir.
+> 7,8: «别…» = no hagas…; «放心吧» = tranquilo, no te preocupes.
+! 有空吗 | yǒu kòng ma | ¿tienes tiempo?
+! 有什么事 | yǒu shén me shì | ¿qué pasa?, ¿qué necesitas?
+! 不见不散 | bú jiàn bú sàn | ¡allí nos vemos sin falta!
+! 放心吧 | fàng xīn ba | ¡tranquilo!
+? 我明天下午有空。 | wǒ míng tiān xià wǔ yǒu kòng | Mañana por la tarde tengo tiempo.
+? 三点在学校门口见。 | sān diǎn zài xué xiào mén kǒu jiàn | Quedamos a las tres en la puerta de la escuela.
+? 别迟到！ | bié chí dào | ¡No llegues tarde!
+
+## A1-6 · 天气预报 · clima
+@ 爸爸=m 小雨=f
+小雨: 爸爸，明天上海天气怎么样？ | bà ba míng tiān shàng hǎi tiān qì zěn me yàng | Papá, ¿qué tiempo hará mañana en Shanghái?
+爸爸: 明天上午下雨，下午晴天。 | míng tiān shàng wǔ xià yǔ xià wǔ qíng tiān | Mañana por la mañana lloverá; por la tarde, sol.
+小雨: 我上午在公园跑步…… | wǒ shàng wǔ zài gōng yuán pǎo bù | Por la mañana corro en el parque…
+爸爸: 那你下午去吧。 | nà nǐ xià wǔ qù ba | Entonces ve por la tarde.
+小雨: 下午我在图书馆学习。 | xià wǔ wǒ zài tú shū guǎn xué xí | Por la tarde estudio en la biblioteca.
+爸爸: 那就在家跑步机上跑吧！ | nà jiù zài jiā pǎo bù jī shàng pǎo ba | ¡Pues corre en la cinta de casa!
+小雨: 好主意……才怪！ | hǎo zhǔ yi cái guài | Buena idea… ¡ni hablar!
+爸爸: 哈哈，那就明天休息一天。 | hā hā nà jiù míng tiān xiū xi yì tiān | Jaja, pues descansa un día.
+> 2: El tiempo va antes del verbo: «明天上午下雨».
+> 3,5: Tiempo + lugar + verbo: «上午在公园跑步», «下午在图书馆学习».
+> 7: «……才怪！» = ¡ni de broma! Se añade al final para negar con ironía.
+! 天气怎么样 | tiān qì zěn me yàng | ¿qué tiempo hace?
+! 那你下午去吧 | nà nǐ xià wǔ qù ba | pues ve por la tarde
+! 才怪 | cái guài | ¡ni de broma!
+! 休息一天 | xiū xi yì tiān | descansar un día
+? 明天下雨。 | míng tiān xià yǔ | Mañana llueve.
+? 我在公园跑步。 | wǒ zài gōng yuán pǎo bù | Corro en el parque.
+? 下午在图书馆学习。 | xià wǔ zài tú shū guǎn xué xí | Por la tarde estudio en la biblioteca.
 `;

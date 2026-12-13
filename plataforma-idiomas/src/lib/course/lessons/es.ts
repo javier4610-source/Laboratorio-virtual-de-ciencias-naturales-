@@ -2141,4 +2141,582 @@ Cliente: Pues ahora mismo veo un futuro sin blanca… el mío. | Well, right now
 ? Viajará muy lejos. | You'll travel very far.
 ? ¿Cuánto le debo? | How much do I owe you?
 ? Eso no me lo esperaba. | I didn't expect that.
+
+#! ───────────── B1 ─────────────
+## B1-1 · El robo de la bici · ciudad
+@ Policía=f Guille=m
+Policía: Cuénteme qué pasó exactamente. | Tell me exactly what happened.
+Guille: Eran las ocho. Salía del trabajo y fui a buscar mi bici, pero ya no estaba. | It was eight o'clock. I was leaving work and I went to get my bike, but it was gone.
+Policía: ¿La había dejado con candado? | Had you locked it?
+Guille: Sí, claro. Pero el candado estaba roto en el suelo. | Yes, of course. But the lock was broken on the ground.
+Policía: ¿Vio a alguien sospechoso? | Did you see anyone suspicious?
+Guille: Había un chaval con una capucha que miraba mucho. Cuando me acerqué, salió pitando. | There was a lad in a hood who was looking around a lot. When I went over, he legged it.
+Policía: ¿Cómo era la bici? | What was the bike like?
+Guille: Era roja, con una cesta delante. Me costó un ojo de la cara. | It was red, with a basket at the front. It cost me an arm and a leg.
+Policía: Haremos lo posible, pero no le prometo nada. | We'll do our best, but I can't promise anything.
+> 2,4,6: Imperfect for the background (eran las ocho, estaba roto, había un chaval); preterite for events (fui, me acerqué, salió).
+> 7,8: Imperfect to describe: ¿Cómo era? Era roja.
+> 6,8: «Un chaval» (Spain) = a lad. «Salir pitando» = to leg it. «Costar un ojo de la cara» = to cost an arm and a leg.
+! Cuénteme | Tell me (formal)
+! ya no estaba | it was gone
+! con candado | locked
+! alguien sospechoso | anyone suspicious
+! un chaval | a lad (Spain)
+! salió pitando | he legged it
+! Me costó un ojo de la cara | It cost me an arm and a leg
+! no le prometo nada | I can't promise anything
+? Salió pitando. | He legged it.
+? Me costó un ojo de la cara. | It cost me an arm and a leg.
+? Cuando llegué, ya no estaba. | When I arrived, it was gone.
+
+## B1-1 · El primer día de cole · recuerdos
+@ Abuelo=m Nieta=f
+Nieta: Abuelo, ¿te acuerdas de tu primer día de colegio? | Grandad, do you remember your first day at school?
+Abuelo: Como si fuera ayer. Hacía un frío que pelaba y yo llevaba unos pantalones cortos. | As if it were yesterday. It was freezing cold and I was wearing shorts.
+Nieta: ¿Pantalones cortos en invierno? | Shorts in winter?
+Abuelo: Eran otros tiempos. Cuando entré en la clase, todos los niños lloraban. | Those were different times. When I went into the classroom, all the children were crying.
+Nieta: ¿Y tú también lloraste? | And did you cry too?
+Abuelo: ¡Qué va! Yo estaba muy contento. Pero entonces el maestro me sentó al lado de una niña que me pegó. | No way! I was really happy. But then the teacher sat me next to a girl who hit me.
+Nieta: ¿Te pegó? ¿Por qué? | She hit you? Why?
+Abuelo: Porque le quité su lápiz. Era tu abuela. | Because I took her pencil. It was your grandmother.
+Nieta: ¡Anda ya! ¿En serio? | Get away! Seriously?
+> 2,4: Imperfect for the setting: hacía frío, llevaba, lloraban; preterite for actions: entré.
+> 6,8: Preterite for completed events: me sentó, me pegó, le quité.
+> 2,4,9: «Hacer un frío que pela» = to be freezing cold. «Eran otros tiempos» = those were different times. «¡Anda ya!» = get away!
+! ¿te acuerdas de | do you remember…?
+! Como si fuera ayer | As if it were yesterday
+! Hacía un frío que pelaba | It was freezing cold
+! Eran otros tiempos | Those were different times
+! me sentó al lado de | sat me next to
+! ¡Anda ya! | Get away!
+? Hacía un frío que pelaba. | It was freezing cold.
+? ¿Te acuerdas de tu primer día? | Do you remember your first day?
+? ¡Anda ya! | Get away!
+
+## B1-2 · El compañero de piso pesado · casa
+@ Inés=f Pablo=m
+Inés: Pablo, necesito que hablemos. | Pablo, we need to talk.
+Pablo: Uy, eso suena fatal. ¿Qué pasa? | Uh-oh, that sounds bad. What's up?
+Inés: Te pido que no pongas la música tan alta por la noche. | I'm asking you not to play your music so loud at night.
+Pablo: Vale, perdona. No sabía que te molestaba. | OK, sorry. I didn't know it bothered you.
+Inés: Y también quiero que friegues tus platos el mismo día. | And I also want you to wash your dishes the same day.
+Pablo: Hecho. ¿Algo más? Dímelo todo, que no me enfado. | Done. Anything else? Tell me everything, I won't get annoyed.
+Inés: Que no te comas mis yogures. ¡Me tienes harta! | That you don't eat my yoghurts. I'm fed up with you!
+Pablo: Eso… va a ser más difícil. ¡Están buenísimos! | That… is going to be harder. They're delicious!
+> 1,3,5: Subjunctive after requests and wishes: necesito que hablemos, te pido que no pongas, quiero que friegues.
+> 7: «Que no te comas…»: a request introduced by «que» + subjunctive.
+> 2,7: «Suena fatal» = sounds bad. «Me tienes harta» = I'm fed up with you.
+! necesito que hablemos | we need to talk
+! eso suena fatal | that sounds bad
+! tan alta | so loud
+! No sabía que te molestaba | I didn't know it bothered you
+! Hecho | Done
+! que no me enfado | I won't get annoyed
+! ¡Me tienes harta! | I'm fed up with you!
+? Necesito que hablemos. | We need to talk.
+? Te pido que no grites. | I'm asking you not to shout.
+? ¡Me tienes harta! | I'm fed up with you!
+
+## B1-2 · La boda de mi hermana · familia
+@ Novia=f Hermano=m
+Novia: ¡Mañana me caso! Espero que no llueva. | I'm getting married tomorrow! I hope it doesn't rain.
+Hermano: Tranquila, que va a hacer un día espléndido. | Relax, it's going to be a splendid day.
+Novia: Ojalá tengas razón. Oye, quiero que des tú el discurso. | I hope you're right. Hey, I want you to give the speech.
+Hermano: ¿Yo? ¡Pero si me pongo nerviosísimo! | Me? But I get so nervous!
+Novia: Por eso. Quiero que sea algo sincero, no perfecto. | That's why. I want it to be something sincere, not perfect.
+Hermano: Vale, pero no me pidas que cante. | OK, but don't ask me to sing.
+Novia: Trato hecho. Y que no cuentes lo del viaje a Ibiza, ¿eh? | Deal. And don't tell the story about the trip to Ibiza, OK?
+Hermano: Uy, esa historia es la mejor… Bueno, me callo. | Oh, that story is the best… OK, my lips are sealed.
+> 1,3: «Espero que» and «ojalá» + subjunctive: espero que no llueva, ojalá tengas razón.
+> 3,5,6: Wishes and requests about another person: quiero que des, quiero que sea, no me pidas que cante.
+> 2,4,8: «Un día espléndido» = a splendid day. «¡Pero si…!» = but…! (protest). «Me callo» = I'll keep quiet.
+! me caso | I'm getting married
+! Espero que no llueva | I hope it doesn't rain
+! un día espléndido | a splendid day
+! Ojalá tengas razón | I hope you're right
+! ¡Pero si | But…! (protest)
+! no me pidas que cante | don't ask me to sing
+! me callo | my lips are sealed
+? Espero que no llueva. | I hope it doesn't rain.
+? Ojalá tengas razón. | I hope you're right.
+? Quiero que vengas. | I want you to come.
+
+## B1-3 · El voluntariado · trabajo
+@ Coordinadora=f Voluntario=m
+Voluntario: Hola, vengo por el anuncio de voluntarios. | Hi, I'm here about the volunteers advert.
+Coordinadora: ¡Genial! ¿Para cuántas horas a la semana? | Great! For how many hours a week?
+Voluntario: Para cuatro o cinco. Por las mañanas estudio. | Four or five. I study in the mornings.
+Coordinadora: Perfecto. Necesitamos gente para repartir comida por el barrio. | Perfect. We need people to hand out food around the neighbourhood.
+Voluntario: ¿Por qué zonas? | Which areas?
+Coordinadora: Por el centro, sobre todo. Lo hacemos por la tarde, para no molestar a nadie. | Around the centre, mainly. We do it in the afternoon, so as not to bother anyone.
+Voluntario: Me apunto. Lo hago por ayudar, la verdad. | Count me in. I do it to help, honestly.
+Coordinadora: Se nota. Gracias por echarnos una mano. | It shows. Thanks for giving us a hand.
+> 2,4,6: «Para» for purpose, destination and deadlines: para repartir comida, para no molestar.
+> 1,5,6: «Por» for cause, movement through and time of day: por el anuncio, por el barrio, por la tarde.
+> 7,8: «Lo hago por ayudar» = I do it to help (motive). «Echar una mano» = to give a hand.
+! vengo por el anuncio | I'm here about the advert
+! a la semana | a week
+! repartir comida | hand out food
+! sobre todo | mainly
+! Me apunto | Count me in
+! la verdad | honestly
+! Se nota | It shows
+! echarnos una mano | giving us a hand
+? Gracias por echarme una mano. | Thanks for giving me a hand.
+? Lo hago por ayudar. | I do it to help.
+? Me apunto. | Count me in.
+
+## B1-3 · El viaje en tren · transporte
+@ Revisora=f Viajero=m
+Revisora: Buenas tardes, billetes, por favor. | Good afternoon, tickets, please.
+Viajero: Aquí tiene. Voy para Valencia. ¿Pasamos por Cuenca? | Here you are. I'm going to Valencia. Do we go through Cuenca?
+Revisora: Sí, paramos allí por cinco minutos. | Yes, we stop there for five minutes.
+Viajero: ¿Y para cuándo llegamos? | And when do we arrive?
+Revisora: Para las seis, si no hay retrasos. | By six, if there are no delays.
+Viajero: Genial. Por cierto, cambié el billete por uno de ventanilla. ¿Está bien? | Great. By the way, I swapped my ticket for a window seat. Is that OK?
+Revisora: Sí, todo en orden. Gracias por su paciencia. | Yes, everything's in order. Thank you for your patience.
+Viajero: A usted. ¡Buen trabajo! | Thank you. Keep up the good work!
+> 2,4,5: «Para» for destination and deadlines: voy para Valencia, para las seis.
+> 2,3,6: «Por» for passing through, duration and exchange: pasamos por Cuenca, por cinco minutos, cambié el billete por otro.
+> 6,7: «Por cierto» = by the way. «Todo en orden» = everything's in order.
+! billetes, por favor | tickets, please
+! Aquí tiene | Here you are
+! si no hay retrasos | if there are no delays
+! Por cierto | By the way
+! uno de ventanilla | a window seat
+! todo en orden | everything's in order
+! Gracias por su paciencia | Thank you for your patience
+? Voy para Valencia. | I'm going to Valencia.
+? Por cierto, ¿qué hora es? | By the way, what time is it?
+? Todo en orden. | Everything's in order.
+
+## B1-4 · ¿Has visto mis gafas? · casa
+@ Carmen=f Manolo=m
+Manolo: Carmen, ¿has visto mis gafas? No las encuentro. | Carmen, have you seen my glasses? I can't find them.
+Carmen: ¿Has mirado en el baño? | Have you looked in the bathroom?
+Manolo: Sí, he mirado en el baño, en la cocina y en el coche. | Yes, I've looked in the bathroom, in the kitchen and in the car.
+Carmen: ¿Y te has acordado de mirar en tu cabeza? | And did you remember to look on your head?
+Manolo: ¿Qué? … ¡Anda! Aquí estaban. | What? … Well, would you look at that! Here they were.
+Carmen: Es la tercera vez que te pasa esta semana. | That's the third time it's happened to you this week.
+Manolo: Ya, es que últimamente estoy en las nubes. | I know, it's just that lately I've got my head in the clouds.
+Carmen: ¿Últimamente? ¡Siempre has sido un despistado! | Lately? You've always been scatterbrained!
+> 1,2,3: Present perfect for recent actions: ¿has visto?, he mirado.
+> 6,8: Present perfect with time expressions that include the present: esta semana, siempre.
+> 5,7,8: «¡Anda!» = well, would you look at that! «Estar en las nubes» = to have one's head in the clouds. «Un despistado» = a scatterbrain.
+! No las encuentro | I can't find them
+! ¿Has mirado | Have you looked…?
+! te has acordado de | did you remember to
+! ¡Anda! | Well, would you look at that!
+! estoy en las nubes | I've got my head in the clouds
+! un despistado | scatterbrained
+? ¿Has visto mis llaves? | Have you seen my keys?
+? Estoy en las nubes. | I've got my head in the clouds.
+? Siempre has sido un despistado. | You've always been scatterbrained.
+
+## B1-4 · La entrevista de trabajo · trabajo
+@ Entrevistadora=f Candidato=m
+Entrevistadora: ¿Ha trabajado alguna vez en atención al cliente? | Have you ever worked in customer service?
+Candidato: Sí, he trabajado tres años en una tienda de deportes. | Yes, I've worked for three years in a sports shop.
+Entrevistadora: ¿Y qué ha aprendido allí? | And what have you learnt there?
+Candidato: He aprendido a tener paciencia, sobre todo con los clientes difíciles. | I've learnt to be patient, especially with difficult customers.
+Entrevistadora: ¿Ha tenido algún problema con un jefe? | Have you ever had a problem with a boss?
+Candidato: Nunca. Bueno… una vez llegué tarde, pero no ha vuelto a pasar. | Never. Well… once I arrived late, but it hasn't happened again.
+Entrevistadora: Me gusta su sinceridad. ¿Por qué quiere este puesto? | I like your honesty. Why do you want this job?
+Candidato: Porque siempre he querido trabajar en una empresa como esta. | Because I've always wanted to work in a company like this one.
+Entrevistadora: Muy bien. Ya le llamaremos. | Very good. We'll call you.
+> 1,2,3: Present perfect for life experience: ¿Ha trabajado alguna vez?, he trabajado, ha aprendido.
+> 6: A specific moment takes the preterite: una vez llegué tarde.
+> 6,7,9: «No ha vuelto a pasar» = it hasn't happened again. «Su sinceridad» = your honesty. «Ya le llamaremos» = we'll call you.
+! atención al cliente | customer service
+! tener paciencia | to be patient
+! los clientes difíciles | difficult customers
+! no ha vuelto a pasar | it hasn't happened again
+! Me gusta su sinceridad | I like your honesty
+! Ya le llamaremos | We'll call you
+? ¿Ha trabajado alguna vez en una tienda? | Have you ever worked in a shop?
+? No ha vuelto a pasar. | It hasn't happened again.
+? Siempre he querido viajar. | I've always wanted to travel.
+
+## B1-5 · La primera cita de mi amigo · amistad
+@ Sofía=f Nacho=m
+Nacho: Mañana tengo mi primera cita con Laura. ¡Estoy de los nervios! | I've got my first date with Laura tomorrow. I'm a bundle of nerves!
+Sofía: Tranqui. Sé tú mismo y no hables solo de fútbol. | Chill. Be yourself and don't just talk about football.
+Nacho: Vale. ¿Y qué me pongo? | OK. And what should I wear?
+Sofía: Ponte la camisa azul. Te queda genial. | Put on the blue shirt. It really suits you.
+Nacho: ¿Y si no sé qué decir? | And what if I don't know what to say?
+Sofía: Hazle preguntas y escúchala. A todo el mundo le gusta hablar de sí mismo. | Ask her questions and listen to her. Everyone likes talking about themselves.
+Nacho: ¿Y pago yo? | And do I pay?
+Sofía: Ofrécete a pagar, pero si quiere pagar a medias, no insistas. | Offer to pay, but if she wants to split it, don't insist.
+Nacho: Eres la mejor consejera del mundo. | You're the best adviser in the world.
+> 2,4,6: Affirmative imperative (tú): sé, ponte, hazle, escúchala. Pronouns attach to the end.
+> 2,8: Negative imperative uses the subjunctive: no hables, no insistas.
+> 1,2,4: «Estar de los nervios» = to be a bundle of nerves. «Tranqui» (colloq.) = chill. «Te queda genial» = it really suits you.
+! ¡Estoy de los nervios! | I'm a bundle of nerves!
+! Tranqui | Chill (colloq.)
+! Sé tú mismo | Be yourself
+! ¿Y qué me pongo? | And what should I wear?
+! Te queda genial | It really suits you
+! pagar a medias | to split the bill
+! no insistas | don't insist
+? Sé tú mismo. | Be yourself.
+? Te queda genial. | It really suits you.
+? No insistas. | Don't insist.
+
+## B1-5 · El entrenador personal · deporte
+@ Entrenadora=f Cliente=m
+Entrenadora: Venga, colóquese aquí y levante los brazos. | Come on, stand here and raise your arms.
+Cliente: ¿Así? | Like this?
+Entrenadora: Más arriba. Ahora doble las rodillas despacio. No se incline hacia delante. | Higher. Now bend your knees slowly. Don't lean forward.
+Cliente: Ay, me duelen las piernas. | Ouch, my legs hurt.
+Entrenadora: Normal, es el primer día. Respire y aguante diez segundos más. | Normal, it's the first day. Breathe and hold for ten more seconds.
+Cliente: No puedo más. Estoy reventado. | I can't go on. I'm shattered.
+Entrenadora: Vale, descanse. Beba agua, pero no se siente todavía. | OK, rest. Drink some water, but don't sit down yet.
+Cliente: ¡Usted es más dura que mi suegra! | You're tougher than my mother-in-law!
+Entrenadora: ¡Ja! Eso me lo dicen mucho. | Ha! I hear that a lot.
+> 1,3,5: Formal imperative (usted): colóquese, levante, doble, respire, aguante.
+> 3,7: Negative formal imperative: no se incline, no se siente.
+> 6,8,9: «No puedo más» = I can't go on. «Estar reventado» (colloq.) = to be shattered. «Eso me lo dicen mucho» = I hear that a lot.
+! ¿Así? | Like this?
+! Más arriba | Higher
+! hacia delante | forward
+! aguante diez segundos más | hold for ten more seconds
+! No puedo más | I can't go on
+! Estoy reventado | I'm shattered (colloq.)
+! Eso me lo dicen mucho | I hear that a lot
+? No puedo más. | I can't go on.
+? Levante los brazos. | Raise your arms.
+? Estoy reventado. | I'm shattered.
+
+## B1-6 · El piso que buscábamos · casa
+@ Agente=m Marisa=f
+Agente: Este es el piso del que le hablé. El que tiene terraza. | This is the flat I told you about. The one with the terrace.
+Marisa: ¡Qué maravilla! ¿Es la terraza que se ve desde la calle? | How wonderful! Is that the terrace you can see from the street?
+Agente: Esa misma. Y el dormitorio principal, cuya ventana da al jardín, es muy tranquilo. | That's the one. And the main bedroom, whose window looks onto the garden, is very quiet.
+Marisa: ¿Y los vecinos? ¿Quién vive arriba? | And the neighbours? Who lives upstairs?
+Agente: Una pareja mayor con la que no tendrá ningún problema. | An elderly couple you won't have any problems with.
+Marisa: Suena demasiado bonito para ser verdad. ¿Dónde está la trampa? | It sounds too good to be true. Where's the catch?
+Agente: El ascensor, que no funciona desde hace un mes. | The lift, which hasn't worked for a month.
+Marisa: ¡Ya decía yo! Bueno, así hago ejercicio. | I knew it! Well, that way I'll get some exercise.
+> 1,2: Relatives: del que (after a preposition), que (subject or object).
+> 3,5: «Cuyo/cuya» = whose (agrees with the thing owned); «con la que» = with whom.
+> 6,8: «Demasiado bonito para ser verdad» = too good to be true. «¡Ya decía yo!» = I knew it!
+! ¡Qué maravilla! | How wonderful!
+! Esa misma | That's the one
+! da al jardín | looks onto the garden
+! demasiado bonito para ser verdad | too good to be true
+! ¿Dónde está la trampa? | Where's the catch?
+! ¡Ya decía yo! | I knew it!
+! así hago ejercicio | that way I'll get some exercise
+? Es el piso del que te hablé. | It's the flat I told you about.
+? ¿Dónde está la trampa? | Where's the catch?
+? ¡Ya decía yo! | I knew it!
+
+## B1-6 · La serie de moda · ocio
+@ Rosa=f Héctor=m
+Rosa: ¿Has visto la serie de la que habla todo el mundo? | Have you seen the series everyone's talking about?
+Héctor: ¿La de los ladrones que roban el banco de España? | The one about the thieves who rob the Bank of Spain?
+Rosa: ¡Esa! La protagonista, que es actriz de teatro, está increíble. | That's it! The lead actress, who's a stage actress, is incredible.
+Héctor: Yo vi el primer capítulo, que me pareció un poco lento. | I watched the first episode, which I found a bit slow.
+Rosa: Tienes que seguir. Lo que pasa en el tercero es una locura. | You have to keep watching. What happens in the third one is crazy.
+Héctor: Vale, pero no me hagas spoilers. | OK, but no spoilers.
+Rosa: Solo te digo una cosa: el que parece bueno… | I'll just tell you one thing: the one who seems good…
+Héctor: ¡Calla, calla! ¡No me lo destripes! | Shut up, shut up! Don't spoil it for me!
+> 1,2: «De la que», «la de»: relatives after prepositions and with an implied noun.
+> 3,4: Non-defining relatives with commas: la protagonista, que es actriz…; el primer capítulo, que…
+> 5,7,8: «Lo que» = what; «el que» = the one who. «Destripar» (colloq.) = to spoil (a plot).
+! de la que habla todo el mundo | everyone's talking about
+! ¡Esa! | That's it!
+! está increíble | is incredible
+! un poco lento | a bit slow
+! es una locura | is crazy
+! no me hagas spoilers | no spoilers
+! ¡Calla, calla! | Shut up, shut up!
+! ¡No me lo destripes! | Don't spoil it for me!
+? Lo que pasa es una locura. | What happens is crazy.
+? No me hagas spoilers. | No spoilers.
+? Es la serie de la que te hablé. | It's the series I told you about.
+
+#! ───────────── B2 ─────────────
+## B2-1 · Si fuera alcaldesa… · debate
+@ Periodista=m Candidata=f
+Periodista: Si ganara las elecciones, ¿qué haría primero? | If you won the election, what would you do first?
+Candidata: Si fuera alcaldesa, bajaría el precio del transporte público a la mitad. | If I were mayor, I'd cut the price of public transport in half.
+Periodista: ¿Y de dónde sacaría el dinero? | And where would you get the money from?
+Candidata: Si recortáramos gastos en publicidad, habría dinero de sobra. | If we cut spending on advertising, there'd be more than enough money.
+Periodista: Sus rivales dicen que eso es un brindis al sol. | Your rivals say that's an empty promise.
+Candidata: Si yo les hiciera caso, no haría nada. Prefiero hechos a palabras. | If I listened to them, I'd do nothing. I prefer actions to words.
+Periodista: ¿Y si no consiguiera la mayoría? | And if you didn't get a majority?
+Candidata: Pactaría con quien fuera necesario, siempre que respetaran el programa. | I'd make a deal with whoever was necessary, as long as they respected the manifesto.
+> 1,2: Si + imperfect subjunctive, conditional: si ganara, ¿qué haría?; si fuera alcaldesa, bajaría.
+> 4,6,7: More hypotheses: si recortáramos, habría; si les hiciera caso, no haría.
+> 4,5,6: «De sobra» = more than enough. «Un brindis al sol» = an empty promise. «Hacer caso a alguien» = to listen to/heed someone.
+! a la mitad | in half
+! de sobra | more than enough
+! un brindis al sol | an empty promise
+! les hiciera caso | I listened to them
+! Prefiero hechos a palabras | I prefer actions to words
+! con quien fuera necesario | with whoever was necessary
+? Si ganara, bajaría los impuestos. | If I won, I'd cut taxes.
+? Hay dinero de sobra. | There's more than enough money.
+? Es un brindis al sol. | It's an empty promise.
+
+## B2-1 · Una vida sin móvil · tecnologia
+@ Natalia=f Rodrigo=m
+Natalia: ¿Te imaginas vivir una semana sin móvil? | Can you imagine living a week without your phone?
+Rodrigo: ¡Ni de coña! Si no tuviera móvil, me perdería todo. | No way! If I didn't have a phone, I'd miss everything.
+Natalia: ¿Seguro? Si lo apagaras, a lo mejor dormirías mejor. | Are you sure? If you switched it off, maybe you'd sleep better.
+Rodrigo: Hombre, puede. Pero si mi jefe me llamara, ¿qué? | Well, maybe. But what if my boss called me?
+Natalia: Si fuera urgente, te mandaría un correo. Y lo leerías al día siguiente. | If it were urgent, he'd send you an email. And you'd read it the next day.
+Rodrigo: Si lo leyera al día siguiente, me pondría de patitas en la calle. | If I read it the next day, he'd kick me out on my ear.
+Natalia: ¡Qué exagerado! Venga, te reto: un fin de semana sin móvil. | You're such a drama queen! Come on, I dare you: a weekend without your phone.
+Rodrigo: Vale, acepto el reto. Pero si me muero de aburrimiento, es culpa tuya. | OK, challenge accepted. But if I die of boredom, it's your fault.
+> 2,3: Si + imperfect subjunctive, conditional: si no tuviera, me perdería; si lo apagaras, dormirías.
+> 5,6: Irregular subjunctive forms: fuera (ser), leyera (leer).
+> 2,6,7: «¡Ni de coña!» (Spain, vulgar-colloq.) = no way! «Poner a alguien de patitas en la calle» = to kick someone out. «¡Qué exagerado!» = you're such a drama queen!
+! ¿Te imaginas | Can you imagine…?
+! ¡Ni de coña! | No way! (Spain, very colloq.)
+! a lo mejor | maybe
+! Hombre, puede | Well, maybe
+! me pondría de patitas en la calle | he'd kick me out on my ear
+! ¡Qué exagerado! | You're such a drama queen!
+! te reto | I dare you
+! es culpa tuya | it's your fault
+? Si no tuviera móvil, me aburriría. | If I didn't have a phone, I'd be bored.
+? ¡Ni de coña! | No way!
+? Te reto. | I dare you.
+
+## B2-2 · La nueva jefa · trabajo
+@ Ana=f Diego=m
+Diego: ¿Qué te parece la nueva jefa? | What do you think of the new boss?
+Ana: Creo que es muy competente. Sabe lo que hace. | I think she's very competent. She knows what she's doing.
+Diego: Pues yo no creo que dure mucho aquí. | Well, I don't think she'll last long here.
+Ana: ¿Por qué lo dices? | Why do you say that?
+Diego: No me parece que se lleve bien con el director. Discutieron ayer. | I don't think she gets on with the director. They argued yesterday.
+Ana: Es normal que haya roces al principio. No hay que darle más vueltas. | It's normal for there to be friction at first. There's no need to overthink it.
+Diego: Puede ser. Pero dudo que aguante a ese hombre más de un mes. | Maybe. But I doubt she'll put up with that man for more than a month.
+Ana: Pues yo apuesto a que lo pone en su sitio. | Well, I bet she puts him in his place.
+> 2: Affirmative opinion + indicative: creo que es competente.
+> 3,5,7: Negative opinion or doubt + subjunctive: no creo que dure, no me parece que se lleve, dudo que aguante.
+> 5,6,8: «Llevarse bien» = to get on well. «Darle vueltas» = to overthink. «Poner a alguien en su sitio» = to put someone in their place.
+! Sabe lo que hace | She knows what she's doing
+! ¿Por qué lo dices? | Why do you say that?
+! se lleve bien con | gets on with
+! que haya roces | for there to be friction
+! No hay que darle más vueltas | There's no need to overthink it
+! Puede ser | Maybe
+! lo pone en su sitio | she puts him in his place
+? No creo que venga. | I don't think he'll come.
+? Se lleva bien con todos. | She gets on with everyone.
+? No le des más vueltas. | Don't overthink it.
+
+## B2-2 · ¿Existe el amor a primera vista? · amistad
+@ Eva=f Marcos=m
+Eva: ¿Tú crees en el amor a primera vista? | Do you believe in love at first sight?
+Marcos: Sinceramente, no creo que exista. Hay atracción, nada más. | Honestly, I don't think it exists. There's attraction, that's all.
+Eva: Pues mis padres se enamoraron en una estación. Es evidente que existe. | Well, my parents fell in love at a station. It's obvious that it exists.
+Marcos: Es posible que fuera suerte. No digo que no se quieran, ¿eh? | It might have been luck. I'm not saying they don't love each other, OK?
+Eva: Eres un cenizo. Me parece triste que pienses así. | You're such a killjoy. I think it's sad that you think that way.
+Marcos: Soy realista. Aunque… reconozco que cuando te vi la primera vez, me quedé de piedra. | I'm a realist. Although… I admit that when I first saw you, I was stunned.
+Eva: ¿Ah, sí? ¡Pues no sé si creérmelo! | Oh, really? Well, I don't know if I believe it!
+Marcos: Créetelo. Pero no se lo digas a nadie, que tengo una reputación. | Believe it. But don't tell anyone, I have a reputation.
+> 2,4: Denial and possibility + subjunctive: no creo que exista, es posible que fuera, no digo que no se quieran.
+> 3,5: «Es evidente que» + indicative; value judgement + subjunctive: me parece triste que pienses.
+> 1,5,6: «Amor a primera vista» = love at first sight. «Un cenizo» (Spain) = a killjoy. «Quedarse de piedra» = to be stunned.
+! amor a primera vista | love at first sight
+! Sinceramente | Honestly
+! se enamoraron | fell in love
+! Eres un cenizo | You're such a killjoy (Spain)
+! me quedé de piedra | I was stunned
+! ¿Ah, sí? | Oh, really?
+! tengo una reputación | I have a reputation
+? No creo que exista. | I don't think it exists.
+? Me quedé de piedra. | I was stunned.
+? Es evidente que tienes razón. | It's obvious you're right.
+
+## B2-3 · El mensaje de voz · telefono
+@ Lucía=f Javi=m
+Javi: ¿Escuchaste el audio de tu madre? | Did you listen to your mum's voice message?
+Lucía: Sí. Dice que viene el sábado y que se queda una semana. | Yes. She says she's coming on Saturday and staying a week.
+Javi: ¿Una semana? ¡Me dijo que vendría solo dos días! | A week? She told me she'd only come for two days!
+Lucía: Pues ahora dice que quiere ayudarnos a pintar el salón. | Well, now she says she wants to help us paint the living room.
+Javi: ¿Te preguntó si nos parecía bien? | Did she ask you if it was OK with us?
+Lucía: No. Me dijo que ya había comprado la pintura. | No. She told me she'd already bought the paint.
+Javi: Típico de tu madre. ¡Es un torbellino! | Typical of your mum. She's a whirlwind!
+Lucía: Ya. Pero también dijo que nos haría croquetas. | I know. But she also said she'd make us croquettes.
+Javi: Bueno… dile que es bienvenida. | Well… tell her she's welcome.
+> 2,4: Reported speech in the present: dice que viene, dice que quiere (no tense change).
+> 3,6,8: Past reporting verb → tense shift: vendrá → vendría, ha comprado → había comprado, hará → haría.
+> 5,9: Reported questions with «si»; reported orders with subjunctive or imperative: dile que es bienvenida.
+! el audio | the voice message
+! se queda una semana | she's staying a week
+! si nos parecía bien | if it was OK with us
+! Típico de tu madre | Typical of your mum
+! ¡Es un torbellino! | She's a whirlwind!
+! dile que es bienvenida | tell her she's welcome
+? Dice que viene mañana. | She says she's coming tomorrow.
+? Me dijo que vendría. | He told me he would come.
+? ¡Es un torbellino! | She's a whirlwind!
+
+## B2-3 · Lo que dijo el médico · salud
+@ Hija=f Padre=m
+Hija: Papá, ¿qué te dijo el médico? | Dad, what did the doctor say?
+Padre: Me dijo que tenía el colesterol por las nubes. | He told me my cholesterol was sky-high.
+Hija: ¿Y qué te recomendó? | And what did he recommend?
+Padre: Que dejara el embutido y que caminara una hora al día. | That I give up cured meats and walk an hour a day.
+Hija: ¿Te preguntó si fumabas? | Did he ask you if you smoked?
+Padre: Sí. Le dije que lo había dejado hace años… más o menos. | Yes. I told him I'd given up years ago… more or less.
+Hija: ¡Papá! Te pidió que fueras sincero, ¿no? | Dad! He asked you to be honest, didn't he?
+Padre: Vale, vale. Te prometo que esta vez lo dejo de verdad. | OK, OK. I promise this time I'm quitting for real.
+> 2,6: Reported statements: tenía (tengo), lo había dejado (lo he dejado/lo dejé).
+> 4,7: Reported advice and requests → imperfect subjunctive: que dejara, que caminara, que fueras.
+> 2,6,8: «Por las nubes» = sky-high. «Más o menos» = more or less. «De verdad» = for real.
+! por las nubes | sky-high
+! el embutido | cured meats
+! una hora al día | an hour a day
+! más o menos | more or less
+! que fueras sincero | to be honest
+! lo dejo de verdad | I'm quitting for real
+? Me dijo que tenía fiebre. | He told me I had a fever.
+? Los precios están por las nubes. | Prices are sky-high.
+? Me pidió que fuera sincero. | He asked me to be honest.
+
+## B2-4 · El examen suspendido · escuela
+@ Profesora=f Alumno=m
+Alumno: Profe, he suspendido por medio punto. | Miss, I've failed by half a point.
+Profesora: Lo sé. Si hubieras entregado los ejercicios, habrías aprobado. | I know. If you'd handed in the exercises, you'd have passed.
+Alumno: Ya… Si no me hubiera puesto malo esa semana, los habría hecho. | I know… If I hadn't got ill that week, I'd have done them.
+Profesora: ¿Y por qué no me avisaste? | And why didn't you let me know?
+Alumno: Me dio corte. Ojalá se lo hubiera dicho. | I was too embarrassed. I wish I'd told you.
+Profesora: Habría entendido la situación. Pero bueno, a lo hecho, pecho. | I'd have understood the situation. But well, what's done is done.
+Alumno: ¿Puedo hacer algo para recuperarlo? | Can I do anything to make it up?
+Profesora: Hay un examen en septiembre. Si estudias, lo sacas seguro. | There's an exam in September. If you study, you'll pass it for sure.
+> 2,3: Si + pluperfect subjunctive, conditional perfect: si hubieras entregado, habrías aprobado.
+> 5: «Ojalá» + pluperfect subjunctive: regret about the past: ojalá se lo hubiera dicho.
+> 1,5,6: «Profe» = teacher (colloq.). «Me dio corte» = I was too embarrassed. «A lo hecho, pecho» = what's done is done.
+! he suspendido | I've failed
+! por medio punto | by half a point
+! me hubiera puesto malo | I'd got ill
+! Me dio corte | I was too embarrassed
+! a lo hecho, pecho | what's done is done
+! lo sacas seguro | you'll pass it for sure
+? Si hubiera estudiado, habría aprobado. | If I'd studied, I'd have passed.
+? Me dio corte. | I was too embarrassed.
+? A lo hecho, pecho. | What's done is done.
+
+## B2-4 · La oportunidad perdida · negocios
+@ Socio=m Socia=f
+Socia: ¿Te acuerdas de aquella empresa de patinetes que nos ofrecieron comprar? | Do you remember that scooter company we were offered to buy?
+Socio: ¿Cómo no me voy a acordar? Ahora vale cien veces más. | How could I not? Now it's worth a hundred times more.
+Socia: Si la hubiéramos comprado, ahora seríamos ricos. | If we'd bought it, we'd be rich now.
+Socio: Y si tú no hubieras dicho que era una moda pasajera… | And if you hadn't said it was a passing fad…
+Socia: ¡Oye! Tú tampoco estabas muy convencido. | Hey! You weren't very convinced either.
+Socio: Es verdad. Nos hubiera venido bien un poco más de visión. | True. A bit more vision would have done us good.
+Socia: Bueno, no hay que llorar por la leche derramada. | Well, there's no point crying over spilt milk.
+Socio: Tienes razón. La próxima oportunidad no se nos escapa. | You're right. The next opportunity won't get away from us.
+> 3: Mixed conditional: past condition, present result: si la hubiéramos comprado, ahora seríamos ricos.
+> 4,6: Pluperfect subjunctive; «hubiera venido» can replace «habría venido» in the result clause.
+> 4,7: «Una moda pasajera» = a passing fad. «No llorar por la leche derramada» = not to cry over spilt milk.
+! ¿Cómo no me voy a acordar? | How could I not remember?
+! cien veces más | a hundred times more
+! una moda pasajera | a passing fad
+! muy convencido | very convinced
+! llorar por la leche derramada | crying over spilt milk
+! no se nos escapa | won't get away from us
+? Si lo hubiera sabido, habría venido. | If I'd known, I'd have come.
+? Es una moda pasajera. | It's a passing fad.
+? No llores por la leche derramada. | Don't cry over spilt milk.
+
+## B2-5 · La noticia del día · noticias
+@ Presentador=m Reportera=f
+Presentador: Conectamos con nuestra reportera en Valencia. ¿Qué se sabe del incendio? | We go over to our reporter in Valencia. What is known about the fire?
+Reportera: El fuego fue provocado, según la policía. Se han quemado más de cien hectáreas. | The fire was started deliberately, according to the police. More than a hundred hectares have burnt.
+Presentador: ¿Se ha detenido a algún sospechoso? | Has any suspect been arrested?
+Reportera: Sí, un hombre fue detenido esta mañana. Se le acusa de provocar otros dos incendios. | Yes, a man was arrested this morning. He's accused of starting two other fires.
+Presentador: ¿Y los vecinos? | And the residents?
+Reportera: Fueron evacuados de madrugada. Se les ha alojado en un polideportivo. | They were evacuated in the early hours. They've been housed in a sports centre.
+Presentador: ¿Está controlado el fuego? | Is the fire under control?
+Reportera: Se espera que quede extinguido esta noche, si no cambia el viento. | It's expected to be put out tonight, unless the wind changes.
+> 2,4,6: Passive with «ser»: fue provocado, fue detenido, fueron evacuados (formal, typical of news).
+> 1,3,8: Passive/impersonal «se»: ¿qué se sabe?, ¿se ha detenido…?, se espera que…
+> 1,6: «Conectamos con» = we go over to. «De madrugada» = in the early hours.
+! Conectamos con | We go over to
+! según la policía | according to the police
+! Se le acusa de | He's accused of
+! de madrugada | in the early hours
+! un polideportivo | a sports centre
+! si no cambia el viento | unless the wind changes
+? El ladrón fue detenido. | The thief was arrested.
+? Se espera lluvia mañana. | Rain is expected tomorrow.
+? Fueron evacuados de madrugada. | They were evacuated in the early hours.
+
+## B2-5 · Las instrucciones de la tienda · compras
+@ Clienta=f Encargado=m
+Clienta: Perdone, ¿aquí se pueden devolver los productos rebajados? | Excuse me, can sale items be returned here?
+Encargado: Se pueden cambiar, pero no se devuelve el dinero. | They can be exchanged, but no refunds are given.
+Clienta: Vaya. ¿Y cuánto tiempo se tiene para cambiarlos? | Hmm. And how long do you have to exchange them?
+Encargado: Se dan quince días, siempre que se presente el tique. | You get fifteen days, as long as you show the receipt.
+Clienta: Lo perdí, me temo. ¿Se puede hacer algo sin tique? | I lost it, I'm afraid. Can anything be done without a receipt?
+Encargado: Si se pagó con tarjeta, se puede buscar la compra en el sistema. | If it was paid by card, the purchase can be looked up in the system.
+Clienta: ¡Sí, pagué con tarjeta! Me ha salvado la vida. | Yes, I paid by card! You've saved my life.
+Encargado: No hay de qué. Se lo busco ahora mismo. | Don't mention it. I'll look it up for you right now.
+> 1,2,3: Impersonal and passive «se»: se pueden devolver, no se devuelve, se tiene.
+> 4,6: «Se» with singular/plural agreement: se dan quince días, se pagó con tarjeta.
+> 5,7,8: «Me temo» = I'm afraid. «Me ha salvado la vida» = you've saved my life. «No hay de qué» = don't mention it.
+! productos rebajados | sale items
+! no se devuelve el dinero | no refunds are given
+! el tique | the receipt
+! me temo | I'm afraid
+! con tarjeta | by card
+! Me ha salvado la vida | You've saved my life
+! No hay de qué | Don't mention it
+? Se pueden cambiar. | They can be exchanged.
+? Pagué con tarjeta. | I paid by card.
+? No hay de qué. | Don't mention it.
+
+## B2-6 · El debate de los toros · cultura
+@ Moderadora=f Invitado=m
+Moderadora: ¿Deberían prohibirse las corridas de toros? | Should bullfighting be banned?
+Invitado: Aunque forman parte de nuestra tradición, creo que han perdido su sentido. | Although they're part of our tradition, I think they've lost their meaning.
+Moderadora: Sin embargo, mucha gente vive de ello. | However, a lot of people make a living from it.
+Invitado: Es cierto. No obstante, las tradiciones evolucionan, por mucho que nos cueste aceptarlo. | That's true. Nevertheless, traditions evolve, however hard that is for us to accept.
+Moderadora: ¿Y qué pasaría con los pueblos que dependen de las fiestas? | And what would happen to the villages that depend on the festivals?
+Invitado: Habría que buscar alternativas, a pesar de que no será fácil. | We'd have to look for alternatives, even though it won't be easy.
+Moderadora: Es un tema que levanta ampollas. | It's a topic that ruffles feathers.
+Invitado: Sin duda. Pero aun a riesgo de ser impopular, mantengo mi postura. | No doubt. But even at the risk of being unpopular, I stand by my position.
+> 2,6: «Aunque» + indicative for a fact; «a pesar de que» + indicative/subjunctive: concession.
+> 3,4: «Sin embargo», «no obstante», «por mucho que» + subjunctive: contrasting arguments.
+> 3,7,8: «Vivir de algo» = to make a living from something. «Levantar ampollas» = to ruffle feathers. «Mantener mi postura» = to stand by my position.
+! forman parte de | are part of
+! vive de ello | make a living from it
+! por mucho que nos cueste | however hard it is for us
+! levanta ampollas | ruffles feathers
+! aun a riesgo de | even at the risk of
+! mantengo mi postura | I stand by my position
+? Aunque llueve, salgo. | Although it's raining, I'm going out.
+? Es un tema que levanta ampollas. | It's a topic that ruffles feathers.
+? Mantengo mi postura. | I stand by my position.
+
+## B2-6 · ¿Comprar o alquilar? · casa
+@ Gema=f Toni=m
+Gema: Estoy pensando en comprarme un piso. Alquilar es tirar el dinero. | I'm thinking of buying a flat. Renting is throwing money away.
+Toni: Entiendo lo que dices. Ahora bien, comprar te ata a un sitio. | I understand what you're saying. That said, buying ties you to one place.
+Gema: Ya, pero a la larga sale más barato. | I know, but in the long run it works out cheaper.
+Toni: Siempre y cuando no suban los tipos de interés. | As long as interest rates don't go up.
+Gema: Aun suponiendo que suban, prefiero pagar algo mío. | Even supposing they do, I'd rather pay for something of my own.
+Toni: Es comprensible. De todas formas, lee bien la letra pequeña. | That's understandable. In any case, read the small print carefully.
+Gema: Por supuesto. Y tú, ¿cuándo dejas de vivir con tus padres? | Of course. And you, when are you going to stop living with your parents?
+Toni: Touché. Mejor cambiamos de tema. | Touché. Let's change the subject.
+> 2,4: «Ahora bien» (that said) and «siempre y cuando» + subjunctive (as long as).
+> 5,6: «Aun suponiendo que» + subjunctive (even supposing); «de todas formas» (in any case).
+> 1,3,6: «Tirar el dinero» = to throw money away. «A la larga» = in the long run. «La letra pequeña» = the small print.
+! tirar el dinero | throwing money away
+! Entiendo lo que dices | I understand what you're saying
+! a la larga | in the long run
+! Siempre y cuando | As long as
+! De todas formas | In any case
+! la letra pequeña | the small print
+! Mejor cambiamos de tema | Let's change the subject
+? A la larga sale más barato. | In the long run it's cheaper.
+? Lee la letra pequeña. | Read the small print.
+? Mejor cambiamos de tema. | Let's change the subject.
 `;

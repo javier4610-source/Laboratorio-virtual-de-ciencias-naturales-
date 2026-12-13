@@ -2306,4 +2306,268 @@ export default String.raw`
 ? 我最近总是头疼。 | wǒ zuì jìn zǒng shì tóu téng | Últimamente siempre me duele la cabeza.
 ? 虽然很累，但是每天都加班。 | suī rán hěn lèi dàn shì měi tiān dōu jiā bān | Aunque estoy cansado, hago horas extra cada día.
 ? 因为休息得少，所以身体不好。 | yīn wèi xiū xi de shǎo suǒ yǐ shēn tǐ bù hǎo | Como descanso poco, no estoy bien de salud.
+
+## B2-1 · 被偷了 · ciudad
+@ 安娜=f 警察=m
+安娜: 警察同志，我的钱包被偷了！ | jǐng chá tóng zhì wǒ de qián bāo bèi tōu le | Agente, ¡me han robado la cartera!
+警察: 别着急，慢慢说。什么时候发现的？ | bié zháo jí màn man shuō shén me shí hou fā xiàn de | Tranquila, cuénteme despacio. ¿Cuándo se dio cuenta?
+安娜: 刚才在地铁上，人挤人，下车才发现。 | gāng cái zài dì tiě shàng rén jǐ rén xià chē cái fā xiàn | Hace un momento en el metro, íbamos como sardinas, y al bajar me di cuenta.
+警察: 钱包里有什么？ | qián bāo lǐ yǒu shén me | ¿Qué había en la cartera?
+安娜: 银行卡、身份证，还有五百块现金。 | yín háng kǎ shēn fèn zhèng hái yǒu wǔ bǎi kuài xiàn jīn | Tarjetas, el documento de identidad y quinientos yuanes en efectivo.
+警察: 银行卡先挂失，免得被人盗刷。 | yín háng kǎ xiān guà shī miǎn de bèi rén dào shuā | Bloquee primero las tarjetas, no vaya a ser que las usen.
+安娜: 好，我马上打电话。真倒霉！ | hǎo wǒ mǎ shàng dǎ diàn huà zhēn dǎo méi | Vale, llamo ahora mismo. ¡Qué mala suerte!
+警察: 以后在人多的地方，包要放在前面。 | yǐ hòu zài rén duō de dì fang bāo yào fàng zài qián miàn | En adelante, en sitios con mucha gente, lleve el bolso delante.
+安娜: 吃一堑，长一智，我记住了。 | chī yí qiàn cháng yí zhì wǒ jì zhù le | De los errores se aprende, no lo olvidaré.
+> 1: Pasiva con «被»: «我的钱包被偷了». Se usa sobre todo para cosas desagradables.
+> 3: «人挤人» = la gente apretujada, ir como sardinas.
+> 9: «吃一堑，长一智» = cada tropiezo te hace más sabio.
+! 银行卡先挂失 | yín háng kǎ xiān guà shī | bloquea primero las tarjetas
+! 慢慢说 | màn man shuō | cuéntamelo despacio
+! 人挤人 | rén jǐ rén | ir como sardinas
+! 真倒霉 | zhēn dǎo méi | ¡qué mala suerte!
+! 吃一堑，长一智 | chī yí qiàn cháng yí zhì | de los errores se aprende
+? 我的钱包被偷了。 | wǒ de qián bāo bèi tōu le | Me han robado la cartera.
+? 银行卡先挂失。 | yín háng kǎ xiān guà shī | Primero bloquea las tarjetas.
+? 包要放在前面。 | bāo yào fàng zài qián miàn | Lleva el bolso delante.
+
+## B2-1 · 被老板批评了 · trabajo
+@ 小林=m 李丽=f
+李丽: 小林，你怎么垂头丧气的？ | xiǎo lín nǐ zěn me chuí tóu sàng qì de | Xiaolin, ¿por qué estás tan cabizbajo?
+小林: 别提了，今天被老板批评了一顿。 | bié tí le jīn tiān bèi lǎo bǎn pī píng le yí dùn | Ni me hables, hoy el jefe me ha echado una bronca.
+李丽: 为什么？ | wèi shén me | ¿Por qué?
+小林: 我的报告被客户退回来了，数据全错了。 | wǒ de bào gào bèi kè hù tuì huí lái le shù jù quán cuò le | El cliente me ha devuelto el informe, los datos estaban todos mal.
+李丽: 哎，谁都有失误的时候，别往心里去。 | āi shéi dōu yǒu shī wù de shí hou bié wǎng xīn lǐ qù | Bah, todo el mundo se equivoca alguna vez, no te lo tomes a pecho.
+小林: 可是我的奖金也被扣了一半！ | kě shì wǒ de jiǎng jīn yě bèi kòu le yí bàn | ¡Pero me han quitado la mitad de la prima!
+李丽: 那确实挺心疼的。走，我请你吃火锅，化悲痛为食欲！ | nà què shí tǐng xīn téng de zǒu wǒ qǐng nǐ chī huǒ guō huà bēi tòng wéi shí yù | Eso sí que duele. Venga, te invito a hot pot, ¡a ahogar las penas comiendo!
+小林: 哈哈，还是你懂我！ | hā hā hái shì nǐ dǒng wǒ | ¡Jaja, tú sí que me entiendes!
+> 2,4,6: «被 + (agente) + verbo + complemento»: «被老板批评了一顿», «被扣了一半».
+> 1: «垂头丧气» = cabizbajo, desanimado.
+> 7: «化悲痛为食欲» = convertir la tristeza en apetito: juego sobre «化悲痛为力量».
+! 垂头丧气 | chuí tóu sàng qì | cabizbajo
+! 批评了一顿 | pī píng le yí dùn | echar una bronca
+! 别往心里去 | bié wǎng xīn lǐ qù | no te lo tomes a pecho
+! 化悲痛为食欲 | huà bēi tòng wéi shí yù | ahogar las penas comiendo (en broma)
+! 还是你懂我 | hái shì nǐ dǒng wǒ | tú sí que me entiendes
+? 我被老板批评了。 | wǒ bèi lǎo bǎn pī píng le | El jefe me ha reñido.
+? 报告被客户退回来了。 | bào gào bèi kè hù tuì huí lái le | El cliente ha devuelto el informe.
+? 奖金被扣了一半。 | jiǎng jīn bèi kòu le yí bàn | Me han quitado la mitad de la prima.
+
+## B2-2 · 六楼没电梯 · casa
+@ 大卫=m 王明=m
+大卫: 王明，帮我把这个箱子搬上去，好吗？ | wáng míng bāng wǒ bǎ zhè ge xiāng zi bān shàng qù hǎo ma | Wang Ming, ¿me ayudas a subir esta caja?
+王明: 没问题。哎哟，这么沉！里面装的什么？ | méi wèn tí āi yō zhè me chén lǐ miàn zhuāng de shén me | Claro. ¡Uf, cómo pesa! ¿Qué llevas dentro?
+大卫: 全是书。小心点儿，别掉下来。 | quán shì shū xiǎo xīn diǎnr bié diào xià lái | Todo libros. Cuidado, que no se caiga.
+王明: 电梯坏了，我们得走上去。 | diàn tī huài le wǒ men děi zǒu shàng qù | El ascensor está roto, tenemos que subir andando.
+大卫: 六楼呢！我们歇一会儿再爬上去吧。 | liù lóu ne wǒ men xiē yí huìr zài pá shàng qù ba | ¡Es un sexto! Descansemos un poco y luego subimos.
+王明: 一鼓作气，别停！ | yì gǔ zuò qì bié tíng | ¡De un tirón, no pares!
+大卫: 终于搬进来了！累死我了。 | zhōng yú bān jìn lái le lèi sǐ wǒ le | ¡Por fin está dentro! Estoy muerto.
+王明: 你得请我吃饭，不然我把箱子搬下去！ | nǐ děi qǐng wǒ chī fàn bù rán wǒ bǎ xiāng zi bān xià qù | Tienes que invitarme a comer, ¡o bajo la caja otra vez!
+大卫: 哈哈，请，必须请！ | hā hā qǐng bì xū qǐng | ¡Jaja, claro, invito sin falta!
+> 1,4,5: Verbo + dirección: «搬上去» (subir llevando, alejándose del hablante), «走上去».
+> 7,8: «搬进来» = meter hacia aquí; «搬下去» = bajar hacia allá. 来 = hacia el hablante, 去 = alejándose.
+> 6: «一鼓作气» = de un tirón, aprovechando el impulso.
+! 这么沉 | zhè me chén | ¡cómo pesa!
+! 别掉下来 | bié diào xià lái | que no se caiga
+! 一鼓作气 | yì gǔ zuò qì | de un tirón
+! 累死我了 | lèi sǐ wǒ le | estoy muerto
+! 必须请 | bì xū qǐng | invito sin falta
+? 帮我把箱子搬上去。 | bāng wǒ bǎ xiāng zi bān shàng qù | Ayúdame a subir la caja.
+? 我们走上去吧。 | wǒ men zǒu shàng qù ba | Subamos andando.
+? 箱子搬进来了。 | xiāng zi bān jìn lái le | La caja ya está dentro.
+
+## B2-2 · 爬山 · naturaleza
+@ 丽莎=f 小美=f
+丽莎: 小美，我爬不动了，你先上去吧。 | xiǎo měi wǒ pá bu dòng le nǐ xiān shàng qù ba | Xiaomei, no puedo más, sube tú primero.
+小美: 坚持住！山顶就在前面，马上就爬上去了。 | jiān chí zhù shān dǐng jiù zài qián miàn mǎ shàng jiù pá shàng qù le | ¡Aguanta! La cima está ahí delante, ya casi estamos.
+丽莎: 你看，太阳快出来了！ | nǐ kàn tài yáng kuài chū lái le | ¡Mira, ya va a salir el sol!
+小美: 快走，我们要赶上日出！ | kuài zǒu wǒ men yào gǎn shàng rì chū | ¡Rápido, que no nos perdamos el amanecer!
+丽莎: 哇，太阳升起来了，好美啊！ | wā tài yáng shēng qǐ lái le hǎo měi a | ¡Uau, ya sale el sol, qué bonito!
+小美: 值了！累也值了！ | zhí le lèi yě zhí le | ¡Ha merecido la pena! ¡El cansancio ha valido la pena!
+丽莎: 拍张照片发朋友圈，让他们羡慕羡慕。 | pāi zhāng zhào piàn fā péng you quān ràng tā men xiàn mù xiàn mù | Hagamos una foto y subámosla a WeChat para darles envidia.
+小美: 下山的时候慢点儿走下去，别摔了。 | xià shān de shí hou màn diǎnr zǒu xià qù bié shuāi le | Al bajar ve despacio, no te caigas.
+> 2,8: Complementos direccionales: «爬上去» (subir allá), «走下去» (bajar).
+> 3,5: «出来», «升起来» = salir, elevarse.
+> 7: «朋友圈» = el muro de WeChat, donde se comparten fotos.
+! 我爬不动了 | wǒ pá bu dòng le | no puedo subir más
+! 坚持住 | jiān chí zhù | ¡aguanta!
+! 赶上日出 | gǎn shàng rì chū | llegar a tiempo para el amanecer
+! 值了 | zhí le | ¡ha merecido la pena!
+! 发朋友圈 | fā péng you quān | subir al muro de WeChat
+? 太阳升起来了。 | tài yáng shēng qǐ lái le | Ya ha salido el sol.
+? 我们爬上去吧。 | wǒ men pá shàng qù ba | Subamos.
+? 慢点儿走下去。 | màn diǎnr zǒu xià qù | Baja despacio.
+
+## B2-3 · 听不清楚 · telefono
+@ 马克=m 小雨=f
+马克: 喂？小雨？你说什么？我听不清楚！ | wèi xiǎo yǔ nǐ shuō shén me wǒ tīng bu qīng chu | ¿Hola? ¿Xiaoyu? ¿Qué dices? ¡No te oigo bien!
+小雨: 我在地铁里，信号不好。你听得见吗？ | wǒ zài dì tiě lǐ xìn hào bù hǎo nǐ tīng de jiàn ma | Estoy en el metro, hay mala cobertura. ¿Me oyes?
+马克: 断断续续的。你几点能到？ | duàn duàn xù xù de nǐ jǐ diǎn néng dào | A ratos. ¿A qué hora puedes llegar?
+小雨: 路上太堵了，七点之前恐怕赶不到。 | lù shàng tài dǔ le qī diǎn zhī qián kǒng pà gǎn bu dào | Hay mucho atasco, me temo que antes de las siete no llego.
+马克: 那电影票怎么办？ | nà diàn yǐng piào zěn me bàn | ¿Y qué hacemos con las entradas del cine?
+小雨: 你先进去，别等我了。 | nǐ xiān jìn qù bié děng wǒ le | Entra tú primero, no me esperes.
+马克: 一个人看有什么意思？我等你。 | yí gè rén kàn yǒu shén me yì si wǒ děng nǐ | ¿Qué gracia tiene verla solo? Te espero.
+小雨: 你真够意思！我尽快赶过来。 | nǐ zhēn gòu yì si wǒ jǐn kuài gǎn guò lái | ¡Eres un amigo de verdad! Llego lo antes posible.
+> 1,2: Complemento potencial: «听不清楚» = no poder oír con claridad; «听得见» = poder oír.
+> 4: «赶不到» = no poder llegar a tiempo.
+> 8: «够意思» = ser buen amigo, portarse bien.
+! 我听不清楚 | wǒ tīng bu qīng chu | no te oigo bien
+! 信号不好 | xìn hào bù hǎo | hay mala cobertura
+! 断断续续的 | duàn duàn xù xù de | a ratos, entrecortado
+! 有什么意思 | yǒu shén me yì si | ¿qué gracia tiene?
+! 你真够意思 | nǐ zhēn gòu yì si | ¡eres un amigo de verdad!
+? 我听不清楚。 | wǒ tīng bu qīng chu | No oigo bien.
+? 你听得见吗？ | nǐ tīng de jiàn ma | ¿Me oyes?
+? 七点之前赶不到。 | qī diǎn zhī qián gǎn bu dào | No llego antes de las siete.
+
+## B2-3 · 吃不了这么多 · comida
+@ 奶奶=f 大卫=m
+奶奶: 大卫，多吃点儿，别客气！ | dà wèi duō chī diǎnr bié kè qi | David, ¡come más, no te cortes!
+大卫: 奶奶，我已经吃了三碗了，真的吃不下了。 | nǎi nai wǒ yǐ jīng chī le sān wǎn le zhēn de chī bu xià le | Abuela, ya me he comido tres cuencos, de verdad que no puedo más.
+奶奶: 年轻人，这么点儿吃得饱吗？ | nián qīng rén zhè me diǎnr chī de bǎo ma | Jovencito, ¿con tan poco te llenas?
+大卫: 吃得饱，吃得饱！您做的菜太多了，我们五个人也吃不了。 | chī de bǎo chī de bǎo nín zuò de cài tài duō le wǒ men wǔ gè rén yě chī bu liǎo | ¡Sí, sí! Ha hecho tanta comida que ni cinco personas podríamos acabarla.
+奶奶: 吃不完就打包带回去。 | chī bu wán jiù dǎ bāo dài huí qù | Lo que no os acabéis, os lo lleváis.
+大卫: 那太好了，明天的午饭有着落了！ | nà tài hǎo le míng tiān de wǔ fàn yǒu zhuó luò le | ¡Genial, ya tengo comida para mañana!
+奶奶: 你这孩子真会说话。 | nǐ zhè hái zi zhēn huì shuō huà | Qué bien hablas, muchacho.
+大卫: 奶奶的手艺，外面饭馆比不了！ | nǎi nai de shǒu yì wài miàn fàn guǎn bǐ bù liǎo | ¡Ningún restaurante le llega a la suela de los zapatos a su cocina!
+> 2,3: Complemento potencial: «吃得饱» = poder llenarse; «吃不下» = no caber más.
+> 4,5: «吃不了» = no poder acabar (tanta cantidad); «吃不完» = no poder terminar.
+> 6: «有着落了» = ya está resuelto, ya hay de dónde sacarlo.
+! 多吃点儿 | duō chī diǎnr | ¡come más!
+! 吃得饱吗 | chī de bǎo ma | ¿te llenas?
+! 打包带回去 | dǎ bāo dài huí qù | llevárselo para casa
+! 有着落了 | yǒu zhuó luò le | ya está resuelto
+! 真会说话 | zhēn huì shuō huà | ¡qué bien hablas!
+? 我吃不下了。 | wǒ chī bu xià le | No puedo comer más.
+? 五个人也吃不了。 | wǔ gè rén yě chī bu liǎo | Ni cinco personas podrían acabarlo.
+? 吃不完就打包。 | chī bu wán jiù dǎ bāo | Si no te lo acabas, llévatelo.
+
+## B2-4 · 你是怎么来的？ · viaje
+@ 李丽=f 马克=m
+李丽: 马克，你是什么时候到上海的？ | mǎ kè nǐ shì shén me shí hou dào shàng hǎi de | Mark, ¿cuándo llegaste a Shanghái?
+马克: 我是昨天晚上到的。 | wǒ shì zuó tiān wǎn shang dào de | Llegué anoche.
+李丽: 你是坐飞机来的还是坐高铁来的？ | nǐ shì zuò fēi jī lái de hái shì zuò gāo tiě lái de | ¿Viniste en avión o en tren de alta velocidad?
+马克: 我是坐高铁来的，又快又舒服。 | wǒ shì zuò gāo tiě lái de yòu kuài yòu shū fu | Vine en tren de alta velocidad, rápido y cómodo.
+李丽: 是跟同事一起来的吗？ | shì gēn tóng shì yì qǐ lái de ma | ¿Viniste con compañeros?
+马克: 不是，我是一个人来的，来出差。 | bú shì wǒ shì yí gè rén lái de lái chū chāi | No, vine solo, por trabajo.
+李丽: 那今晚我给你接风洗尘！ | nà jīn wǎn wǒ gěi nǐ jiē fēng xǐ chén | ¡Entonces esta noche te doy la bienvenida con una cena!
+马克: 太客气了，那我就恭敬不如从命了。 | tài kè qi le nà wǒ jiù gōng jìng bù rú cóng mìng le | Qué amable, entonces acepto encantado.
+> 1,2: «是…的» destaca una circunstancia de algo ya ocurrido: cuándo, cómo, con quién.
+> 7: «接风洗尘» = ofrecer una cena de bienvenida a quien llega de viaje.
+> 8: «恭敬不如从命» = aceptar es más cortés que rechazar: acepto encantado.
+! 坐高铁来的 | zuò gāo tiě lái de | vine en tren de alta velocidad
+! 又快又舒服 | yòu kuài yòu shū fu | rápido y cómodo
+! 来出差 | lái chū chāi | venir por trabajo
+! 接风洗尘 | jiē fēng xǐ chén | cena de bienvenida
+! 恭敬不如从命 | gōng jìng bù rú cóng mìng | acepto encantado
+? 我是昨天晚上到的。 | wǒ shì zuó tiān wǎn shang dào de | Llegué anoche.
+? 我是坐高铁来的。 | wǒ shì zuò gāo tiě lái de | Vine en tren de alta velocidad.
+? 我是一个人来的。 | wǒ shì yí gè rén lái de | Vine solo.
+
+## B2-4 · 爷爷的画 · cultura
+@ 小美=f 王明=m
+小美: 王明，这幅画是谁画的？真漂亮。 | wáng míng zhè fú huà shì shéi huà de zhēn piào liang | Wang Ming, ¿quién ha pintado este cuadro? Es precioso.
+王明: 是我爷爷画的，他退休以后才开始学画画。 | shì wǒ yé ye huà de tā tuì xiū yǐ hòu cái kāi shǐ xué huà huà | Lo pintó mi abuelo, empezó a pintar después de jubilarse.
+小美: 真的吗？是在哪儿学的？ | zhēn de ma shì zài nǎr xué de | ¿En serio? ¿Dónde aprendió?
+王明: 是在老年大学学的，每周两次课。 | shì zài lǎo nián dà xué xué de měi zhōu liǎng cì kè | En la universidad para mayores, dos clases a la semana.
+小美: 活到老，学到老啊！ | huó dào lǎo xué dào lǎo a | ¡Nunca es tarde para aprender!
+王明: 他说画画能让人心平气和。 | tā shuō huà huà néng ràng rén xīn píng qì hé | Dice que pintar le da paz interior.
+小美: 这画的是哪儿？ | zhè huà de shì nǎr | ¿Qué lugar es el que está pintado?
+王明: 是他老家的小河，他是在那儿长大的。 | shì tā lǎo jiā de xiǎo hé tā shì zài nàr zhǎng dà de | El río de su pueblo natal, allí creció.
+> 1,2,3: «是…的» pregunta y responde por quién, dónde o cuándo: «是我爷爷画的».
+> 5: «活到老，学到老» = se aprende toda la vida.
+> 6: «心平气和» = sereno, en paz.
+! 这幅画是谁画的 | zhè fú huà shì shéi huà de | ¿quién pintó este cuadro?
+! 老年大学 | lǎo nián dà xué | universidad para mayores
+! 活到老，学到老 | huó dào lǎo xué dào lǎo | nunca es tarde para aprender
+! 心平气和 | xīn píng qì hé | sereno, en paz
+? 这是我爷爷画的。 | zhè shì wǒ yé ye huà de | Lo pintó mi abuelo.
+? 他是在老年大学学的。 | tā shì zài lǎo nián dà xué xué de | Aprendió en la universidad para mayores.
+? 他是在那儿长大的。 | tā shì zài nàr zhǎng dà de | Creció allí.
+
+## B2-5 · 如果明天下雨 · ocio
+@ 小林=m 丽莎=f
+丽莎: 明天去郊游，如果下雨怎么办？ | míng tiān qù jiāo yóu rú guǒ xià yǔ zěn me bàn | Mañana vamos de excursión, ¿y si llueve?
+小林: 如果下小雨，我们就照样去；如果下大雨，就改天。 | rú guǒ xià xiǎo yǔ wǒ men jiù zhào yàng qù rú guǒ xià dà yǔ jiù gǎi tiān | Si llueve poco, vamos igual; si llueve mucho, otro día.
+丽莎: 只要大家都去，我就去。 | zhǐ yào dà jiā dōu qù wǒ jiù qù | Mientras vayan todos, yo voy.
+小林: 放心吧，一个都不会少。 | fàng xīn ba yí gè dōu bú huì shǎo | Tranquila, no faltará ni uno.
+丽莎: 要带什么东西吗？ | yào dài shén me dōng xi ma | ¿Hay que llevar algo?
+小林: 只要带水和零食就行，烧烤的东西我来准备。 | zhǐ yào dài shuǐ hé líng shí jiù xíng shāo kǎo de dōng xi wǒ lái zhǔn bèi | Basta con llevar agua y algo de picar; yo preparo lo de la barbacoa.
+丽莎: 你真靠谱！ | nǐ zhēn kào pǔ | ¡Eres de fiar!
+小林: 那当然，包在我身上！ | nà dāng rán bāo zài wǒ shēn shàng | ¡Pues claro, cuenta conmigo!
+> 2: «如果…就…» = si… entonces…
+> 3,6: «只要…就…» = basta con que… / mientras…
+> 7,8: «靠谱» = de fiar (coloquial). «包在我身上» = déjalo de mi cuenta.
+! 照样去 | zhào yàng qù | ir igualmente
+! 改天 | gǎi tiān | otro día
+! 一个都不会少 | yí gè dōu bú huì shǎo | no faltará ni uno
+! 你真靠谱 | nǐ zhēn kào pǔ | ¡eres de fiar!
+! 包在我身上 | bāo zài wǒ shēn shàng | ¡déjalo de mi cuenta!
+? 如果下大雨，就改天。 | rú guǒ xià dà yǔ jiù gǎi tiān | Si llueve mucho, lo dejamos para otro día.
+? 只要大家都去，我就去。 | zhǐ yào dà jiā dōu qù wǒ jiù qù | Si van todos, voy yo.
+? 只要带水就行。 | zhǐ yào dài shuǐ jiù xíng | Basta con llevar agua.
+
+## B2-5 · 只要多练习 · escuela
+@ 老师=f 安娜=f
+安娜: 老师，我的声调总是发不准，怎么办？ | lǎo shī wǒ de shēng diào zǒng shì fā bù zhǔn zěn me bàn | Profesora, nunca pronuncio bien los tonos, ¿qué hago?
+老师: 只要每天多听多模仿，就一定能进步。 | zhǐ yào měi tiān duō tīng duō mó fǎng jiù yí dìng néng jìn bù | Con que escuches e imites mucho cada día, seguro que mejoras.
+安娜: 如果我说错了，别人会笑我吗？ | rú guǒ wǒ shuō cuò le bié ren huì xiào wǒ ma | Si me equivoco, ¿se reirán de mí?
+老师: 不会的。中国人听到外国人说中文，都很高兴。 | bú huì de zhōng guó rén tīng dào wài guó rén shuō zhōng wén dōu hěn gāo xìng | Qué va. A los chinos les encanta oír a extranjeros hablar chino.
+安娜: 可是我一紧张就全忘了。 | kě shì wǒ yì jǐn zhāng jiù quán wàng le | Pero en cuanto me pongo nerviosa se me olvida todo.
+老师: 如果你不怕出错，就会越说越好。 | rú guǒ nǐ bú pà chū cuò jiù huì yuè shuō yuè hǎo | Si no tienes miedo de equivocarte, cada vez lo harás mejor.
+安娜: 好，我豁出去了！ | hǎo wǒ huō chū qù le | ¡Vale, me lanzo!
+老师: 这就对了，加油！ | zhè jiù duì le jiā yóu | ¡Así me gusta, ánimo!
+> 2: «只要…就…» = basta con que…, entonces…
+> 3,6: «如果…就…» = si…, entonces…
+> 7: «豁出去了» = me lanzo, pase lo que pase.
+! 发不准 | fā bù zhǔn | no pronunciar bien
+! 多听多模仿 | duō tīng duō mó fǎng | escuchar e imitar mucho
+! 一紧张就全忘了 | yì jǐn zhāng jiù quán wàng le | en cuanto me pongo nervioso se me olvida todo
+! 豁出去了 | huō chū qù le | ¡me lanzo!
+? 只要多练习，就能进步。 | zhǐ yào duō liàn xí jiù néng jìn bù | Con que practiques mucho, mejorarás.
+? 如果说错了，没关系。 | rú guǒ shuō cuò le méi guān xi | Si te equivocas, no pasa nada.
+? 我一紧张就全忘了。 | wǒ yì jǐn zhāng jiù quán wàng le | En cuanto me pongo nervioso, se me olvida todo.
+
+## B2-6 · 越来越贵 · noticias
+@ 爸爸=m 妈妈=f
+妈妈: 你看新闻了吗？房价又涨了。 | nǐ kàn xīn wén le ma fáng jià yòu zhǎng le | ¿Has visto las noticias? Los pisos han vuelto a subir.
+爸爸: 是啊，不但房价涨了，而且菜价也涨了。 | shì a bú dàn fáng jià zhǎng le ér qiě cài jià yě zhǎng le | Sí, no solo han subido los pisos, también la verdura.
+妈妈: 东西越来越贵，工资却不涨。 | dōng xi yuè lái yuè guì gōng zī què bù zhǎng | Todo está cada vez más caro y los sueldos no suben.
+爸爸: 我们得精打细算了。 | wǒ men děi jīng dǎ xì suàn le | Tendremos que apretarnos el cinturón.
+妈妈: 我打算少网购，越买越想买。 | wǒ dǎ suàn shǎo wǎng gòu yuè mǎi yuè xiǎng mǎi | Pienso comprar menos por internet, cuanto más compro, más quiero.
+爸爸: 你说的是真心话吗？ | nǐ shuō de shì zhēn xīn huà ma | ¿Lo dices de verdad?
+妈妈: 当然！不过购物节的时候……另当别论。 | dāng rán bú guò gòu wù jié de shí hou lìng dāng bié lùn | ¡Claro! Aunque en los días de rebajas… eso es otra historia.
+爸爸: 我就知道！ | wǒ jiù zhī dao | ¡Lo sabía!
+> 2: «不但…而且…» = no solo…, sino también…
+> 3,5: «越来越…» = cada vez más; «越…越…» = cuanto más…, más…
+> 4,7: «精打细算» = hacer cuentas al detalle, ahorrar. «另当别论» = es otra historia.
+! 房价又涨了 | fáng jià yòu zhǎng le | los pisos han vuelto a subir
+! 精打细算 | jīng dǎ xì suàn | apretarse el cinturón
+! 越买越想买 | yuè mǎi yuè xiǎng mǎi | cuanto más compro, más quiero
+! 另当别论 | lìng dāng bié lùn | eso es otra historia
+! 我就知道 | wǒ jiù zhī dao | ¡lo sabía!
+? 东西越来越贵。 | dōng xi yuè lái yuè guì | Las cosas están cada vez más caras.
+? 不但房价涨了，而且菜价也涨了。 | bú dàn fáng jià zhǎng le ér qiě cài jià yě zhǎng le | No solo han subido los pisos, también la verdura.
+? 我们得精打细算。 | wǒ men děi jīng dǎ xì suàn | Tenemos que ahorrar.
+
+## B2-6 · 越跑越快 · deporte
+@ 小雨=f 马克=m
+小雨: 马克，你最近跑步不但跑得快，而且跑得远了！ | mǎ kè nǐ zuì jìn pǎo bù bú dàn pǎo de kuài ér qiě pǎo de yuǎn le | Mark, últimamente no solo corres más rápido, sino también más lejos.
+马克: 是啊，越跑越有劲儿，现在能跑十公里。 | shì a yuè pǎo yuè yǒu jìnr xiàn zài néng pǎo shí gōng lǐ | Sí, cuanto más corro, más fuerza tengo; ahora puedo hacer diez kilómetros.
+小雨: 你是怎么做到的？ | nǐ shì zěn me zuò dào de | ¿Cómo lo has conseguido?
+马克: 一开始很痛苦，后来就越来越轻松了。 | yì kāi shǐ hěn tòng kǔ hòu lái jiù yuè lái yuè qīng sōng le | Al principio fue muy duro, luego cada vez más fácil.
+小雨: 我也想跑，可是三天打鱼，两天晒网。 | wǒ yě xiǎng pǎo kě shì sān tiān dǎ yú liǎng tiān shài wǎng | Yo también quiero correr, pero soy muy inconstante.
+马克: 那我们一起跑，互相监督！ | nà wǒ men yì qǐ pǎo hù xiāng jiān dū | ¡Entonces corramos juntos y nos vigilamos!
+小雨: 好啊，不过你别把我甩得太远！ | hǎo a bú guò nǐ bié bǎ wǒ shuǎi de tài yuǎn | ¡Vale, pero no me dejes muy atrás!
+马克: 放心，我陪你慢慢跑。 | fàng xīn wǒ péi nǐ màn man pǎo | Tranquila, te acompaño despacio.
+> 1: «不但…而且…» = no solo…, sino también…
+> 2,4: «越…越…» = cuanto más…, más…; «越来越…» = cada vez más.
+> 5: «三天打鱼，两天晒网» = pescar tres días y secar las redes dos: ser inconstante.
+! 越跑越有劲儿 | yuè pǎo yuè yǒu jìnr | cuanto más corro, más fuerza tengo
+! 你是怎么做到的 | nǐ shì zěn me zuò dào de | ¿cómo lo has conseguido?
+! 三天打鱼，两天晒网 | sān tiān dǎ yú liǎng tiān shài wǎng | ser inconstante
+! 互相监督 | hù xiāng jiān dū | vigilarse mutuamente
+! 别把我甩得太远 | bié bǎ wǒ shuǎi de tài yuǎn | no me dejes muy atrás
+? 他越跑越快。 | tā yuè pǎo yuè kuài | Cada vez corre más rápido.
+? 跑步越来越轻松了。 | pǎo bù yuè lái yuè qīng sōng le | Correr es cada vez más fácil.
+? 我们一起跑吧。 | wǒ men yì qǐ pǎo ba | Corramos juntos.
 `;

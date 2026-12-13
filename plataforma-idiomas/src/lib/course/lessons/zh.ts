@@ -14,6 +14,9 @@ export default String.raw`
 > 1,2: «我叫…» = me llamo… (literalmente «yo llamo…»). Es la forma más natural de decir el nombre.
 > 3,5,6: «是» une dos sustantivos: 我是老师 = yo soy profesor. No se usa con adjetivos.
 > 4: «你呢？» = ¿y tú? La partícula 呢 devuelve la pregunta.
+! 你好 | nǐ hǎo | hola
+! 你呢 | nǐ ne | ¿y tú?
+! 认识你很高兴 | rèn shi nǐ hěn gāo xìng | encantado de conocerte
 ? 我是学生。 | wǒ shì xué shēng | Soy estudiante.
 ? 你叫什么？ | nǐ jiào shén me | ¿Cómo te llamas?
 ? 他是老师。 | tā shì lǎo shī | Él es profesor.
@@ -31,6 +34,11 @@ export default String.raw`
 > 1,3: «您» es la forma respetuosa de «你». «我姓张» = mi apellido es Zhang.
 > 4: En chino, el cargo va detrás del apellido: 张经理 = gerente Zhang.
 > 6,7: «也» (también) va delante del verbo. Negación de 是: 不是 (bù se pronuncia bú ante cuarto tono).
+! 您好 | nín hǎo | hola (formal)
+! 新同事 | xīn tóng shì | nuevo compañero
+! 欢迎 | huān yíng | bienvenido
+! 好的 | hǎo de | vale, de acuerdo
+! 谢谢 | xiè xie | gracias
 ? 我姓王。 | wǒ xìng wáng | Mi apellido es Wang.
 ? 他们不是老师。 | tā men bú shì lǎo shī | Ellos no son profesores.
 ? 我也是学生。 | wǒ yě shì xué shēng | Yo también soy estudiante.
@@ -48,6 +56,10 @@ export default String.raw`
 > 1,3,5: Las palabras interrogativas (哪里 dónde, 几 cuánto, 什么 qué) ocupan el lugar de la respuesta: 你去哪里？ → 我去图书馆。
 > 4: Las preguntas de sí o no se forman añadiendo 吗 al final: 你想喝咖啡吗？
 > 7: «怎么样？» = ¿qué tal?, ¿cómo es?
+! 你去哪里 | nǐ qù nǎ lǐ | ¿adónde vas?
+! 回家 | huí jiā | volver a casa
+! 好啊 | hǎo a | ¡vale!, ¡genial!
+! 怎么样 | zěn me yàng | ¿qué tal?
 ? 你去哪里？ | nǐ qù nǎ lǐ | ¿Adónde vas?
 ? 你想喝茶吗？ | nǐ xiǎng hē chá ma | ¿Quieres tomar té?
 ? 这个怎么样？ | zhè ge zěn me yàng | ¿Qué tal este?
@@ -65,6 +77,10 @@ export default String.raw`
 > 1,3: «什么» = qué. Va donde iría la respuesta: 这是什么？ → 这是饺子。
 > 3: Para responder «sí» a una pregunta con 吗, se repite el verbo: 想吗？ → 想！
 > 5,7: «谁» = quién; «几» = cuántos (para cantidades pequeñas, con clasificador).
+! 这是什么 | zhè shì shén me | ¿qué es esto?
+! 你想吃吗 | nǐ xiǎng chī ma | ¿quieres comer?
+! 谁做的 | shéi zuò de | ¿quién lo ha hecho?
+! 很好吃 | hěn hǎo chī | muy rico
 ? 这是什么？ | zhè shì shén me | ¿Qué es esto?
 ? 谁是你的老师？ | shéi shì nǐ de lǎo shī | ¿Quién es tu profesor?
 ? 你有几个朋友？ | nǐ yǒu jǐ gè péng you | ¿Cuántos amigos tienes?
@@ -82,6 +98,10 @@ export default String.raw`
 > 1,3: Con adjetivos no se usa 是: 今天很热 (hoy muy caluroso). «很» a menudo no significa «muy»: solo une el sujeto y el adjetivo.
 > 2,5: Para intensificar: 太…了 (demasiado), 非常 (muy, de verdad).
 > 5: «不…也不…» = ni… ni…
+! 太热了 | tài rè le | hace demasiado calor
+! 是啊 | shì a | sí, claro
+! 非常舒服 | fēi cháng shū fu | muy agradable
+! 好主意 | hǎo zhǔ yi | ¡buena idea!
 ? 今天很冷。 | jīn tiān hěn lěng | Hoy hace frío.
 ? 这个很贵。 | zhè ge hěn guì | Esto es caro.
 ? 天气非常好。 | tiān qì fēi cháng hǎo | Hace muy buen tiempo.
@@ -99,6 +119,10 @@ export default String.raw`
 > 2,4: Varios adjetivos: 很聪明，也很友好. «不太…» = no muy…
 > 4: «可是» = pero (más coloquial que 但是).
 > 7: «哪国人？» = ¿de qué país?
+! 很聪明 | hěn cōng ming | muy listo
+! 不太高 | bú tài gāo | no muy alta
+! 真的吗 | zhēn de ma | ¿de verdad?
+! 哪国人 | nǎ guó rén | ¿de qué país?
 ? 她很聪明。 | tā hěn cōng ming | Ella es muy lista.
 ? 我不太高。 | wǒ bú tài gāo | No soy muy alto.
 ? 你是哪国人？ | nǐ shì nǎ guó rén | ¿De qué país eres?
@@ -116,6 +140,10 @@ export default String.raw`
 > 1,6,7: «的» indica posesión: 我妹妹的狗 = el perro de mi hermana. El poseedor va delante.
 > 2,4: Con familiares cercanos se suele omitir 的: 我爸爸, 我妹妹.
 > 5: «你们的» = vuestro. Si el objeto ya es conocido, se puede omitir: 是你们的吗？
+! 这是我爸爸 | zhè shì wǒ bà ba | este es mi padre
+! 今年六岁 | jīn nián liù suì | este año cumple seis
+! 小狗 | xiǎo gǒu | perrito
+! 是的 | shì de | sí, así es
 ? 这是我的书。 | zhè shì wǒ de shū | Este es mi libro.
 ? 他是我哥哥。 | tā shì wǒ gē ge | Él es mi hermano mayor.
 ? 那是谁的车？ | nà shì shéi de chē | ¿De quién es ese coche?
@@ -133,6 +161,9 @@ export default String.raw`
 > 1: «谁的» = de quién.
 > 2,4: «…的» puede sustituir al sustantivo: 我的 = el mío; 黑色的 = uno negro.
 > 3: «是不是» = ¿es o no es? Otra forma de hacer preguntas de sí o no.
+! 这是谁的 | zhè shì shéi de | ¿de quién es esto?
+! 不是我的 | bú shì wǒ de | no es mío
+! 可能是 | kě néng shì | puede que sea
 ? 这是谁的？ | zhè shì shéi de | ¿De quién es esto?
 ? 我的是红色的。 | wǒ de shì hóng sè de | El mío es rojo.
 ? 是不是你的？ | shì bu shì nǐ de | ¿Es tuyo?
@@ -150,6 +181,10 @@ export default String.raw`
 > 2,5,7: Entre el número y el sustantivo va siempre un clasificador: 三个西瓜, 一辆车 (para vehículos). 个 es el más general.
 > 3: «两» se usa en lugar de «二» delante de clasificadores: 两斤, 两个.
 > 1,2: «斤» = medio kilo; «块» = yuan, en la lengua hablada.
+! 多少钱一斤 | duō shao qián yì jīn | ¿cuánto cuesta el medio kilo?
+! 很重啊 | hěn zhòng a | ¡pesa mucho!
+! 没关系 | méi guān xi | no pasa nada
+! 一共多少钱 | yí gòng duō shao qián | ¿cuánto es en total?
 ? 我要两个苹果。 | wǒ yào liǎng gè píng guǒ | Quiero dos manzanas.
 ? 多少钱？ | duō shao qián | ¿Cuánto cuesta?
 ? 他有三本书。 | tā yǒu sān běn shū | Tiene tres libros.
@@ -167,6 +202,9 @@ export default String.raw`
 > 1,3: «多少» para cantidades grandes o desconocidas; «几» para cantidades pequeñas (menos de diez).
 > 3,4,5,6: Clasificadores: 台 (máquinas), 张 (objetos planos), 本 (libros), 支 (objetos alargados), 节 (clases).
 > 8: «每» = cada: 每个星期.
+! 我们班 | wǒ men bān | nuestra clase
+! 有多少个学生 | yǒu duō shao gè xué shēng | ¿cuántos alumnos hay?
+! 每个星期 | měi gè xīng qī | cada semana
 ? 我有两支笔。 | wǒ yǒu liǎng zhī bǐ | Tengo dos bolígrafos.
 ? 桌子上有一张地图。 | zhuō zi shàng yǒu yì zhāng dì tú | Encima de la mesa hay un mapa.
 ? 你们班有多少人？ | nǐ men bān yǒu duō shao rén | ¿Cuántas personas hay en vuestra clase?
@@ -184,6 +222,10 @@ export default String.raw`
 > 2,4,6: Orden básico: sujeto + tiempo + lugar + verbo + objeto: 我明天在家工作.
 > 1,2: El tiempo va antes del verbo, nunca al final como en español: 我七点起床 (no «我起床七点»).
 > 3: «哪儿» (nǎr) es la forma del norte de 哪里. Aquí la «r» va unida a la sílaba anterior.
+! 几点起床 | jǐ diǎn qǐ chuáng | ¿a qué hora te levantas?
+! 吃早饭 | zǎo fàn | desayunar
+! 在家工作 | zài jiā gōng zuò | trabajar desde casa
+! 十二点见 | shí èr diǎn jiàn | ¡nos vemos a las doce!
 ? 我明天在家工作。 | wǒ míng tiān zài jiā gōng zuò | Mañana trabajo en casa.
 ? 他每天七点起床。 | tā měi tiān qī diǎn qǐ chuáng | Él se levanta cada día a las siete.
 ? 我们中午在学校吃饭。 | wǒ men zhōng wǔ zài xué xiào chī fàn | A mediodía comemos en la escuela.
@@ -201,6 +243,10 @@ export default String.raw`
 > 2,6: El tiempo puede ir delante o detrás del sujeto, pero siempre antes del verbo: 星期六上午我在公园跑步.
 > 4: «和…» (con) también va antes del verbo: 我和朋友在咖啡馆聊天.
 > 5,6: «在» sirve como verbo (estar en) y como preposición (en): 你在家吗？ / 我在家看电影.
+! 你周末做什么 | nǐ zhōu mò zuò shén me | ¿qué haces el fin de semana?
+! 和朋友 | hé péng you | con amigos
+! 聊天 | liáo tiān | charlar
+! 当然可以 | dāng rán kě yǐ | ¡por supuesto!
 ? 我星期六在公园跑步。 | wǒ xīng qī liù zài gōng yuán pǎo bù | El sábado corro en el parque.
 ? 你晚上在家吗？ | nǐ wǎn shang zài jiā ma | ¿Estás en casa por la noche?
 ? 我和朋友一起看电影。 | wǒ hé péng you yì qǐ kàn diàn yǐng | Veo películas con mis amigos.
@@ -219,6 +265,10 @@ export default String.raw`
 > 2,4,5: «了» detrás del verbo indica que la acción se ha completado: 买了一件衣服 = compré una prenda.
 > 7,8: Pregunta: …了吗？ Negación: 没 + verbo, sin 了: 还没吃 = todavía no he comido.
 > 4: «还» = además, también.
+! 你昨天去哪儿了 | nǐ zuó tiān qù nǎr le | ¿adónde fuiste ayer?
+! 花了多少钱 | huā le duō shao qián | ¿cuánto gastaste?
+! 还没吃 | hái méi chī | todavía no he comido
+! 我们一起去吃吧 | wǒ men yì qǐ qù chī ba | ¡vamos a comer juntos!
 ? 我买了一本书。 | wǒ mǎi le yì běn shū | Compré un libro.
 ? 你吃饭了吗？ | nǐ chī fàn le ma | ¿Has comido?
 ? 我还没去。 | wǒ hái méi qù | Todavía no he ido.
@@ -236,6 +286,10 @@ export default String.raw`
 > 1: «听说» = he oído que, dicen que.
 > 2: «上个星期» = la semana pasada; «下个星期» = la semana que viene.
 > 6,7: «请» + persona + verbo = invitar a alguien a…: 请他吃饭.
+! 听说 | tīng shuō | he oído que
+! 上个星期 | shàng gè xīng qī | la semana pasada
+! 帮了我 | bāng le wǒ | me ayudó
+! 当然请了 | dāng rán qǐng le | ¡claro que lo invité!
 ? 我上个星期搬家了。 | wǒ shàng gè xīng qī bān jiā le | Me mudé la semana pasada.
 ? 我请你吃饭。 | wǒ qǐng nǐ chī fàn | Te invito a comer.
 ? 他帮了我很多。 | tā bāng le wǒ hěn duō | Me ayudó mucho.
@@ -253,6 +307,10 @@ export default String.raw`
 > 1,2,3: «过» detrás del verbo indica una experiencia: 去过 = haber estado alguna vez.
 > 4,7: Negación: 没 + verbo + 过: 没去过 = nunca he ido.
 > 2: «两次» = dos veces. 次 cuenta las veces que se hace algo.
+! 你去过长城吗 | nǐ qù guo cháng chéng ma | ¿has estado en la Gran Muralla?
+! 还没吃过 | hái méi chī guo | todavía no lo he probado
+! 一定要尝尝 | yí dìng yào cháng chang | tienes que probarlo
+! 跟我一起去吧 | gēn wǒ yì qǐ qù ba | ¡ven conmigo!
 ? 我去过中国。 | wǒ qù guo zhōng guó | He estado en China.
 ? 你吃过饺子吗？ | nǐ chī guo jiǎo zi ma | ¿Has comido jiaozi?
 ? 我没看过这个电影。 | wǒ méi kàn guo zhè ge diàn yǐng | No he visto esta película.
@@ -270,6 +328,11 @@ export default String.raw`
 > 2,5: «过» cuenta experiencias: 看过日出, 见过熊猫.
 > 6: «从来没…过» = nunca jamás: 我从来没见过熊猫.
 > 3: «座» es el clasificador de montañas y edificios.
+! 特别的事情 | tè bié de shì qing | algo especial
+! 看过日出 | kàn guo rì chū | he visto el amanecer
+! 从来没见过 | cóng lái méi jiàn guo | nunca he visto
+! 特别可爱 | tè bié kě ài | monísimos
+! 下次 | xià cì | la próxima vez
 ? 我从来没见过熊猫。 | wǒ cóng lái méi jiàn guo xióng māo | Nunca he visto un panda.
 ? 你爬过山吗？ | nǐ pá guo shān ma | ¿Has subido alguna montaña?
 ? 我看过日出。 | wǒ kàn guo rì chū | He visto el amanecer.
@@ -287,6 +350,10 @@ export default String.raw`
 > 1,2,4: «在» + verbo = estar + gerundio: 我在学习 = estoy estudiando. A menudo se añade 呢 al final.
 > 7: «正在» refuerza la idea de «justo ahora».
 > 5,6: Negación: 没有 (no se usa 不在).
+! 喂 | wèi | ¿diga? (al teléfono)
+! 我在学习呢 | wǒ zài xué xí ne | estoy estudiando
+! 天气很好 | tiān qì hěn hǎo | hace muy buen tiempo
+! 替我问爸爸好 | tì wǒ wèn bà ba hǎo | saluda a papá de mi parte
 ? 我在看书。 | wǒ zài kàn shū | Estoy leyendo.
 ? 你在做什么？ | nǐ zài zuò shén me | ¿Qué estás haciendo?
 ? 外面正在下雨。 | wài miàn zhèng zài xià yǔ | Fuera está lloviendo.
@@ -304,6 +371,10 @@ export default String.raw`
 > 2,4,6: Acción en curso con 在: 在放风筝, 在打太极拳.
 > 3: «位» es el clasificador respetuoso para personas.
 > 6: «画画儿» = pintar (cuadros). Aquí 儿 se escribe separado en pinyin: huà huà er.
+! 人真多 | rén zhēn duō | ¡cuánta gente!
+! 放风筝 | fàng fēng zheng | volar cometas
+! 打太极拳 | dǎ tài jí quán | practicar taichí
+! 晒太阳 | shài tài yáng | tomar el sol
 ? 孩子们在放风筝。 | hái zi men zài fàng fēng zheng | Los niños están volando cometas.
 ? 他在打太极拳。 | tā zài dǎ tài jí quán | Está haciendo taichí.
 ? 你在笑什么？ | nǐ zài xiào shén me | ¿De qué te ríes?
@@ -321,6 +392,10 @@ export default String.raw`
 > 1,2,3: «想» = querer, tener ganas (deseo); «要» = ir a, querer (más firme, a menudo un plan decidido).
 > 4: «打算» = pensar hacer, planear.
 > 5: «就要…了» = estar a punto de, ir a… pronto.
+! 暑假 | shǔ jià | vacaciones de verano
+! 打工 | dǎ gōng | trabajar a tiempo parcial
+! 太好了 | tài hǎo le | ¡genial!
+! 一言为定 | yì yán wéi dìng | ¡trato hecho!
 ? 我想去旅行。 | wǒ xiǎng qù lǚ xíng | Quiero ir de viaje.
 ? 我打算学中文。 | wǒ dǎ suàn xué zhōng wén | Pienso estudiar chino.
 ? 火车就要开了。 | huǒ chē jiù yào kāi le | El tren está a punto de salir.
@@ -338,6 +413,10 @@ export default String.raw`
 > 1,4,5: «要» para planes: 我要开一个聚会 = voy a hacer una fiesta.
 > 6,7,8: «会» expresa futuro probable o una promesa: 我会带一些水果来 = traeré fruta.
 > 6: «带…来» = traer (llevar hacia aquí).
+! 开一个聚会 | kāi yí gè jù huì | hacer una fiesta
+! 老朋友 | lǎo péng you | viejos amigos
+! 早一点 | zǎo yì diǎn | un poco antes
+! 会的 | huì de | sí, lo haré
 ? 我要开一个聚会。 | wǒ yào kāi yí gè jù huì | Voy a hacer una fiesta.
 ? 明天会下雨。 | míng tiān huì xià yǔ | Mañana lloverá.
 ? 我会带蛋糕来。 | wǒ huì dài dàn gāo lái | Traeré una tarta.
@@ -355,6 +434,10 @@ export default String.raw`
 > 2,4,5: Comparación: A + 比 + B + adjetivo: 这个比那个贵. Nunca se añade 很 delante del adjetivo.
 > 4,6: La diferencia va detrás del adjetivo: 大一点 (un poco más grande), 贵五百块 (quinientos yuanes más caro).
 > 7: Negación: A + 没有 + B + adjetivo = A no es tan… como B. «最» = el más.
+! 哪个更好 | nǎ ge gèng hǎo | ¿cuál es mejor?
+! 大一点 | dà yì diǎn | un poco más grande
+! 不过 | bú guò | sin embargo
+! 最受欢迎 | zuì shòu huān yíng | el más popular
 ? 今天比昨天冷。 | jīn tiān bǐ zuó tiān lěng | Hoy hace más frío que ayer.
 ? 他比我高一点。 | tā bǐ wǒ gāo yì diǎn | Es un poco más alto que yo.
 ? 这个没有那个贵。 | zhè ge méi yǒu nà ge guì | Este no es tan caro como ese.
@@ -372,6 +455,11 @@ export default String.raw`
 > 1: «A还是B？» = ¿A o B? Sirve para preguntar entre dos opciones.
 > 3,4: Gran diferencia: 比…多了 / 比…得多 = mucho más…
 > 7: «那儿 / 这儿» = allí / aquí. La «r» se une a la sílaba: nàr, zhèr.
+! 你觉得 | nǐ jué de | ¿qué te parece…?
+! 更方便 | gèng fāng biàn | más práctico
+! 吵多了 | chǎo duō le | mucho más ruidoso
+! 那倒是 | nà dào shì | eso es verdad
+! 每个地方都有好处 | měi gè dì fang dōu yǒu hǎo chu | cada lugar tiene sus ventajas
 ? 你喝茶还是咖啡？ | nǐ hē chá hái shì kā fēi | ¿Bebes té o café?
 ? 城市比农村吵多了。 | chéng shì bǐ nóng cūn chǎo duō le | La ciudad es mucho más ruidosa que el campo.
 ? 这里的空气好得多。 | zhè lǐ de kōng qì hǎo de duō | El aire de aquí es mucho mejor.
@@ -389,6 +477,12 @@ export default String.raw`
 > 1,5: «从A到B» = de A a B: 从这儿到火车站.
 > 2: «A离B远 / 近» = A está lejos / cerca de B: 火车站离这儿很远.
 > 4: Direcciones: 往前走 (seguir recto), 往左拐 (girar a la izquierda), 往右拐 (a la derecha).
+! 请问 | qǐng wèn | perdone, ¿podría decirme…?
+! 怎么走 | me zǒu | ¿cómo se va?
+! 你最好 | zuì hǎo zuò | mejor que
+! 一直往前走 | yì zhí wǎng qián zǒu | siga todo recto
+! 不客气 | bú kè qi | de nada
+! 一路平安 | yí lù píng ān | ¡buen viaje!
 ? 从北京到上海要五个小时。 | cóng běi jīng dào shàng hǎi yào wǔ gè xiǎo shí | De Pekín a Shanghái se tardan cinco horas.
 ? 学校离我家很近。 | xué xiào lí wǒ jiā hěn jìn | La escuela está muy cerca de mi casa.
 ? 到路口往右拐。 | dào lù kǒu wǎng yòu guǎi | En el cruce, gire a la derecha.
@@ -406,6 +500,12 @@ export default String.raw`
 > 2,3: «离» + lugar + distancia: 离这儿三十公里 = a treinta kilómetros de aquí.
 > 3: «左右» = más o menos, aproximadamente (detrás del número).
 > 5,7: «就» = ya, enseguida; «来得及» = llegar a tiempo.
+! 去哪儿 | qù nǎr | ¿adónde va?
+! 三十公里左右 | shí gōng lǐ zuǒ yòu | unos treinta kilómetros
+! 不堵车 | bù dǔ chē | no hay atasco
+! 放心 | fàng xīn | tranquilo
+! 安全第一 | ān quán dì yī | la seguridad es lo primero
+! 来得及 | lái de jí | da tiempo
 ? 机场离这儿远吗？ | jī chǎng lí zhèr yuǎn ma | ¿El aeropuerto está lejos de aquí?
 ? 我们来得及。 | wǒ men lái de jí | Llegamos a tiempo.
 ? 十分钟就到。 | shí fēn zhōng jiù dào | Llegamos en diez minutos.
@@ -425,6 +525,9 @@ export default String.raw`
 > 1,2: «会» = saber hacer algo aprendido: 会游泳, 会说中文.
 > 3,4,7: «能» = poder (capacidad física o circunstancias): 能游一百米, 不能下水.
 > 5,6,8: «可以» = poder (permiso): 可以在旁边看吗？ «得» (děi) = tener que.
+! 会一点儿 | huì yì diǎn er | sé un poco
+! 不错 | bú cuò | ¡nada mal!
+! 下水 | xià shuǐ | meterse en el agua
 ? 我会说中文。 | wǒ huì shuō zhōng wén | Sé hablar chino.
 ? 你明天能来吗？ | nǐ míng tiān néng lái ma | ¿Puedes venir mañana?
 ? 这里可以拍照吗？ | zhè lǐ kě yǐ pāi zhào ma | ¿Se pueden hacer fotos aquí?
@@ -442,6 +545,9 @@ export default String.raw`
 > 1,5: «可以…吗？» para pedir permiso.
 > 6: «不能» también expresa prohibición: 不能打电话 = no se puede llamar.
 > 7: «会…的» expresa una promesa o seguridad: 我会注意的 = tendré cuidado.
+! 借书证 | jiè shū zhèng | carné de biblioteca
+! 我会注意的 | wǒ huì zhù yì de | tendré cuidado
+! 几点关门 | jǐ diǎn guān mén | ¿a qué hora cierran?
 ? 我可以进来吗？ | wǒ kě yǐ jìn lái ma | ¿Puedo entrar?
 ? 这里不能抽烟。 | zhè lǐ bù néng chōu yān | Aquí no se puede fumar.
 ? 我会注意的。 | wǒ huì zhù yì de | Tendré cuidado.
@@ -459,6 +565,11 @@ export default String.raw`
 > 1,2,3: Construcción con 把: sujeto + 把 + objeto + verbo + complemento. Indica qué se hace con el objeto: 把衣服放进衣柜里.
 > 1,7: El verbo nunca va solo: necesita un resultado o una dirección: 收拾好, 打开, 放到书架上.
 > 4,5: El objeto de 把 es concreto y conocido: 我的耳机, 这些书.
+! 太乱了 | tài luàn le | está hecho un desastre
+! 收拾好 | shōu shi hǎo | ordenar
+! 找到了 | zhǎo dào le | ¡lo encontré!
+! 别忘了 | bié wàng le | no olvides
+! 知道了 | zhī dao le | ¡entendido!
 ? 请把门关上。 | qǐng bǎ mén guān shàng | Por favor, cierra la puerta.
 ? 我把书放在桌子上了。 | wǒ bǎ shū fàng zài zhuō zi shàng le | He puesto el libro encima de la mesa.
 ? 别把钥匙忘了。 | bié bǎ yào shi wàng le | No te olvides las llaves.
@@ -476,6 +587,10 @@ export default String.raw`
 > 2,4,6: El 把 es muy útil en recetas: 把鸡蛋炒熟, 把葱切碎.
 > 4,6: Complementos de resultado: 炒熟 (freír hasta que esté hecho), 切碎 (cortar en trozos pequeños), 搅匀 (batir bien).
 > 2,4,6: Orden de pasos: 先 (primero), 然后 (luego), 再 (después), 最后 (por último).
+! 师傅 | shī fu | maestro (tratamiento a un profesional)
+! 然后呢 | rán hòu ne | ¿y luego?
+! 炒熟 | chǎo shú | freír hasta que esté hecho
+! 放一点儿 | fàng yì diǎn er | pon un poco
 ? 把葱切碎。 | bǎ cōng qiē suì | Pica la cebolleta.
 ? 先把鸡蛋打在碗里。 | xiān bǎ jī dàn dǎ zài wǎn lǐ | Primero casca los huevos en el cuenco.
 ? 最后把饭盛到盘子里。 | zuì hòu bǎ fàn chéng dào pán zi lǐ | Por último, sirve el arroz en el plato.
@@ -493,6 +608,10 @@ export default String.raw`
 > 1,6: Complemento de grado: verbo + 得 + valoración: 说得真好 = habla muy bien.
 > 3: Si hay objeto, se repite el verbo: 写汉字写得怎么样？ o se pone el objeto delante: 中文说得真好.
 > 2: «哪里哪里» = qué va. Respuesta modesta tradicional a un cumplido.
+! 哪里哪里 | nǎ lǐ nǎ lǐ | ¡qué va! (respuesta modesta a un elogio)
+! 不够流利 | bú gòu liú lì | no lo bastante fluido
+! 多练习就好了 | duō liàn xí jiù hǎo le | con práctica mejorará
+! 看起来很累 | kàn qǐ lái hěn lèi | pareces muy cansado
 ? 他跑得很快。 | tā pǎo de hěn kuài | Corre muy rápido.
 ? 你说得真好！ | nǐ shuō de zhēn hǎo | ¡Hablas muy bien!
 ? 我睡得不太好。 | wǒ shuì de bú tài hǎo | No he dormido muy bien.
@@ -510,6 +629,10 @@ export default String.raw`
 > 2,4: 踢得特别好, 跑得很快: el complemento de grado valora cómo se hace la acción.
 > 6: Adjetivo + 得 + resultado: 高兴得跳起来了 = tan contentos que saltaban.
 > 8: «加油» = ¡ánimo! (literalmente «echar gasolina»).
+! 太精彩了 | tài jīng cǎi le | ¡fue espectacular!
+! 三比一 | sān bǐ yī | tres a uno
+! 恭喜你们 | gōng xǐ nǐ men | ¡enhorabuena!
+! 加油 | jiā yóu | ¡ánimo!
 ? 我们队踢得很好。 | wǒ men duì tī de hěn hǎo | Nuestro equipo jugó muy bien.
 ? 她高兴得哭了。 | tā gāo xìng de kū le | Estaba tan contenta que lloró.
 ? 加油！ | jiā yóu | ¡Ánimo!
@@ -527,6 +650,10 @@ export default String.raw`
 > 1,2: Complementos de resultado: verbo + resultado: 听懂 (entender al oír), 听清楚 (oír con claridad).
 > 3,5,6: Otros frecuentes: 好 (bien acabado), 完 (terminado), 错 (mal, equivocado).
 > 2,6: Negación con 没: 没听清楚, 还没做完.
+! 听懂了一半 | tīng dǒng le yí bàn | entendí la mitad
+! 我再说一遍 | wǒ zài shuō yí biàn | lo repito
+! 准备好了 | zhǔn bèi hǎo le | estoy listo
+! 改好了再交给我 | gǎi hǎo le zài jiāo gěi wǒ | corrígelo y luego me lo entregas
 ? 我听懂了。 | wǒ tīng dǒng le | Lo he entendido.
 ? 你做完作业了吗？ | nǐ zuò wán zuò yè le ma | ¿Has terminado los deberes?
 ? 我写错了。 | wǒ xiě cuò le | Lo he escrito mal.
@@ -544,6 +671,11 @@ export default String.raw`
 > 1: «看见» (ver), «找到» (encontrar): el segundo carácter indica que se alcanzó el resultado.
 > 4,5: «想清楚» = pensar con claridad; «想起来» = acordarse.
 > 7: «锁上» = cerrar con llave. 上 indica que algo queda cerrado o fijado.
+! 找了半天 | zhǎo le bàn tiān | llevo un buen rato buscando
+! 别着急 | bié zháo jí | no te agobies
+! 我想起来了 | wǒ xiǎng qǐ lái le | ¡ya me acuerdo!
+! 天哪 | tiān na | ¡Dios mío!
+! 备用钥匙 | bèi yòng yào shi | llave de repuesto
 ? 我找到钥匙了。 | wǒ zhǎo dào yào shi le | He encontrado las llaves.
 ? 我想起来了。 | wǒ xiǎng qǐ lái le | Ya me acuerdo.
 ? 你看见他了吗？ | nǐ kàn jiàn tā le ma | ¿Lo has visto?
@@ -561,6 +693,9 @@ export default String.raw`
 > 1,3,6: La duración va detrás del verbo: 学三个小时, 住了一年. Si hay objeto, se repite el verbo: 学中文学了两年.
 > 2: Con dos 了 (学了两年了), la acción continúa hasta ahora: llevo dos años estudiando.
 > 3: «多久» y «多长时间» = cuánto tiempo.
+! 多长时间 | duō cháng shí jiān | cuánto tiempo
+! 住了多久 | zhù le duō jiǔ | ¿cuánto tiempo viviste?
+! 难怪 | nán guài | con razón, no me extraña
 ? 我学了三年中文了。 | wǒ xué le sān nián zhōng wén le | Llevo tres años estudiando chino.
 ? 他睡了八个小时。 | tā shuì le bā gè xiǎo shí | Durmió ocho horas.
 ? 你等了多久？ | nǐ děng le duō jiǔ | ¿Cuánto tiempo has esperado?
@@ -578,6 +713,11 @@ export default String.raw`
 > 1,4: «等了半个小时了» = llevamos media hora esperando.
 > 3,4: «再» + duración = (durante) … más: 再等五分钟.
 > 8: «一会儿» (yí huìr) = un ratito. «应该的» = es mi deber, no hay de qué.
+! 真对不起 | zhēn duì bu qǐ | lo siento mucho
+! 马上来 | mǎ shàng lái | ¡ahora mismo!
+! 你们太客气了 | nǐ men tài kè qi le | son muy amables
+! 应该的 | yīng gāi de | no hay de qué
+! 稍等一会儿 | shāo děng yí huìr | esperen un momento
 ? 我等了一个小时了。 | wǒ děng le yí gè xiǎo shí le | Llevo una hora esperando.
 ? 请再等五分钟。 | qǐng zài děng wǔ fēn zhōng | Espere cinco minutos más, por favor.
 ? 我们休息一会儿吧。 | wǒ men xiū xi yí huìr ba | Descansemos un rato.
@@ -595,6 +735,10 @@ export default String.raw`
 > 2,6: «因为…所以…» = como… (por eso)… En chino se suelen usar las dos partes, a diferencia del español.
 > 3,4,8: «虽然…但是…» = aunque…, (pero)… También en pareja.
 > 1: «怎么没…？» = ¿cómo es que no…?
+! 你怎么没去 | nǐ zěn me méi qù | ¿cómo es que no fuiste?
+! 改天再去 | gǎi tiān zài qù | ir otro día
+! 真可惜 | zhēn kě xī | ¡qué pena!
+! 很有意思 | hěn yǒu yì si | muy interesante
 ? 因为下雨，所以我没去。 | yīn wèi xià yǔ suǒ yǐ wǒ méi qù | Como llovía, no fui.
 ? 虽然很累，但是很开心。 | suī rán hěn lèi dàn shì hěn kāi xīn | Aunque estoy cansado, estoy contento.
 ? 你怎么没来？ | nǐ zěn me méi lái | ¿Cómo es que no viniste?
@@ -612,6 +756,11 @@ export default String.raw`
 > 2,3: 因为…所以… / 虽然…但是… en una conversación de trabajo.
 > 4: «没电了» = sin batería.
 > 7: «…就行» = basta con…
+! 出了问题 | chū le wèn tí | tuvo un problema
+! 您说得对 | nín shuō de duì | tiene razón
+! 没电了 | méi diàn le | se quedó sin batería
+! 下次注意就行 | xià cì zhù yì jiù xíng | basta con tener cuidado la próxima vez
+! 以后不会了 | yǐ hòu bú huì le | no volverá a pasar
 ? 因为堵车，所以我迟到了。 | yīn wèi dǔ chē suǒ yǐ wǒ chí dào le | Como había atasco, llegué tarde.
 ? 我的手机没电了。 | wǒ de shǒu jī méi diàn le | Mi móvil se ha quedado sin batería.
 ? 下次注意就行。 | xià cì zhù yì jiù xíng | Basta con que tengas cuidado la próxima vez.
@@ -630,6 +779,10 @@ export default String.raw`
 > 1,4,5: Pasiva con 被: objeto + 被 (+ agente) + verbo + complemento: 自行车被偷了. Suele indicar algo desagradable.
 > 6: El agente es opcional: 被(人)拍下来了.
 > 2: «是在哪儿被偷的？» combina 被 con la estructura 是…的 para preguntar por las circunstancias.
+! 警察同志 | jǐng chá tóng zhì | agente (tratamiento)
+! 被偷了 | bèi tōu le | me lo han robado
+! 门口 | mén kǒu | la entrada
+! 我们会尽力的 | wǒ men huì jìn lì de | haremos todo lo posible
 ? 我的钱包被偷了。 | wǒ de qián bāo bèi tōu le | Me han robado la cartera.
 ? 蛋糕被弟弟吃了。 | dàn gāo bèi dì di chī le | Mi hermano se ha comido la tarta.
 ? 窗户被风吹开了。 | chuāng hu bèi fēng chuī kāi le | El viento abrió la ventana.
@@ -647,6 +800,9 @@ export default String.raw`
 > 2: Fíjate en el contraste: 大风把树刮倒了 (el viento derribó los árboles) / 汽车被砸坏了 (los coches quedaron destrozados).
 > 4,6: En las noticias, la pasiva con 被 es frecuente: 被送到医院, 被关闭了.
 > 3: «有没有…？» = ¿hay o no hay…? Pregunta afirmativo-negativa.
+! 从现场发回的报道 | cóng xiàn chǎng fā huí de bào dào | el informe desde el lugar de los hechos
+! 受了轻伤 | shòu le qīng shāng | sufrieron heridas leves
+! 继续关注 | jì xù guān zhù | seguiremos informando
 ? 很多树被刮倒了。 | hěn duō shù bèi guā dǎo le | Muchos árboles fueron derribados.
 ? 伤者被送到医院。 | shāng zhě bèi sòng dào yī yuàn | Los heridos fueron trasladados al hospital.
 ? 道路被关闭了。 | dào lù bèi guān bì le | La carretera está cortada.
@@ -664,6 +820,9 @@ export default String.raw`
 > 2,4,6: Complementos direccionales compuestos: verbo + 出/进/回/过 + 来/去: 跑出去 (salir corriendo, alejándose), 走出来 (salir, hacia aquí).
 > 4: Con un lugar, este va entre las dos partes: 跑进公园里去.
 > 5: «一…就…» = en cuanto…: 一闻就会跑回来.
+! 刚才还在这儿 | gāng cái hái zài zhèr | hace un momento estaba aquí
+! 跑出去了 | pǎo chū qù le | se ha escapado
+! 一闻就会跑回来 | yì wén jiù huì pǎo huí lái | en cuanto lo huela volverá corriendo
 ? 他跑出去了。 | tā pǎo chū qù le | Ha salido corriendo.
 ? 请把书拿过来。 | qǐng bǎ shū ná guò lái | Por favor, trae el libro.
 ? 她走进教室来了。 | tā zǒu jìn jiào shì lái le | Ha entrado en el aula.
@@ -681,6 +840,10 @@ export default String.raw`
 > 1,3,6: 上去 (subir, alejándose), 下来 (bajar, hacia aquí): 搬上楼去, 走上去, 下来拿.
 > 4: «拿得起来» = poder levantar; anticipa la lección de los complementos potenciales.
 > 6: «先…再…» = primero…, luego…
+! 好吗 | hǎo ma | ¿vale?
+! 没问题 | méi wèn tí | no hay problema
+! 电梯坏了 | diàn tī huài le | el ascensor está roto
+! 太谢谢你了 | tài xiè xie nǐ le | ¡muchísimas gracias!
 ? 我们走上去吧。 | wǒ men zǒu shàng qù ba | Subamos andando.
 ? 把箱子搬下来。 | bǎ xiāng zi bān xià lái | Baja la caja.
 ? 你拿得起来吗？ | nǐ ná de qǐ lái ma | ¿Puedes levantarlo?
@@ -698,6 +861,10 @@ export default String.raw`
 > 1,2,3: Complemento potencial: verbo + 得 / 不 + resultado: 听得懂 (poder entender), 听不懂 (no poder entender).
 > 4: 看不清楚 = no poder ver con claridad.
 > 6,7: 坐得住 (aguantar sentado), 看得下去 (poder seguir viendo).
+! 一句也听不懂 | yí jù yě tīng bu dǒng | no entiendo ni una frase
+! 不一定 | bù yí dìng | no necesariamente
+! 看不清楚 | kàn bu qīng chu | no se ve bien
+! 希望如此 | xī wàng rú cǐ | ¡ojalá!
 ? 我听不懂。 | wǒ tīng bu dǒng | No lo entiendo.
 ? 你看得清楚吗？ | nǐ kàn de qīng chu ma | ¿Lo ves con claridad?
 ? 这么多菜，我吃不完。 | zhè me duō cài wǒ chī bu wán | Tantos platos, no puedo acabármelos.
@@ -715,6 +882,12 @@ export default String.raw`
 > 1,2: 来得及 (llegar a tiempo) / 来不及 (no dar tiempo).
 > 3,4,5: 打不到 (no conseguir coger), 找不到 (no encontrar), 记不住 (no poder recordar).
 > 7,8: 赶得上 / 赶不上 = llegar / no llegar a tiempo (a un tren, una función…).
+! 快点儿 | kuài diǎnr diàn | ¡date prisa!
+! 别急 | bié jí | tranquilo
+! 下班时间 | xià bān shí jiān | hora de salida del trabajo
+! 脑子转不过来了 | nǎo zi zhuàn bu guò lái le | la cabeza no me da para más
+! 好了好了 | hǎo le hǎo le | vale, vale
+! 赶得上 | gǎn de shàng | llegar a tiempo
 ? 来不及了！ | lái bu jí le | ¡No da tiempo!
 ? 我找不到钥匙。 | wǒ zhǎo bu dào yào shi | No encuentro las llaves.
 ? 我们还赶得上。 | wǒ men hái gǎn de shàng | Todavía llegamos a tiempo.
@@ -732,6 +905,9 @@ export default String.raw`
 > 1,2,3,4,5,6: «是…的» destaca las circunstancias (cuándo, cómo, con quién, dónde) de una acción pasada ya conocida: 我是去年九月来的.
 > 4: En negativo: 不是…的. A menudo se omite 是 en la afirmativa, pero nunca 的.
 > 8: «这辈子» = en toda mi vida.
+! 一个人来的 | yí gè rén lái de | vino solo
+! 一直坐到北京 | yì zhí zuò dào běi jīng | todo el trayecto hasta Pekín
+! 这辈子最难忘的 | zhè bèi zi zuì nán wàng de | lo más inolvidable de mi vida
 ? 我是坐飞机来的。 | wǒ shì zuò fēi jī lái de | Vine en avión.
 ? 你是在哪儿学的中文？ | nǐ shì zài nǎr xué de zhōng wén | ¿Dónde aprendiste chino?
 ? 我不是一个人来的。 | wǒ bú shì yí gè rén lái de | No vine solo.
@@ -749,6 +925,10 @@ export default String.raw`
 > 1,2: 是谁画的？ = ¿quién lo pintó? El 是…的 también destaca al autor.
 > 4: Los años se leen cifra a cifra: 一九五零年 = 1950.
 > 5,6: 是用…画的 destaca el instrumento.
+! 真漂亮 | zhēn piào liang | ¡qué bonito!
+! 很有名的画家 | hěn yǒu míng de huà jiā | un pintor muy famoso
+! 太厉害了 | tài lì hai le | ¡impresionante!
+! 只用了几笔 | zhǐ yòng le jǐ bǐ | con solo unas pinceladas
 ? 这是谁写的？ | zhè shì shéi xiě de | ¿Quién escribió esto?
 ? 是用毛笔画的。 | shì yòng máo bǐ huà de | Está pintado con pincel.
 ? 他是一九九零年出生的。 | tā shì yī jiǔ jiǔ líng nián chū shēng de | Nació en 1990.
@@ -766,6 +946,10 @@ export default String.raw`
 > 2,4: «如果…就…» = si…, (entonces)… La segunda parte lleva 就 delante del verbo.
 > 3,5: «只要…就…» = con tal de que, basta con que…
 > 6,7: «要是» es una variante coloquial de 如果. «怎么办？» = ¿qué hacemos?
+! 天气预报 | tiān qì yù bào | el pronóstico del tiempo
+! 晴天 | qíng tiān | día soleado
+! 怎么办 | zěn me bàn | ¿qué hacemos?
+! 就这么定了 | jiù zhè me dìng le | ¡decidido!
 ? 如果下雨，我们就不去。 | rú guǒ xià yǔ wǒ men jiù bú qù | Si llueve, no vamos.
 ? 只要你来，我就高兴。 | zhǐ yào nǐ lái wǒ jiù gāo xìng | Con tal de que vengas, estoy contento.
 ? 要是迟到了怎么办？ | yào shi chí dào le zěn me bàn | ¿Y si llegamos tarde?
@@ -783,6 +967,10 @@ export default String.raw`
 > 4: 如果…就…: 如果你睡够八个小时，就不会这么累了.
 > 6,8: 只要…就… para condiciones suficientes: 只要每天走半个小时.
 > 3: «五六个小时» = cinco o seis horas. Dos números seguidos expresan aproximación.
+! 最近总是觉得很累 | zuì jìn zǒng shì jué de hěn lèi | últimamente siempre me siento muy cansado
+! 玩手机 | wán shǒu jī | estar con el móvil
+! 有用吗 | yǒu yòng ma | ¿sirve de algo?
+! 感觉好很多 | gǎn jué hǎo hěn duō | te sentirás mucho mejor
 ? 如果你多休息，就会好。 | rú guǒ nǐ duō xiū xi jiù huì hǎo | Si descansas más, te pondrás bien.
 ? 只要多走路，就能更健康。 | zhǐ yào duō zǒu lù jiù néng gèng jiàn kāng | Basta con caminar más para estar más sano.
 ? 我睡了七八个小时。 | wǒ shuì le qī bā gè xiǎo shí | Dormí siete u ocho horas.
@@ -800,6 +988,10 @@ export default String.raw`
 > 1,8: «越来越» + adjetivo / verbo = cada vez más: 越来越好.
 > 4,6: «越A越B» = cuanto más A, más B: 越写越漂亮, 越学越有意思.
 > 2,6: «不但…而且…» = no solo…, sino también…
+! 越来越好 | yuè lái yuè hǎo | cada vez mejor
+! 跟中国朋友聊天 | gēn zhōng guó péng you liáo tiān | charlar con amigos chinos
+! 越学越有意思 | yuè xué yuè yǒu yì si | cuanto más aprendo, más interesante
+! 也许吧 | yě xǔ ba | quizá
 ? 天气越来越冷了。 | tiān qì yuè lái yuè lěng le | Hace cada vez más frío.
 ? 他越说越快。 | tā yuè shuō yuè kuài | Cuanto más habla, más rápido va.
 ? 她不但聪明，而且很努力。 | tā bú dàn cōng ming ér qiě hěn nǔ lì | No solo es lista, sino también muy trabajadora.
@@ -817,6 +1009,10 @@ export default String.raw`
 > 2,7: 不但…而且… para añadir información que refuerza.
 > 3,6: 越来越多 (cada vez más), 越辣越好吃 (cuanto más picante, más rico).
 > 6: «得» (děi) = tener que; «能吃辣» = aguantar el picante.
+! 价格也很合理 | jià gé yě hěn hé lǐ | el precio también es razonable
+! 你推荐什么菜 | nǐ tuī jiàn shén me cài | ¿qué plato recomiendas?
+! 越辣越好吃 | yuè là yuè hǎo chī | cuanto más picante, más rico
+! 特辣的 | tè là de | uno extra picante
 ? 人越来越多了。 | rén yuè lái yuè duō le | Cada vez hay más gente.
 ? 越辣越好吃。 | yuè là yuè hǎo chī | Cuanto más picante, más rico.
 ? 我不但会做饭，而且做得很好。 | wǒ bú dàn huì zuò fàn ér qiě zuò de hěn hǎo | No solo sé cocinar, sino que cocino muy bien.
@@ -835,6 +1031,10 @@ export default String.raw`
 > 1,3: «关于» (sobre, acerca de) y «对于» (en cuanto a, respecto a) introducen el tema en el registro escrito.
 > 2,4,7: Palabras formales: 根据 (según), 定于 (fijado para), 举行 (celebrar), 并 (y además), 以…形式 (en forma de).
 > 5,7: «由于» = debido a (más formal que 因为); «为了» = para, con el fin de; «一律» = sin excepción.
+! 根据您的要求 | gēn jù nín de yāo qiú | según su petición
+! 准时出席 | zhǔn shí chū xí | asistir puntualmente
+! 由于时间有限 | yóu yú shí jiān yǒu xiàn | debido al tiempo limitado
+! 明白 | míng bai | entendido
 ? 关于这个问题，我们明天讨论。 | guān yú zhè ge wèn tí wǒ men míng tiān tǎo lùn | Sobre este asunto, lo discutiremos mañana.
 ? 由于天气原因，航班取消了。 | yóu yú tiān qì yuán yīn háng bān qǔ xiāo le | Debido al tiempo, el vuelo se canceló.
 ? 会议定于周五举行。 | huì yì dìng yú zhōu wǔ jǔ xíng | La reunión se celebrará el viernes.
@@ -852,6 +1052,10 @@ export default String.raw`
 > 4,6: En el registro formal: 本人 (yo, el que suscribe), 贵 (su distinguido/a, para lo del otro), 本 / 我司 (nuestro, para lo propio).
 > 8: «此致敬礼» = atentamente. Fórmula de cierre fija de las cartas formales.
 > 2: «太口语了» = demasiado coloquial. 口语 (lengua hablada) se opone a 书面语 (lengua escrita).
+! 太口语了 | tài kǒu yǔ le | demasiado coloquial
+! 贵公司 | guì gōng sī | su empresa (formal)
+! 本公司 | běn gōng sī | nuestra empresa (formal)
+! 此致敬礼 | cǐ zhì jìng lǐ | atentamente (cierre formal de carta)
 ? 本人希望加入贵公司。 | běn rén xī wàng jiā rù guì gōng sī | Deseo incorporarme a su empresa.
 ? 这句话太口语了。 | zhè jù huà tài kǒu yǔ le | Esta frase es demasiado coloquial.
 ? 此致敬礼。 | cǐ zhì jìng lǐ | Atentamente.
@@ -869,6 +1073,10 @@ export default String.raw`
 > 2,7: «即使…也…» = aunque, incluso si… (hipótesis): 即使下雨，比赛也照常进行.
 > 4: «无论…都…» = sea como sea, independientemente de…; suele llevar una palabra interrogativa: 无论天气怎么样.
 > 6: «不管…都…» es la variante coloquial de 无论: 不管他们来不来.
+! 照常进行 | zhào cháng jìn xíng | se celebrará con normalidad
+! 很容易受伤 | hěn róng yì shòu shāng | es muy fácil lesionarse
+! 做好准备 | zuò hǎo zhǔn bèi | estar preparados
+! 这就对了 | zhè jiù duì le | ¡eso es!
 ? 即使很累，我也要完成。 | jí shǐ hěn lèi wǒ yě yào wán chéng | Aunque esté cansado, tengo que terminarlo.
 ? 无论多难，我都不放弃。 | wú lùn duō nán wǒ dōu bú fàng qì | Por difícil que sea, no me rindo.
 ? 不管你去不去，我都去。 | bù guǎn nǐ qù bu qù wǒ dōu qù | Vayas o no, yo voy.
@@ -886,6 +1094,9 @@ export default String.raw`
 > 2,6: «无论 / 不管 + 多 + adjetivo» = por muy… que: 无论多忙, 不管多远.
 > 3,4: 即使…也… también con «只» (solo): 即使只说一句.
 > 4: «吃饭了吗？» es un saludo cariñoso tradicional: muestra preocupación por el otro.
+! 吃饭了吗 | chī fàn le ma | ¿has comido? (saludo)
+! 那就好 | nà jiù hǎo | menos mal, me alegro
+! 家永远是家 | jiā yǒng yuǎn shì jiā | el hogar siempre es el hogar
 ? 无论多忙，我都会来。 | wú lùn duō máng wǒ dōu huì lái | Por muy ocupado que esté, vendré.
 ? 不管在哪儿，都要注意安全。 | bù guǎn zài nǎr dōu yào zhù yì ān quán | Estés donde estés, ten cuidado.
 ? 即使只有五分钟，也很重要。 | jí shǐ zhǐ yǒu wǔ fēn zhōng yě hěn zhòng yào | Aunque solo sean cinco minutos, es importante.
@@ -903,6 +1114,12 @@ export default String.raw`
 > 3: «一举两得» = matar dos pájaros de un tiro (literalmente «un acto, dos ganancias»). Los 成语 tienen cuatro caracteres y a menudo proceden de textos clásicos.
 > 4: «半途而废» = abandonar a medio camino.
 > 6,7: «精益求精» = perfeccionar lo ya bueno; «全力以赴» = darlo todo.
+! 说说看 | shuō shuo kàn | a ver, cuéntame
+! 一举两得 | yì jǔ liǎng dé | matar dos pájaros de un tiro
+! 半途而废 | bàn tú ér fèi | dejar a medias
+! 精益求精 | jīng yì qiú jīng | buscar siempre la excelencia
+! 全力以赴 | quán lì yǐ fù | darlo todo
+! 我对你有信心 | wǒ duì nǐ yǒu xìn xīn | confío en ti
 ? 这样做一举两得。 | zhè yàng zuò yì jǔ liǎng dé | Hacerlo así mata dos pájaros de un tiro.
 ? 做事不能半途而废。 | zuò shì bù néng bàn tú ér fèi | No se pueden dejar las cosas a medias.
 ? 我会全力以赴。 | wǒ huì quán lì yǐ fù | Lo daré todo.
@@ -920,6 +1137,9 @@ export default String.raw`
 > 1,8: «画蛇添足» = estropear algo por añadir lo innecesario. Muchos 成语 resumen una fábula.
 > 2: «谁…谁就…» = quien… (ese)…: 谁先画完谁就能喝酒.
 > 7: «反而» = al contrario, en cambio (resultado opuesto al esperado).
+! 画蛇添足 | huà shé tiān zú | pintar patas a la serpiente (estropear con lo superfluo)
+! 古代故事 | gǔ dài gù shi | una historia antigua
+! 反而不好 | fǎn ér bù hǎo | al contrario, sale peor
 ? 别画蛇添足。 | bié huà shé tiān zú | No añadas lo que sobra.
 ? 谁先到谁先吃。 | shéi xiān dào shéi xiān chī | El primero que llegue, come primero.
 ? 他没帮忙，反而添了麻烦。 | tā méi bāng máng fǎn ér tiān le má fan | No ayudó; al contrario, dio más problemas.
@@ -937,6 +1157,11 @@ export default String.raw`
 > 1,3: «难道…吗？» = ¿acaso…?, ¿es que…? Pregunta retórica que expresa sorpresa o reproche.
 > 4: «哪有…？» = ¿dónde hay…? = no hay, de ninguna manera.
 > 6: «何必…呢？» = ¿para qué…?, no hace falta. «我这不就去了嘛» = ¡si ya voy!
+! 难道你不知道 | dào nǐ bù zhī dào huì | ¿acaso no sabes…?
+! 跑客户 | pǎo kè hù | visitar clientes
+! 哪有时间 | nǎ yǒu shí jiān | ¿de dónde saco tiempo?
+! 算了 | suàn le | déjalo
+! 我这不就去了嘛 | wǒ zhè bú jiù qù le ma | ¡ya voy, ya voy!
 ? 难道你不知道吗？ | nán dào nǐ bù zhī dào ma | ¿Acaso no lo sabes?
 ? 何必这么着急呢？ | hé bì zhè me zháo jí ne | ¿Para qué tanta prisa?
 ? 我哪有时间？ | wǒ nǎ yǒu shí jiān | ¿De dónde voy a sacar tiempo?
@@ -954,6 +1179,11 @@ export default String.raw`
 > 2: «何必» + verbo = no hace falta…, ¿para qué…?
 > 3,4: 难道 y 哪有 en preguntas retóricas de queja.
 > 8: «远亲不如近邻» = más vale un vecino cerca que un pariente lejos. Refrán muy común.
+! 何必生这么大的气 | hé bì shēng zhè me dà de qì | ¿para qué enfadarse tanto?
+! 好好说 | hǎo hǎo shuō | hablarlo con calma
+! 这倒也是 | zhè dào yě shì | eso también es verdad
+! 想得周到 | xiǎng de zhōu dào | pensar en todo
+! 远亲不如近邻 | yuǎn qīn bù rú jìn lín | más vale vecino cerca que hermano lejos
 ? 何必生气呢？ | hé bì shēng qì ne | ¿Para qué enfadarse?
 ? 难道他听不懂吗？ | nán dào tā tīng bu dǒng ma | ¿Es que no lo entiende?
 ? 远亲不如近邻。 | yuǎn qīn bù rú jìn lín | Más vale vecino cerca que pariente lejos.
@@ -971,6 +1201,11 @@ export default String.raw`
 > 2,6: Gradación: 有点儿 (un poco, negativo), 挺…的 (bastante, coloquial), 相当 (bastante, considerablemente).
 > 2,4,7: Adverbios que matizan: 其实 (en realidad), 就是 (simplemente), 原来 (resulta que), 确实 (realmente).
 > 7,8: Partículas modales: 啊 (sorpresa), 吧 (busca acuerdo), 嘛 (evidencia).
+! 有点儿冷淡 | yǒu diǎnr lěng dàn qí | un poco frío
+! 挺好的 | hǎo de | bastante majo
+! 有点儿害羞 | yǒu diǎnr hài xiū nǐ | un poco tímido
+! 原来是他啊 | yuán lái shì tā a | ¡así que era él!
+! 人不可貌相 | rén bù kě mào xiàng | las apariencias engañan
 ? 其实他挺好的。 | qí shí tā tǐng hǎo de | En realidad es bastante majo.
 ? 原来是你啊！ | yuán lái shì nǐ a | ¡Así que eras tú!
 ? 人不可貌相。 | rén bù kě mào xiàng | Las apariencias engañan.
@@ -988,6 +1223,11 @@ export default String.raw`
 > 1,3,5: En la cortesía china, el anfitrión insiste varias veces en que el invitado coma más; rechazar al principio es lo normal.
 > 3,5: «嘛» suaviza una insistencia; «就» en «你就别客气了» añade calidez: ¡anda, no te cortes!
 > 6,7: «简直» = francamente, casi (intensificador); «…而已» = solo, nada más.
+! 别客气 | kè qi | ¡sírvete!, no te cortes
+! 吃不下了 | chī bu xià le | no puedo comer más
+! 特意给你做的 | tè yì gěi nǐ zuò de | lo hice especialmente para ti
+! 家常菜而已 | jiā cháng cài ér yǐ | solo es comida casera
+! 您太谦虚了 | nín tài qiān xū le | es usted demasiado modesta
 ? 我吃不下了。 | wǒ chī bu xià le | No puedo comer más.
 ? 这简直太好了！ | zhè jiǎn zhí tài hǎo le | ¡Esto es francamente estupendo!
 ? 小事而已。 | xiǎo shì ér yǐ | Solo es una pequeñez.
@@ -1005,6 +1245,11 @@ export default String.raw`
 > 2,4,8: Estructurar un argumento: 首先 (en primer lugar), 其次 (en segundo lugar), 总之 (en resumen).
 > 6: Conceder y contraargumentar: 的确如此 (así es), 然而 (sin embargo), 从长远来看 (a largo plazo).
 > 8: «不是…而是…» = no es…, sino…
+! 您怎么看 | nín zěn me kàn | ¿qué opina usted?
+! 正因为如此 | zhèng yīn wèi rú cǐ | precisamente por eso
+! 的确如此 | dí què rú cǐ | así es, en efecto
+! 从长远来看 | cóng cháng yuǎn lái kàn | a largo plazo
+! 总之 | zǒng zhī | en resumen
 ? 首先，我们要了解问题。 | shǒu xiān wǒ men yào liǎo jiě wèn tí | En primer lugar, debemos entender el problema.
 ? 然而，情况并不简单。 | rán ér qíng kuàng bìng bù jiǎn dān | Sin embargo, la situación no es nada sencilla.
 ? 这不是目的，而是手段。 | zhè bú shì mù dì ér shì shǒu duàn | No es un fin, sino un medio.
@@ -1022,6 +1267,11 @@ export default String.raw`
 > 2,3,4: «一方面…另一方面…» = por un lado…, por otro…
 > 5: «也就是说» = es decir; «各有利弊» = cada uno tiene ventajas e inconvenientes.
 > 6: «因此» = por eso, por lo tanto (más formal que 所以).
+! 一方面 | yì fāng miàn | por un lado
+! 另一方面 | lìng yì fāng miàn | por otro lado
+! 面对面交流 | miàn duì miàn jiāo liú | comunicarse cara a cara
+! 各有利弊 | gè yǒu lì bì | cada uno tiene sus pros y contras
+! 请您放心 | qǐng nín fàng xīn | puede estar tranquila
 ? 一方面很方便，另一方面很贵。 | yì fāng miàn hěn fāng biàn lìng yì fāng miàn hěn guì | Por un lado es práctico, por otro es caro.
 ? 也就是说，我们要改变。 | yě jiù shì shuō wǒ men yào gǎi biàn | Es decir, tenemos que cambiar.
 ? 两种方法各有利弊。 | liǎng zhǒng fāng fǎ gè yǒu lì bì | Los dos métodos tienen ventajas e inconvenientes.
@@ -1040,6 +1290,9 @@ export default String.raw`
 > 1,2: Citas de los clásicos (论语, las Analectas de Confucio) se usan aún hoy en discursos y textos cultos.
 > 4,6: Palabras funcionales del 文言 que siguen vivas: 之 (de; lo), 其 (su; ello), 乃 (ser; entonces), 焉 (partícula final).
 > 7,8: «总而言之» = en resumen: 之 retoma lo dicho antes.
+! 三人行，必有我师焉 | sān rén xíng bì yǒu wǒ shī yān | entre tres personas siempre hay una de la que aprender
+! 怎么理解 | zěn me lǐ jiě | ¿cómo se entiende?
+! 总而言之 | zǒng ér yán zhī | en resumidas cuentas
 ? 三人行，必有我师焉。 | sān rén xíng bì yǒu wǒ shī yān | Entre tres que caminan, siempre hay un maestro para mí.
 ? 总而言之，我们要努力。 | zǒng ér yán zhī wǒ men yào nǔ lì | En resumen, hay que esforzarse.
 ? 此乃人之常情。 | cǐ nǎi rén zhī cháng qíng | Esto es lo propio de la naturaleza humana.
@@ -1057,6 +1310,11 @@ export default String.raw`
 > 2,4: En discursos formales: 值此 (en esta ocasión), 谨 (respetuosamente), 远道而来 (venir de lejos).
 > 6: «预祝…圆满成功» = desear de antemano un éxito rotundo. Fórmula fija de cierre.
 > 8: «不亦乐乎» (¿no es una alegría?) es chino clásico de las Analectas: 亦 = también, 乎 = partícula interrogativa.
+! 远道而来 | yuǎn dào ér lái | venidos de lejos
+! 热烈欢迎 | rè liè huān yíng | calurosa bienvenida
+! 圆满成功 | yuán mǎn chéng gōng | pleno éxito
+! 很得体 | hěn dé tǐ | muy apropiado
+! 有朋自远方来，不亦乐乎 | yǒu péng zì yuǎn fāng lái bú yì lè hū | qué alegría recibir a amigos venidos de lejos
 ? 值此新年之际，祝大家快乐。 | zhí cǐ xīn nián zhī jì zhù dà jiā kuài lè | En esta ocasión de Año Nuevo, les deseo felicidad a todos.
 ? 预祝会议圆满成功。 | yù zhù huì yì yuán mǎn chéng gōng | Deseo de antemano un éxito rotundo a la conferencia.
 ? 有朋自远方来，不亦乐乎。 | yǒu péng zì yuǎn fāng lái bú yì lè hū | ¿No es una alegría que lleguen amigos de lejos?
@@ -1074,6 +1332,10 @@ export default String.raw`
 > 4,6: El estilo periodístico condensa: 市府 (ayuntamiento), 年内 (este año), 拟 (planear), 将 (ir a), 已 (ya).
 > 8: Nominalización: 推进公园建设 (impulsar la construcción) → 公园建设的推进 (el impulso de la construcción).
 > 2: «口语化» = coloquial; «简洁» = conciso.
+! 太长了 | tài cháng le | demasiado largo
+! 太口语化 | tài kǒu yǔ huà | demasiado coloquial
+! 那怎么改 | nà zěn me gǎi | ¿y cómo lo cambio?
+! 书面词 | shū miàn cí | palabras de registro escrito
 ? 市府拟新建公园。 | shì fǔ nǐ xīn jiàn gōng yuán | El ayuntamiento prevé construir parques.
 ? 会议将于明日举行。 | huì yì jiāng yú míng rì jǔ xíng | La reunión se celebrará mañana.
 ? 标题要简洁。 | biāo tí yào jiǎn jié | Los titulares deben ser concisos.
@@ -1091,6 +1353,10 @@ export default String.raw`
 > 2: «在…的推动下» = impulsado por… Estructura típica de los informes, con frases largas y sintagmas nominales.
 > 4,6: Nominalización: 房地产市场的调整, 就业压力的增加, 支持力度.
 > 6,8: Registro formal: 应 (= 应该), 并 (y además), 如无 (= 如果没有), 将 (= 会).
+! 总体来看 | zǒng tǐ lái kàn | en general
+! 就业压力 | jiù yè yā lì | presión sobre el empleo
+! 采取哪些措施 | cǎi qǔ nǎ xiē cuò shī | qué medidas tomar
+! 合理区间 | hé lǐ qū jiān | un rango razonable
 ? 在大家的帮助下，我们成功了。 | zài dà jiā de bāng zhù xià wǒ men chéng gōng le | Con la ayuda de todos, lo conseguimos.
 ? 应加大支持力度。 | yīng jiā dà zhī chí lì dù | Hay que reforzar el apoyo.
 ? 如无意外，明天出发。 | rú wú yì wài míng tiān chū fā | Salvo imprevistos, salimos mañana.
@@ -1108,6 +1374,12 @@ export default String.raw`
 > 2,4: Rechazo indirecto: 可能有点儿不太方便 (quizá me venga un poco mal) suena mucho más cortés que «不行». Decir «no» directamente se evita.
 > 4: Ofrecer una alternativa (要不这样…) es parte del rechazo cortés: se protege la «cara» (面子) del otro.
 > 6,8: 哪儿的话 (qué dices), 我尽量想办法 (haré lo posible) cierran la conversación sin cerrar la puerta.
+! 帮我加个班 | bāng wǒ jiā gè bān | hacer horas extra por mí
+! 有点儿不太方便 | yǒu diǎnr bú tài fāng biàn | me viene un poco mal
+! 要不这样 | bu zhè yàng wǒ | ¿y si hacemos esto?
+! 真不好意思麻烦你 | zhēn bù hǎo yì si má fan nǐ | siento mucho molestarte
+! 哪儿的话 | nǎr de huà tóng | ¡no hay de qué!
+! 我尽量想办法 | wǒ jǐn liàng xiǎng bàn fǎ | intentaré buscar una solución
 ? 可能有点儿不太方便。 | kě néng yǒu diǎnr bú tài fāng biàn | Quizá me venga un poco mal.
 ? 要不这样吧。 | yào bu zhè yàng ba | ¿Y si hacemos esto?
 ? 我尽量想办法。 | wǒ jǐn liàng xiǎng bàn fǎ | Haré lo posible.
@@ -1125,6 +1397,12 @@ export default String.raw`
 > 1,2: «话里有话» = hablar con segundas. La insinuación (暗示) es frecuente en temas delicados.
 > 3: «我没别的意思» = no lo digo con ninguna intención; suele indicar justo lo contrario.
 > 4,7: «过两年再说» (ya lo veremos) aplaza sin decir que no; «就会说好听的» = siempre dices lo que uno quiere oír.
+! 话里有话 | huà lǐ yǒu huà | lanzar una indirecta
+! 我没别的意思 | wǒ méi bié de yì si | no lo digo con segundas
+! 随便说说 | suí biàn shuō shuo | solo por decir
+! 抱孙子 | bào sūn zi | tener nietos
+! 就会说好听的 | jiù huì shuō hǎo tīng de | solo sabes decir cosas bonitas
+! 都是实话 | dōu shì shí huà | es la pura verdad
 ? 你这是话里有话吧？ | nǐ zhè shì huà lǐ yǒu huà ba | Lo dices con segundas, ¿no?
 ? 我没别的意思。 | wǒ méi bié de yì si | No lo digo con ninguna intención.
 ? 过两年再说吧。 | guò liǎng nián zài shuō ba | Ya lo veremos dentro de un par de años.
@@ -1142,6 +1420,11 @@ export default String.raw`
 > 1,2,4: El 歇后语 tiene dos partes: una imagen y su sentido; a menudo se dice solo la primera y el oyente completa el resto.
 > 4,5: Muchos se basan en 谐音 (homofonía): 照舅 / 照旧.
 > 8: 谚语 (refranes): 千里之行，始于足下. 之 y 于 son restos del chino clásico.
+! 外甥打灯笼——照旧 | wài sheng dǎ dēng long zhào jiù | como siempre (juego de palabras)
+! 歇后语 | xiē hòu yǔ | frase en dos partes con juego de palabras
+! 原来是谐音 | yuán lái shì xié yīn | ¡así que es un juego de homófonos!
+! 竹篮打水——一场空 | zhú lán dǎ shuǐ yì chǎng kōng | sacar agua con una cesta: todo en vano
+! 千里之行，始于足下 | qiān lǐ zhī xíng shǐ yú zú xià | un viaje de mil li empieza con un paso
 ? 竹篮打水一场空。 | zhú lán dǎ shuǐ yì chǎng kōng | Sacar agua con una cesta: todo en vano.
 ? 千里之行，始于足下。 | qiān lǐ zhī xíng shǐ yú zú xià | Un viaje de mil li empieza con un paso.
 ? 一切照旧。 | yí qiè zhào jiù | Todo sigue igual.
@@ -1159,6 +1442,10 @@ export default String.raw`
 > 2,4: «塞翁失马，焉知非福» = no hay mal que por bien no venga. 焉 (cómo) es una palabra interrogativa del chino clásico.
 > 7: «车到山前必有路» = todo problema tiene solución cuando llega el momento.
 > 1: «考上» = aprobar el examen de acceso y entrar; «第一志愿» = primera opción.
+! 心里特别难受 | xīn lǐ tè bié nán shòu | me siento fatal por dentro
+! 塞翁失马，焉知非福 | sài wēng shī mǎ yān zhī fēi fú | no hay mal que por bien no venga
+! 说不定 | shuō bu dìng | a lo mejor
+! 车到山前必有路 | chē dào shān qián bì yǒu lù | todo tiene solución
 ? 塞翁失马，焉知非福。 | sài wēng shī mǎ yān zhī fēi fú | No hay mal que por bien no venga.
 ? 车到山前必有路。 | chē dào shān qián bì yǒu lù | Todo tiene solución a su debido tiempo.
 ? 说不定这是好事。 | shuō bu dìng zhè shì hǎo shì | A lo mejor es algo bueno.
@@ -1176,6 +1463,10 @@ export default String.raw`
 > 1,3: 改变 (cambiar, neutro) / 改善 (mejorar, siempre positivo). Los 近义词 (sinónimos) rara vez son intercambiables.
 > 4,5: 发现 (descubrir algo que existía) / 发明 (inventar algo nuevo).
 > 7,8: Las 搭配 (colocaciones) deciden la palabra: 态度认真, 要求严格, 表情严肃.
+! 有什么区别吗 | yǒu shén me qū bié ma | ¿hay alguna diferencia?
+! 可好可坏 | kě hǎo kě huài | puede ser bueno o malo
+! 还有一处 | hái yǒu yí chù | hay otra cosa más
+! 自己的搭配 | zì jǐ de dā pèi | sus propias combinaciones
 ? 我们要改善环境。 | wǒ men yào gǎi shàn huán jìng | Tenemos que mejorar el medio ambiente.
 ? 他发明了一种新机器。 | tā fā míng le yì zhǒng xīn jī qì | Inventó una máquina nueva.
 ? 老师对学生要求很严格。 | lǎo shī duì xué shēng yāo qiú hěn yán gé | El profesor es muy exigente con los alumnos.
@@ -1193,6 +1484,10 @@ export default String.raw`
 > 2,4: 望 (mirar a lo lejos), 瞧 (mirar, coloquial). El registro y la imagen distinguen a los sinónimos.
 > 6,8: 盯 (mirar fijamente), 瞥 (echar un vistazo). «目不转睛» = sin apartar la vista.
 > 8: La precisión léxica es la clave del estilo en el nivel C2.
+! 你瞧瞧 | nǐ qiáo qiao | ¡mira esto!
+! 目不转睛 | mù bù zhuǎn jīng | sin apartar la vista
+! 看一眼 | kàn yì yǎn | echar un vistazo
+! 人物就活了 | rén wù jiù huó le | los personajes cobran vida
 ? 她望着远方。 | tā wàng zhe yuǎn fāng | Ella contempla la lejanía.
 ? 他盯着我看。 | tā dīng zhe wǒ kàn | Me mira fijamente.
 ? 我瞥了一眼手表。 | wǒ piē le yì yǎn shǒu biǎo | Eché un vistazo al reloj.
@@ -1210,6 +1505,12 @@ export default String.raw`
 > 2,4: Conceder y refutar: 固然…但是… (sin duda…, pero…), 不可否认 (es innegable), 问题在于 (la cuestión es).
 > 5,6: 退一步说 (aun concediendo), 恰恰相反 (justo al contrario).
 > 7,8: Concluir: 由此可见 (de ello se deduce), 关键在于 (la clave está en). 我方 / 对方 son fórmulas de los debates formales.
+! 对方辩友 | duì fāng biàn yǒu | el compañero de la parte contraria
+! 有一定道理 | yǒu yí dìng dào li | tiene cierta razón
+! 不可否认 | bù kě fǒu rèn | es innegable
+! 退一步说 | tuì yí bù shuō | aun concediendo eso
+! 恰恰相反 | qià qià xiāng fǎn | todo lo contrario
+! 由此可见 | yóu cǐ kě jiàn | de ello se deduce
 ? 这个观点固然有道理，但是不全面。 | zhè ge guān diǎn gù rán yǒu dào li dàn shì bù quán miàn | Este punto de vista tiene sin duda lógica, pero no es completo.
 ? 问题在于我们怎么做。 | wèn tí zài yú wǒ men zěn me zuò | La cuestión es cómo lo hacemos.
 ? 由此可见，教育很重要。 | yóu cǐ kě jiàn jiào yù hěn zhòng yào | De ello se deduce que la educación es muy importante.
@@ -1227,6 +1528,12 @@ export default String.raw`
 > 2: «话虽如此» = aun así, eso es cierto pero…; «一旦…就…» = en cuanto…, una vez que…
 > 5: «前车之鉴» = la lección de los errores ajenos (literalmente «el aviso del carro de delante»). «正因为…才…» = precisamente porque…
 > 8: «既然如此» = siendo así. Abre la puerta a la negociación.
+! 翻好几倍 | fān hǎo jǐ bèi | multiplicarse varias veces
+! 话虽如此 | huà suī rú cǐ | dicho esto, aun así
+! 说得容易 | shuō de róng yì | es fácil decirlo
+! 前车之鉴 | qián chē zhī jiàn | escarmentar en cabeza ajena
+! 既然如此 | jì rán rú cǐ | siendo así
+! 慢慢谈 | màn man tán | hablarlo con calma
 ? 话虽如此，我还是担心。 | huà suī rú cǐ wǒ hái shì dān xīn | Aun así, sigo preocupado.
 ? 一旦开始，就不能停。 | yí dàn kāi shǐ jiù bù néng tíng | Una vez que empiece, no se puede parar.
 ? 既然如此，我们就同意吧。 | jì rán rú cǐ wǒ men jiù tóng yì ba | Siendo así, aceptemos.

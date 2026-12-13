@@ -2756,4 +2756,627 @@ Mechanic: No worries. We'll give you a ring when it's ready. | Sin problema. La 
 ? I need to get my car serviced. | Necesito que me revisen el coche.
 ? It cost an arm and a leg. | Costó un ojo de la cara.
 ? I'll give you a ring. | Te llamo.
+
+#! ───────────── C1 ─────────────
+## C1-1 · The surprise promotion · trabajo
+@ Director=f Marcus=m
+Director: Marcus, not once in ten years have you missed a deadline. That's why we're offering you the role of head of department. | Marcus, ni una sola vez en diez años has incumplido un plazo. Por eso le ofrecemos el puesto de jefe de departamento.
+Marcus: I'm lost for words. Little did I expect this when I came in this morning. | Me he quedado sin palabras. Poco me imaginaba esto cuando he llegado esta mañana.
+Director: Not only have you delivered results, but you've also earned the team's respect. | No solo ha dado resultados, sino que además se ha ganado el respeto del equipo.
+Marcus: That means a lot. Is there a catch, though? | Eso significa mucho. ¿Pero hay alguna trampa?
+Director: Only that you'd be managing your former boss, Gary. | Solo que tendría que dirigir a su antiguo jefe, Gary.
+Marcus: Ah. Awkward. Under no circumstances do I want to step on his toes. | Ah. Incómodo. Bajo ningún concepto quiero pisarle los pies.
+Director: He's retiring in March. Should any tension arise, come straight to me. | Se jubila en marzo. Si surgiera alguna tensión, venga directamente a mí.
+Marcus: Then I'd be honoured to accept. | Entonces será un honor aceptar.
+> 1,2,3: Inversión tras expresiones negativas al inicio: Not once have you…, Little did I expect…, Not only have you…
+> 6,7: «Under no circumstances do I…»; «Should any tension arise» = if any tension arises (condicional formal invertido).
+> 2,6: «Lost for words» = sin palabras. «Step on someone's toes» = pisar los pies a alguien, invadir su terreno.
+! missed a deadline | incumplido un plazo
+! I'm lost for words | Me he quedado sin palabras
+! earned the team's respect | ganado el respeto del equipo
+! That means a lot | Eso significa mucho
+! Awkward | Incómodo
+! step on his toes | pisarle los pies
+! I'd be honoured | Será un honor
+? Never have I been so surprised. | Nunca me había sorprendido tanto.
+? Not only did she win, but she also broke the record. | No solo ganó, sino que además batió el récord.
+? I'm lost for words. | Me he quedado sin palabras.
+
+## C1-1 · A disastrous holiday · viaje
+@ Rosie=f Nathan=m
+Rosie: How was Crete? Was it as idyllic as the brochure promised? | ¿Qué tal Creta? ¿Fue tan idílico como prometía el folleto?
+Nathan: Far from it. No sooner had we landed than our luggage went missing. | Ni de lejos. Nada más aterrizar, nos perdieron el equipaje.
+Rosie: Oh no! Did you get it back? | ¡Oh, no! ¿Lo recuperasteis?
+Nathan: Eventually. Only after three days of wearing the same clothes did it turn up. | Al final. Solo apareció después de tres días con la misma ropa.
+Rosie: And the hotel? | ¿Y el hotel?
+Nathan: Seldom have I seen such a dump. There was a building site next door. | Pocas veces he visto un antro así. Había una obra al lado.
+Rosie: You must have been fuming. | Debíais de estar echando humo.
+Nathan: We were, but at least the food was out of this world. So it wasn't a total write-off. | Sí, pero al menos la comida era de otro mundo. Así que no fue un desastre total.
+> 2,4: «No sooner… than» y «Only after…» llevan inversión: No sooner had we landed than…; Only after three days did it turn up.
+> 6: «Seldom have I seen» = pocas veces he visto (registro enfático).
+> 6,7,8: «A dump» (fam.) = un antro. «Fuming» = echando humo. «Out of this world» = de otro mundo. «A write-off» = una pérdida total.
+! Far from it | Ni de lejos
+! went missing | se perdió
+! such a dump | un antro así (fam.)
+! a building site | una obra
+! You must have been fuming | Debíais de estar echando humo
+! out of this world | de otro mundo
+! a total write-off | un desastre total
+? No sooner had I arrived than it started raining. | Nada más llegar, empezó a llover.
+? The food was out of this world. | La comida era de otro mundo.
+? Far from it! | ¡Ni de lejos!
+
+## C1-2 · What really matters · salud
+@ Therapist=f Client=m
+Therapist: What's been bothering you lately? | ¿Qué le ha estado preocupando últimamente?
+Client: It's my job that's getting to me. Or rather, it's my boss. | Es mi trabajo lo que me está afectando. O más bien, mi jefe.
+Therapist: What is it about him that upsets you? | ¿Qué tiene él que le molesta?
+Client: What drives me up the wall is that he never listens. He just talks over everyone. | Lo que me saca de quicio es que nunca escucha. Interrumpe a todo el mundo.
+Therapist: And how do you respond? | ¿Y cómo reacciona usted?
+Client: I bottle it up. All I do is nod and smile, and then I go home and stew on it. | Me lo guardo. Lo único que hago es asentir y sonreír, y luego me voy a casa a darle vueltas.
+Therapist: What you need, perhaps, is a way to speak up without losing your cool. | Lo que necesita, quizá, es una forma de hacerse oír sin perder la calma.
+Client: That's easier said than done. | Eso es más fácil decirlo que hacerlo.
+Therapist: It is. But it's precisely what we're going to work on. | Lo es. Pero es precisamente en lo que vamos a trabajar.
+> 2,9: Oraciones escindidas con «it»: It's my job that's getting to me; it's precisely what…
+> 4,6,7: Oraciones escindidas con «what» y «all»: What drives me up the wall is…; All I do is…; What you need is…
+> 4,6,7,8: «Drive someone up the wall» = sacar de quicio. «Bottle up» = guardarse las emociones. «Lose your cool» = perder los nervios. «Easier said than done» = es más fácil decirlo que hacerlo.
+! What's been bothering you | Qué le ha estado preocupando
+! getting to me | me está afectando
+! Or rather | O más bien
+! What drives me up the wall | Lo que me saca de quicio
+! talks over everyone | interrumpe a todo el mundo
+! I bottle it up | Me lo guardo
+! stew on it | darle vueltas
+! losing your cool | perder la calma
+! easier said than done | más fácil decirlo que hacerlo
+? What annoys me is the noise. | Lo que me molesta es el ruido.
+? It drives me up the wall. | Me saca de quicio.
+? That's easier said than done. | Es más fácil decirlo que hacerlo.
+
+## C1-2 · The award speech · cultura
+@ Presenter=m Director=f
+Presenter: And the award for best documentary goes to… Elena Ruiz! | Y el premio al mejor documental es para… ¡Elena Ruiz!
+Director: Wow. I genuinely didn't see this coming. | Vaya. De verdad que no me lo esperaba.
+Presenter: The floor is yours. | Tiene la palabra.
+Director: It was my grandmother who first put a camera in my hands. This is for her. | Fue mi abuela quien me puso por primera vez una cámara en las manos. Esto es para ella.
+Director: What I learned from her was to listen before you film. | Lo que aprendí de ella fue a escuchar antes de grabar.
+Director: The people who made this film possible are the fishermen of Galicia. It's their story, not mine. | Las personas que hicieron posible esta película son los pescadores de Galicia. Es su historia, no la mía.
+Director: The reason I kept going, through four years and no budget, was their courage. | La razón por la que seguí adelante, durante cuatro años y sin presupuesto, fue su valentía.
+Presenter: Ladies and gentlemen, a well-deserved win! | ¡Señoras y señores, un premio muy merecido!
+> 4,6: «It was… who…» y «It's their story» enfatizan quién; el foco va detrás de «it was».
+> 5,7: «What I learned was…», «The reason (why) I kept going was…»: estructuras pseudoescindidas.
+> 2,3,8: «I didn't see this coming» = no me lo esperaba. «The floor is yours» = tiene la palabra. «Well-deserved» = muy merecido.
+! goes to | es para
+! I genuinely didn't see this coming | De verdad que no me lo esperaba
+! The floor is yours | Tiene la palabra
+! This is for her | Esto es para ella
+! made this film possible | hicieron posible esta película
+! I kept going | seguí adelante
+! Ladies and gentlemen | Señoras y señores
+! a well-deserved win | un premio muy merecido
+? It was my teacher who inspired me. | Fue mi profesor quien me inspiró.
+? I didn't see that coming! | ¡No me lo esperaba!
+? The floor is yours. | Tiene la palabra.
+
+## C1-3 · The career change · trabajo
+@ Mentor=f Josh=m
+Josh: If I hadn't gone into law, I'd probably be a chef now. | Si no me hubiera metido en derecho, ahora probablemente sería chef.
+Mentor: And would you be happier? | ¿Y sería más feliz?
+Josh: Hard to say. If I were braver, I'd have quit years ago. | Difícil de decir. Si fuera más valiente, lo habría dejado hace años.
+Mentor: It's not too late. Plenty of people switch careers in their thirties. | No es demasiado tarde. Mucha gente cambia de profesión a los treinta y tantos.
+Josh: I know, but I've got a mortgage. If I hadn't bought that flat, I'd have more room to manoeuvre. | Lo sé, pero tengo una hipoteca. Si no me hubiera comprado ese piso, tendría más margen de maniobra.
+Mentor: What about doing a course on the side first? Testing the waters. | ¿Y si primero hicieras un curso por tu cuenta? Para tantear el terreno.
+Josh: That's not a bad shout. I'd keep my salary and see if I've really got what it takes. | No es mala idea. Mantendría mi sueldo y vería si de verdad tengo lo que hace falta.
+Mentor: Exactly. No need to burn your bridges just yet. | Exacto. No hace falta quemar las naves todavía.
+> 1,5: Condicional mixto: pasado irreal → presente: If I hadn't gone into law, I'd be a chef now.
+> 3: Condicional mixto inverso: rasgo presente → pasado: If I were braver, I'd have quit years ago.
+> 6,7,8: «Test the waters» = tantear el terreno. «Not a bad shout» (GB) = no es mala idea. «Have what it takes» = tener lo que hace falta. «Burn your bridges» = quemar las naves.
+! Hard to say | Difícil de decir
+! switch careers | cambiar de profesión
+! room to manoeuvre | margen de maniobra
+! on the side | por su cuenta, aparte
+! Testing the waters | Tantear el terreno
+! That's not a bad shout | No es mala idea (GB, fam.)
+! got what it takes | tengo lo que hace falta
+! burn your bridges | quemar las naves
+? If I had studied medicine, I'd be a doctor now. | Si hubiera estudiado medicina, ahora sería médico.
+? Let's test the waters first. | Tanteemos el terreno primero.
+? Don't burn your bridges. | No quemes las naves.
+
+## C1-3 · The missed connection · viaje
+@ Clare=f Gareth=m
+Clare: If we'd caught the earlier train, we'd be in Paris by now, sipping wine. | Si hubiéramos cogido el tren anterior, ya estaríamos en París tomando vino.
+Gareth: And if you weren't so obsessed with schedules, you wouldn't have noticed! | ¡Y si no estuvieras tan obsesionada con los horarios, ni te habrías dado cuenta!
+Clare: Very funny. Now we're stranded in Lille for the night. | Muy gracioso. Ahora estamos tirados en Lille por la noche.
+Gareth: Look on the bright side. If we hadn't missed it, we'd never have discovered this place. | Mira el lado bueno. Si no lo hubiéramos perdido, nunca habríamos descubierto este sitio.
+Clare: True. And if I weren't starving, I'd be more annoyed. | Cierto. Y si no estuviera muerta de hambre, estaría más enfadada.
+Gareth: There's a bistro across the road that looks the business. | Hay un bistró al otro lado de la calle que tiene una pinta estupenda.
+Clare: Fine. But you're paying, mister. | Vale. Pero pagas tú, señorito.
+Gareth: It's a deal. Every cloud has a silver lining! | Trato hecho. ¡No hay mal que por bien no venga!
+> 1,4: Condicional mixto: If we'd caught the train, we'd be in Paris now.
+> 2,5: Condición presente con resultado pasado o presente: If you weren't so obsessed, you wouldn't have noticed.
+> 3,4,6,8: «Stranded» = tirado, sin poder seguir. «Look on the bright side» = mira el lado bueno. «Looks the business» (GB) = tiene muy buena pinta. «Every cloud has a silver lining» = no hay mal que por bien no venga.
+! sipping wine | tomando vino
+! obsessed with schedules | obsesionada con los horarios
+! stranded | tirados
+! Look on the bright side | Mira el lado bueno
+! starving | muerta de hambre
+! looks the business | tiene una pinta estupenda (GB)
+! you're paying | pagas tú
+! Every cloud has a silver lining | No hay mal que por bien no venga
+? If I'd left earlier, I'd be home now. | Si hubiera salido antes, ya estaría en casa.
+? Look on the bright side! | ¡Mira el lado bueno!
+? Every cloud has a silver lining. | No hay mal que por bien no venga.
+
+## C1-4 · The press release · negocios
+@ Spokesperson=f Journalist=m
+Journalist: Can you confirm the merger? | ¿Puede confirmar la fusión?
+Spokesperson: I can. Having reached an agreement late last night, both boards approved the deal this morning. | Puedo. Tras llegar a un acuerdo anoche, ambos consejos aprobaron la operación esta mañana.
+Journalist: Will there be job losses? | ¿Habrá despidos?
+Spokesperson: Founded on mutual trust, the new company intends to keep all current staff. | Fundada sobre la confianza mutua, la nueva empresa pretende mantener a toda la plantilla actual.
+Journalist: That's what they all say. Given the overlap, cuts seem inevitable. | Eso es lo que dicen todos. Dado el solapamiento, los recortes parecen inevitables.
+Spokesperson: Speaking off the record, some roles may change. But no one will be shown the door. | Extraoficialmente, algunos puestos pueden cambiar. Pero no se despedirá a nadie.
+Journalist: And the name? | ¿Y el nombre?
+Spokesperson: Still under wraps. Having said that, there'll be an announcement on Monday. | Todavía es secreto. Dicho esto, habrá un anuncio el lunes.
+> 2,4: Oraciones de participio: Having reached (anterioridad), Founded on (pasiva) condensan información.
+> 5,6,8: «Given», «speaking off the record», «having said that»: participios en expresiones fijas.
+> 6,8: «Off the record» = extraoficialmente. «Show someone the door» = despedir. «Under wraps» = en secreto.
+! confirm the merger | confirmar la fusión
+! job losses | despidos
+! That's what they all say | Eso es lo que dicen todos
+! off the record | extraoficialmente
+! shown the door | despedido
+! Still under wraps | Todavía es secreto
+! Having said that | Dicho esto
+? Having finished the report, she went home. | Tras terminar el informe, se fue a casa.
+? This is off the record. | Esto es extraoficial.
+? It's still under wraps. | Todavía es secreto.
+
+## C1-4 · The detective novel · libros
+@ Editor=m Novelist=f
+Editor: I love chapter one. « Woken by a scream, the inspector reached for his gun. » Gripping! | Me encanta el capítulo uno. «Despertado por un grito, el inspector cogió su pistola». ¡Apasionante!
+Novelist: Thanks. I wanted to throw the reader in at the deep end. | Gracias. Quería meter al lector de lleno desde el principio.
+Editor: It works. But chapter six drags a bit. | Funciona. Pero el capítulo seis se hace un poco pesado.
+Novelist: Really? « Having searched the house twice, he found nothing. » Too slow? | ¿En serio? «Tras registrar la casa dos veces, no encontró nada». ¿Demasiado lento?
+Editor: It's fine on its own, but there are three pages of it. Cut to the chase. | Está bien en sí, pero hay tres páginas así. Ve al grano.
+Novelist: Fair enough. And the twist at the end? Did you see it coming? | De acuerdo. ¿Y el giro final? ¿Lo viste venir?
+Editor: Not at all! Hidden in plain sight the whole time. It blew my mind. | ¡En absoluto! Escondido a la vista todo el tiempo. Me dejó alucinado.
+Novelist: Then my work here is done. | Entonces mi trabajo aquí ha terminado.
+> 1,4: Oraciones de participio en narrativa: Woken by a scream (pasiva), Having searched (anterioridad).
+> 7: «Hidden in plain sight» = escondido a la vista de todos.
+> 2,3,5,7: «Throw in at the deep end» = meter de lleno. «Drag» = hacerse pesado. «Cut to the chase» = ir al grano. «Blow someone's mind» = dejar alucinado.
+! Gripping! | ¡Apasionante!
+! in at the deep end | de lleno desde el principio
+! drags a bit | se hace un poco pesado
+! on its own | en sí
+! Cut to the chase | Ve al grano
+! the twist at the end | el giro final
+! in plain sight | a la vista
+! It blew my mind | Me dejó alucinado
+! my work here is done | mi trabajo aquí ha terminado
+? Cut to the chase! | ¡Ve al grano!
+? Having eaten, we went for a walk. | Después de comer, fuimos a pasear.
+? It blew my mind. | Me dejó alucinado.
+
+## C1-5 · The charity fundraiser · fiesta
+@ Organiser=f Volunteer=m
+Organiser: How much money have we raised so far? | ¿Cuánto dinero hemos recaudado hasta ahora?
+Volunteer: A fair amount, but not enough. Only a handful of the guests have donated. | Bastante, pero no lo suficiente. Solo un puñado de invitados ha donado.
+Organiser: Hmm. How many tickets have we sold for the raffle? | Mmm. ¿Cuántas papeletas hemos vendido para la rifa?
+Volunteer: Very few, I'm afraid. Most people have spent all their cash at the bar. | Muy pocas, me temo. La mayoría se ha gastado todo el efectivo en la barra.
+Organiser: Then we need to pull out all the stops. Is there any chance the band could do an auction? | Entonces tenemos que echar el resto. ¿Hay alguna posibilidad de que el grupo haga una subasta?
+Volunteer: The lead singer has offered a signed guitar. That should bring in a lot of money. | El cantante ha ofrecido una guitarra firmada. Eso debería traer mucho dinero.
+Organiser: Brilliant! Every little helps. | ¡Genial! Todo suma.
+Volunteer: Leave it with me. I'll get the ball rolling. | Déjalo en mis manos. Pongo esto en marcha.
+> 1,3: «How much» con incontables (money); «how many» con contables (tickets).
+> 2,4: «A fair amount», «a handful of», «very few», «most»: cuantificadores matizados.
+> 5,7,8: «Pull out all the stops» = echar el resto. «Every little helps» = todo suma. «Get the ball rolling» = poner algo en marcha.
+! raised so far | recaudado hasta ahora
+! A fair amount | Bastante
+! a handful of | un puñado de
+! I'm afraid | me temo
+! pull out all the stops | echar el resto
+! bring in a lot of money | traer mucho dinero
+! Every little helps | Todo suma
+! Leave it with me | Déjalo en mis manos
+! get the ball rolling | poner esto en marcha
+? Only a handful of people came. | Solo vino un puñado de personas.
+? Every little helps. | Todo suma.
+? Let's get the ball rolling. | Pongámonos en marcha.
+
+## C1-5 · The open-plan office · trabajo
+@ Employee=m HR_Manager=f
+Employee: Can I have a word? There's far too much noise in the open-plan area. | ¿Puedo hablar con usted? Hay demasiado ruido en la zona diáfana.
+HR_Manager: You're not the only one. Several people have raised it. | No es el único. Varias personas lo han comentado.
+Employee: There's hardly any space to take calls. I can barely hear myself think. | Apenas hay sitio para atender llamadas. Casi no puedo ni pensar.
+HR_Manager: We've got a little budget left. We could build a few phone booths. | Nos queda un poco de presupuesto. Podríamos construir algunas cabinas.
+Employee: A few would make a big difference. And what about the lack of natural light? | Unas cuantas supondrían una gran diferencia. ¿Y la falta de luz natural?
+HR_Manager: Each desk by the window is taken, I'm afraid. But we could add some plants. | Cada mesa junto a la ventana está ocupada, me temo. Pero podríamos poner plantas.
+Employee: Plants? Every bit counts, I suppose. | ¿Plantas? Supongo que todo cuenta.
+HR_Manager: Leave it with HR. We'll keep you in the loop. | Déjelo en manos de recursos humanos. Le mantendremos informado.
+> 1,3: «Far too much» con incontables (noise); «hardly any» = casi nada de.
+> 4,5: «A little» (un poco, positivo) frente a «little» (poco, negativo); «a few» frente a «few».
+> 1,3,8: «Have a word» = hablar un momento. «Can't hear myself think» = no poder ni pensar. «Keep someone in the loop» = mantener informado.
+! Can I have a word? | ¿Puedo hablar con usted?
+! far too much noise | demasiado ruido
+! You're not the only one | No es el único
+! I can barely hear myself think | Casi no puedo ni pensar
+! a big difference | una gran diferencia
+! Every bit counts | Todo cuenta
+! keep you in the loop | mantenerle informado
+? There's far too much traffic. | Hay demasiado tráfico.
+? Can I have a word? | ¿Podemos hablar un momento?
+? Keep me in the loop. | Mantenme informado.
+
+## C1-6 · The flatshare fallout · amistad
+@ Hayley=f Connor=m
+Hayley: I need to have it out with Jess. She's been running up the electricity bill. | Tengo que hablar claro con Jess. Está disparando la factura de la luz.
+Connor: How? | ¿Cómo?
+Hayley: She leaves her heater on all day. When I brought it up, she brushed me off. | Deja la estufa encendida todo el día. Cuando lo saqué a relucir, me ignoró.
+Connor: Classic Jess. She never owns up to anything. | Típico de Jess. Nunca reconoce nada.
+Hayley: I'm not going to put up with it any longer. We need to sort out a rota for the bills. | No pienso aguantarlo más. Tenemos que organizar un turno para las facturas.
+Connor: Good idea. But don't fly off the handle. She'll just clam up. | Buena idea. Pero no te pongas como una fiera. Se cerrará en banda.
+Hayley: I'll keep a lid on it. But if she doesn't come round, I'm moving out. | Me controlaré. Pero si no entra en razón, me mudo.
+Connor: Let's hope it doesn't come to that. | Esperemos que no llegue a eso.
+> 1,3,4: Phrasal verbs de conflicto: run up (acumular gastos), bring up (sacar un tema), brush off (ignorar), own up (reconocer).
+> 5,6,7: put up with (aguantar), fly off the handle (perder los estribos), clam up (cerrarse en banda), come round (entrar en razón).
+> 7,8: «Keep a lid on it» = controlarse. «Come to that» = llegar a ese punto.
+! running up the electricity bill | disparando la factura de la luz
+! brought it up | lo saqué a relucir
+! brushed me off | me ignoró
+! Classic Jess | Típico de Jess
+! owns up | reconoce
+! put up with it | aguantarlo
+! fly off the handle | ponerte como una fiera
+! clam up | cerrarse en banda
+! keep a lid on it | controlarme
+! come round | entrar en razón
+? I won't put up with it. | No lo voy a aguantar.
+? Don't fly off the handle! | ¡No te pongas como una fiera!
+? She finally came round. | Al final entró en razón.
+
+## C1-6 · The startup pitch · negocios
+@ Investor=f Founder=m
+Investor: You've got five minutes. Run me through your idea. | Tiene cinco minutos. Explíqueme su idea.
+Founder: We've come up with an app that cuts down food waste in restaurants. | Hemos ideado una aplicación que reduce el desperdicio de comida en los restaurantes.
+Investor: Plenty of people have tried that. Why would yours take off? | Mucha gente lo ha intentado. ¿Por qué iba a despegar la suya?
+Founder: Because we've teamed up with three supermarket chains. They're on board. | Porque nos hemos asociado con tres cadenas de supermercados. Están dentro.
+Investor: Interesting. And what are you looking for? | Interesante. ¿Y qué busca?
+Founder: Half a million to scale up. We've already drawn up a three-year plan. | Medio millón para crecer. Ya hemos elaborado un plan a tres años.
+Investor: I'll need to mull it over. Could you follow up with the figures? | Tendré que pensármelo. ¿Podría enviarme después las cifras?
+Founder: I'll send them over tonight. | Se las mando esta noche.
+Investor: Good. You've piqued my interest. | Bien. Ha despertado mi interés.
+> 1,2: Phrasal verbs de negocios: run through (explicar), come up with (idear), cut down (reducir).
+> 3,4,6: take off (despegar), team up (asociarse), scale up (crecer, ampliar).
+> 7,9: mull over (darle vueltas), follow up (hacer seguimiento). «Pique someone's interest» = despertar el interés.
+! Run me through | Explíqueme
+! come up with | ideado
+! cuts down | reduce
+! take off | despegar
+! teamed up with | nos hemos asociado con
+! They're on board | Están dentro
+! scale up | crecer
+! mull it over | pensármelo
+! follow up | hacer seguimiento
+! You've piqued my interest | Ha despertado mi interés
+? The idea really took off. | La idea despegó de verdad.
+? Let me mull it over. | Déjame pensármelo.
+? We've teamed up with a bank. | Nos hemos asociado con un banco.
+
+#! ───────────── C2 ─────────────
+## C2-1 · The board meeting · negocios
+@ Chair=f Shareholder=m
+Shareholder: I move that the board reconsider the bonus scheme before it is approved. | Propongo que el consejo reconsidere el plan de primas antes de aprobarlo.
+Chair: Noted. On what grounds? | Tomo nota. ¿Por qué motivos?
+Shareholder: Profits have fallen by twenty per cent. It is only right that executives share the pain. | Los beneficios han caído un veinte por ciento. Es de justicia que los directivos compartan el sacrificio.
+Chair: The committee recommends that bonuses be linked to long-term performance. | El comité recomienda que las primas se vinculen al rendimiento a largo plazo.
+Shareholder: Then I would insist that this be put to a vote today. | Entonces insistiría en que se sometiera a votación hoy.
+Chair: Very well. Were the motion to pass, the scheme would be suspended pending review. | Muy bien. Si la moción prosperase, el plan quedaría en suspenso hasta su revisión.
+Shareholder: That's all I ask. Far be it from me to cause trouble. | Es todo lo que pido. Nada más lejos de mi intención que causar problemas.
+Chair: Duly noted. All those in favour? | Debidamente anotado. ¿Votos a favor?
+> 1,4,5: Subjuntivo en inglés formal tras verbos de propuesta o exigencia: move that the board reconsider, recommends that bonuses be linked, insist that this be put.
+> 6: «Were the motion to pass» = if the motion passed (condicional invertido muy formal).
+> 3,7,8: «Share the pain» = compartir el sacrificio. «Far be it from me to…» = nada más lejos de mi intención que… «Duly noted» = debidamente anotado.
+! I move that | Propongo que
+! On what grounds? | ¿Por qué motivos?
+! It is only right that | Es de justicia que
+! share the pain | compartir el sacrificio
+! put to a vote | sometido a votación
+! pending review | hasta su revisión
+! That's all I ask | Es todo lo que pido
+! Far be it from me | Nada más lejos de mi intención
+! Duly noted | Debidamente anotado
+! All those in favour? | ¿Votos a favor?
+? It is essential that he be informed. | Es esencial que se le informe.
+? I insist that she come. | Insisto en que venga.
+? Far be it from me to complain. | Nada más lejos de mi intención que quejarme.
+
+## C2-1 · The doctor's orders · salud
+@ Consultant=f Patient=m
+Consultant: Your results are in. I'd strongly recommend that you cut down on salt and alcohol. | Tenemos sus resultados. Le recomendaría encarecidamente que redujera la sal y el alcohol.
+Patient: Is it serious? | ¿Es grave?
+Consultant: Not yet. But it's vital that your blood pressure be kept under control. | Todavía no. Pero es fundamental que su tensión se mantenga bajo control.
+Patient: My wife has been nagging me for years. She'll be insufferable now. | Mi mujer lleva años dándome la lata. Ahora se pondrá insoportable.
+Consultant: I'd suggest that she be your ally, not your enemy. | Le sugeriría que la considerase una aliada, no una enemiga.
+Patient: Fair point. Anything else? | Buena observación. ¿Algo más?
+Consultant: I'd ask that you come back in three months. If need be, we'll adjust the medication. | Le pediría que volviera en tres meses. Si fuera necesario, ajustaremos la medicación.
+Patient: So be it. Goodbye, bacon sandwiches. | Así sea. Adiós, bocadillos de beicon.
+Consultant: Everything in moderation. You don't have to go cold turkey. | Todo con moderación. No tiene que dejarlo de golpe.
+> 1,3,5,7: Subjuntivo formal tras recommend, vital, suggest, ask: that you cut, that it be kept, that she be.
+> 7,8: Expresiones fijas con subjuntivo: if need be (si fuera necesario), so be it (así sea).
+> 4,9: «Nag» = dar la lata. «Go cold turkey» = dejar algo de golpe.
+! Your results are in | Tenemos sus resultados
+! Is it serious? | ¿Es grave?
+! under control | bajo control
+! nagging me | dándome la lata
+! Fair point | Buena observación
+! If need be | Si fuera necesario
+! So be it | Así sea
+! Everything in moderation | Todo con moderación
+! go cold turkey | dejarlo de golpe
+? It's vital that he rest. | Es fundamental que descanse.
+? If need be, we'll call you. | Si fuera necesario, le llamaremos.
+? So be it. | Así sea.
+
+## C2-2 · The peer review · ciencia
+@ Reviewer=m Researcher=f
+Reviewer: Your paper is promising, though the conclusions are arguably a touch overstated. | Su artículo es prometedor, aunque podría decirse que las conclusiones son algo exageradas.
+Researcher: In what sense? | ¿En qué sentido?
+Reviewer: You claim the treatment works. The data would seem to suggest it may work, in some patients, under certain conditions. | Usted afirma que el tratamiento funciona. Los datos parecerían indicar que puede funcionar, en algunos pacientes, bajo ciertas condiciones.
+Researcher: That's a fair criticism. I suppose I got carried away. | Es una crítica justa. Supongo que me dejé llevar.
+Reviewer: It happens to the best of us. I'd also query the sample size. Forty is somewhat on the small side. | Nos pasa a los mejores. También cuestionaría el tamaño de la muestra. Cuarenta es algo escaso.
+Researcher: Admittedly. Would it help if I framed it as a pilot study? | Lo admito. ¿Ayudaría si lo planteara como un estudio piloto?
+Reviewer: That would go a long way towards addressing my concerns. | Eso ayudaría mucho a resolver mis reservas.
+Researcher: Then consider it done. | Entonces, dalo por hecho.
+> 1,3: Atenuación: arguably, a touch, would seem to suggest, may, in some patients.
+> 5,6: «Somewhat on the small side» = algo escaso; «admittedly» = es cierto, lo admito.
+> 4,5,7: «Get carried away» = dejarse llevar. «It happens to the best of us» = le pasa a cualquiera. «Go a long way towards» = contribuir mucho a.
+! a touch overstated | algo exageradas
+! In what sense? | ¿En qué sentido?
+! That's a fair criticism | Es una crítica justa
+! I got carried away | Me dejé llevar
+! It happens to the best of us | Nos pasa a los mejores
+! on the small side | algo escaso
+! go a long way towards | contribuir mucho a
+! consider it done | dalo por hecho
+? The results would seem to suggest a link. | Los resultados parecerían indicar una relación.
+? I got carried away. | Me dejé llevar.
+? Consider it done. | Dalo por hecho.
+
+## C2-2 · Breaking bad news gently · trabajo
+@ Manager=f Designer=m
+Manager: Have you got a minute? It's about the rebrand. | ¿Tienes un minuto? Es sobre el cambio de imagen.
+Designer: Uh-oh. That doesn't sound good. | Uy. Eso no suena bien.
+Manager: The client seems to feel that the logo isn't quite there yet. | Parece que el cliente considera que el logo todavía no termina de estar.
+Designer: Not quite there? They loved it last week! | ¿No termina de estar? ¡La semana pasada les encantaba!
+Manager: Perhaps « loved » was slightly optimistic. They found it a little on the bold side. | Quizá «encantaba» era algo optimista. Lo encontraron un poco atrevido.
+Designer: So, to put it bluntly, they hate it. | O sea, hablando claro, lo odian.
+Manager: I wouldn't put it quite like that. Let's say there's scope for a rethink. | Yo no lo diría exactamente así. Digamos que hay margen para replantearlo.
+Designer: Back to the drawing board, then. | Vuelta a empezar, entonces.
+Manager: I'm afraid so. But your second draft was spot-on. We'll start from there. | Me temo que sí. Pero tu segundo borrador era perfecto. Empezaremos por ahí.
+> 3,5: Atenuación cortés: seems to feel, not quite there, slightly optimistic, a little on the bold side.
+> 6,7: «To put it bluntly» = hablando claro; «I wouldn't put it quite like that» = yo no lo diría así.
+> 1,8: «Have you got a minute?» = ¿tienes un minuto? «Back to the drawing board» = vuelta a empezar.
+! Have you got a minute? | ¿Tienes un minuto?
+! That doesn't sound good | Eso no suena bien
+! isn't quite there yet | todavía no termina de estar
+! slightly optimistic | algo optimista
+! to put it bluntly | hablando claro
+! scope for a rethink | margen para replantearlo
+! Back to the drawing board | Vuelta a empezar
+! I'm afraid so | Me temo que sí
+? It isn't quite there yet. | Todavía no está del todo.
+? To put it bluntly, it's terrible. | Hablando claro, es horrible.
+? Back to the drawing board! | ¡Vuelta a empezar!
+
+## C2-3 · The policy briefing · medioambiente
+@ Minister=m Adviser=f
+Minister: Give me the headline. What does the report conclude? | Deme el titular. ¿Qué concluye el informe?
+Adviser: The overall finding is a significant deterioration in air quality across urban areas. | La conclusión general es un deterioro significativo de la calidad del aire en las zonas urbanas.
+Minister: And the cause? | ¿Y la causa?
+Adviser: The proliferation of diesel vehicles, coupled with a reduction in public transport provision. | La proliferación de vehículos diésel, unida a una reducción de la oferta de transporte público.
+Minister: What are the recommendations? | ¿Cuáles son las recomendaciones?
+Adviser: The introduction of low-emission zones and the expansion of the cycling network. | La introducción de zonas de bajas emisiones y la ampliación de la red ciclista.
+Minister: Fine, but in plain English, will it cost votes? | Bien, pero en cristiano, ¿nos costará votos?
+Adviser: In plain English: the short-term pain will be considerable. The long-term gain, more so. | En cristiano: el coste a corto plazo será considerable. El beneficio a largo plazo, más aún.
+Minister: Point taken. Draft me a statement. | Entendido. Redácteme un comunicado.
+> 2,4,6: Nominalización: deterioration, proliferation, reduction, introduction, expansion en lugar de verbos.
+> 7,8: «In plain English» = en lenguaje sencillo, en cristiano.
+> 1,9: «Give me the headline» = deme lo esencial. «Point taken» = entendido.
+! Give me the headline | Deme el titular
+! The overall finding | La conclusión general
+! coupled with | unida a
+! low-emission zones | zonas de bajas emisiones
+! in plain English | en cristiano
+! the short-term pain | el coste a corto plazo
+! Point taken | Entendido
+? In plain English, please. | En cristiano, por favor.
+? Point taken. | Entendido.
+? The reduction in traffic was significant. | La reducción del tráfico fue significativa.
+
+## C2-3 · The grant application · escuela
+@ Professor=f PhD_Student=m
+PhD_Student: My draft says: « We want to find out why kids drop out of school. » | Mi borrador dice: «Queremos averiguar por qué los niños dejan el colegio».
+Professor: The question is spot-on, but the phrasing is too chatty for a funding body. | La pregunta es muy acertada, pero la redacción es demasiado coloquial para un organismo financiador.
+PhD_Student: How about: « This project investigates the determinants of early school leaving »? | ¿Qué tal: «Este proyecto investiga los factores determinantes del abandono escolar temprano»?
+Professor: Much better. And the impact section? | Mucho mejor. ¿Y el apartado de impacto?
+PhD_Student: « The findings will inform the development of targeted interventions. » | «Los resultados servirán de base para el desarrollo de intervenciones específicas».
+Professor: Excellent. You're getting the hang of it. | Excelente. Le estás cogiendo el tranquillo.
+PhD_Student: It feels like I'm writing in a foreign language. | Siento que escribo en un idioma extranjero.
+Professor: In a sense, you are. Academic prose is its own dialect. But don't overdo it. | En cierto sentido, así es. La prosa académica es un dialecto propio. Pero no te pases.
+> 1,3: De verbo a sustantivo: drop out → early school leaving; find out why → investigate the determinants.
+> 5: «Inform the development of» = servir de base para el desarrollo de: típica colocación académica.
+> 2,6,8: «Chatty» = coloquial, charlatán. «Get the hang of it» = cogerle el tranquillo. «Overdo it» = pasarse.
+! drop out of school | dejan el colegio
+! too chatty | demasiado coloquial
+! a funding body | un organismo financiador
+! How about | Qué tal
+! targeted interventions | intervenciones específicas
+! You're getting the hang of it | Le estás cogiendo el tranquillo
+! In a sense | En cierto sentido
+! don't overdo it | no te pases
+? You're getting the hang of it. | Le estás cogiendo el tranquillo.
+? Don't overdo it. | No te pases.
+? Many students drop out in the first year. | Muchos estudiantes abandonan en el primer año.
+
+## C2-4 · Office politics · trabajo
+@ Gina=f Harvey=m
+Gina: Have you heard? Martin's been given the Tokyo account. | ¿Te has enterado? A Martin le han dado la cuenta de Tokio.
+Harvey: You're kidding. He's only been here five minutes! | Me tomas el pelo. ¡Si acaba de llegar!
+Gina: Word on the street is he's been buttering up the boss for months. | Se rumorea que lleva meses haciéndole la pelota al jefe.
+Harvey: Typical. Some people will do anything to get ahead. | Típico. Hay gente que hace lo que sea por medrar.
+Gina: To be honest, I'm not surprised. He's a dab hand at office politics. | Sinceramente, no me sorprende. Es un hacha en política de oficina.
+Harvey: Well, he's bitten off more than he can chew this time. Tokyo is a poisoned chalice. | Pues esta vez ha mordido más de lo que puede masticar. Tokio es un regalo envenenado.
+Gina: Ha! So we'll just sit back and watch the fireworks? | ¡Ja! ¿Así que nos sentamos a ver el espectáculo?
+Harvey: Pretty much. Pass the popcorn. | Más o menos. Pásame las palomitas.
+> 3,5: Modismos: «word on the street» (se rumorea), «butter up» (hacer la pelota), «a dab hand» (un hacha).
+> 6: «Bite off more than you can chew» = abarcar más de lo que se puede. «A poisoned chalice» = un regalo envenenado.
+> 2,7,8: «Only been here five minutes» = acaba de llegar (hipérbole). «Watch the fireworks» = ver el espectáculo (de la bronca).
+! You're kidding | Me tomas el pelo
+! only been here five minutes | acaba de llegar
+! Word on the street | Se rumorea
+! buttering up | haciéndole la pelota
+! get ahead | medrar
+! a dab hand | un hacha
+! bitten off more than he can chew | ha abarcado más de lo que puede
+! a poisoned chalice | un regalo envenenado
+! watch the fireworks | ver el espectáculo
+! Pass the popcorn | Pásame las palomitas
+? Word on the street is they're closing. | Se rumorea que van a cerrar.
+? She's a dab hand at cooking. | Es un hacha cocinando.
+? Don't bite off more than you can chew. | No abarques más de lo que puedes.
+
+## C2-4 · The family business · familia
+@ Father=m Daughter=f
+Father: I'm thinking of handing over the reins. You'd be taking over the family firm. | Estoy pensando en ceder las riendas. Tú te harías cargo de la empresa familiar.
+Daughter: Dad, that's a lot to take in. Are you sure? | Papá, es mucho que asimilar. ¿Estás seguro?
+Father: I've been at the helm for thirty years. It's time to call it a day. | Llevo treinta años al timón. Es hora de retirarme.
+Daughter: But Uncle Ray has always had his heart set on running it. | Pero el tío Ray siempre ha soñado con dirigirla.
+Father: Ray couldn't run a bath. Between you and me, he'd run it into the ground. | Ray no sabría ni llenar una bañera. Entre tú y yo, la hundiría.
+Daughter: He'll be livid. It'll open a can of worms. | Se pondrá furioso. Va a destapar la caja de los truenos.
+Father: Leave Ray to me. I'll break it to him gently. | Deja a Ray de mi cuenta. Se lo diré con tacto.
+Daughter: Then… I accept. But on one condition: you don't breathe down my neck. | Entonces… acepto. Pero con una condición: que no me estés encima.
+Father: Scout's honour. | Palabra de explorador.
+> 1,3: «Hand over the reins» = ceder las riendas. «At the helm» = al timón. «Call it a day» = dar algo por terminado, retirarse.
+> 4,5,6: «Set one's heart on» = desear mucho. «Run into the ground» = hundir (un negocio). «Open a can of worms» = destapar la caja de los truenos.
+> 7,8,9: «Break it to someone gently» = decírselo con tacto. «Breathe down someone's neck» = estar encima de alguien. «Scout's honour» = palabra de explorador.
+! handing over the reins | ceder las riendas
+! a lot to take in | mucho que asimilar
+! at the helm | al timón
+! call it a day | retirarme
+! had his heart set on | ha soñado con
+! Between you and me | Entre tú y yo
+! run it into the ground | la hundiría
+! open a can of worms | destapar la caja de los truenos
+! break it to him gently | se lo diré con tacto
+! breathe down my neck | me estés encima
+! Scout's honour | Palabra de explorador
+? Let's call it a day. | Dejémoslo por hoy.
+? That would open a can of worms. | Eso destaparía la caja de los truenos.
+? Don't breathe down my neck! | ¡No me estés encima!
+
+## C2-5 · The dinner party post-mortem · fiesta
+@ Sasha=f Neil=m
+Sasha: Did the Hendersons enjoy themselves, do you think? | ¿Crees que los Henderson se lo pasaron bien?
+Neil: He did. She didn't, I suspect. | Él sí. Ella no, sospecho.
+Sasha: Why not? I thought the risotto went down well. | ¿Por qué no? Me pareció que el risotto gustó.
+Neil: It did, mostly. But she'd hoped we'd ask about her promotion, and we didn't. | Sí, en general. Pero ella esperaba que le preguntáramos por su ascenso, y no lo hicimos.
+Sasha: Oh no. I meant to, but I forgot. | Oh, no. Tenía intención de hacerlo, pero se me olvidó.
+Neil: So did I. Shall I send her a message? | Yo también. ¿Le mando un mensaje?
+Sasha: Please do. And invite them back next month, if you haven't already. | Sí, por favor. E invítalos otra vez el mes que viene, si no lo has hecho ya.
+Neil: I have, actually. She said she'd love to, provided I cook. | Lo he hecho, de hecho. Dijo que le encantaría, siempre que cocine yo.
+Sasha: Charming! | ¡Qué encantadora!
+> 2,4,6: Elipsis con auxiliares: He did. She didn't. It did. So did I. Se omite el verbo ya conocido.
+> 5,7,8: «I meant to», «Please do», «I'd love to», «if you haven't already»: el «to» o el auxiliar sustituyen la frase completa.
+> 3,9: «Go down well» = tener buena acogida. «Charming!» suele ser irónico = ¡qué amable!
+! enjoy themselves | se lo pasaron bien
+! went down well | gustó
+! I meant to | Tenía intención
+! So did I | Yo también
+! Please do | Sí, por favor
+! if you haven't already | si no lo has hecho ya
+! Charming! | ¡Qué encantadora! (irónico)
+? The film went down well. | La película tuvo buena acogida.
+? I meant to call, but I forgot. | Tenía intención de llamar, pero se me olvidó.
+? She didn't, but I did. | Ella no, pero yo sí.
+
+## C2-5 · The negotiation · negocios
+@ Buyer=f Supplier=m
+Buyer: Can you lower the price by ten per cent? | ¿Puede bajar el precio un diez por ciento?
+Supplier: I could, if you committed to a two-year contract. | Podría, si se comprometiera a un contrato de dos años.
+Buyer: We might, if delivery times improved. | Podríamos, si mejoraran los plazos de entrega.
+Supplier: They will. We've opened a new warehouse, so delivery should take two days rather than five. | Mejorarán. Hemos abierto un almacén nuevo, así que la entrega debería tardar dos días en lugar de cinco.
+Buyer: Should it not, would you offer compensation? | Si no fuera así, ¿ofrecería una compensación?
+Supplier: We would. A five per cent rebate on any late order. | Sí. Un reembolso del cinco por ciento en cualquier pedido con retraso.
+Buyer: Then I think we have a deal, or the makings of one. | Entonces creo que tenemos un acuerdo, o al menos los mimbres de uno.
+Supplier: I'll have the paperwork drawn up. Let's shake on it. | Haré preparar los papeles. Cerremos el trato con un apretón de manos.
+> 2,3,6: Elipsis y sustitución: I could, We might, They will, We would; el verbo principal se sobreentiende.
+> 5: «Should it not» = if it doesn't (condicional formal con elipsis).
+> 7,8: «The makings of» = los elementos, los mimbres de. «Shake on it» = cerrar un trato con un apretón de manos.
+! lower the price | bajar el precio
+! delivery times | plazos de entrega
+! rather than | en lugar de
+! a five per cent rebate | un reembolso del cinco por ciento
+! we have a deal | tenemos un acuerdo
+! the makings of one | los mimbres de uno
+! the paperwork | los papeles
+! Let's shake on it | Cerremos el trato
+? I could, if you paid in advance. | Podría, si pagara por adelantado.
+? Let's shake on it. | Cerremos el trato.
+? We have a deal. | Tenemos un acuerdo.
+
+## C2-6 · The radio phone-in · debate
+@ Host=m Caller=f
+Host: Next caller, you're on the air. Should we scrap homework? | Siguiente oyente, está en antena. ¿Deberíamos suprimir los deberes?
+Caller: Absolutely. For one, children are exhausted. For another, it widens the gap between rich and poor. | Sin duda. Por un lado, los niños están agotados. Por otro, agranda la brecha entre ricos y pobres.
+Host: Go on. | Siga.
+Caller: Well, some kids have parents who can help. Others don't. That being the case, homework rewards privilege. | Pues algunos niños tienen padres que pueden ayudarles. Otros no. Siendo así, los deberes premian el privilegio.
+Host: Devil's advocate here: doesn't homework teach discipline? | Hago de abogado del diablo: ¿no enseñan disciplina los deberes?
+Caller: Up to a point. Then again, so do sports and music. | Hasta cierto punto. Pero, por otra parte, también lo hacen el deporte y la música.
+Host: Fair dos. So, in short, scrap it entirely? | Es justo. ¿Así que, en resumen, suprimirlos del todo?
+Caller: Not entirely. Reading, yes. Worksheets, no. That's the long and the short of it. | No del todo. Lectura, sí. Fichas, no. Eso es todo, en pocas palabras.
+Host: A nuanced view. Thanks for calling in! | Una opinión matizada. ¡Gracias por llamar!
+> 2,4: Marcadores: for one / for another (por un lado / por otro), that being the case (siendo así).
+> 5,6,7: «Devil's advocate here» = hago de abogado del diablo. «Up to a point» = hasta cierto punto. «Then again» = por otra parte.
+> 1,7,8: «You're on the air» = está en antena. «Fair dos» (GB, fam.) = es justo. «The long and the short of it» = en resumidas cuentas.
+! you're on the air | está en antena
+! Should we scrap homework? | ¿Deberíamos suprimir los deberes?
+! widens the gap | agranda la brecha
+! Go on | Siga
+! That being the case | Siendo así
+! Devil's advocate here | Hago de abogado del diablo
+! Up to a point | Hasta cierto punto
+! Then again | Por otra parte
+! Fair dos | Es justo (GB, fam.)
+! the long and the short of it | en resumidas cuentas
+! Thanks for calling in! | ¡Gracias por llamar!
+? Up to a point, you're right. | Hasta cierto punto, tienes razón.
+? Then again, it's expensive. | Por otra parte, es caro.
+? Go on, I'm listening. | Sigue, te escucho.
+
+## C2-6 · The four-day week · trabajo
+@ CEO=f Union_Rep=m
+Union_Rep: Our members would like to trial a four-day week. | Nuestros afiliados querrían probar la semana de cuatro días.
+CEO: I see where you're coming from. Even so, our clients expect five days of service. | Entiendo su punto de vista. Aun así, nuestros clientes esperan cinco días de servicio.
+Union_Rep: Granted, but staff could stagger their days off. That way, the office stays open. | De acuerdo, pero el personal podría escalonar sus días libres. Así, la oficina sigue abierta.
+CEO: In principle, I'm not against it. In practice, it could be a logistical nightmare. | En principio, no estoy en contra. En la práctica, podría ser una pesadilla logística.
+Union_Rep: Pilots elsewhere suggest productivity holds steady, if not improves. | Las pruebas en otros sitios indican que la productividad se mantiene, si es que no mejora.
+CEO: Be that as it may, I'd need guarantees. | Sea como fuere, necesitaría garantías.
+Union_Rep: A six-month trial, reviewed monthly. If it doesn't work, we revert. | Una prueba de seis meses, revisada cada mes. Si no funciona, volvemos atrás.
+CEO: All right. On that basis, let's give it a whirl. | De acuerdo. Sobre esa base, probemos.
+> 2,3: «I see where you're coming from» = entiendo su postura; «even so» = aun así; «that way» = así.
+> 4,5: «In principle / in practice» contrastan teoría y realidad; «if not» = si es que no.
+> 4,8: «A logistical nightmare» = una pesadilla logística. «Give it a whirl» = probarlo.
+! I see where you're coming from | Entiendo su punto de vista
+! stagger their days off | escalonar sus días libres
+! In principle | En principio
+! In practice | En la práctica
+! a logistical nightmare | una pesadilla logística
+! holds steady | se mantiene
+! we revert | volvemos atrás
+! On that basis | Sobre esa base
+! give it a whirl | probarlo
+? I see where you're coming from. | Entiendo tu punto de vista.
+? In principle, it's a good idea. | En principio, es buena idea.
+? Let's give it a whirl! | ¡Probémoslo!
 `;

@@ -2030,4 +2030,481 @@ B2-6.4:x8|ɡˈɪv ju ə rˈɪŋ
 B2-6.4:e1|aɪ nˈid tə ɡɛt maɪ kˈɑr sˈɜrvɪst
 B2-6.4:e2|ɪt kˈɔst ən ˈɑrm ænd ə lˈɛɡ
 B2-6.4:e3|aɪl ɡˈɪv ju ə rˈɪŋ
+C1-1.3:1|mˈɑrkəs | nˌɑt wˈʌns ɪn tˈɛn jˈɪrz hæv ju mˈɪst ə dˈɛdlaɪn | ðæts wˌaɪ wɪr ˈɔfərɪŋ ju ðə rˈoʊl ʌv hˈɛd ʌv dɪpˈɑrtmənt
+C1-1.3:2|aɪm lˈɔst fɔr wˈɜrdz | lˈɪɾəl dˈɪd aɪ ɛkspˈɛkt ðɪs wɛn aɪ kˈeɪm ɪn ðɪs mˈɔrnɪŋ
+C1-1.3:3|nˌɑt ˈoʊnli hæv ju dɪlˈɪvərd rɪzˈʌlts | bˌʌt juv ˈɔlsoʊ ˈɜrnd ðə tˈimz rɪspˈɛkt
+C1-1.3:4|ðæt mˈinz ə lˈɑt | ɪz ðɛr ə kˈætʃ | ðˈoʊ
+C1-1.3:5|ˈoʊnli ðæt jud bi mˈænɪdʒɪŋ jʊr fˈɔrmər bˈɔs | ɡˈæri
+C1-1.3:6|ˈɑ | ˈɔkwərd | ˌʌndər nˈoʊ sˈɜrkəmstˌænsɪz dˈu aɪ wˈɔnt tə stˈɛp ˌɔn hɪz tˈoʊz
+C1-1.3:7|hiz rɪtˈaɪərɪŋ ɪn mˈɑrtʃ | ʃˌʊd ˌɛni tˈɛnʃən ərˈaɪz | kˈʌm strˈeɪt tə mˌi
+C1-1.3:8|ðˈɛn aɪd bi ˈɑnərd tʊ əksˈɛpt
+C1-1.3:x1|mˈɪst ə dˈɛdlaɪn
+C1-1.3:x2|aɪm lˈɔst fɔr wˈɜrdz
+C1-1.3:x3|ˈɜrnd ðə tˈimz rɪspˈɛkt
+C1-1.3:x4|ðæt mˈinz ə lˈɑt
+C1-1.3:x5|ˈɔkwərd
+C1-1.3:x6|stˈɛp ˌɔn hɪz tˈoʊz
+C1-1.3:x7|aɪd bi ˈɑnərd
+C1-1.3:e1|nˈɛvər hæv aɪ bˌɪn sˌoʊ sərprˈaɪzd
+C1-1.3:e2|nˌɑt ˈoʊnli dˈɪd ʃi wˈɪn | bˌʌt ʃi ˈɔlsoʊ brˈoʊk ðə rˈɛkərd
+C1-1.3:e3|aɪm lˈɔst fɔr wˈɜrdz
+C1-1.4:1|hˌaʊ wʌz krˈit | wʌz ɪɾ æz aɪdˈɪlɪk æz ðə broʊʃˈʊr prˈɑmɪst
+C1-1.4:2|fˈɑr frʌm ɪt | nˈoʊ sˈunər hæd wi lˈændɪd ðən ˌaʊər lˈʌɡɪdʒ wɛnt mˈɪsɪŋ
+C1-1.4:3|ˈoʊ nˈoʊ | dˈɪd ju ɡɛt ɪt bˈæk
+C1-1.4:4|ɪvˈɛntʃuəli | ˈoʊnli ˈæftər θrˈi dˈeɪz ʌv wˈɛrɪŋ ðə sˈeɪm klˈoʊðz dˈɪd ɪt tˈɜrn ˈʌp
+C1-1.4:5|ænd ðə hoʊtˈɛl
+C1-1.4:6|sˈɛldəm hæv aɪ sˈin sˈʌtʃ ə dˈʌmp | ðɛrwˌʌz ə bˈɪldɪŋ sˈaɪt nˈɛkst dˈɔr
+C1-1.4:7|ju mˈʌstəv bˌɪn fjˈumɪŋ
+C1-1.4:8|wi wˈɜr | bˌʌt æt lˈist ðə fˈud wʌz ˌaʊɾəv ðɪs wˈɜrld | sˌoʊ ɪt wˈʌzn̩t ə tˈoʊɾəl rˈaɪtˈɔf
+C1-1.4:x1|fˈɑr frʌm ɪt
+C1-1.4:x2|wɛnt mˈɪsɪŋ
+C1-1.4:x3|sˈʌtʃ ə dˈʌmp
+C1-1.4:x4|ə bˈɪldɪŋ sˈaɪt
+C1-1.4:x5|ju mˈʌstəv bˌɪn fjˈumɪŋ
+C1-1.4:x6|ˌaʊɾəv ðɪs wˈɜrld
+C1-1.4:x7|ə tˈoʊɾəl rˈaɪtˈɔf
+C1-1.4:e1|nˈoʊ sˈunər hæd aɪ ərˈaɪvd ðən ɪt stˈɑrɾɪd rˈeɪnɪŋ
+C1-1.4:e2|ðə fˈud wʌz ˌaʊɾəv ðɪs wˈɜrld
+C1-1.4:e3|fˈɑr frʌm ɪt
+C1-2.3:1|wˌʌts bˌɪn bˈɑðərɪŋ ju lˈeɪtli
+C1-2.3:2|ɪts maɪ dʒˈɑb ðæts ɡˈɛɾɪŋ tə mˌi | ɔr rˈæðər | ɪts maɪ bˈɔs
+C1-2.3:3|wˌʌt ɪz ɪɾ əbˌaʊt hˌɪm ðæt ʌpsˈɛts ju
+C1-2.3:4|wˌʌt drˈaɪvz mˌi ˌʌp ðə wˈɔl ɪz ðæt hi nˈɛvər lˈɪsənz | hi dʒˈʌst tˈɔks ˌoʊvər ˈɛvrɪwˌʌn
+C1-2.3:5|ænd hˌaʊ dˈu ju rɪspˈɑnd
+C1-2.3:6|aɪ bˈɑɾəl ɪɾ ˈʌp | ˈɔl aɪ dˈu ɪz nˈɑd ænd smˈaɪl | ænd ðˈɛn aɪ ɡˌoʊ hˈoʊm ænd stˈu ˈɔn ɪt
+C1-2.3:7|wˌʌt ju nˈid | pərhˈæps | ɪz ə wˈeɪ tə spˈik ˌʌp wɪðˌaʊt lˈuzɪŋ jʊr kˈul
+C1-2.3:8|ðæts ˈiziər sˈɛd ðən dˈʌn
+C1-2.3:9|ɪɾ ˈɪz | bˌʌt ɪts prɪsˈaɪsli wʌt wɪr ɡˌoʊɪŋ tə wˈɜrk ˈɔn
+C1-2.3:x1|wˌʌts bˌɪn bˈɑðərɪŋ ju
+C1-2.3:x2|ɡˈɛɾɪŋ tə mˌi
+C1-2.3:x3|ɔr rˈæðər
+C1-2.3:x4|wˌʌt drˈaɪvz mˌi ˌʌp ðə wˈɔl
+C1-2.3:x5|tˈɔks ˌoʊvər ˈɛvrɪwˌʌn
+C1-2.3:x6|aɪ bˈɑɾəl ɪɾ ˈʌp
+C1-2.3:x7|stˈu ˈɔn ɪt
+C1-2.3:x8|lˈuzɪŋ jʊr kˈul
+C1-2.3:x9|ˈiziər sˈɛd ðən dˈʌn
+C1-2.3:e1|wˌʌt ənˈɔɪz mˌi ɪz ðə nˈɔɪz
+C1-2.3:e2|ɪt drˈaɪvz mˌi ˌʌp ðə wˈɔl
+C1-2.3:e3|ðæts ˈiziər sˈɛd ðən dˈʌn
+C1-2.4:1|ænd ðɪ əwˈɔrd fɔr bˈɛst dˌɑkjumˈɛntəri ɡˈoʊz tu | ɪlˈinər ruˈiz
+C1-2.4:2|wˈaʊ | aɪ dʒˈɛnjuɪnli dˈɪdnt sˈi ðɪs kˈʌmɪŋ
+C1-2.4:3|ðə flˈɔr ɪz jˈɔrz
+C1-2.4:4|ɪt wʌz maɪ ɡrˈændmʌðər hˌu fˈɜrst pˌʊt ə kˈæmrə ɪn maɪ hˈændz | ðɪs ɪz fɔr hˈɜr
+C1-2.4:5|wˌʌt aɪ lˈɜrnd frʌm hɜr wʌz tə lˈɪsən bɪfˌɔr ju fˈɪlm
+C1-2.4:6|ðə pˈipəl hˌu mˌeɪd ðɪs fˈɪlm pˈɑsɪbəl ɑr ðə fˈɪʃərmˌɛn ʌv ɡælˈɪʃə | ɪts ðɛr stˈɔri | nˌɑt mˈaɪn
+C1-2.4:7|ðə rˈizən aɪ kˈɛpt ɡˈoʊɪŋ | θru fˈɔr jˈɪrz ænd nˈoʊ bˈʌdʒɪt | wʌz ðɛr kˈɜrɪdʒ
+C1-2.4:8|lˈeɪdiz ænd dʒˈɛntəlmən | ə wˈɛldɪzˈɜrvd wˈɪn
+C1-2.4:x1|ɡˈoʊz tu
+C1-2.4:x2|aɪ dʒˈɛnjuɪnli dˈɪdnt sˈi ðɪs kˈʌmɪŋ
+C1-2.4:x3|ðə flˈɔr ɪz jˈɔrz
+C1-2.4:x4|ðɪs ɪz fɔr hˈɜr
+C1-2.4:x5|mˌeɪd ðɪs fˈɪlm pˈɑsɪbəl
+C1-2.4:x6|aɪ kˈɛpt ɡˈoʊɪŋ
+C1-2.4:x7|lˈeɪdiz ænd dʒˈɛntəlmən
+C1-2.4:x8|ə wˈɛldɪzˈɜrvd wˈɪn
+C1-2.4:e1|ɪt wʌz maɪ tˈitʃər hˌu ɪnspˈaɪərd mˌi
+C1-2.4:e2|aɪ dˈɪdnt sˈi ðæt kˈʌmɪŋ
+C1-2.4:e3|ðə flˈɔr ɪz jˈɔrz
+C1-3.3:1|ɪf aɪ hˈædənt ɡɔn ˌɪntʊ lˈɔ | aɪd prˈɑbəbli bi ə ʃˈɛf nˈaʊ
+C1-3.3:2|ænd wʊd ju bi hˈæpɪər
+C1-3.3:3|hˈɑrd tə sˈeɪ | ɪf aɪ wɜr brˈeɪvər | aɪd hæv kwˈɪt jˈɪrz əɡˈoʊ
+C1-3.3:4|ɪts nˌɑt tˈu lˈeɪt | plˈɛnti ʌv pˈipəl swˈɪtʃ kərˈɪrz ɪn ðɛr θˈɜrɾiz
+C1-3.3:5|aɪ nˈoʊ | bˌʌt aɪv ɡɑt ə mˈɔrɡɪdʒ | ɪf aɪ hˈædənt bˈɔt ðæt flˈæt | aɪd hæv mˈɔr rˈum tə mənˈuvər
+C1-3.3:6|wˌʌt əbˌaʊt dˌuɪŋ ə kˈɔrs ɔnðə sˈaɪd fˈɜrst | tˈɛstɪŋ ðə wˈɔɾərz
+C1-3.3:7|ðæts nˌɑɾə bˈæd ʃˈaʊt | aɪd kˈip maɪ sˈæləri ænd sˈi ɪf aɪv rˈiəli ɡɑt wʌt ɪt tˈeɪks
+C1-3.3:8|ɛɡzˈæktli | nˈoʊ nˈid tə bˈɜrn jʊr brˈɪdʒɪz dʒˈʌst jˈɛt
+C1-3.3:x1|hˈɑrd tə sˈeɪ
+C1-3.3:x2|swˈɪtʃ kərˈɪrz
+C1-3.3:x3|rˈum tə mənˈuvər
+C1-3.3:x4|ɔnðə sˈaɪd
+C1-3.3:x5|tˈɛstɪŋ ðə wˈɔɾərz
+C1-3.3:x6|ðæts nˌɑɾə bˈæd ʃˈaʊt
+C1-3.3:x7|ɡɑt wʌt ɪt tˈeɪks
+C1-3.3:x8|bˈɜrn jʊr brˈɪdʒɪz
+C1-3.3:e1|ɪf aɪ hæd stˈʌdid mˈɛdəsən | aɪd bi ə dˈɑktər nˈaʊ
+C1-3.3:e2|lˈɛts tˈɛst ðə wˈɔɾərz fˈɜrst
+C1-3.3:e3|dˈoʊnt bˈɜrn jʊr brˈɪdʒɪz
+C1-3.4:1|ɪf wid kˈɔt ðɪ ˈɜrlɪər trˈeɪn | wid bi ɪn pˈærɪs baɪ nˈaʊ | sˈɪpɪŋ wˈaɪn
+C1-3.4:2|ænd ɪf ju wˌɜrnt sˌoʊ əbsˈɛst wɪð skˈɛdʒulz | ju wˌʊdəntəv nˈoʊɾɪst
+C1-3.4:3|vˈɛri fˈʌni | nˈaʊ wɪr strˈændɪd ɪn lˈɪl fərðə nˈaɪt
+C1-3.4:4|lˈʊk ɔnðə brˈaɪt sˈaɪd | ɪf wi hˈædənt mˈɪst ɪt | wid nˈɛvər hæv dɪskˈʌvərd ðɪs plˈeɪs
+C1-3.4:5|trˈu | ænd ɪf aɪ wˌɜrnt stˈɑrvɪŋ | aɪd bi mˈɔr ənˈɔɪd
+C1-3.4:6|ðɛrz ə bˈistroʊ əkrˌɑs ðə rˈoʊd ðæt lˈʊks ðə bˈɪznəs
+C1-3.4:7|fˈaɪn | bˌʌt jʊr pˈeɪɪŋ | mˈɪstər
+C1-3.4:8|ɪts ə dˈil | ˈɛvri klˈaʊd həz ə sˈɪlvər lˈaɪnɪŋ
+C1-3.4:x1|sˈɪpɪŋ wˈaɪn
+C1-3.4:x2|əbsˈɛst wɪð skˈɛdʒulz
+C1-3.4:x3|strˈændɪd
+C1-3.4:x4|lˈʊk ɔnðə brˈaɪt sˈaɪd
+C1-3.4:x5|stˈɑrvɪŋ
+C1-3.4:x6|lˈʊks ðə bˈɪznəs
+C1-3.4:x7|jʊr pˈeɪɪŋ
+C1-3.4:x8|ˈɛvri klˈaʊd həz ə sˈɪlvər lˈaɪnɪŋ
+C1-3.4:e1|ɪf aɪd lˈɛft ˈɜrlɪər | aɪd bi hˈoʊm nˈaʊ
+C1-3.4:e2|lˈʊk ɔnðə brˈaɪt sˈaɪd
+C1-3.4:e3|ˈɛvri klˈaʊd həz ə sˈɪlvər lˈaɪnɪŋ
+C1-4.3:1|kæn ju kənfˈɜrm ðə mˈɜrdʒər
+C1-4.3:2|aɪ kˈæn | hˌævɪŋ rˈitʃt ən əɡrˈimənt lˈeɪt lˈæst nˈaɪt | bˈoʊθ bˈɔrdz əprˈuvd ðə dˈil ðɪs mˈɔrnɪŋ
+C1-4.3:3|wɪl ðɛrbˈi dʒˈɑb lˈɔsɪz
+C1-4.3:4|fˈaʊndɪd ˌɔn mjˈutʃuəl trˈʌst | ðə nˈu kˈʌmpəni ɪntˈɛndz tə kˈip ˈɔl kˈɜrənt stˈæf
+C1-4.3:5|ðæts wʌt ðeɪ ˈɔl sˈeɪ | ɡˈɪvən ðɪ ˌoʊvərlˈæp | kˈʌts sˈim ɪnˈɛvɪɾəbəl
+C1-4.3:6|spˈikɪŋ ˈɔf ðə rˈɛkərd | sˌʌm rˈoʊlz mˈeɪ tʃˈeɪndʒ | bˌʌt nˈoʊwˈʌn wɪl bi ʃˈoʊn ðə dˈɔr
+C1-4.3:7|ænd ðə nˈeɪm
+C1-4.3:8|stˈɪl ˌʌndər rˈæps | hˌævɪŋ sˈɛd ðˈæt | ðɛrl bi ən ənˈaʊnsmənt ˌɔn mˈʌndeɪ
+C1-4.3:x1|kənfˈɜrm ðə mˈɜrdʒər
+C1-4.3:x2|dʒˈɑb lˈɔsɪz
+C1-4.3:x3|ðæts wʌt ðeɪ ˈɔl sˈeɪ
+C1-4.3:x4|ˈɔf ðə rˈɛkərd
+C1-4.3:x5|ʃˈoʊn ðə dˈɔr
+C1-4.3:x6|stˈɪl ˌʌndər rˈæps
+C1-4.3:x7|hˌævɪŋ sˈɛd ðˈæt
+C1-4.3:e1|hˌævɪŋ fˈɪnɪʃt ðə rɪpˈɔrt | ʃi wɛnt hˈoʊm
+C1-4.3:e2|ðɪs ɪz ˈɔf ðə rˈɛkərd
+C1-4.3:e3|ɪts stˈɪl ˌʌndər rˈæps
+C1-4.4:1|aɪ lˈʌv tʃˈæptər wˌʌn | wˈoʊkən baɪ ə skrˈim | ðɪ ɪnspˈɛktər rˈitʃt fɔr hɪz ɡˈʌn | ɡrˈɪpɪŋ
+C1-4.4:2|θˈæŋks | aɪ wˈɔntɪd tə θrˈoʊ ðə rˈidər ɪn æt ðə dˈip ˈɛnd
+C1-4.4:3|ɪt wˈɜrks | bˌʌt tʃˈæptər sˈɪks drˈæɡz ə bˈɪt
+C1-4.4:4|rˈiəli | hˌævɪŋ sˈɜrtʃt ðə hˈaʊs twˈaɪs | hi fˈaʊnd nˈʌθɪŋ | tˈu slˈoʊ
+C1-4.4:5|ɪts fˈaɪn ˌɔn ɪts ˈoʊn | bˌʌt ðɛrˌɑr θrˈi pˈeɪdʒɪz ʌv ɪt | kˈʌt tə ðə tʃˈeɪs
+C1-4.4:6|fˈɛr ɪnˈʌf | ænd ðə twˈɪst æt ðɪ ˈɛnd | dˈɪd ju sˈi ɪt kˈʌmɪŋ
+C1-4.4:7|nˌɑt æɾ ˈɔl | hˈɪdən ɪn plˈeɪn sˈaɪt ðə hˈoʊl tˈaɪm | ɪt blˈu maɪ mˈaɪnd
+C1-4.4:8|ðˈɛn maɪ wˈɜrk hˈɪr ɪz dˈʌn
+C1-4.4:x1|ɡrˈɪpɪŋ
+C1-4.4:x2|ɪn æt ðə dˈip ˈɛnd
+C1-4.4:x3|drˈæɡz ə bˈɪt
+C1-4.4:x4|ˌɔn ɪts ˈoʊn
+C1-4.4:x5|kˈʌt tə ðə tʃˈeɪs
+C1-4.4:x6|ðə twˈɪst æt ðɪ ˈɛnd
+C1-4.4:x7|ɪn plˈeɪn sˈaɪt
+C1-4.4:x8|ɪt blˈu maɪ mˈaɪnd
+C1-4.4:x9|maɪ wˈɜrk hˈɪr ɪz dˈʌn
+C1-4.4:e1|kˈʌt tə ðə tʃˈeɪs
+C1-4.4:e2|hˌævɪŋ ˈiʔn̩ | wi wɛnt fərə wˈɔk
+C1-4.4:e3|ɪt blˈu maɪ mˈaɪnd
+C1-5.3:1|hˌaʊ mˈʌtʃ mˈʌni hæv wi rˈeɪzd sˈoʊ fˌɑr
+C1-5.3:2|ə fˈɛr əmˈaʊnt | bˌʌt nˌɑt ɪnˈʌf | ˈoʊnli ə hˈændfəl ʌvðə ɡˈɛsts hæv doʊnˈeɪɾɪd
+C1-5.3:3|hˈəm | hˌaʊ mˈɛni tˈɪkɪts hæv wi sˈoʊld fərðə rˈæfəl
+C1-5.3:4|vˈɛri fjˈu | aɪm əfrˈeɪd | mˈoʊst pˈipəl hæv spˈɛnt ˈɔl ðɛr kˈæʃ æt ðə bˈɑr
+C1-5.3:5|ðˈɛn wi nˈid tə pˈʊl ˈaʊt ˈɔl ðə stˈɑps | ɪz ðɛr ˌɛni tʃˈæns ðə bˈænd kʊd dˈu ən ˈɔkʃən
+C1-5.3:6|ðə lˈid sˈɪŋər həz ˈɔfərd ə sˈaɪnd ɡɪtˈɑr | ðæt ʃˌʊd brˈɪŋ ɪn ə lˈɑt ʌv mˈʌni
+C1-5.3:7|brˈɪliənt | ˈɛvri lˈɪɾəl hˈɛlps
+C1-5.3:8|lˈiv ɪt wɪð mˌi | aɪl ɡɛt ðə bˈɔl rˈoʊlɪŋ
+C1-5.3:x1|rˈeɪzd sˈoʊ fˌɑr
+C1-5.3:x2|ə fˈɛr əmˈaʊnt
+C1-5.3:x3|ə hˈændfəl ʌv
+C1-5.3:x4|aɪm əfrˈeɪd
+C1-5.3:x5|pˈʊl ˈaʊt ˈɔl ðə stˈɑps
+C1-5.3:x6|brˈɪŋ ɪn ə lˈɑt ʌv mˈʌni
+C1-5.3:x7|ˈɛvri lˈɪɾəl hˈɛlps
+C1-5.3:x8|lˈiv ɪt wɪð mˌi
+C1-5.3:x9|ɡɛt ðə bˈɔl rˈoʊlɪŋ
+C1-5.3:e1|ˈoʊnli ə hˈændfəl ʌv pˈipəl kˈeɪm
+C1-5.3:e2|ˈɛvri lˈɪɾəl hˈɛlps
+C1-5.3:e3|lˈɛts ɡɛt ðə bˈɔl rˈoʊlɪŋ
+C1-5.4:1|kæn aɪ hæv ə wˈɜrd | ðɛrz fˈɑr tˈu mʌtʃ nˈɔɪz ɪnðɪ ˈoʊpənplˈæn ˈɛriə
+C1-5.4:2|jʊr nˌɑt ðɪ ˈoʊnli wˌʌn | sˈɛvrəl pˈipəl hæv rˈeɪzd ɪt
+C1-5.4:3|ðɛrz hˈɑrdli ˌɛni spˈeɪs tə tˈeɪk kˈɔlz | aɪ kæn bˈɛrli hˈɪr maɪsˈɛlf θˈɪŋk
+C1-5.4:4|wiv ɡɑt ə lˈɪɾəl bˈʌdʒɪt lˈɛft | wi kʊd bˈɪld ə fjˈu fˈoʊn bˈuθs
+C1-5.4:5|ə fjˈu wʊd mˌeɪk ə bˈɪɡ dˈɪfrəns | ænd wʌt əbˌaʊt ðə lˈæk ʌv nˈætʃərəl lˈaɪt
+C1-5.4:6|ˈitʃ dˈɛsk baɪ ðə wˈɪndoʊ ɪz tˈeɪkən | aɪm əfrˈeɪd | bˌʌt wi kʊd ˈæd sˌʌm plˈænts
+C1-5.4:7|plˈænts | ˈɛvri bˈɪt kˈaʊnts | aɪ səpˈoʊz
+C1-5.4:8|lˈiv ɪt wɪð ˌeɪtʃˈɑr | wil kˈip ju ɪnðə lˈup
+C1-5.4:x1|kæn aɪ hæv ə wˈɜrd
+C1-5.4:x2|fˈɑr tˈu mʌtʃ nˈɔɪz
+C1-5.4:x3|jʊr nˌɑt ðɪ ˈoʊnli wˌʌn
+C1-5.4:x4|aɪ kæn bˈɛrli hˈɪr maɪsˈɛlf θˈɪŋk
+C1-5.4:x5|ə bˈɪɡ dˈɪfrəns
+C1-5.4:x6|ˈɛvri bˈɪt kˈaʊnts
+C1-5.4:x7|kˈip ju ɪnðə lˈup
+C1-5.4:e1|ðɛrz fˈɑr tˈu mʌtʃ trˈæfɪk
+C1-5.4:e2|kæn aɪ hæv ə wˈɜrd
+C1-5.4:e3|kˈip mˌi ɪnðə lˈup
+C1-6.3:1|aɪ nˈid tə hæv ɪɾ ˈaʊt wɪð dʒˈɛs | ʃiz bˌɪn rˈʌnɪŋ ˌʌp ðɪ ɪlɛktrˈɪsɪɾi bˈɪl
+C1-6.3:2|hˈaʊ
+C1-6.3:3|ʃi lˈivz hɜr hˈiɾər ˌɔn ˈɔl dˈeɪ | wˌɛn aɪ brˈɔt ɪɾ ˈʌp | ʃi brˈʌʃt mˌi ˈɔf
+C1-6.3:4|klˈæsɪk dʒˈɛs | ʃi nˈɛvər ˈoʊnz ˌʌp tʊ ˈɛnɪθˌɪŋ
+C1-6.3:5|aɪm nˌɑt ɡˌoʊɪŋ tə pˌʊt ˌʌp wɪð ɪɾ ˌɛni lˈɔŋɡər | wi nˈid tə sˈɔrt ˈaʊt ə rˈoʊɾə fərðə bˈɪlz
+C1-6.3:6|ɡˈʊd aɪdˈiə | bˌʌt dˈoʊnt flˈaɪ ˈɔf ðə hˈændəl | ʃil dʒˈʌst klˈæm ˈʌp
+C1-6.3:7|aɪl kˈip ə lˈɪd ˈɔn ɪt | bˌʌt ɪf ʃi dˈʌzənt kˈʌm rˈaʊnd | aɪm mˈuvɪŋ ˈaʊt
+C1-6.3:8|lˈɛts hˈoʊp ɪt dˈʌzənt kˈʌm tə ðˈæt
+C1-6.3:x1|rˈʌnɪŋ ˌʌp ðɪ ɪlɛktrˈɪsɪɾi bˈɪl
+C1-6.3:x2|brˈɔt ɪɾ ˈʌp
+C1-6.3:x3|brˈʌʃt mˌi ˈɔf
+C1-6.3:x4|klˈæsɪk dʒˈɛs
+C1-6.3:x5|ˈoʊnz ˈʌp
+C1-6.3:x6|pˌʊt ˈʌp wɪð ɪt
+C1-6.3:x7|flˈaɪ ˈɔf ðə hˈændəl
+C1-6.3:x8|klˈæm ˈʌp
+C1-6.3:x9|kˈip ə lˈɪd ˈɔn ɪt
+C1-6.3:x10|kˈʌm rˈaʊnd
+C1-6.3:e1|aɪ woʊnt pˌʊt ˈʌp wɪð ɪt
+C1-6.3:e2|dˈoʊnt flˈaɪ ˈɔf ðə hˈændəl
+C1-6.3:e3|ʃi fˈaɪnəli kˈeɪm rˈaʊnd
+C1-6.4:1|juv ɡɑt fˈaɪv mˈɪnɪts | rˈʌn mˌi θru jʊr aɪdˈiə
+C1-6.4:2|wiv kˈʌm ˌʌp wɪð ən ˈæp ðæt kˈʌts dˌaʊn fˈud wˈeɪst ɪn rˈɛstrɑnts
+C1-6.4:3|plˈɛnti ʌv pˈipəl hæv trˈaɪd ðˈæt | wˌaɪ wʊd jˈɔrz tˈeɪk ˈɔf
+C1-6.4:4|bɪkˈʌz wiv tˈimd ˌʌp wɪð θrˈi sˈupərmˌɑrkɪt tʃˈeɪnz | ðeɪər ˌɔn bˈɔrd
+C1-6.4:5|ˈɪntrɛstɪŋ | ænd wʌt ɑr ju lˈʊkɪŋ fɔr
+C1-6.4:6|hˈæf ə mˈɪliən tə skˈeɪl ˈʌp | wiv ɔlrˌɛdi drˈɔn ˌʌp ə θrˈijˈɪr plˈæn
+C1-6.4:7|aɪl nˈid tə mˈʌl ɪɾ ˈoʊvər | kʊd ju fˈɑloʊ ˌʌp wɪððə fˈɪɡjərz
+C1-6.4:8|aɪl sˈɛnd ðˌɛm ˌoʊvər tənˈaɪt
+C1-6.4:9|ɡˈʊd | juv pˈikt maɪ ˈɪntrɛst
+C1-6.4:x1|rˈʌn mˌi θrˈu
+C1-6.4:x2|kˈʌm ˈʌp wɪð
+C1-6.4:x3|kˈʌts dˈaʊn
+C1-6.4:x4|tˈeɪk ˈɔf
+C1-6.4:x5|tˈimd ˈʌp wɪð
+C1-6.4:x6|ðeɪər ˌɔn bˈɔrd
+C1-6.4:x7|skˈeɪl ˈʌp
+C1-6.4:x8|mˈʌl ɪɾ ˈoʊvər
+C1-6.4:x9|fˈɑloʊ ˈʌp
+C1-6.4:x10|juv pˈikt maɪ ˈɪntrɛst
+C1-6.4:e1|ðɪ aɪdˈiə rˈiəli tˈʊk ˈɔf
+C1-6.4:e2|lˈɛt mˌi mˈʌl ɪɾ ˈoʊvər
+C1-6.4:e3|wiv tˈimd ˌʌp wɪð ə bˈæŋk
+C2-1.3:1|aɪ mˈuv ðætðə bˈɔrd rˌikənsˈɪdər ðə bˈoʊnəs skˈim bɪfˌɔr ɪɾ ɪz əprˈuvd
+C2-1.3:2|nˈoʊɾɪd | ˌɔn wʌt ɡrˈaʊndz
+C2-1.3:3|prˈɑfɪts hæv fˈɔlən baɪ twˈɛnti pər sˈɛnt | ɪɾ ɪz ˈoʊnli rˈaɪt ðæt ɛɡzˈɛkjutˌɪvz ʃˈɛr ðə pˈeɪn
+C2-1.3:4|ðə kəmˈɪɾi rˌɛkəmˈɛndz ðæt bˈoʊnəsɪz bi lˈɪŋkt tə lˈɔŋtˈɜrm pərfˈɔrməns
+C2-1.3:5|ðˈɛn aɪ wʊd ɪnsˈɪst ðæt ðɪs bi pˌʊt tʊ ə vˈoʊt tədˈeɪ
+C2-1.3:6|vˈɛri wˈɛl | wɜr ðə mˈoʊʃən tə pˈæs | ðə skˈim wʊd bi səspˈɛndɪd pˈɛndɪŋ rɪvjˈu
+C2-1.3:7|ðæts ˈɔl aɪ ˈæsk | fˈɑr bi ɪt frʌm mˌi tə kˈɔz trˈʌbəl
+C2-1.3:8|djˈuli nˈoʊɾɪd | ˈɔl ðoʊz ɪn fˈeɪvər
+C2-1.3:x1|aɪ mˈuv ðˈæt
+C2-1.3:x2|ˌɔn wʌt ɡrˈaʊndz
+C2-1.3:x3|ɪɾ ɪz ˈoʊnli rˈaɪt ðˈæt
+C2-1.3:x4|ʃˈɛr ðə pˈeɪn
+C2-1.3:x5|pˌʊt tʊ ə vˈoʊt
+C2-1.3:x6|pˈɛndɪŋ rɪvjˈu
+C2-1.3:x7|ðæts ˈɔl aɪ ˈæsk
+C2-1.3:x8|fˈɑr bi ɪt frʌm mˌi
+C2-1.3:x9|djˈuli nˈoʊɾɪd
+C2-1.3:x10|ˈɔl ðoʊz ɪn fˈeɪvər
+C2-1.3:e1|ɪɾ ɪz ɪsˈɛnʃəl ðæt hi bi ɪnfˈɔrmd
+C2-1.3:e2|aɪ ɪnsˈɪst ðæt ʃi kˈʌm
+C2-1.3:e3|fˈɑr bi ɪt frʌm mˌi tə kəmplˈeɪn
+C2-1.4:1|jʊr rɪzˈʌlts ɑr ˈɪn | aɪd strˈɔŋli rˌɛkəmˈɛnd ðæt ju kˈʌt dˌaʊn ˌɔn sˈɔlt ænd ˈælkəhˌɑl
+C2-1.4:2|ɪz ɪt sˈɪriəs
+C2-1.4:3|nˌɑt jˈɛt | bˌʌt ɪts vˈaɪɾəl ðæt jʊr blˈʌd prˈɛʃər bi kˈɛpt ˌʌndər kəntrˈoʊl
+C2-1.4:4|maɪ wˈaɪf hˈæzbin nˈæɡɪŋ mˌi fɔr jˈɪrz | ʃil bi ɪnsˈʌfərəbəl nˈaʊ
+C2-1.4:5|aɪd sədʒˈɛst ðæt ʃi bi jʊr ˈælaɪ | nˌɑt jʊr ˈɛnəmi
+C2-1.4:6|fˈɛr pˈɔɪnt | ˈɛnɪθˌɪŋ ˈɛls
+C2-1.4:7|aɪd ˈæsk ðæt ju kˈʌm bˈæk ɪn θrˈi mˈʌnθs | ɪf nˈid bˈi | wil ədʒˈʌst ðə mˌɛdɪkˈeɪʃən
+C2-1.4:8|sˈoʊ bi ɪt | ɡʊdbˈaɪ | bˈeɪkən sˈændwɪtʃɪz
+C2-1.4:9|ˈɛvrɪθˌɪŋ ɪn mˌɑdərˈeɪʃən | ju dˈoʊnt hæv tə ɡˌoʊ kˈoʊld tˈɜrki
+C2-1.4:x1|jʊr rɪzˈʌlts ɑr ˈɪn
+C2-1.4:x2|ɪz ɪt sˈɪriəs
+C2-1.4:x3|ˌʌndər kəntrˈoʊl
+C2-1.4:x4|nˈæɡɪŋ mˌi
+C2-1.4:x5|fˈɛr pˈɔɪnt
+C2-1.4:x6|ɪf nˈid bˈi
+C2-1.4:x7|sˈoʊ bi ɪt
+C2-1.4:x8|ˈɛvrɪθˌɪŋ ɪn mˌɑdərˈeɪʃən
+C2-1.4:x9|ɡˌoʊ kˈoʊld tˈɜrki
+C2-1.4:e1|ɪts vˈaɪɾəl ðæt hi rˈɛst
+C2-1.4:e2|ɪf nˈid bˈi | wil kˈɔl ju
+C2-1.4:e3|sˈoʊ bi ɪt
+C2-2.3:1|jʊr pˈeɪpər ɪz prˈɑmɪsɪŋ | ðˌoʊ ðə kəŋklˈuʒənz ɑr ˈɑrɡjuəbli ə tˈʌtʃ ˌoʊvərstˈeɪɾɪd
+C2-2.3:2|ɪn wʌt sˈɛns
+C2-2.3:3|ju klˈeɪm ðə trˈitmənt wˈɜrks | ðə dˈeɪɾə wʊd sˈim tə sədʒˈɛst ɪt mˈeɪ wˈɜrk | ɪn sˌʌm pˈeɪʃənts | ˌʌndər sˈɜrʔn̩ kəndˈɪʃənz
+C2-2.3:4|ðæts ə fˈɛr krˈɪɾɪsˌɪzəm | aɪ səpˈoʊz aɪ ɡɑt kˈærid əwˈeɪ
+C2-2.3:5|ɪt hˈæpənz tə ðə bˈɛst ʌv ˌʌs | aɪd ˈɔlsoʊ kwˈiəri ðə sˈæmpəl sˈaɪz | fˈɔrɾi ɪz sˈʌmwʌt ɔnðə smˈɔl sˈaɪd
+C2-2.3:6|ədmˈɪɾɪdli | wʊd ɪt hˈɛlp ɪf aɪ frˈeɪmd ɪɾ æz ə pˈaɪlət stˈʌdi
+C2-2.3:7|ðæt wʊd ɡˌoʊ ə lˈɔŋ wˈeɪ təwˈɔrdz ədrˈɛsɪŋ maɪ kənsˈɜrnz
+C2-2.3:8|ðˈɛn kənsˈɪdər ɪt dˈʌn
+C2-2.3:x1|ə tˈʌtʃ ˌoʊvərstˈeɪɾɪd
+C2-2.3:x2|ɪn wʌt sˈɛns
+C2-2.3:x3|ðæts ə fˈɛr krˈɪɾɪsˌɪzəm
+C2-2.3:x4|aɪ ɡɑt kˈærid əwˈeɪ
+C2-2.3:x5|ɪt hˈæpənz tə ðə bˈɛst ʌv ˌʌs
+C2-2.3:x6|ɔnðə smˈɔl sˈaɪd
+C2-2.3:x7|ɡˌoʊ ə lˈɔŋ wˈeɪ təwˈɔrdz
+C2-2.3:x8|kənsˈɪdər ɪt dˈʌn
+C2-2.3:e1|ðə rɪzˈʌlts wʊd sˈim tə sədʒˈɛst ə lˈɪŋk
+C2-2.3:e2|aɪ ɡɑt kˈærid əwˈeɪ
+C2-2.3:e3|kənsˈɪdər ɪt dˈʌn
+C2-2.4:1|hæv ju ɡɑt ə mˈɪnɪt | ɪts əbˌaʊt ðə rɪbrˈænd
+C2-2.4:2|ˈʌˈoʊ | ðæt dˈʌzənt sˈaʊnd ɡˈʊd
+C2-2.4:3|ðə klˈaɪənt sˈimz tə fˈil ðætðə lˈoʊɡoʊ ˌɪzənt kwˈaɪt ðɛr jˈɛt
+C2-2.4:4|nˌɑt kwˈaɪt ðˈɛr | ðeɪ lˈʌvd ɪt lˈæst wˈik
+C2-2.4:5|pərhˈæps lˈʌvd wʌz slˈaɪtli ˌɑptɪmˈɪstɪk | ðeɪ fˈaʊnd ɪɾ ə lˈɪɾəl ɔnðə bˈoʊld sˈaɪd
+C2-2.4:6|sˈoʊ | tə pˌʊt ɪt blˈʌntli | ðeɪ hˈeɪt ɪt
+C2-2.4:7|aɪ wˈʊdənt pˌʊt ɪt kwˈaɪt lˈaɪk ðˈæt | lˈɛts sˈeɪ ðɛrz skˈoʊp fərər rɪθˈɪŋk
+C2-2.4:8|bˈæk tə ðə drˈɔɪŋ bˈɔrd | ðˈɛn
+C2-2.4:9|aɪm əfrˈeɪd sˈoʊ | bˌʌt jʊr sˈɛkənd drˈæft wʌz spˈɑtˈɔn | wil stˈɑrt frʌm ðˈɛr
+C2-2.4:x1|hæv ju ɡɑt ə mˈɪnɪt
+C2-2.4:x2|ðæt dˈʌzənt sˈaʊnd ɡˈʊd
+C2-2.4:x3|ˌɪzənt kwˈaɪt ðɛr jˈɛt
+C2-2.4:x4|slˈaɪtli ˌɑptɪmˈɪstɪk
+C2-2.4:x5|tə pˌʊt ɪt blˈʌntli
+C2-2.4:x6|skˈoʊp fərər rɪθˈɪŋk
+C2-2.4:x7|bˈæk tə ðə drˈɔɪŋ bˈɔrd
+C2-2.4:x8|aɪm əfrˈeɪd sˈoʊ
+C2-2.4:e1|ɪɾ ˌɪzənt kwˈaɪt ðɛr jˈɛt
+C2-2.4:e2|tə pˌʊt ɪt blˈʌntli | ɪts tˈɛrɪbəl
+C2-2.4:e3|bˈæk tə ðə drˈɔɪŋ bˈɔrd
+C2-3.3:1|ɡˈɪv mˌi ðə hˈɛdlaɪn | wˌʌt dˈʌz ðə rɪpˈɔrt kəŋklˈud
+C2-3.3:2|ðɪ ˌoʊvərˈɔl fˈaɪndɪŋ ɪz ə sɪɡnˈɪfɪkənt dɪtˌiərɪrˈeɪʃən ɪn ˈɛr kwˈɔlɪɾi əkrˌɑs ˈɜrbən ˈɛriəz
+C2-3.3:3|ænd ðə kˈɔz
+C2-3.3:4|ðə prəlˌɪfərˈeɪʃən ʌv dˈizəl vˈiəkəlz | kˈʌpəld wɪð ə rɪdˈʌkʃən ɪn pˈʌblɪk trˈænspɔrt prəvˈɪʒən
+C2-3.3:5|wˌʌt ɑr ðə rˌɛkəmɛndˈeɪʃənz
+C2-3.3:6|ðɪ ˌɪntrədˈʌkʃən ʌv lˈoʊɪmˈɪʃən zˈoʊnz ænd ðɪ ɛkspˈænʃən ʌvðə sˈaɪklɪŋ nˈɛtwɜrk
+C2-3.3:7|fˈaɪn | bˌʌt ɪn plˈeɪn ˈɪŋɡlɪʃ | wɪl ɪt kˈɔst vˈoʊts
+C2-3.3:8|ɪn plˈeɪn ˈɪŋɡlɪʃ | ðə ʃˈɔrttˈɜrm pˈeɪn wɪl bi kənsˈɪdərəbəl | ðə lˈɔŋtˈɜrm ɡˈeɪn | mˈɔr sˈoʊ
+C2-3.3:9|pˈɔɪnt tˈeɪkən | drˈæft mˌi ə stˈeɪtmənt
+C2-3.3:x1|ɡˈɪv mˌi ðə hˈɛdlaɪn
+C2-3.3:x2|ðɪ ˌoʊvərˈɔl fˈaɪndɪŋ
+C2-3.3:x3|kˈʌpəld wɪð
+C2-3.3:x4|lˈoʊɪmˈɪʃən zˈoʊnz
+C2-3.3:x5|ɪn plˈeɪn ˈɪŋɡlɪʃ
+C2-3.3:x6|ðə ʃˈɔrttˈɜrm pˈeɪn
+C2-3.3:x7|pˈɔɪnt tˈeɪkən
+C2-3.3:e1|ɪn plˈeɪn ˈɪŋɡlɪʃ | plˈiz
+C2-3.3:e2|pˈɔɪnt tˈeɪkən
+C2-3.3:e3|ðə rɪdˈʌkʃən ɪn trˈæfɪk wʌz sɪɡnˈɪfɪkənt
+C2-3.4:1|maɪ drˈæft sˈɛz | wi wˈɔnt tə fˈaɪnd ˈaʊt wˌaɪ kˈɪdz drˈɑp ˌaʊɾəv skˈul
+C2-3.4:2|ðə kwˈɛstʃən ɪz spˈɑtˈɔn | bˌʌt ðə frˈeɪzɪŋ ɪz tˈu tʃˈæɾi fərə fˈʌndɪŋ bˈɑdi
+C2-3.4:3|hˌaʊ əbˈaʊt | ðɪs prˈɑdʒɛkt ɪnvˈɛstɪɡˌeɪts ðə dɪtˈɜrmɪnənts ʌv ˈɜrli skˈul lˈivɪŋ
+C2-3.4:4|mˈʌtʃ bˈɛɾər | ænd ðɪ ˈɪmpækt sˈɛkʃən
+C2-3.4:5|ðə fˈaɪndɪŋz wɪl ɪnfˈɔrm ðə dɪvˈɛləpmənt ʌv tˈɑrɡɪɾɪd ˌɪntərvˈɛnʃənz
+C2-3.4:6|ˈɛksələnt | jʊr ɡˌɛɾɪŋ ðə hˈæŋ ʌv ɪt
+C2-3.4:7|ɪt fˈilz lˈaɪk aɪm rˈaɪɾɪŋ ɪn ə fˈɔrən lˈæŋɡwɪdʒ
+C2-3.4:8|ɪn ə sˈɛns | ju ˈɑr | ˌækədˈɛmɪk prˈoʊz ɪz ɪts ˈoʊn dˈaɪəlɛkt | bˌʌt dˈoʊnt ˌoʊvərdˈu ɪt
+C2-3.4:x1|drˈɑp ˌaʊɾəv skˈul
+C2-3.4:x2|tˈu tʃˈæɾi
+C2-3.4:x3|ə fˈʌndɪŋ bˈɑdi
+C2-3.4:x4|hˌaʊ əbˈaʊt
+C2-3.4:x5|tˈɑrɡɪɾɪd ˌɪntərvˈɛnʃənz
+C2-3.4:x6|jʊr ɡˌɛɾɪŋ ðə hˈæŋ ʌv ɪt
+C2-3.4:x7|ɪn ə sˈɛns
+C2-3.4:x8|dˈoʊnt ˌoʊvərdˈu ɪt
+C2-3.4:e1|jʊr ɡˌɛɾɪŋ ðə hˈæŋ ʌv ɪt
+C2-3.4:e2|dˈoʊnt ˌoʊvərdˈu ɪt
+C2-3.4:e3|mˈɛni stˈudənts drˈɑp ˈaʊt ɪnðə fˈɜrst jˈɪr
+C2-4.3:1|hæv ju hˈɜrd | mˈɑrtɪnz bˌɪn ɡˈɪvən ðə tˈoʊkɪˌoʊ əkˈaʊnt
+C2-4.3:2|jʊr kˈɪdɪŋ | hiz ˈoʊnli bˌɪn hˈɪr fˈaɪv mˈɪnɪts
+C2-4.3:3|wˈɜrd ɔnðə strˈit ɪz hiz bˌɪn bˈʌɾərɪŋ ˌʌp ðə bˈɔs fɔr mˈʌnθs
+C2-4.3:4|tˈɪpɪkəl | sˌʌm pˈipəl wɪl dˈu ˈɛnɪθˌɪŋ tə ɡɛt əhˈɛd
+C2-4.3:5|təbi ˈɑnɪst | aɪm nˌɑt sərprˈaɪzd | hiz ə dˈæb hˈænd æɾ ˈɑfɪs pˈɑlətˌɪks
+C2-4.3:6|wˈɛl | hiz bˈɪʔn̩ ˈɔf mˈɔr ðən hi kæn tʃˈu ðɪs tˈaɪm | tˈoʊkɪˌoʊ ɪz ə pˈɔɪzənd tʃˈælɪs
+C2-4.3:7|hˈɑ | sˌoʊ wil dʒˈʌst sˈɪt bˈæk ænd wˈɑtʃ ðə fˈaɪərwɜrks
+C2-4.3:8|prˈɪɾi mˈʌtʃ | pˈæs ðə pˈɑpkɔrn
+C2-4.3:x1|jʊr kˈɪdɪŋ
+C2-4.3:x2|ˈoʊnli bˌɪn hˈɪr fˈaɪv mˈɪnɪts
+C2-4.3:x3|wˈɜrd ɔnðə strˈit
+C2-4.3:x4|bˈʌɾərɪŋ ˈʌp
+C2-4.3:x5|ɡɛt əhˈɛd
+C2-4.3:x6|ə dˈæb hˈænd
+C2-4.3:x7|bˈɪʔn̩ ˈɔf mˈɔr ðən hi kæn tʃˈu
+C2-4.3:x8|ə pˈɔɪzənd tʃˈælɪs
+C2-4.3:x9|wˈɑtʃ ðə fˈaɪərwɜrks
+C2-4.3:x10|pˈæs ðə pˈɑpkɔrn
+C2-4.3:e1|wˈɜrd ɔnðə strˈit ɪz ðeɪər klˈoʊzɪŋ
+C2-4.3:e2|ʃiz ə dˈæb hˈænd æt kˈʊkɪŋ
+C2-4.3:e3|dˈoʊnt bˈaɪt ˈɔf mˈɔr ðən ju kæn tʃˈu
+C2-4.4:1|aɪm θˈɪŋkɪŋ ʌv hˈændɪŋ ˌoʊvər ðə rˈeɪnz | jud bi tˈeɪkɪŋ ˌoʊvər ðə fˈæmɪli fˈɜrm
+C2-4.4:2|dˈæd | ðæts ə lˈɑt tə tˈeɪk ˈɪn | ɑr ju ʃˈʊr
+C2-4.4:3|aɪv bˌɪn æt ðə hˈɛlm fɔr θˈɜrɾi jˈɪrz | ɪts tˈaɪm tə kˈɔl ɪɾ ə dˈeɪ
+C2-4.4:4|bˌʌt ˈʌŋkəl rˈeɪ həz ˈɔlweɪz hæd hɪz hˈɑrt sˈɛt ˌɔn rˈʌnɪŋ ɪt
+C2-4.4:5|rˈeɪ kˌʊdənt rˈʌn ə bˈæθ | bɪtwˈin ju ænd mˌi | hid rˈʌn ɪɾ ˌɪntʊ ðə ɡrˈaʊnd
+C2-4.4:6|hil bi lˈɪvɪd | ˌɪɾəl ˈoʊpən ə kæn ʌv wˈɜrmz
+C2-4.4:7|lˈiv rˈeɪ tə mˌi | aɪl brˈeɪk ɪt tə hˌɪm dʒˈɛntli
+C2-4.4:8|ðˈɛn | aɪ əksˈɛpt | bˌʌt ˌɔn wˈʌn kəndˈɪʃən | ju dˈoʊnt brˈið dˌaʊn maɪ nˈɛk
+C2-4.4:9|skˈaʊts ˈɑnər
+C2-4.4:x1|hˈændɪŋ ˌoʊvər ðə rˈeɪnz
+C2-4.4:x2|ə lˈɑt tə tˈeɪk ˈɪn
+C2-4.4:x3|æt ðə hˈɛlm
+C2-4.4:x4|kˈɔl ɪɾ ə dˈeɪ
+C2-4.4:x5|hæd hɪz hˈɑrt sˈɛt ˈɔn
+C2-4.4:x6|bɪtwˈin ju ænd mˌi
+C2-4.4:x7|rˈʌn ɪɾ ˌɪntʊ ðə ɡrˈaʊnd
+C2-4.4:x8|ˈoʊpən ə kæn ʌv wˈɜrmz
+C2-4.4:x9|brˈeɪk ɪt tə hˌɪm dʒˈɛntli
+C2-4.4:x10|brˈið dˌaʊn maɪ nˈɛk
+C2-4.4:x11|skˈaʊts ˈɑnər
+C2-4.4:e1|lˈɛts kˈɔl ɪɾ ə dˈeɪ
+C2-4.4:e2|ðæt wʊd ˈoʊpən ə kæn ʌv wˈɜrmz
+C2-4.4:e3|dˈoʊnt brˈið dˌaʊn maɪ nˈɛk
+C2-5.3:1|dˈɪd ðə hˈɛndərsənz ɛndʒˈɔɪ ðɛmsˈɛlvz | dˈu ju θˈɪŋk
+C2-5.3:2|hi dˈɪd | ʃi dˈɪdnt | aɪ səspˈɛkt
+C2-5.3:3|wˌaɪ nˈɑt | aɪ θˈɔt ðə rɪsˈɑɾoʊ wɛnt dˌaʊn wˈɛl
+C2-5.3:4|ɪt dˈɪd | mˈoʊstli | bˌʌt ʃid hˈoʊpt wid ˈæsk əbˌaʊt hɜr prəmˈoʊʃən | ænd wi dˈɪdnt
+C2-5.3:5|ˈoʊ nˈoʊ | aɪ mˈɛnt tu | bˌʌt aɪ fərɡˈɑt
+C2-5.3:6|sˌoʊ dˈɪd ˈaɪ | ʃˌæl aɪ sˈɛnd hɜr ə mˈɛsɪdʒ
+C2-5.3:7|plˈiz dˈu | ænd ɪnvˈaɪt ðˌɛm bˈæk nˈɛkst mˈʌnθ | ɪf ju hˈævənt ɔlrˈɛdi
+C2-5.3:8|aɪ hˈæv | ˈæktʃuəli | ʃi sˈɛd ʃid lˈʌv tu | prəvˈaɪdɪd aɪ kˈʊk
+C2-5.3:9|tʃˈɑrmɪŋ
+C2-5.3:x1|ɛndʒˈɔɪ ðɛmsˈɛlvz
+C2-5.3:x2|wɛnt dˌaʊn wˈɛl
+C2-5.3:x3|aɪ mˈɛnt tu
+C2-5.3:x4|sˌoʊ dˈɪd ˈaɪ
+C2-5.3:x5|plˈiz dˈu
+C2-5.3:x6|ɪf ju hˈævənt ɔlrˈɛdi
+C2-5.3:x7|tʃˈɑrmɪŋ
+C2-5.3:e1|ðə fˈɪlm wɛnt dˌaʊn wˈɛl
+C2-5.3:e2|aɪ mˈɛnt tə kˈɔl | bˌʌt aɪ fərɡˈɑt
+C2-5.3:e3|ʃi dˈɪdnt | bˌʌt aɪ dˈɪd
+C2-5.4:1|kæn ju lˈoʊər ðə prˈaɪs baɪ tˈɛn pər sˈɛnt
+C2-5.4:2|aɪ kˈʊd | ɪf ju kəmˈɪɾɪd tʊ ə tˈujˈɪr kˈɑntrækt
+C2-5.4:3|wi mˈaɪt | ɪf dɪlˈɪvəri tˈaɪmz ɪmprˈuvd
+C2-5.4:4|ðeɪ wˈɪl | wiv ˈoʊpənd ə nˈu wˈɛrhaʊs | sˌoʊ dɪlˈɪvəri ʃˌʊd tˈeɪk tˈu dˈeɪz rˈæðər ðən fˈaɪv
+C2-5.4:5|ʃˌʊd ɪt nˈɑt | wʊd ju ˈɔfər kˌɑmpənsˈeɪʃən
+C2-5.4:6|wi wˈʊd | ə fˈaɪv pər sˈɛnt rˈibeɪt ˌɔn ˌɛni lˈeɪt ˈɔrdər
+C2-5.4:7|ðˈɛn aɪ θˈɪŋk wi hæv ə dˈil | ɔr ðə mˌeɪkɪŋz ʌv wˈʌn
+C2-5.4:8|aɪl hæv ðə pˈeɪpərwˌɜrk drˈɔn ˈʌp | lˈɛts ʃˈeɪk ˈɔn ɪt
+C2-5.4:x1|lˈoʊər ðə prˈaɪs
+C2-5.4:x2|dɪlˈɪvəri tˈaɪmz
+C2-5.4:x3|rˈæðər ðən
+C2-5.4:x4|ə fˈaɪv pər sˈɛnt rˈibeɪt
+C2-5.4:x5|wi hæv ə dˈil
+C2-5.4:x6|ðə mˌeɪkɪŋz ʌv wˈʌn
+C2-5.4:x7|ðə pˈeɪpərwˌɜrk
+C2-5.4:x8|lˈɛts ʃˈeɪk ˈɔn ɪt
+C2-5.4:e1|aɪ kˈʊd | ɪf ju pˈeɪd ɪn ədvˈæns
+C2-5.4:e2|lˈɛts ʃˈeɪk ˈɔn ɪt
+C2-5.4:e3|wi hæv ə dˈil
+C2-6.3:1|nˈɛkst kˈɔlər | jʊr ɔnðɪ ˈɛr | ʃˌʊd wi skrˈæp hˈoʊmwɜrk
+C2-6.3:2|ˌæbsəlˈutli | fɔrwˈʌn | tʃˈɪldrən ɑr ɛɡzˈɔstɪd | fɔr ənˈʌðər | ɪt wˈaɪdənz ðə ɡˈæp bɪtwˌin rˈɪtʃ ænd pˈʊr
+C2-6.3:3|ɡˌoʊ ˈɔn
+C2-6.3:4|wˈɛl | sˌʌm kˈɪdz hæv pˈɛrənts hˌu kæn hˈɛlp | ˈʌðərz dˈoʊnt | ðæt bˌiɪŋ ðə kˈeɪs | hˈoʊmwɜrk rɪwˈɔrdz prˈɪvɪlɪdʒ
+C2-6.3:5|dˈɛvəlz ˈædvəkˌeɪt hˈɪr | dˈʌzənt hˈoʊmwɜrk tˈitʃ dˈɪsɪplˌɪn
+C2-6.3:6|ˌʌp tʊ ə pˈɔɪnt | ðˈɛn əɡˈɛn | sˌoʊ dˈu spˈɔrts ænd mjˈuzɪk
+C2-6.3:7|fˈɛr dˈɑs | sˈoʊ | ɪn ʃˈɔrt | skrˈæp ɪɾ ɛntˈaɪərli
+C2-6.3:8|nˌɑt ɛntˈaɪərli | rˈidɪŋ | jˈɛs | wˈɜrkʃits | nˈoʊ | ðæts ðə lˈɔŋ ænd ðə ʃˈɔrt ʌv ɪt
+C2-6.3:9|ə nˈuɑnst vjˈu | θˈæŋks fɔr kˈɔlɪŋ ˈɪn
+C2-6.3:x1|jʊr ɔnðɪ ˈɛr
+C2-6.3:x2|ʃˌʊd wi skrˈæp hˈoʊmwɜrk
+C2-6.3:x3|wˈaɪdənz ðə ɡˈæp
+C2-6.3:x4|ɡˌoʊ ˈɔn
+C2-6.3:x5|ðæt bˌiɪŋ ðə kˈeɪs
+C2-6.3:x6|dˈɛvəlz ˈædvəkˌeɪt hˈɪr
+C2-6.3:x7|ˌʌp tʊ ə pˈɔɪnt
+C2-6.3:x8|ðˈɛn əɡˈɛn
+C2-6.3:x9|fˈɛr dˈɑs
+C2-6.3:x10|ðə lˈɔŋ ænd ðə ʃˈɔrt ʌv ɪt
+C2-6.3:x11|θˈæŋks fɔr kˈɔlɪŋ ˈɪn
+C2-6.3:e1|ˌʌp tʊ ə pˈɔɪnt | jʊr rˈaɪt
+C2-6.3:e2|ðˈɛn əɡˈɛn | ɪts ɛkspˈɛnsɪv
+C2-6.3:e3|ɡˌoʊ ˈɔn | aɪm lˈɪsənɪŋ
+C2-6.4:1|ˌaʊər mˈɛmbərz wʊd lˈaɪk tə trˈaɪəl ə fˈɔrdˈeɪ wˈik
+C2-6.4:2|aɪ sˈi wˌɛr jʊr kˈʌmɪŋ frʌm | ˈivən sˈoʊ | ˌaʊər klˈaɪənts ɛkspˈɛkt fˈaɪv dˈeɪz ʌv sˈɜrvɪs
+C2-6.4:3|ɡrˈæntɪd | bˌʌt stˈæf kʊd stˈæɡər ðɛr dˈeɪz ˈɔf | ðæt wˈeɪ | ðɪ ˈɑfɪs stˈeɪz ˈoʊpən
+C2-6.4:4|ɪn prˈɪnsɪpəl | aɪm nˌɑt əɡˈɛnst ɪt | ɪn prˈæktɪs | ɪt kʊd bi ə lədʒˈɪstɪkəl nˈaɪtmɛr
+C2-6.4:5|pˈaɪləts ˈɛlswɛr sədʒˈɛst prˌɑdəktˈɪvɪɾi hˈoʊldz stˈɛdi | ɪf nˌɑt ɪmprˈuvz
+C2-6.4:6|bi ðæt æz ɪt mˈeɪ | aɪd nˈid ɡˌærəntˈiz
+C2-6.4:7|ə sˈɪksmˈʌnθ trˈaɪəl | rɪvjˈud mˈʌnθli | ɪf ɪt dˈʌzənt wˈɜrk | wi rɪvˈɜrt
+C2-6.4:8|ˈɔl rˈaɪt | ˌɔn ðæt bˈeɪsɪs | lˈɛts ɡˈɪv ɪɾ ə wˈɜrl
+C2-6.4:x1|aɪ sˈi wˌɛr jʊr kˈʌmɪŋ frʌm
+C2-6.4:x2|stˈæɡər ðɛr dˈeɪz ˈɔf
+C2-6.4:x3|ɪn prˈɪnsɪpəl
+C2-6.4:x4|ɪn prˈæktɪs
+C2-6.4:x5|ə lədʒˈɪstɪkəl nˈaɪtmɛr
+C2-6.4:x6|hˈoʊldz stˈɛdi
+C2-6.4:x7|wi rɪvˈɜrt
+C2-6.4:x8|ˌɔn ðæt bˈeɪsɪs
+C2-6.4:x9|ɡˈɪv ɪɾ ə wˈɜrl
+C2-6.4:e1|aɪ sˈi wˌɛr jʊr kˈʌmɪŋ frʌm
+C2-6.4:e2|ɪn prˈɪnsɪpəl | ɪts ə ɡˈʊd aɪdˈiə
+C2-6.4:e3|lˈɛts ɡˈɪv ɪɾ ə wˈɜrl
 `;

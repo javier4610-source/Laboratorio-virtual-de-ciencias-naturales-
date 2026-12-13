@@ -14,6 +14,11 @@ Pablo: Igualmente. ¡Hasta luego! | Likewise. See you later!
 > 1: «Me llamo…» literally means «I call myself…». It is the most common way to say your name.
 > 3,4,5: «Ser» is used for origin and profession: soy de México, soy estudiante. Notice: no article before the profession.
 > 7: A woman says «encantada», a man says «encantado». Adjectives agree with the speaker.
+! Me llamo | My name is
+! ¿Y tú? | And you?
+! ¡Qué bien! | How nice!
+! Igualmente | Likewise
+! ¡Hasta luego! | See you later!
 ? Soy de España. | I'm from Spain.
 ? ¿Eres profesor? | Are you a teacher?
 ? Me llamo Ana. | My name is Ana.
@@ -31,6 +36,10 @@ Javier: ¡Perfecto! | Perfect!
 > 1,6: «Usted» is the formal «you». It uses the third-person verb form: usted es (not «tú eres»).
 > 5,7: Present of «ser»: yo soy, tú eres, él/ella/usted es, nosotros somos, vosotros sois, ellos/ustedes son.
 > 4,5: Subject pronouns are often dropped in Spanish, because the verb ending shows who it is: son Marta y Luis.
+! el nuevo compañero | the new colleague
+! Bienvenido | Welcome
+! un equipo muy simpático | a really nice team
+! ¡Perfecto! | Perfect!
 ? Usted es la directora. | You are the director.
 ? Nosotros somos ingenieros. | We are engineers.
 ? ¿Ellos son de Madrid? | Are they from Madrid?
@@ -48,6 +57,9 @@ Diego: Vale, mamá. ¡Hasta luego! | OK, Mum. See you later!
 > 1,2,4: «Estar» is used for location and temporary states: estoy en la biblioteca, estoy cansado.
 > 5,6: «Ser» describes what something is like (permanent traits); «estar» describes its condition now: es grande, pero hoy está llena.
 > 7: «Estar listo» = to be ready. «Ser listo» = to be clever!
+! un poco cansado | a bit tired
+! llena de gente | packed with people
+! Vale, mamá | OK, Mum (colloq., Spain)
 ? Estoy en casa. | I'm at home.
 ? La biblioteca es grande. | The library is big.
 ? Hoy estoy cansada. | Today I'm tired.
@@ -65,6 +77,10 @@ Elena: Está en la calle Mayor, número diez. ¡Gracias! | It's on Calle Mayor, 
 > 1,2: «¿Qué tal estás?» = How are you? Health and mood go with «estar»: estoy resfriada.
 > 4: «Estar aburrido» = to be bored; «ser aburrido» = to be boring. Same adjective, different verb, different meaning.
 > 6: «Ser amable» describes personality, so it uses «ser».
+! ¿Qué tal estás? | How are you doing?
+! Pues no muy bien | Well, not too good
+! ¡Vaya! | Oh dear!
+! Eres muy amable | You're very kind
 ? Estoy enfermo. | I'm ill.
 ? Eres muy simpática. | You're very nice.
 ? ¿Dónde está el hospital? | Where is the hospital?
@@ -82,6 +98,10 @@ Sofía: Es para mi gata, Luna. ¡Tiene muchos juguetes! | It's for my cat, Luna.
 > 2,4: Every noun has a gender: el salón, el sofá (masculine); la cocina, la ventana (feminine). The article changes: el / la / los / las.
 > 3,6: Plural: add -s after a vowel (ventanas), -es after a consonant (sillones). Adjectives agree too: las ventanas grandes.
 > 7: «El pequeño» = the small one. The noun is left out when it's clear.
+! ¡Qué bonito es | How lovely… is!
+! Mira | Look
+! muy luminoso | full of light
+! ¡Qué cocina tan moderna! | What a modern kitchen!
 ? La cocina es moderna. | The kitchen is modern.
 ? Hay dos dormitorios. | There are two bedrooms.
 ? Los sillones son cómodos. | The armchairs are comfortable.
@@ -99,6 +119,9 @@ Niño: ¡Uy! El mapa está en casa, en el sofá. | Oops! The map is at home, on 
 > 2,6: Indefinite articles: un (masc.), una (fem.), unos / unas (plural = «some»).
 > 6: «Las tijeras» is always plural in Spanish, like «scissors» in English.
 > 8: «El mapa» is masculine although it ends in -a. Watch out also for «el día», «el problema».
+! ¿qué hay en tu mochila? | what's in your backpack?
+! Muy bien | Very good
+! ¡Uy! | Oops!
 ? Tengo un cuaderno. | I have a notebook.
 ? Hay unas tijeras. | There are some scissors.
 ? El mapa está en la mesa. | The map is on the table.
@@ -116,6 +139,11 @@ Señor: Hay uno dentro del banco. | There's one inside the bank.
 > 1,2,5: «Hay» = there is / there are. It never changes, and it goes with un/una, numbers or no article: hay una farmacia, hay restaurantes.
 > 3,4,6: «Estar» locates something specific (with el/la/los/las): el museo está al final de la calle.
 > 2: «Al lado de» = next to. De + el → del: al lado del banco.
+! Perdone | Excuse me (formal)
+! por aquí | around here
+! al lado del banco | next to the bank
+! a la derecha | on the right
+! un cajero automático | a cash machine
 ? ¿Hay un banco cerca? | Is there a bank nearby?
 ? El museo está a la derecha. | The museum is on the right.
 ? Hay muchos restaurantes. | There are lots of restaurants.
@@ -133,6 +161,10 @@ Isabel: Pero en tu barrio hay playa, ¿no? | But in your neighbourhood there's a
 > 2,7: Negative: no hay = there isn't / there aren't: no hay metro.
 > 4: «Enfrente de» = opposite; «cerca de» = near; «lejos de» = far from.
 > 6: «Está a cinco minutos» = it's five minutes away. Distance uses «estar a».
+! enfrente del parque | opposite the park
+! a cinco minutos | five minutes away
+! ¡Qué suerte! | Lucky you!
+! ¿no? | right?
 ? No hay metro. | There's no underground.
 ? El colegio está enfrente del parque. | The school is opposite the park.
 ? La playa está a diez minutos. | The beach is ten minutes away.
@@ -150,6 +182,10 @@ Raquel: No, vivo con mi hermano. Él escribe novelas y abre la puerta a todos lo
 > 2,4,6: Regular -ar verbs: trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan.
 > 4,6,8: -er verbs: como, comes, come…; -ir verbs: vivo, vives, vive… They only differ in nosotros/vosotros: comemos/vivimos.
 > 1,2: «Levantarse» is reflexive: me levanto, te levantas, se levanta.
+! ¡Qué temprano! | That's early!
+! pan recién hecho | freshly baked bread
+! ¡Qué rico! | Yummy!
+! ¿Vives sola? | Do you live alone?
 ? Trabajo en una oficina. | I work in an office.
 ? ¿Dónde vives? | Where do you live?
 ? Comemos a las dos. | We have lunch at two.
@@ -167,6 +203,10 @@ Valeria: ¡Pues el próximo sábado aprendes salsa con nosotras! | Well, next Sa
 > 1: «Los sábados» = on Saturdays (every Saturday). Days of the week are not capitalised.
 > 4,5: «Nosotros/as» and «vosotros/as»: bailamos, bailáis. «Vosotros» is used in Spain; Latin America uses «ustedes».
 > 8: The present tense can express the near future: el próximo sábado aprendes salsa.
+! Normalmente | Usually
+! ¡Qué divertido! | What fun!
+! Yo descanso | I take it easy
+! el próximo sábado | next Saturday
 ? Los domingos descanso. | On Sundays I rest.
 ? ¿Bailáis salsa? | Do you (all) dance salsa?
 ? Escucho música por la noche. | I listen to music at night.
@@ -184,6 +224,10 @@ Carmen: ¡Pues a mí me gusta comer tartas de manzana! | Well, I like eating app
 > 1,3,4: «Gustar» works like «to please»: me gusta el café (coffee pleases me). The verb agrees with the thing liked: me gusta el té / me gustan los dulces.
 > 2,3,5: «A mí, a ti, a él…» adds emphasis or contrast: a mí me encanta, ¿y a ti?
 > 6,7,8: With an infinitive, always «gusta» (singular): le gusta cocinar.
+! No mucho | Not much
+! ¿Y a ti? | What about you?
+! me encanta | I love
+! buenísimas | really delicious
 ? Me gusta el té. | I like tea.
 ? ¿Te gustan los gatos? | Do you like cats?
 ? A ella le gusta bailar. | She likes dancing.
@@ -201,6 +245,11 @@ Paula: ¡Claro! A mi novio le gusta conocer gente nueva. | Of course! My boyfrie
 > 3: «A mí también» = me too (after a positive sentence); «a mí tampoco» = me neither (after a negative one).
 > 4: «No me gusta nada» = I don't like it at all.
 > 5,6: Pronouns: me, te, le, nos, os, les gusta(n).
+! A mí también | Me too
+! no le gusta nada | doesn't like at all
+! ¡Qué pena! | What a shame!
+! ¡Claro! | Of course!
+! conocer gente nueva | to meet new people
 ? A mí también. | Me too.
 ? No me gusta nada. | I don't like it at all.
 ? Nos gustan los conciertos. | We like concerts.
@@ -220,6 +269,11 @@ Miguel: Solo para comprar pan. ¡Un fin de semana muy emocionante! | Only to buy
 > 2,3,7: Preterite of -ar verbs: visité, visitaste, visitó, visitamos, visitasteis, visitaron. Watch the accent: cocinó.
 > 4,6,8: -er and -ir verbs share endings: comí, comiste, comió; salí, saliste, salió.
 > 4,6: «Comimos / bailamos» look like the present. Context tells you it's the past.
+! ¿Qué tal el fin de semana | How was the weekend?
+! riquísima | absolutely delicious
+! Bailamos hasta las tres | We danced till three
+! Me quedé en casa | I stayed in
+! ¡Un fin de semana muy emocionante! | What an exciting weekend! (ironic)
 ? Ayer visité a mi abuela. | Yesterday I visited my grandmother.
 ? Comimos en un restaurante. | We ate in a restaurant.
 ? ¿Saliste el sábado? | Did you go out on Saturday?
@@ -237,6 +291,10 @@ Marta: Me encanta. Ya compré plantas para la terraza. | I love it. I've already
 > 1,2: The preterite is used for completed actions at a specific time: ayer, el sábado, el año pasado.
 > 5: «Terminasteis» = you (all) finished, used in Spain. In Latin America: «terminaron».
 > 8: In much of Latin America, and often in Spain, «ya compré» is used where English says «I've already bought».
+! Perdona | Sorry (informal)
+! me cambié de piso | I moved flat
+! ¿Te ayudó alguien? | Did anyone help you?
+! en el suelo | on the floor
 ? Te llamé ayer. | I called you yesterday.
 ? Terminamos a las once. | We finished at eleven.
 ? Mis padres limpiaron la cocina. | My parents cleaned the kitchen.
@@ -254,6 +312,10 @@ Natalia: No dije nada. Me puse a llorar de emoción. | I didn't say anything. I 
 > 2,3,5: «Ir» and «ser» have the same preterite: fui, fuiste, fue, fuimos, fuisteis, fueron. Context tells them apart.
 > 4,6: Irregular stems with no accent: hacer → hice, tener → tuve, estar → estuve, poder → pude, venir → vine, poner → puse.
 > 7,8: «Decir» → dije, dijiste, dijo, dijimos, dijeron.
+! ¡Increíble! | Incredible!
+! ¡Qué valientes! | How brave!
+! Un poco | A bit
+! Me puse a llorar de emoción | I burst into tears of joy
 ? Fui a Perú en 2022. | I went to Peru in 2022.
 ? Tuvimos que caminar mucho. | We had to walk a lot.
 ? ¿Qué hiciste ayer? | What did you do yesterday?
@@ -271,6 +333,10 @@ Andrea: Volví a casa, me puse el pijama y dormí toda la tarde. | I went back h
 > 2,6: Spelling changes: oír → oyó, caer → se cayó (i becomes y between vowels); llegar → llegué (gu keeps the hard g).
 > 8: Stem changes in the third person of -ir verbs: dormir → durmió, pedir → pidió.
 > 2,4,6: Connectors to tell a story: primero, después, luego, al final.
+! ¿Qué te pasó ayer? | What happened to you yesterday?
+! ¡Fue un día horrible! | It was a horrible day!
+! ir andando | to walk there
+! ¡Pobrecita! | Poor thing!
 ? No oí el despertador. | I didn't hear the alarm.
 ? Me caí en la calle. | I fell over in the street.
 ? Volví a casa temprano. | I came back home early.
@@ -288,6 +354,9 @@ Abuelo: Era muy travieso. Pero me gustaban mucho los libros. | I was very naught
 > 2,4: The imperfect describes the past and habits: vivíamos, jugábamos, no había. -ar verbs: -aba; -er/-ir verbs: -ía.
 > 5,6,8: Only three irregular verbs: ir (iba), ser (era), ver (veía).
 > 4: «Siempre», «todos los días» and «normalmente» usually go with the imperfect.
+! ¿Y qué hacíais para divertiros? | And what did you do for fun?
+! todo el día | all day long
+! muy travieso | very naughty
 ? Cuando era niña, vivía en Lima. | When I was a child, I lived in Lima.
 ? Jugábamos en la calle. | We used to play in the street.
 ? No había televisión. | There was no television.
@@ -305,6 +374,10 @@ Amparo: ¿En la playa? ¡Pues yo quería ver el mar! | At the beach? Well, I wan
 > 3,4: The imperfect describes places and people in the past: era una casa de piedra.
 > 5: «Hacía frío / calor» = it was cold / hot (weather with «hacer»).
 > 8: «Quería» = I wanted. Feelings and desires in the past usually take the imperfect.
+! de vacaciones | on holiday
+! una casa de piedra | a stone house
+! ¡Qué bonito! | How lovely!
+! me aburría mucho | I used to get really bored
 ? Siempre íbamos a la playa. | We always went to the beach.
 ? Hacía mucho frío. | It was very cold.
 ? Mi abuela nos contaba historias. | My grandmother used to tell us stories.
@@ -322,6 +395,9 @@ Gonzalo: Yo te las compro mañana, tranquila. | I'll buy them for you tomorrow, 
 > 2,4,5,7: Direct object pronouns: lo, la, los, las. They go before the conjugated verb: lo compré, la hago.
 > 6: Indirect object pronouns: me, te, le, nos, os, les: les mandé un mensaje.
 > 3,4,8: With two pronouns, indirect goes first, and «le/les» becomes «se»: se lo damos (not «le lo»). With commands, they attach: llámalos.
+! ¡Genial! | Great!
+! Llámalos otra vez | Call them again
+! tranquila | don't worry (to a woman)
 ? Lo compré ayer. | I bought it yesterday.
 ? Se lo doy mañana. | I'll give it to him tomorrow.
 ? Te las compro. | I'll buy them for you.
@@ -339,6 +415,10 @@ Beatriz: Sí, tráeme chocolate suizo, si lo venden allí. | Yes, bring me Swiss
 > 1,4: «Prestar» = to lend. «Te lo presto» = I'll lend it to you.
 > 4,8: Positive commands: pronouns attach to the end, and an accent is often needed: devuélvemelo, tráeme.
 > 6: «Te las doy» = I'll give them to you. The present often expresses an immediate future.
+! ¿me prestas | will you lend me…?
+! ¿Para qué lo necesitas? | What do you need it for?
+! con gasolina | with petrol in it
+! si lo venden allí | if they sell it there
 ? ¿Me lo prestas? | Will you lend it to me?
 ? Devuélvemelo mañana. | Give it back to me tomorrow.
 ? Te las doy ahora. | I'll give them to you now.
@@ -356,6 +436,11 @@ Dependienta: Buena elección. ¡Buen viaje! | Good choice. Have a good trip!
 > 2,3,4: Comparatives: más… que (more… than), menos… que (less… than), tan… como (as… as).
 > 6,7: Irregular: bueno → mejor, malo → peor, grande → mayor (for age), pequeño → menor.
 > 6: Superlative: el/la más + adjective + de: la mejor de la tienda.
+! un viaje largo | a long trip
+! cuesta menos | costs less
+! la más vendida | the best-seller
+! Buena elección | Good choice
+! ¡Buen viaje! | Have a good trip!
 ? Esta maleta es más grande. | This suitcase is bigger.
 ? Es tan alta como su madre. | She's as tall as her mother.
 ? Es la mejor de la clase. | She's the best in the class.
@@ -373,6 +458,10 @@ Rocío: ¡Y tú eres catalán! No eres nada objetivo. | And you're Catalan! You'
 > 3: With nouns: tanto/a/os/as + noun + como: tantas ventajas como.
 > 4,6: Superlative + de: el museo más famoso de España, la ciudad más divertida del mundo.
 > 5: «-ísimo/a» means «very»: buenísima = very, very good.
+! Es difícil | It's hard to say
+! más animada | livelier
+! Es verdad | That's true
+! No eres nada objetivo | You're not objective at all
 ? Hay más museos en Madrid. | There are more museums in Madrid.
 ? No tengo tanto tiempo como tú. | I don't have as much time as you.
 ? Es la ciudad más bonita del mundo. | It's the most beautiful city in the world.
@@ -390,6 +479,10 @@ Inés: ¡Y te mandaré muchas fotos! | And I'll send you lots of photos!
 > 1,2,4: «Ir a» + infinitive: plans and intentions. Voy a hacer, vamos a dormir.
 > 5,6,7: Simple future: infinitive + -é, -ás, -á, -emos, -éis, -án: hará, saldremos, pasaréis. Used for predictions and promises.
 > 6: Irregular future stems: salir → saldr-, hacer → har-, tener → tendr-, poder → podr-.
+! hacer el Camino de Santiago | to walk the Camino de Santiago
+! al día | a day
+! hará mucho calor | it'll be very hot
+! lo pasaréis genial | you'll have a great time
 ? Voy a viajar en verano. | I'm going to travel in the summer.
 ? Mañana hará calor. | Tomorrow it'll be hot.
 ? Te llamaré mañana. | I'll call you tomorrow.
@@ -407,6 +500,10 @@ Alumno: Ustedes nunca desaparecerán, profesora. ¡Nadie explica como usted! | Y
 > 2,4: Irregular futures: haber → habrá, hacer → harán, tener → tendremos.
 > 1: «Dentro de cincuenta años» = in fifty years' time.
 > 6: «Poder» → podrán = they will be able to.
+! dentro de cincuenta años | fifty years from now
+! Interesante | Interesting
+! tiempo libre | free time
+! ¡Nadie explica como usted! | Nobody explains things like you!
 ? No habrá tráfico. | There won't be any traffic.
 ? Tendremos más tiempo. | We'll have more time.
 ? Podrás estudiar desde casa. | You'll be able to study from home.
@@ -426,6 +523,11 @@ Mario: A las diez. Para entonces, ya éramos amigos. ¡Me invitó a cenar el sá
 > 2,5: The imperfect sets the scene (estaba cocinando, estaba en el ascensor); the preterite tells what happened (se fue la luz, me quedé atrapado).
 > 4,6: Descriptions and feelings in the past: estaba oscurísimo, ¿tenías miedo?
 > 9: «Para entonces» = by then.
+! ¿Te enteraste | Did you hear about…?
+! se fue la luz | the power went out
+! Me quedé atrapado | I got stuck
+! ¡Qué horror! | How awful!
+! nos pusimos a charlar | we started chatting
 ? Estaba durmiendo cuando sonó el teléfono. | I was sleeping when the phone rang.
 ? Hacía frío y llovía. | It was cold and raining.
 ? De repente, se fue la luz. | Suddenly, the power went out.
@@ -443,6 +545,10 @@ Padre: A la semana siguiente volvió con un café para mí. Nos casamos dos año
 > 2,4: Habits in the past use the imperfect: trabajaba, venía todos los sábados.
 > 6,8: Specific events in the story use the preterite: le regalé, volvió, nos casamos.
 > 6: «No tenía dinero» (imperfect) is the background for the event «le regalé el libro» (preterite).
+! por primera vez | for the first time
+! novelas policíacas | crime novels
+! ¡Qué romántico! | How romantic!
+! A la semana siguiente | The following week
 ? Trabajaba en una tienda. | I used to work in a shop.
 ? Un día, entró una chica. | One day, a girl came in.
 ? Nos casamos en 2000. | We got married in 2000.
@@ -460,6 +566,11 @@ Alicia: No hace falta que traigas nada. Solo quiero que vengas. | You don't need
 > 1,3,5: After verbs of wishing (querer, esperar, necesitar) + «que» + different subject, Spanish uses the present subjunctive: quiero que la lleves.
 > 4: «Ojalá» always takes the subjunctive: ojalá puedas venir = I hope you can come.
 > 8: «No hace falta que» + subjunctive = there's no need for…; but «solo quiero venir» if the subject is the same.
+! Toma | Here you go
+! Seguro que sí | I'm sure I will
+! Oye | Hey, listen
+! ¡Qué rollo! | What a drag! (colloq.)
+! No hace falta | There's no need
 ? Espero que te guste. | I hope you like it.
 ? Quiero que vengas. | I want you to come.
 ? Ojalá haga sol. | I hope it's sunny.
@@ -478,6 +589,10 @@ Médica: Si no mejora, quiero que vuelva dentro de diez días. | If it doesn't i
 > 3,7: Recommendations and requests: recomendar que, pedir que + subjunctive.
 > 5: Impersonal expressions: es importante que, es necesario que + subjunctive.
 > 2: «Me duele la espalda» = my back hurts. «Doler» works like «gustar».
+! ¿Qué le pasa? | What's the matter? (formal)
+! Me duele mucho la espalda | My back really hurts
+! levante mucho peso | lift heavy weights
+! De acuerdo | All right
 ? Le recomiendo que descanse. | I recommend that you rest.
 ? Es importante que duermas bien. | It's important that you sleep well.
 ? Me duele la cabeza. | I have a headache.
@@ -495,6 +610,11 @@ Vendedora: Se los envuelvo para regalo. Gracias por su compra. | I'll gift-wrap 
 > 1,3,7: «Para» indicates purpose, recipient or deadline: para mi madre, para el viernes.
 > 4,6,8: «Por» indicates place (por aquí), price or exchange (pagar por, gracias por) and cause (por ser para su madre).
 > 6: «Dejar en» = to let someone have something at a lower price.
+! a mano | by hand
+! por aquí cerca | nearby
+! Es decir | That is to say
+! se los dejo en setenta | I'll let you have them for seventy
+! para regalo | gift-wrapped
 ? Es para ti. | It's for you.
 ? Gracias por tu ayuda. | Thanks for your help.
 ? Lo necesito para mañana. | I need it for tomorrow.
@@ -512,6 +632,11 @@ Visitante: Perfecto. Para mí, esto es lo mejor del viaje. | Perfect. For me, th
 > 1,6: «Por» = through, along, around a place; also reason: por las vistas.
 > 2,3: «Por» introduces the agent in the passive: construida por los cristianos.
 > 4,5,8: «Para» = purpose (para qué sirve, para llamar) and opinion (para mí).
+! el casco antiguo | the old town
+! ¿Para qué sirve | What is… for?
+! Por las vistas, digo | For the views, I mean
+! por persona | per person
+! lo mejor del viaje | the best part of the trip
 ? Paseamos por el parque. | We walked through the park.
 ? Dos euros por persona. | Two euros per person.
 ? Para mí, es el mejor. | For me, it's the best.
@@ -529,6 +654,11 @@ Gabriela: ¡Muchas veces! Es lo más rico que he comido nunca. | Lots of times! 
 > 1,2,3: Present perfect = haber + past participle: he estado, has decidido. For experiences (alguna vez, nunca) and recent actions.
 > 6: In Spain, actions from today (esta mañana, hoy) use the present perfect. Much of Latin America prefers the preterite: esta mañana vi.
 > 3,8: Irregular participles: ir → ido (regular), ver → visto, hacer → hecho, decir → dicho, escribir → escrito.
+! dos veces | twice
+! he ahorrado | I've saved up
+! Todavía no | Not yet
+! me han dado ganas de volver | made me want to go back
+! ¡Muchas veces! | Loads of times!
 ? ¿Has estado en Perú? | Have you been to Peru?
 ? Nunca he probado el mole. | I've never tried mole.
 ? Hoy he visto a tu hermana. | I've seen your sister today.
@@ -546,6 +676,10 @@ Empleado: Gracias. Ha sido un día larguísimo. | Thanks. It's been a very long 
 > 1,4: «Ya» = already; «todavía no» = not yet. They go with the present perfect.
 > 4: «Han dicho» uses the irregular participle of «decir».
 > 8: «Ha sido» = it's been. Participle of «ser».
+! ¡Estupendo! | Brilliant!
+! no he tenido tiempo | I haven't had time
+! puede esperar | can wait
+! un día larguísimo | a really long day
 ? Ya he terminado. | I've already finished.
 ? Todavía no he comido. | I haven't eaten yet.
 ? Ha sido un día difícil. | It's been a difficult day.
@@ -565,6 +699,12 @@ Cocinera: No tengas miedo. ¡Hazlo con decisión! | Don't be afraid. Do it with 
 > 2,4,6: The «tú» imperative of regular verbs = third person of the present: pela, bate. Irregular: poner → pon, hacer → haz, decir → di, salir → sal.
 > 6,10: Negative commands use the present subjunctive: no subas, no tengas miedo.
 > 2,4,8: Pronouns attach to positive commands (córtalas, pícala, hazlo) and go before negative ones (no lo hagas).
+! ¿Me enseñas | Will you teach me…?
+! a fuego lento | over a low heat
+! Mientras tanto | Meanwhile
+! dale la vuelta | flip it over
+! ¡Qué miedo! | How scary!
+! con decisión | with confidence
 ? Pela las patatas. | Peel the potatoes.
 ? No subas el fuego. | Don't turn up the heat.
 ? Hazlo ahora. | Do it now.
@@ -582,6 +722,10 @@ Tutora: Sí: sé puntual y lleva tu documento de identidad. | Yes: be on time an
 > 2,4,6: Imperative: duerme (dormir: o → ue), sigue (seguir: e → i). Stem changes stay in the command.
 > 6: Negative reflexive: no te pongas nervioso.
 > 8: «Ser» → sé (be). «Ir» → ve (go).
+! la semana que viene | next week
+! Tranquilo | Relax
+! Respira hondo | Take a deep breath
+! ¿Algo más? | Anything else?
 ? Duerme bien. | Sleep well.
 ? No te pongas nervioso. | Don't get nervous.
 ? Sé puntual. | Be on time.
@@ -599,6 +743,10 @@ Víctor: Sí, ¡es la amiga a quien voy a visitar en diciembre! | Yes, she's the
 > 1,2: «Que» is the most common relative pronoun, for people and things: la chica que conocí. It can never be left out, unlike English.
 > 4: «Donde» = where: el piso donde vivía.
 > 3,6,7,8: After prepositions: con la que, a quien. «Lo que» = what (the thing that): lo que me contaste.
+! el verano pasado | last summer
+! ¡Qué casualidad! | What a coincidence!
+! seguís en contacto | you're still in touch
+! casi todos los días | almost every day
 ? Es el libro que te recomendé. | It's the book I recommended to you.
 ? La casa donde nací es azul. | The house where I was born is blue.
 ? Lo que dices es verdad. | What you're saying is true.
@@ -616,6 +764,11 @@ Fernando: Pues arroz negro. Es lo que más me apetece. | Then black rice. It's w
 > 1,4: Relatives after prepositions agree with the noun: del que (el restaurante), desde la cual (la ventana).
 > 2: «Cuyo/a/os/as» = whose. It agrees with what is possessed: cuyo padre.
 > 5,6: «Lo que» + subjunctive = whatever; «los que» = those who.
+! junto a la ventana | by the window
+! ¡Qué vistas! | What a view!
+! Buena idea | Good idea
+! Es lo que más me apetece | That's what I fancy most
+! de postre | for dessert
 ? Es la ciudad de la que te hablé. | It's the city I told you about.
 ? Es un pintor cuyas obras son famosas. | He's a painter whose works are famous.
 ? Los que llegan tarde no entran. | Those who arrive late don't get in.
@@ -634,6 +787,10 @@ Mercedes: Pues si te vas, llévame en la maleta. | Well, if you go, take me in y
 > 1,2,4: Unlikely or imaginary conditions: si + imperfect subjunctive, conditional. Si tuviera…, aprendería…
 > 2,4,5,7: Imperfect subjunctive: from the third person plural of the preterite (tuvieron → tuviera, fueron → fuera, pudieron → pudiera).
 > 8: Real conditions use the present: si te vas, llévame.
+! un año libre | a year off
+! daría la vuelta al mundo | I'd travel around the world
+! los cerezos en flor | the cherry blossoms
+! llévame en la maleta | take me with you (lit. in your suitcase)
 ? Si tuviera dinero, viajaría. | If I had money, I'd travel.
 ? ¿Qué harías en mi lugar? | What would you do in my place?
 ? Si pudiera, me iría mañana. | If I could, I'd leave tomorrow.
@@ -651,6 +808,11 @@ Candidato: Diría que soy constante, curioso y… muy puntual. | I'd say I'm per
 > 1,2,3,5: Hypothetical situations in formal register: imagine que + imperfect subjunctive; si me eligieran, si hubiera, si fuera necesario.
 > 6: The conditional softens a preference: preferiría.
 > 2: «Lo primero que haría sería…» = the first thing I'd do would be…
+! lo primero que haría | the first thing I'd do
+! por separado | separately
+! si fuera necesario | if necessary
+! Entiendo | I see
+! muy puntual | very punctual
 ? Si me eligieran, aceptaría. | If they chose me, I'd accept.
 ? Preferiría quedarme aquí. | I'd prefer to stay here.
 ? Si hubiera un problema, te llamaría. | If there were a problem, I'd call you.
@@ -668,6 +830,11 @@ Pilar: Bueno, no niego que el aire esté mejor. Solo pido que lo hagan poco a po
 > 1,3,5: Affirmative opinion (creo que, me parece que, es evidente que) + indicative.
 > 2,4,6: Negative opinion or doubt (no creo que, dudo que, no estoy segura de que) + subjunctive.
 > 6,7,8: Possibility and denial: puede que, es posible que, no niego que + subjunctive.
+! una idea excelente | an excellent idea
+! Es evidente que | It's obvious that
+! exageras | you're exaggerating
+! Puede que tengas razón | You may be right
+! poco a poco | little by little
 ? Creo que tienes razón. | I think you're right.
 ? No creo que venga. | I don't think he'll come.
 ? Dudo que sea verdad. | I doubt it's true.
@@ -685,6 +852,11 @@ Lorena: ¿Otra vez? ¡Ni loca! | Again? No way!
 > 2,6: «No me parece que» + subjunctive; «me parece que» + indicative.
 > 3,7: «Es obvio / es verdad que» + indicative (statements of fact).
 > 6: Value judgements (no me parece normal que, es raro que, me sorprende que) take the subjunctive.
+! una obra maestra | a masterpiece
+! no me parece que sea para tanto | I don't think it's all that
+! ¿En serio? | Seriously?
+! no pasa nada | nothing happens
+! ¡Ni loca! | No way! (said by a woman)
 ? No me parece que sea para tanto. | I don't think it's that great.
 ? Es verdad que es larga. | It's true that it's long.
 ? Me sorprende que no te guste. | I'm surprised you don't like it.
@@ -703,6 +875,9 @@ Director: Llámelo y dígale que sí, que lo esperamos. | Call him and tell him 
 > 2,4: Reported speech in the past: future → conditional (llegaré → llegaría), preterite / present perfect → pluperfect (han cancelado → habían cancelado).
 > 6: Reported requests: pedir que + imperfect subjunctive: me pidió que le enviara.
 > 7,8: Yes/no questions are reported with «si»: preguntó si podíamos.
+! llegaría tarde | he'd be late
+! por correo | by email
+! que lo esperamos | that we'll wait for him
 ? Me dijo que vendría. | He told me he would come.
 ? Me pidió que lo llamara. | She asked me to call her.
 ? Preguntó si estabas en casa. | He asked if you were at home.
@@ -720,6 +895,11 @@ Paco: Pues a mí el del tercero me dijo ayer que no tenía dinero ni para el aut
 > 3,5: «Ha ganado» → había ganado; «voy a comprar» → iba a comprar.
 > 6,7: Negative reported commands: me dijo que no dijera nada.
 > 4: «¡Venga ya!» = come off it! / no way! Colloquial expression of disbelief.
+! la vecina del quinto | the neighbour on the fifth floor
+! cuéntame | tell me
+! ¡Venga ya! | Come off it!
+! tú no cuentas | you don't count
+! ni para el autobús | not even for the bus
 ? Dijo que había ganado. | He said he had won.
 ? Me dijo que no lo contara. | She told me not to tell.
 ? Dijo que iba a comprar un barco. | He said he was going to buy a boat.
@@ -737,6 +917,10 @@ Rosa: ¿Lo ves? A veces lo que no hicimos nos trajo lo mejor. | You see? Sometim
 > 2,6,7: Impossible past conditions: si + pluperfect subjunctive (hubiera seguido), conditional perfect (habría conocido) or conditional (sería, for present consequences).
 > 4: «Ojalá + hubiera…» = I wish I had… (regret about the past).
 > 1,5: «Arrepentirse de» + infinitive: me arrepiento de no haber vivido.
+! ¿Te arrepientes de algo | Do you regret anything?
+! les hubiera hecho caso | I'd listened to them
+! en el extranjero | abroad
+! ¿Lo ves? | See?
 ? Si lo hubiera sabido, habría venido. | If I had known, I would have come.
 ? Ojalá te hubiera escuchado. | I wish I had listened to you.
 ? Me arrepiento de no haber estudiado. | I regret not having studied.
@@ -754,6 +938,10 @@ Eva: Sí, justo para el postre. ¡Ojalá hubiera llegado para el jamón! | Yes, 
 > 2,4: Si hubiera salido…, lo habría cogido. Note: «hubiera» can also be «hubiese» (more formal).
 > 6: «Le habría gustado que» + imperfect subjunctive = she would have liked me to…
 > 2: «¡Qué va!» = not at all, no way (colloquial).
+! ¡Qué va! | No way!
+! a tiempo | on time
+! se enfadó | got angry
+! justo para el postre | just in time for dessert
 ? Si hubiera salido antes, habría llegado. | If I had left earlier, I would have arrived.
 ? Me habría gustado verte. | I would have liked to see you.
 ? ¡Qué va! | Not at all!
@@ -771,6 +959,10 @@ Alcalde: Sí. Se necesitan doscientos trabajadores y se dará prioridad a los ve
 > 2,3,4: Passive with «ser» + participle (fue diseñado por…) is mainly used in writing and the news.
 > 1,2,6,8: The «se» passive is much more common: se abrirá, se han producido, se necesitan. The verb agrees with the noun.
 > 5,7: Impersonal «se»: se dice que (it's said that); se contratará a personal (with «a» for people, verb in singular).
+! Señor alcalde | Mr Mayor
+! Se dice que | It's said that
+! es cierto | it's true
+! se dará prioridad | priority will be given
 ? Se habla español. | Spanish is spoken.
 ? El puente fue construido en 1900. | The bridge was built in 1900.
 ? Se dice que va a llover. | They say it's going to rain.
@@ -788,6 +980,11 @@ Presidenta: Se convocan una vez al trimestre. Se avisa con una semana de antelac
 > 1,2: «¿Se puede…?» = can one…? / is it allowed to…? «No se permite» = it's not allowed.
 > 4,5,6: «Se» + plural verb with plural nouns: se aceptan mascotas, se celebran las reuniones.
 > 8: «Con antelación» = in advance.
+! tender la ropa | to hang out the washing
+! la azotea | the rooftop
+! a partir de las ocho | from eight o'clock
+! Entendido | Understood
+! con una semana de antelación | a week in advance
 ? No se puede fumar aquí. | You can't smoke here.
 ? Se aceptan tarjetas. | Cards are accepted.
 ? Se avisa con antelación. | Notice is given in advance.
@@ -805,6 +1002,11 @@ Invitado: Sí, si bien un modelo mixto me parece lo más sensato. | Yes, althoug
 > 2,4: «Aunque» + indicative for facts; + subjunctive for hypotheses or ideas accepted but not important: aunque eso sea comprensible.
 > 3,7: «Sin embargo» (however), «a pesar de» (despite) + noun or infinitive.
 > 6,8: «Por mucho que» + subjunctive (however much); «si bien» (although, formal).
+! la calidad de vida | quality of life
+! perder el control | to lose control
+! lo contrario | the opposite
+! Por mucho que | However much
+! lo más sensato | the most sensible thing
 ? Aunque llueva, saldré. | Even if it rains, I'll go out.
 ? A pesar del frío, fuimos a la playa. | Despite the cold, we went to the beach.
 ? Por mucho que estudies, no es fácil. | However much you study, it isn't easy.
@@ -822,6 +1024,11 @@ Profesor: De acuerdo. Así pues, lo hablaremos en la próxima reunión. | Agreed
 > 2,3: «No obstante» (nevertheless), «aun así» (even so) introduce a counter-argument.
 > 4,5: «Pese a que» = although (formal), like «aunque».
 > 7,8: «Siempre que» + subjunctive = as long as; «así pues» = so, therefore.
+! Entiendo su preocupación | I understand your concern
+! Aun así | Even so
+! Tiene razón | You're right (formal)
+! Me parece bien | That sounds fine
+! Así pues | So then
 ? No obstante, es necesario. | Nevertheless, it's necessary.
 ? Aun así, no estoy de acuerdo. | Even so, I don't agree.
 ? Siempre que llegues pronto. | As long as you arrive early.
@@ -841,6 +1048,10 @@ Madre: Muy bien. Y siempre que puedas, mándame fotos. | Very good. And whenever
 > 2,3,8: Time clauses about the future (cuando, en cuanto, hasta que, después de que) take the subjunctive: cuando llegues, en cuanto aterrice.
 > 6: «Antes de que» always takes the subjunctive, even in the past.
 > 7,8: Questions with «¿cuándo?» take the indicative: ¿cuándo vuelves? Only the time clause takes the subjunctive.
+! En cuanto aterrice | As soon as I land
+! no dormiré tranquila | I won't sleep easy
+! un par de días | a couple of days
+! siempre que puedas | whenever you can
 ? Cuando llegues, llámame. | When you arrive, call me.
 ? En cuanto lo sepa, te aviso. | As soon as I know, I'll let you know.
 ? Hasta que no termines, no sales. | Until you finish, you're not going out.
@@ -858,6 +1069,10 @@ Concejal: Perfecto. Y le prometo que, mientras yo sea concejal, se respetará el
 > 3: «Cada vez que» + indicative for habits (cada vez que llueve); + subjunctive for the future (cada vez que llueva).
 > 6: «Tan pronto como», «cuanto antes» (as soon as possible).
 > 8: «Mientras» + subjunctive = as long as (future condition).
+! por completo | completely
+! Estamos trabajando en ello | We're working on it
+! cambiará de opinión | you'll change your mind
+! cuanto antes | as soon as possible
 ? Antes de que sea tarde. | Before it's too late.
 ? Tan pronto como llegue, te llamo. | As soon as I arrive, I'll call you.
 ? Mientras yo esté aquí, no pasará nada. | As long as I'm here, nothing will happen.
@@ -875,6 +1090,9 @@ Marina: Me siento fatal. Hubiera querido despedirme de ella en persona. | I feel
 > 2,3,4: The pluperfect (había + participle) expresses an action before another past action: cuando llegué, ya se había marchado.
 > 6: «Para cuando» = by the time.
 > 7: In reported speech, the preterite becomes pluperfect: «te esperé» → dijo que me había esperado.
+! la fiesta de despedida | the farewell party
+! Me siento fatal | I feel awful
+! en persona | in person
 ? Cuando llegué, ya había empezado. | When I arrived, it had already started.
 ? Nunca había visto algo así. | I had never seen anything like it.
 ? Dijo que había terminado. | He said he had finished.
@@ -892,6 +1110,10 @@ Arqueóloga: Un mosaico intacto. Nadie había visto nada parecido en la región.
 > 2,4,8: Pluperfect in narrative to look further back: había permanecido, había encontrado.
 > 6: The past anterior (hubo + participle) after «apenas», «en cuanto», «tan pronto como» is literary; in speech, the preterite is used.
 > 5: Impersonal passive with «se»: ¿por qué no se excavó?
+! durante siglos | for centuries
+! Lo sospechábamos | We suspected as much
+! años antes | years earlier
+! Nadie había visto nada parecido | Nobody had seen anything like it
 ? Había permanecido oculta. | It had remained hidden.
 ? Nadie había visto nada parecido. | Nobody had seen anything like it.
 ? Apenas hubo terminado, se fue. | Hardly had he finished when he left.
@@ -909,6 +1131,12 @@ Becario: Enseguida. Me pongo con ello ahora mismo. | Right away. I'll get on it 
 > 2,3,4,7: «Se» for accidents: se me olvidó, se me rompió, se nos acaba. The person is the indirect object, as if it «happened to» them.
 > 5: Impersonal or passive «se»: no se puede repetir, ¿se entiende?
 > 6,8: Reflexive and pronominal verbs: quedarse (to stay), ponerse con (to get down to).
+! Lo siento muchísimo | I'm terribly sorry
+! Se me olvidó por completo | It completely slipped my mind
+! ¿Cómo que | What do you mean…?
+! ¿Se entiende? | Is that clear?
+! se nos acaba el tiempo | we're running out of time
+! Me pongo con ello ahora mismo | I'll get on it right now
 ? Se me olvidaron las llaves. | I forgot my keys.
 ? Se me rompió el móvil. | My phone broke.
 ? Se nos acaba el tiempo. | We're running out of time.
@@ -926,6 +1154,10 @@ Clara: Claro. Daremos una fiesta y nos lo comeremos todo antes de irnos. | Of co
 > 2,4: «Se le ha presentado» (it has come up for him), «se les da bien» (they're good at): «se» + indirect object pronoun.
 > 4,7: Pronominal verbs: quejarse, adaptarse, despedirse, irse.
 > 6,8: Emphatic «se»: leerse, comerse todo. It adds the idea of completeness.
+! una oportunidad única | a once-in-a-lifetime opportunity
+! Se les da bien | They're good at
+! de maravilla | wonderfully
+! Os echaré de menos | I'll miss you
 ? Se les da bien la música. | They're good at music.
 ? Se come muy bien aquí. | The food here is very good.
 ? Nos lo comimos todo. | We ate it all up.
@@ -944,6 +1176,10 @@ Entrenadora: Si te duele algo, deja de correr inmediatamente. Acabarás cruzando
 > 1,2,4: «Llevar» + gerund = to have been doing: llevo tres años entrenando.
 > 4,6,7,9: Phase periphrases: acabar de (to have just), empezar por, dejar de (to stop), volver a (again), seguir + gerund (to keep).
 > 9: «Acabar» + gerund = to end up doing.
+! acabo de cumplir cuarenta | I've just turned forty
+! No del todo | Not entirely
+! deja de correr inmediatamente | stop running immediately
+! ya verás | you'll see
 ? Llevo dos años estudiando español. | I've been studying Spanish for two years.
 ? Acabo de llegar. | I've just arrived.
 ? Vuelve a intentarlo. | Try again.
@@ -961,6 +1197,10 @@ Comisaria: Ya está hecho. Tenemos que encontrarlo antes de que lo venda. | It's
 > 2,3: «Deber de» + infinitive = must (probability); «tener que» = must (obligation or strong deduction).
 > 6: The future and conditional express conjecture: habrá estudiado (he must have studied), vendría preparado (he must have come prepared).
 > 7: «Hay que» + infinitive = it's necessary to (impersonal).
+! alguien de dentro | someone on the inside
+! Estaba de guardia | He was on duty
+! vendría preparado | he must have come prepared
+! Ya está hecho | It's already done
 ? Debe de ser tarde. | It must be late.
 ? Habrá salido. | He must have gone out.
 ? Hay que avisar a la policía. | We must call the police.
@@ -978,6 +1218,9 @@ Investigadora: Es el mes que viene cuando sale en la revista. Y es a ella a quie
 > 1,2: Cleft sentences: ser + quien / el que: fue mi alumna quien la encontró.
 > 4,8: With places and times: fue en… donde, es el mes que viene cuando.
 > 5,6: «Lo que… es / fue…»: lo que más me impresionó fue su color.
+! confirmé el hallazgo | I confirmed the finding
+! casi metálico | almost metallic
+! hay que felicitar | we should congratulate
 ? Fue ella quien lo dijo. | It was she who said it.
 ? Lo que necesito es descansar. | What I need is to rest.
 ? Fue aquí donde nos conocimos. | It was here where we met.
@@ -995,6 +1238,10 @@ Inquilina: Muchas gracias. Es justo lo que quería oír. | Thank you very much. 
 > 2,5,7: «Lo que / lo único que… es…» highlights information.
 > 3,4: «Es + persona + el que / a quien…»: notice the preposition repeated: es usted a quien pago.
 > 6: «Es a primera hora cuando…» highlights the time.
+! la obra de al lado | the building work next door
+! Ya lo sé | I know
+! a primera hora | first thing in the morning
+! Es justo lo que quería oír | That's just what I wanted to hear
 ? Lo que me molesta es el ruido. | What bothers me is the noise.
 ? Es a ti a quien llamo. | It's you I'm calling.
 ? Lo único que quiero es dormir. | All I want is to sleep.
@@ -1012,6 +1259,16 @@ Carla: Tienes razón. Ya me he quedado con la copla. | You're right. I've learne
 > 2,3: Tomar el pelo (to pull someone's leg / to con), tener morro (to have a nerve).
 > 4,5: Estar que echa chispas (to be fuming), comerse la cabeza (to overthink), a otra cosa, mariposa (move on).
 > 6,7,8: Tirar la casa por la ventana (to splash out), más vale prevenir que curar, quedarse con la copla (to get the message).
+! ¿Por qué tienes esa cara? | Why the long face?
+! Me han tomado el pelo | I've been ripped off
+! ¡No me digas! | You don't say!
+! ¡Qué morro tiene la gente! | Some people have a nerve!
+! Estoy que echo chispas | I'm fuming
+! No te comas la cabeza | Don't overthink it
+! a otra cosa, mariposa | move on (colloq.)
+! he tirado la casa por la ventana | I splashed out
+! más vale prevenir que curar | better safe than sorry
+! me he quedado con la copla | I've got the message
 ? Me han tomado el pelo. | I've been conned.
 ? No te comas la cabeza. | Don't overthink it.
 ? Más vale prevenir que curar. | Better safe than sorry.
@@ -1029,6 +1286,16 @@ Socia: Habrá que consultarlo con la almohada antes de tomar una decisión. | We
 > 1,5: Números rojos (in the red), hacer números (to do the maths). Business idioms.
 > 2,3,4: Nadar entre dos aguas (to sit on the fence), coger el toro por los cuernos, dar palos de ciego (to stumble around blindly).
 > 6,7,8: Ser harina de otro costal (a different matter), llevarse las manos a la cabeza (to be horrified), consultarlo con la almohada (to sleep on it).
+! Seamos claros | Let's be clear
+! en números rojos | in the red
+! No me pilla de sorpresa | It doesn't come as a surprise
+! nadando entre dos aguas | sitting on the fence
+! coger el toro por los cuernos | take the bull by the horns
+! dar palos de ciego | flailing around in the dark
+! He hecho números | I've done the maths
+! harina de otro costal | a different kettle of fish
+! se lleve las manos a la cabeza | throws their hands up in horror
+! consultarlo con la almohada | sleep on it
 ? Estamos en números rojos. | We're in the red.
 ? Hay que coger el toro por los cuernos. | We have to take the bull by the horns.
 ? Eso es harina de otro costal. | That's a different matter.
@@ -1047,6 +1314,11 @@ Profesora: Un arcaísmo jurídico: « además ». En los contratos aún aparece 
 > 2,4: The future subjunctive (hurtare, fueres, vieres) is formed from the third person plural of the preterite + -re. Today it's replaced by the present subjunctive.
 > 4,6: It survives in fixed expressions: adonde fueres…, sea como fuere, si así no lo hiciereis (in oaths).
 > 8: Archaisms such as «otrosí», «empero» or «mas» (= pero) appear in legal and literary language.
+! A ver | Let's see
+! Apenas | Hardly
+! Adonde fueres, haz lo que vieres | When in Rome, do as the Romans do
+! sea como fuere | be that as it may
+! de vez en cuando | from time to time
 ? Sea como fuere, iremos. | Be that as it may, we'll go.
 ? Adonde fueres, haz lo que vieres. | When in Rome, do as the Romans do.
 ? Quien así lo hiciere será premiado. | Whoever does so shall be rewarded.
@@ -1064,6 +1336,10 @@ Testigo: Pues firmo, y que conste que lo he entendido todo. | Well, I'll sign, a
 > 3,5: In legal texts, the future subjunctive appears in hypothetical conditions: si alguno impugnare.
 > 6,7: Traditional oath formula: «Si así no lo hiciereis, que la patria os lo demande».
 > 8: «Que conste que…» = let it be noted that… Fixed formal formula.
+! Adelante, por favor | Go ahead, please
+! Suena muy solemne | It sounds very solemn
+! que la patria os lo demande | may your country hold you to account
+! que conste que | let it be noted that
 ? Si alguno se opusiere, hable ahora. | Should anyone object, speak now.
 ? Que conste en acta. | Let it be recorded in the minutes.
 ? Si así no lo hiciereis… | Should you not do so…
@@ -1081,6 +1357,10 @@ Traductor: Entendido. No volverá a pasar. | Understood. It won't happen again.
 > 1,2: Sequence of tenses: main verb in the past → imperfect / pluperfect subjunctive: te pedí que me la enviaras en cuanto la hubieras terminado.
 > 3,5: Future in the past in reported speech: dijo que la revisaría cuando tuviera tu versión.
 > 6: Present after a promise: te prometo que la tendrás, aunque tenga que…
+! Ha habido un malentendido | There's been a misunderstanding
+! aunque tenga que trabajar toda la noche | even if I have to work all night
+! dar nada por supuesto | taking anything for granted
+! No volverá a pasar | It won't happen again
 ? Me pidió que lo llamara cuando hubiera llegado. | He asked me to call him when I had arrived.
 ? Dijo que vendría cuando pudiera. | She said she would come when she could.
 ? Quería que estuviera listo. | I wanted it to be ready.
@@ -1099,6 +1379,10 @@ Bisnieta: Sí. Y volvió, tres meses después de que naciera. | Yes. And he came
 > 2,4: Future perfect (habré cruzado): an action completed before a future moment.
 > 5,6: «Me habría gustado que» + pluperfect subjunctive: a past wish that can no longer be fulfilled.
 > 7,9: «Antes de que» + subjunctive; «después de que» + subjunctive is also very common in the past (después de que naciera).
+! ¿Me ayuda a entenderla? | Can you help me understand it?
+! un deseo irrealizable | an impossible wish
+! Es muy emotivo | It's very moving
+! ¿verdad? | right?
 ? Cuando llegues, ya habré salido. | When you arrive, I will have left.
 ? Me habría gustado que vinieras. | I would have liked you to come.
 ? Volvió después de que naciera. | He came back after the baby was born.
@@ -1116,6 +1400,11 @@ Catedrática: Se impone la necesidad de un análisis más exhaustivo antes de em
 > 2,5: Nominalisation (subir → la subida, implantar → la implantación) gives an abstract, objective style typical of academic writing.
 > 4,6,8: Impersonal constructions: se observa, cabe señalar, se impone la necesidad de. The author disappears from the text.
 > 4: «Si bien» = although, formal register.
+! Formulado académicamente | Put in academic terms
+! si bien | although
+! Cabe señalar que | It should be noted that
+! Se impone la necesidad de | There is a clear need for
+! emitir un juicio | to pass judgement
 ? Se observa una mejora. | An improvement is observed.
 ? Cabe señalar que es un caso aislado. | It should be noted that it is an isolated case.
 ? La subida de precios afectó al consumo. | The price rise affected consumption.
@@ -1133,6 +1422,11 @@ Directora: Por eso conviene no abusar. La claridad sigue siendo lo primero. | Th
 > 2,4: Avoiding the first person: «se constató» instead of «vimos»; «tras la refrigeración» instead of «después de enfriar».
 > 6: Making the results the subject is common in scientific style: los resultados apuntan a…
 > 8: «Conviene» + infinitive = it's advisable to.
+! Demasiado coloquial | Too colloquial
+! ¿Cómo lo reformulo? | How do I rephrase it?
+! ¡Qué diferencia! | What a difference!
+! factor determinante | decisive factor
+! conviene no abusar | best not to overdo it
 ? Se constató un cambio. | A change was observed.
 ? Los datos apuntan a un error. | The data point to an error.
 ? Conviene no abusar. | It's best not to overdo it.
@@ -1151,6 +1445,13 @@ Héctor: Vale, la próxima vez pedimos pizza. | OK, next time we'll order pizza.
 > 2,3: Litotes: «no está nada mal» says less to mean more, but tone decides whether it's a compliment or a polite criticism.
 > 4,6,8: Softening: un pelín (a tiny bit), digamos que, no es que… es que…
 > 7: Irony: «¡Qué diplomática eres!» means «I know you're sugar-coating it».
+! Sé sincera | Be honest
+! No está nada mal | It's not bad at all
+! O sea | In other words
+! ¡Que sí! | Yes, it is!
+! un pelín salada | a tad salty
+! nada más | that's all
+! ¡Qué diplomática eres! | How diplomatic you are!
 ? No está nada mal. | It's not bad at all.
 ? Es un pelín caro. | It's a tiny bit expensive.
 ? No es que no quiera, es que no puedo. | It's not that I don't want to, it's that I can't.
@@ -1169,6 +1470,13 @@ Diseñador: Entendido. Le enviamos una nueva versión el lunes. | Understood. We
 > 2: «Interesante» and «se nota que han trabajado mucho» often introduce a criticism.
 > 4,6: Softening devices: no sé si, quizá + subjunctive, no estaría de más (it wouldn't hurt), si no es mucha molestia.
 > 8: «No me disgusta» (litotes) = I quite like it.
+! Se nota que | You can tell that
+! ¿Pero? | But?
+! un poco llamativo | a bit loud
+! No estaría de más | It wouldn't hurt
+! si no es mucha molestia | if it's not too much trouble
+! no me disgusta | I don't dislike it
+! si me permite la sugerencia | if I may make a suggestion
 ? No estaría de más revisarlo. | It wouldn't hurt to review it.
 ? Si me permite la sugerencia… | If you'll allow me the suggestion…
 ? No me disgusta. | I quite like it.
@@ -1187,6 +1495,12 @@ Porteña: ¡Ja! Acá no usamos « vosotros ». Pero te entendemos perfectamente.
 > 1,3,5: Voseo: «vos» replaces «tú» in Argentina, Uruguay and parts of Central America: vos sos (tú eres), querés (quieres), probá, vení (prueba, ven).
 > 7,9: In Latin America «ustedes» is used for both formal and informal plural «you»; «vosotros» is only used in Spain.
 > 5,6: Lexical variation: lindo / bonito, bárbaro / genial, guay; acá / aquí; mostrar / enseñar.
+! ¿Vos sos de acá? | Are you from here? (Argentina)
+! ¡Obvio! | Obviously! (colloq.)
+! una parrilla bárbara | an awesome steakhouse (Argentina)
+! un sitio guay | a cool place (Spain)
+! ¡Qué lindo | How lovely (Lat. Am.)
+! perfectamente | perfectly
 ? ¿Vos sos de Buenos Aires? | Are you from Buenos Aires?
 ? Vení conmigo. | Come with me.
 ? ¡Qué lindo! | How lovely!
@@ -1204,6 +1518,10 @@ Lingüista: Hay normas cultas en cada región. Todas son igual de válidas. | Th
 > 1,2: Some words are neutral in one country and offensive in another: coger, concha, pisar… Context and region matter.
 > 3,4,6: Everyday vocabulary varies widely: autobús / camión / guagua / colectivo; ordenador / computadora; móvil / celular.
 > 8: The Spanish Royal Academy and the other 22 academies recognise a pluricentric standard: there is no single «correct» variety.
+! un sentido vulgar | a vulgar meaning
+! ¡Qué vergüenza! | How embarrassing!
+! Ya ve | You see
+! igual de válidas | equally valid
 ? En México se dice camión. | In Mexico they say «camión».
 ? Todas las variedades son válidas. | All varieties are valid.
 ? ¿Me prestas tu celular? | Can you lend me your mobile?
@@ -1222,6 +1540,13 @@ Moderadora: Dicho esto, damos paso a las preguntas del público. | That said, we
 > 2,4: «Ahora bien» (now then, however) and «con todo» (all the same) introduce a counter-argument.
 > 6,7: Ordering and reformulating: en primer lugar, en segundo lugar, dicho de otro modo.
 > 8,9: Concluding and moving on: en definitiva (ultimately), dicho esto (that said).
+! Hasta cierto punto | Up to a point
+! Ahora bien | That said
+! No lo niego | I don't deny it
+! Con todo | Even so
+! Dicho de otro modo | In other words
+! En definitiva | All in all
+! damos paso a | we now hand over to
 ? Ahora bien, no es tan sencillo. | Now then, it's not so simple.
 ? Dicho de otro modo, no funciona. | In other words, it doesn't work.
 ? En definitiva, se trata de equilibrio. | Ultimately, it's about balance.
@@ -1239,6 +1564,15 @@ Directora: Me parece de lo más razonable. En resumidas cuentas, estamos de acue
 > 2: «Poner puertas al campo» = to try to stop something unstoppable.
 > 4,5: Por un lado… por otro (on the one hand… on the other), de todos modos (in any case).
 > 7,8: Visto así (seen that way), aun así (even so), en resumidas cuentas (in short).
+! Entiendo tu postura | I understand your position
+! poner puertas al campo | trying to hold back the tide
+! con criterio | with good judgement
+! De todos modos | Anyway
+! por sí mismos | for themselves
+! darle la espalda | turn our backs on it
+! Visto así | Seen that way
+! de lo más razonable | perfectly reasonable
+! En resumidas cuentas | In short
 ? Por un lado es útil; por otro, es peligroso. | On the one hand it's useful; on the other, it's dangerous.
 ? Visto así, tiene sentido. | Seen that way, it makes sense.
 ? En resumidas cuentas, estamos de acuerdo. | In short, we agree.

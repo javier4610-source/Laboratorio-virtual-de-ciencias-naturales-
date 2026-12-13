@@ -2570,4 +2570,272 @@ export default String.raw`
 ? 他越跑越快。 | tā yuè pǎo yuè kuài | Cada vez corre más rápido.
 ? 跑步越来越轻松了。 | pǎo bù yuè lái yuè qīng sōng le | Correr es cada vez más fácil.
 ? 我们一起跑吧。 | wǒ men yì qǐ pǎo ba | Corramos juntos.
+
+## C1-1 · 会议通知 · negocios
+@ 秘书=f 刘总=m
+秘书: 刘总，关于下周的董事会，通知已拟好，请您过目。 | liú zǒng guān yú xià zhōu de dǒng shì huì tōng zhī yǐ nǐ hǎo qǐng nín guò mù | Director Liu, sobre el consejo de la semana que viene, el aviso ya está redactado; écheles un vistazo, por favor.
+刘总: 嗯。"兹定于"这个开头很得体。会议地点确定了吗？ | èn zī dìng yú zhè ge kāi tóu hěn dé tǐ huì yì dì diǎn què dìng le ma | Mmm. El arranque «por la presente se convoca» es muy adecuado. ¿Está confirmado el lugar?
+秘书: 定于本公司三楼会议室，届时请各位董事准时出席。 | dìng yú běn gōng sī sān lóu huì yì shì jiè shí qǐng gè wèi dǒng shì zhǔn shí chū xí | En la sala de reuniones del tercer piso de nuestra empresa; se ruega a los consejeros puntualidad.
+刘总: 请在通知中注明：如因故不能出席，须提前告知。 | qǐng zài tōng zhī zhōng zhù míng rú yīn gù bù néng chū xí xū tí qián gào zhī | Indique en el aviso: si por algún motivo no pueden asistir, deben comunicarlo con antelación.
+秘书: 好的。另外，会议材料是否需要提前发送？ | hǎo de lìng wài huì yì cái liào shì fǒu xū yào tí qián fā sòng | De acuerdo. Además, ¿hay que enviar la documentación con antelación?
+刘总: 务必于周五之前发出，以便各位提前审阅。 | wù bì yú zhōu wǔ zhī qián fā chū yǐ biàn gè wèi tí qián shěn yuè | Envíela sin falta antes del viernes, para que puedan revisarla con tiempo.
+秘书: 明白，我这就去办。 | míng bai wǒ zhè jiù qù bàn | Entendido, me pongo con ello ahora mismo.
+刘总: 辛苦你了，办事就是利索！ | xīn kǔ nǐ le bàn shì jiù shì lì suǒ | Gracias, ¡qué eficaz eres!
+> 2,3: Registro escrito: «兹定于» = por la presente se fija; «届时» = llegado el momento.
+> 4,6: «如因故…» = si por algún motivo…; «务必» = sin falta; «以便» = para que.
+> 8: «利索» = ágil, eficaz (coloquial), contrasta con el registro formal anterior.
+! 请您过目 | qǐng nín guò mù | écheles un vistazo, por favor
+! 兹定于 | zī dìng yú | por la presente se convoca
+! 如因故不能出席 | rú yīn gù bù néng chū xí | si por algún motivo no puede asistir
+! 务必 | wù bì | sin falta
+! 办事就是利索 | bàn shì jiù shì lì suǒ | ¡qué eficaz eres!
+? 会议定于周五举行。 | huì yì dìng yú zhōu wǔ jǔ xíng | La reunión se celebrará el viernes.
+? 届时请准时出席。 | jiè shí qǐng zhǔn shí chū xí | Llegado el momento, se ruega puntualidad.
+? 务必提前告知。 | wù bì tí qián gào zhī | Comuníquelo sin falta con antelación.
+
+## C1-1 · 投诉信 · compras
+@ 李丽=f 王明=m
+李丽: 我在网上买的冰箱坏了，客服一直推来推去。 | wǒ zài wǎng shàng mǎi de bīng xiāng huài le kè fú yì zhí tuī lái tuī qù | La nevera que compré por internet se ha estropeado y el servicio al cliente me lleva de un lado a otro.
+王明: 那就写一封正式的投诉信，比打电话管用。 | nà jiù xiě yì fēng zhèng shì de tóu sù xìn bǐ dǎ diàn huà guǎn yòng | Pues escribe una reclamación formal, funciona mejor que llamar.
+李丽: 怎么写才显得正式？ | zěn me xiě cái xiǎn de zhèng shì | ¿Cómo la escribo para que suene formal?
+王明: 开头写"本人于三月五日在贵店购买冰箱一台"。 | kāi tóu xiě běn rén yú sān yuè wǔ rì zài guì diàn gòu mǎi bīng xiāng yì tái | Empieza con «La abajo firmante adquirió en su establecimiento un frigorífico el 5 de marzo».
+李丽: 然后呢？要不要写我有多生气？ | rán hòu ne yào bu yào xiě wǒ yǒu duō shēng qì | ¿Y luego? ¿Pongo lo enfadada que estoy?
+王明: 不必。只需陈述事实，并提出要求：退货或更换。 | bú bì zhǐ xū chén shù shì shí bìng tí chū yāo qiú tuì huò huò gēng huàn | No hace falta. Basta con exponer los hechos y hacer tu petición: devolución o cambio.
+李丽: 结尾怎么写？ | jié wěi zěn me xiě | ¿Y cómo termino?
+王明: "望贵方尽快予以答复"，就够分量了。 | wàng guì fāng jǐn kuài yǔ yǐ dá fù jiù gòu fèn liàng le | «Ruego que su parte responda a la mayor brevedad», con eso ya tiene peso.
+李丽: 有理有据，不卑不亢，学到了！ | yǒu lǐ yǒu jù bù bēi bú kàng xué dào le | Razonado, ni sumiso ni arrogante, ¡aprendido!
+> 4: «本人» = el que suscribe; «于» = en (fecha); «一台» se pone después del objeto en estilo formal.
+> 6,8: «不必» = no es necesario; «予以» + verbo = dar, conceder (formal).
+> 9: «不卑不亢» = ni servil ni arrogante: el tono justo.
+! 推来推去 | tuī lái tuī qù | pasarse la pelota
+! 比打电话管用 | bǐ dǎ diàn huà guǎn yòng | funciona mejor que llamar
+! 予以答复 | yǔ yǐ dá fù | dar respuesta
+! 够分量 | gòu fèn liàng | tiene peso
+! 不卑不亢 | bù bēi bú kàng | ni sumiso ni arrogante
+? 本人于三月五日购买冰箱一台。 | běn rén yú sān yuè wǔ rì gòu mǎi bīng xiāng yì tái | Compré un frigorífico el 5 de marzo.
+? 只需陈述事实。 | zhǐ xū chén shù shì shí | Basta con exponer los hechos.
+? 望尽快予以答复。 | wàng jǐn kuài yǔ yǐ dá fù | Ruego una respuesta a la mayor brevedad.
+
+## C1-2 · 即使下刀子 · amistad
+@ 小美=f 丽莎=f
+丽莎: 小美，你下周婚礼那天要是下大雨怎么办？ | xiǎo měi nǐ xià zhōu hūn lǐ nà tiān yào shi xià dà yǔ zěn me bàn | Xiaomei, ¿y si el día de tu boda la semana que viene llueve a mares?
+小美: 即使下刀子，婚礼也照常举行！ | jí shǐ xià dāo zi hūn lǐ yě zhào cháng jǔ xíng | ¡Aunque caigan chuzos de punta, la boda sigue adelante!
+丽莎: 哈哈，有魄力！我无论多忙都会去的。 | hā hā yǒu pò lì wǒ wú lùn duō máng dōu huì qù de | ¡Jaja, qué determinación! Por muy ocupada que esté, iré.
+小美: 你可是我的伴娘，缺了你可不行。 | nǐ kě shì wǒ de bàn niáng quē le nǐ kě bù xíng | Eres mi dama de honor, sin ti no puede ser.
+丽莎: 放心，就算请假被扣工资，我也去。 | fàng xīn jiù suàn qǐng jià bèi kòu gōng zī wǒ yě qù | Tranquila, aunque me descuenten el sueldo por pedir el día, voy.
+小美: 够姐妹！ | gòu jiě mèi | ¡Eso es una amiga de verdad!
+丽莎: 不管怎样，那天你一定要开开心心的。 | bù guǎn zěn yàng nà tiān nǐ yí dìng yào kāi kāi xīn xīn de | Pase lo que pase, ese día tienes que estar feliz.
+小美: 有你们在，我心里就踏实了。 | yǒu nǐ men zài wǒ xīn lǐ jiù tā shi le | Con vosotras ahí, me quedo tranquila.
+> 2: «即使…也…» = aunque… (hipotético). «下刀子» = que caigan cuchillos: pase lo que pase.
+> 3,7: «无论/不管…都…» = sea como sea, por mucho que…
+> 5: «就算…也…» es la versión coloquial de «即使…也…».
+! 即使下刀子 | jí shǐ xià dāo zi | aunque caigan chuzos de punta
+! 有魄力 | yǒu pò lì | ¡qué determinación!
+! 缺了你可不行 | quē le nǐ kě bù xíng | sin ti no puede ser
+! 够姐妹 | gòu jiě mèi | ¡eso es una amiga de verdad!
+! 心里就踏实了 | xīn lǐ jiù tā shi le | me quedo tranquilo
+? 即使下雨，婚礼也照常举行。 | jí shǐ xià yǔ hūn lǐ yě zhào cháng jǔ xíng | Aunque llueva, la boda se celebrará.
+? 无论多忙，我都会去。 | wú lùn duō máng wǒ dōu huì qù | Por muy ocupado que esté, iré.
+? 不管怎样，你要开心。 | bù guǎn zěn yàng nǐ yào kāi xīn | Pase lo que pase, sé feliz.
+
+## C1-2 · 无论结果如何 · deporte
+@ 教练=m 小林=m
+小林: 教练，明天的决赛对手太强了，我心里打鼓。 | jiào liàn míng tiān de jué sài duì shǒu tài qiáng le wǒ xīn lǐ dǎ gǔ | Entrenador, el rival de la final de mañana es fortísimo, estoy hecho un flan.
+教练: 无论对手多强，我们都要拿出最好的状态。 | wú lùn duì shǒu duō qiáng wǒ men dōu yào ná chū zuì hǎo de zhuàng tài | Por fuerte que sea el rival, tenemos que dar nuestra mejor versión.
+小林: 万一输了呢？ | wàn yī shū le ne | ¿Y si perdemos?
+教练: 即使输了，也要输得有尊严。 | jí shǐ shū le yě yào shū de yǒu zūn yán | Aunque perdamos, hay que perder con dignidad.
+小林: 可大家都盼着我们拿冠军。 | kě dà jiā dōu pàn zhe wǒ men ná guàn jūn | Pero todos esperan que ganemos el campeonato.
+教练: 别想那么多，胜败乃兵家常事。 | bié xiǎng nà me duō shèng bài nǎi bīng jiā cháng shì | No le des tantas vueltas, ganar y perder es parte del juego.
+小林: 您说得对，尽人事，听天命。 | nín shuō de duì jìn rén shì tīng tiān mìng | Tiene razón, hacer lo que esté en nuestra mano y que sea lo que tenga que ser.
+教练: 这才像个队长的样子！ | zhè cái xiàng gè duì zhǎng de yàng zi | ¡Así habla un capitán!
+> 2: «无论…都…» = por mucho que…, sea como sea.
+> 4: «即使…也…» = aunque (suponiendo que)…
+> 6,7: «胜败乃兵家常事» = ganar o perder es lo normal en la guerra. «尽人事，听天命» = hacer lo posible y aceptar el resultado.
+! 心里打鼓 | xīn lǐ dǎ gǔ | estar hecho un flan
+! 万一输了呢 | wàn yī shū le ne | ¿y si perdemos?
+! 输得有尊严 | shū de yǒu zūn yán | perder con dignidad
+! 胜败乃兵家常事 | shèng bài nǎi bīng jiā cháng shì | ganar o perder es parte del juego
+! 尽人事，听天命 | jìn rén shì tīng tiān mìng | hacer lo posible y aceptar el resultado
+? 无论对手多强，我们都不怕。 | wú lùn duì shǒu duō qiáng wǒ men dōu bú pà | Por fuerte que sea el rival, no tenemos miedo.
+? 即使输了，也要努力。 | jí shǐ shū le yě yào nǔ lì | Aunque perdamos, hay que esforzarse.
+? 别想那么多。 | bié xiǎng nà me duō | No le des tantas vueltas.
+
+## C1-3 · 守株待兔 · trabajo
+@ 张经理=f 大卫=m
+张经理: 大卫，你的销售额这个月又没完成。 | dà wèi nǐ de xiāo shòu é zhè ge yuè yòu méi wán chéng | David, este mes tampoco has cumplido el objetivo de ventas.
+大卫: 市场不好，客户都不上门。 | shì chǎng bù hǎo kè hù dōu bú shàng mén | El mercado está mal, los clientes no vienen.
+张经理: 你不能守株待兔，要主动出击。 | nǐ bù néng shǒu zhū dài tù yào zhǔ dòng chū jī | No puedes quedarte esperando a que caiga del cielo, hay que salir a por ellos.
+大卫: 我也想过，可是心有余而力不足。 | wǒ yě xiǎng guo kě shì xīn yǒu yú ér lì bù zú | Lo he pensado, pero el espíritu está dispuesto y la carne es débil.
+张经理: 你缺的不是能力，是方法。我给你介绍几个老客户。 | nǐ quē de bú shì néng lì shì fāng fǎ wǒ gěi nǐ jiè shào jǐ gè lǎo kè hù | No te falta capacidad, te falta método. Te presento a unos clientes antiguos.
+大卫: 太好了！真是雪中送炭！ | tài hǎo le zhēn shì xuě zhōng sòng tàn | ¡Genial! ¡Es una ayuda en el momento justo!
+张经理: 下个月我要看到成绩，别让我失望。 | xià gè yuè wǒ yào kàn dào chéng jì bié ràng wǒ shī wàng | El mes que viene quiero ver resultados, no me decepciones.
+大卫: 您放心，我一定全力以赴……不，一定马到成功！ | nín fàng xīn wǒ yí dìng quán lì yǐ fù bù yí dìng mǎ dào chéng gōng | Tranquila, lo daré todo… ¡no, triunfaré a la primera!
+> 3: «守株待兔» = esperar junto al tocón a que choque una liebre: esperar pasivamente la suerte.
+> 4,6: «心有余而力不足» = querer pero no poder. «雪中送炭» = llevar carbón en la nieve: ayudar cuando más falta hace.
+> 8: «马到成功» = éxito inmediato, en cuanto llega el caballo.
+! 守株待兔 | shǒu zhū dài tù | esperar a que la suerte caiga del cielo
+! 主动出击 | zhǔ dòng chū jī | tomar la iniciativa
+! 心有余而力不足 | xīn yǒu yú ér lì bù zú | querer pero no poder
+! 雪中送炭 | xuě zhōng sòng tàn | ayuda en el momento justo
+! 马到成功 | mǎ dào chéng gōng | éxito inmediato
+? 你不能守株待兔。 | nǐ bù néng shǒu zhū dài tù | No puedes esperar pasivamente.
+? 你缺的是方法。 | nǐ quē de shì fāng fǎ | Lo que te falta es método.
+? 别让我失望。 | bié ràng wǒ shī wàng | No me decepciones.
+
+## C1-3 · 对牛弹琴 · familia
+@ 妈妈=f 小雨=f
+妈妈: 小雨，我跟你爸讲了半天环保，他就是不听。 | xiǎo yǔ wǒ gēn nǐ bà jiǎng le bàn tiān huán bǎo tā jiù shì bù tīng | Xiaoyu, le he estado hablando a tu padre de ecología un buen rato y nada, no escucha.
+小雨: 妈，那不是对牛弹琴嘛！ | mā nà bú shì duì niú tán qín ma | Mamá, ¡eso es como predicar en el desierto!
+妈妈: 他每次都说"知道了"，然后照样用塑料袋。 | tā měi cì dōu shuō zhī dao le rán hòu zhào yàng yòng sù liào dài | Siempre dice «vale», y luego sigue usando bolsas de plástico.
+小雨: 说一套做一套。 | shuō yí tào zuò yí tào | Dice una cosa y hace otra.
+妈妈: 我也不能天天唠叨，怕他嫌我烦。 | wǒ yě bù néng tiān tiān láo dao pà tā xián wǒ fán | Tampoco puedo darle la lata todos los días, no vaya a cansarse de mí.
+小雨: 不如以身作则，潜移默化地影响他。 | bù rú yǐ shēn zuò zé qián yí mò huà de yǐng xiǎng tā | Mejor predica con el ejemplo y que se le pegue sin darse cuenta.
+妈妈: 有道理！我把购物袋放在他车里。 | yǒu dào li wǒ bǎ gòu wù dài fàng zài tā chē lǐ | ¡Tiene sentido! Le dejaré bolsas de la compra en el coche.
+小雨: 这招高！ | zhè zhāo gāo | ¡Buena jugada!
+> 2: «对牛弹琴» = tocar el laúd para una vaca: hablar a quien no entiende o no quiere escuchar.
+> 4: «说一套做一套» = decir una cosa y hacer otra.
+> 6: «以身作则» = dar ejemplo; «潜移默化» = influir de forma imperceptible.
+! 对牛弹琴 | duì niú tán qín | predicar en el desierto
+! 说一套做一套 | shuō yí tào zuò yí tào | decir una cosa y hacer otra
+! 嫌我烦 | xián wǒ fán | cansarse de mí
+! 以身作则 | yǐ shēn zuò zé | predicar con el ejemplo
+! 潜移默化 | qián yí mò huà | influir poco a poco sin notarse
+! 这招高 | zhè zhāo gāo | ¡buena jugada!
+? 他就是不听。 | tā jiù shì bù tīng | No hay manera de que escuche.
+? 不如以身作则。 | bù rú yǐ shēn zuò zé | Mejor dar ejemplo.
+? 我怕他嫌我烦。 | wǒ pà tā xián wǒ fán | Temo que se canse de mí.
+
+## C1-4 · 难道你忘了？ · fiesta
+@ 小美=f 王明=m
+小美: 王明，今天是什么日子，难道你忘了？ | wáng míng jīn tiān shì shén me rì zi nán dào nǐ wàng le | Wang Ming, ¿qué día es hoy? ¿No me digas que lo has olvidado?
+王明: 呃……星期三？ | è xīng qī sān | Eh… ¿miércoles?
+小美: 今天是我们认识五周年！ | jīn tiān shì wǒ men rèn shi wǔ zhōu nián | ¡Hoy hace cinco años que nos conocimos!
+王明: 我怎么会忘呢？礼物早就准备好了！ | wǒ zěn me huì wàng ne lǐ wù zǎo jiù zhǔn bèi hǎo le | ¿Cómo voy a olvidarlo? ¡El regalo lo tengo preparado desde hace tiempo!
+小美: 那礼物呢？ | nà lǐ wù ne | ¿Y dónde está?
+王明: 在……在路上，快递还没到。 | zài zài lù shàng kuài dì hái méi dào | Está… en camino, el envío aún no ha llegado.
+小美: 何必编呢？你脸都红了。 | hé bì biān ne nǐ liǎn dōu hóng le | ¿Para qué inventas? Te has puesto rojo.
+王明: 好吧，我认错。今晚请你吃大餐，将功补过！ | hǎo ba wǒ rèn cuò jīn wǎn qǐng nǐ chī dà cān jiāng gōng bǔ guò | Vale, lo admito. ¡Esta noche te invito a una gran cena para redimirme!
+小美: 看在你态度诚恳的份上，原谅你了。 | kàn zài nǐ tài du chéng kěn de fèn shàng yuán liàng nǐ le | Por tu sinceridad, te perdono.
+> 1: «难道…？» = ¿acaso…?, ¿no me digas que…? Pregunta retórica que expresa sorpresa o reproche.
+> 4,7: «怎么会…呢？» = ¿cómo iba a…?; «何必…？» = ¿qué necesidad hay de…?
+> 8,9: «将功补过» = compensar un error con un mérito. «看在…的份上» = en consideración a…
+! 难道你忘了 | nán dào nǐ wàng le | ¿no me digas que lo has olvidado?
+! 我怎么会忘呢 | wǒ zěn me huì wàng ne | ¿cómo iba a olvidarlo?
+! 何必编呢 | hé bì biān ne | ¿para qué inventas?
+! 将功补过 | jiāng gōng bǔ guò | redimirse
+! 看在你态度诚恳的份上 | kàn zài nǐ tài du chéng kěn de fèn shàng | por tu sinceridad
+? 难道你忘了吗？ | nán dào nǐ wàng le ma | ¿Acaso lo has olvidado?
+? 何必编呢？ | hé bì biān ne | ¿Para qué inventas?
+? 我怎么会忘呢？ | wǒ zěn me huì wàng ne | ¿Cómo iba a olvidarlo?
+
+## C1-4 · 何必那么认真 · ocio
+@ 小林=m 马克=m
+马克: 小林，不就是打个牌嘛，何必那么认真？ | xiǎo lín bú jiù shì dǎ gè pái ma hé bì nà me rèn zhēn | Xiaolin, solo es una partida de cartas, ¿para qué tomárselo tan en serio?
+小林: 打牌就要赢，难道你喜欢输？ | dǎ pái jiù yào yíng nán dào nǐ xǐ huan shū | Cuando se juega es para ganar, ¿o es que te gusta perder?
+马克: 输赢无所谓，开心就好。 | shū yíng wú suǒ wèi kāi xīn jiù hǎo | Ganar o perder da igual, lo importante es pasarlo bien.
+小林: 你刚才输了三把，还开心？ | nǐ gāng cái shū le sān bǎ hái kāi xīn | Acabas de perder tres manos, ¿y estás contento?
+马克: 那是我让着你。 | nà shì wǒ ràng zhe nǐ | Eso es que te he dejado ganar.
+小林: 吹吧你！有本事再来一局！ | chuī ba nǐ yǒu běn shì zài lái yì jú | ¡Fanfarrón! ¡Si eres tan bueno, otra partida!
+马克: 来就来，谁怕谁！ | lái jiù lái shuí pà shuí | ¡Venga, a ver quién puede más!
+小林: 输了的洗碗，不许耍赖！ | shū le de xǐ wǎn bù xǔ shuǎ lài | El que pierda friega los platos, ¡nada de trampas!
+> 1: «不就是…嘛» = si solo es…; «何必…» = ¿para qué…?
+> 2: «难道…？» refuerza una pregunta retórica.
+> 6,7: «有本事…» = si eres tan bueno…; «谁怕谁» = no me das miedo.
+! 不就是打个牌嘛 | bú jiù shì dǎ gè pái ma | solo es una partida de cartas
+! 开心就好 | kāi xīn jiù hǎo | lo importante es pasarlo bien
+! 那是我让着你 | nà shì wǒ ràng zhe nǐ | es que te he dejado ganar
+! 吹吧你 | chuī ba nǐ | ¡fanfarrón!
+! 谁怕谁 | shuí pà shuí | ¡a ver quién puede más!
+! 不许耍赖 | bù xǔ shuǎ lài | ¡nada de trampas!
+? 何必那么认真？ | hé bì nà me rèn zhēn | ¿Para qué tomárselo tan en serio?
+? 难道你喜欢输？ | nán dào nǐ xǐ huan shū | ¿Acaso te gusta perder?
+? 输赢无所谓。 | shū yíng wú suǒ wèi | Ganar o perder da igual.
+
+## C1-5 · 还挺好吃的嘛 · restaurante
+@ 丽莎=f 大卫=m
+大卫: 丽莎，你尝尝这个臭豆腐。 | lì shā nǐ cháng chang zhè ge chòu dòu fu | Lisa, prueba este tofu apestoso.
+丽莎: 闻着也太臭了吧！我才不吃呢。 | wén zhe yě tài chòu le ba wǒ cái bù chī ne | ¡Huele fatal! Ni loca me lo como.
+大卫: 闻着臭，吃着香，你就试一口嘛。 | wén zhe chòu chī zhe xiāng nǐ jiù shì yì kǒu ma | Huele mal pero sabe bien, prueba un bocado, mujer.
+丽莎: 好吧……咦，还挺好吃的嘛！ | hǎo ba yí hái tǐng hǎo chī de ma | Bueno… ¡anda, pues está bastante bueno!
+大卫: 我说什么来着？ | wǒ shuō shén me lái zhe | ¿Qué te había dicho?
+丽莎: 不过我可不会再吃第二块了。 | bú guò wǒ kě bú huì zài chī dì èr kuài le | Pero desde luego no me como un segundo trozo.
+大卫: 你嘴上这么说，手可没停啊！ | nǐ zuǐ shàng zhè me shuō shǒu kě méi tíng a | Eso dices, ¡pero tu mano no para!
+丽莎: 讨厌，被你发现了！ | tǎo yàn bèi nǐ fā xiàn le | ¡Qué pesado, me has pillado!
+> 2,6: «才…呢» y «可…» refuerzan la negación o la afirmación con emoción.
+> 4: «还挺…的嘛» = pues resulta que es bastante… (sorpresa agradable).
+> 3: «嘛» suaviza una petición o subraya lo evidente.
+! 我才不吃呢 | wǒ cái bù chī ne | ni loca me lo como
+! 闻着臭，吃着香 | wén zhe chòu chī zhe xiāng | huele mal pero sabe bien
+! 还挺好吃的嘛 | hái tǐng hǎo chī de ma | ¡pues está bastante bueno!
+! 我说什么来着 | wǒ shuō shén me lái zhe | ¿qué te había dicho?
+! 讨厌 | tǎo yàn | ¡qué pesado! (en broma)
+? 我才不吃呢。 | wǒ cái bù chī ne | ¡Ni loco me lo como!
+? 还挺好吃的嘛！ | hái tǐng hǎo chī de ma | ¡Pues está bastante bueno!
+? 我可不会再吃了。 | wǒ kě bú huì zài chī le | Desde luego no voy a comer más.
+
+## C1-5 · 简直太离谱了 · noticias
+@ 爸爸=m 小林=m
+小林: 爸，你看这条新闻，简直太离谱了！ | bà nǐ kàn zhè tiáo xīn wén jiǎn zhí tài lí pǔ le | Papá, mira esta noticia, ¡es un despropósito!
+爸爸: 什么事儿让你这么激动？ | shén me shìr ràng nǐ zhè me jī dòng | ¿Qué te tiene tan alterado?
+小林: 有人花了十万块买一只网红猫的照片。 | yǒu rén huā le shí wàn kuài mǎi yì zhī wǎng hóng māo de zhào piàn | Alguien ha pagado cien mil yuanes por una foto de un gato famoso en internet.
+爸爸: 真是钱多了没处花。 | zhēn shì qián duō le méi chù huā | Hay quien tiene más dinero que sentido común.
+小林: 而且据说那照片还是电脑做的。 | ér qiě jù shuō nà zhào piàn hái shì diàn nǎo zuò de | Y además, dicen que la foto está hecha por ordenador.
+爸爸: 这年头，什么怪事都有。 | zhè nián tóu shén me guài shì dōu yǒu | Hoy en día pasan cosas de lo más raras.
+小林: 你说，这个人到底图什么？ | nǐ shuō zhè ge rén dào dǐ tú shén me | Dime, ¿qué busca esta persona realmente?
+爸爸: 也许人家就图个乐呵吧。 | yě xǔ rén jiā jiù tú gè lè he ba | A lo mejor solo quiere divertirse.
+> 1: «简直» = francamente, sencillamente: intensifica. «离谱» = disparatado.
+> 5,7: «据说» = según dicen; «到底» = realmente, al fin y al cabo (en preguntas).
+> 8: «也许» atenúa; «图个乐呵» = buscar diversión (coloquial).
+! 简直太离谱了 | jiǎn zhí tài lí pǔ le | ¡es un despropósito!
+! 钱多了没处花 | qián duō le méi chù huā | tener más dinero que sentido común
+! 这年头 | zhè nián tóu | hoy en día
+! 图什么 | tú shén me | ¿qué busca?
+! 图个乐呵 | tú gè lè he | por diversión
+? 这简直太离谱了！ | zhè jiǎn zhí tài lí pǔ le | ¡Esto es un auténtico disparate!
+? 据说照片是电脑做的。 | jù shuō zhào piàn shì diàn nǎo zuò de | Dicen que la foto está hecha por ordenador.
+? 他到底图什么？ | tā dào dǐ tú shén me | ¿Qué busca en realidad?
+
+## C1-6 · 远程办公 · tecnologia
+@ 主持人=f 专家=m
+主持人: 远程办公越来越普遍，您认为利大于弊吗？ | yuǎn chéng bàn gōng yuè lái yuè pǔ biàn nín rèn wéi lì dà yú bì ma | El teletrabajo es cada vez más común, ¿cree que tiene más ventajas que inconvenientes?
+专家: 首先，它节省了通勤时间；其次，员工的工作时间更灵活。 | shǒu xiān tā jié shěng le tōng qín shí jiān qí cì yuán gōng de gōng zuò shí jiān gèng líng huó | En primer lugar, ahorra el tiempo de desplazamiento; en segundo lugar, el horario es más flexible.
+主持人: 但有人担心效率会下降。 | dàn yǒu rén dān xīn xiào lǜ huì xià jiàng | Pero hay quien teme que baje la eficiencia.
+专家: 不可一概而论。数据显示，不少员工在家效率反而更高。 | bù kě yí gài ér lùn shù jù xiǎn shì bù shǎo yuán gōng zài jiā xiào lǜ fǎn ér gèng gāo | No se puede generalizar. Los datos muestran que muchos empleados rinden incluso más en casa.
+主持人: 那么，缺点是什么？ | nà me quē diǎn shì shén me | Entonces, ¿cuáles son los inconvenientes?
+专家: 主要是团队沟通不便，而且工作与生活的界限变模糊了。 | zhǔ yào shì tuán duì gōu tōng bú biàn ér qiě gōng zuò yǔ shēng huó de jiè xiàn biàn mó hú le | Sobre todo la comunicación del equipo, y además se difumina la frontera entre trabajo y vida.
+主持人: 您有什么建议？ | nín yǒu shén me jiàn yì | ¿Qué recomienda?
+专家: 综上所述，最理想的是混合模式，扬长避短。 | zōng shàng suǒ shù zuì lǐ xiǎng de shì hùn hé mó shì yáng cháng bì duǎn | En conclusión, lo ideal es un modelo híbrido, aprovechando lo bueno y evitando lo malo.
+> 2: Conectores para ordenar argumentos: «首先…其次…» = en primer lugar… en segundo lugar…
+> 4: «不可一概而论» = no se puede generalizar. «反而» = al contrario, incluso.
+> 8: «综上所述» = en conclusión; «扬长避短» = potenciar lo bueno y evitar lo malo.
+! 利大于弊 | lì dà yú bì | más ventajas que inconvenientes
+! 首先 | shǒu xiān | en primer lugar
+! 不可一概而论 | bù kě yí gài ér lùn | no se puede generalizar
+! 综上所述 | zōng shàng suǒ shù | en conclusión
+! 扬长避短 | yáng cháng bì duǎn | aprovechar lo bueno y evitar lo malo
+? 首先，它节省了时间。 | shǒu xiān tā jié shěng le shí jiān | En primer lugar, ahorra tiempo.
+? 这个问题不可一概而论。 | zhè ge wèn tí bù kě yí gài ér lùn | Esta cuestión no se puede generalizar.
+? 综上所述，混合模式最理想。 | zōng shàng suǒ shù hùn hé mó shì zuì lǐ xiǎng | En conclusión, el modelo híbrido es el ideal.
+
+## C1-6 · 该不该禁止手机 · escuela
+@ 校长=m 家长=f
+家长: 校长，听说学校要全面禁止学生带手机？ | xiào zhǎng tīng shuō xué xiào yào quán miàn jìn zhǐ xué shēng dài shǒu jī | Director, ¿es cierto que el colegio va a prohibir del todo que los alumnos traigan móvil?
+校长: 是的。一来，手机影响学生注意力；二来，容易引发攀比。 | shì de yī lái shǒu jī yǐng xiǎng xué shēng zhù yì lì èr lái róng yì yǐn fā pān bǐ | Sí. Por un lado, el móvil afecta a la atención; por otro, fomenta la competencia por tener lo mejor.
+家长: 可是孩子放学后联系不上，我们不放心。 | kě shì hái zi fàng xué hòu lián xì bu shàng wǒ men bú fàng xīn | Pero si después de clase no podemos localizar a los niños, nos preocupamos.
+校长: 这一点我们也考虑到了，学校会设公用电话。 | zhè yì diǎn wǒ men yě kǎo lǜ dào le xué xiào huì shè gōng yòng diàn huà | Eso también lo hemos tenido en cuenta, el colegio pondrá teléfonos de uso común.
+家长: 况且有些作业需要上网查资料。 | kuàng qiě yǒu xiē zuò yè xū yào shàng wǎng chá zī liào | Además, algunos deberes requieren buscar información en internet.
+校长: 由此看来，完全禁止确实有些一刀切。 | yóu cǐ kàn lái wán quán jìn zhǐ què shí yǒu xiē yì dāo qiē | Visto así, prohibirlo del todo es quizá demasiado tajante.
+家长: 能不能上课时统一保管，放学再发还？ | néng bu néng shàng kè shí tǒng yī bǎo guǎn fàng xué zài fā huán | ¿No se podrían guardar durante las clases y devolverlos a la salida?
+校长: 这个折中方案可行，我们会认真研究。 | zhè ge zhé zhōng fāng àn kě xíng wǒ men huì rèn zhēn yán jiū | Esa solución intermedia es viable, la estudiaremos en serio.
+> 2: «一来…二来…» = por un lado… por otro… (enumerar razones).
+> 5,6: «况且» = además, encima; «由此看来» = visto así, de ello se desprende.
+> 6,8: «一刀切» = medida uniforme sin matices; «折中方案» = solución intermedia.
+! 一来 | yī lái | por un lado
+! 引发攀比 | yǐn fā pān bǐ | fomentar la competencia por tener más
+! 况且 | kuàng qiě | además
+! 一刀切 | yì dāo qiē | medida demasiado tajante
+! 折中方案 | zhé zhōng fāng àn | solución intermedia
+? 一来影响注意力，二来容易攀比。 | yī lái yǐng xiǎng zhù yì lì èr lái róng yì pān bǐ | Por un lado afecta a la atención, por otro fomenta la comparación.
+? 况且有些作业需要上网。 | kuàng qiě yǒu xiē zuò yè xū yào shàng wǎng | Además, algunos deberes requieren internet.
+? 这个方案可行。 | zhè ge fāng àn kě xíng | Esta propuesta es viable.
 `;

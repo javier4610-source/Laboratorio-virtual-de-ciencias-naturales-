@@ -1,8 +1,9 @@
 /**
  * Clases del curso guiado, inspiradas en la metodología Assimil: un diálogo breve y completo por clase,
- * con líneas numeradas, traducción, notas que remiten a las líneas y ejercicios; cada módulo tiene
- * dos clases con diálogo y una tercera de repaso («segunda ola»: del español al idioma meta).
- * Los diálogos son originales y usan el vocabulario y la gramática del módulo.
+ * con líneas numeradas, traducción, notas que remiten a las líneas, expresiones nuevas y ejercicios.
+ * Cada módulo tiene seis clases: diálogo, diálogo, repaso, diálogo, diálogo, repaso («segunda ola»:
+ * del español al idioma meta). Cada diálogo presenta expresiones coloquiales nuevas que no han salido
+ * en ninguna clase anterior. Los diálogos son originales y usan el vocabulario y la gramática del módulo.
  *
  * Formato (un archivo por idioma, se carga bajo demanda):
  *   ## A1-1 · Título de la clase · tema          ← tema = clave de la ilustración (lesson-art)
@@ -10,6 +11,8 @@
  *   Léa: Bonjour ! | ¡Hola!                     ← personaje: texto | traducción
  *   王明: 你好！ | nǐ hǎo | ¡Hola!               ← chino: texto | pinyin (una sílaba por carácter) | traducción
  *   > 1,3: Nota que remite a las líneas 1 y 3.
+ *   ! Ça roule | Va bien; todo en orden (fam.)  ← expresión nueva de la clase (aparece en el diálogo)
+ *                                                  chino: expresión | pinyin | traducción
  *   ? Frase del ejercicio | traducción           ← chino: frase | pinyin | traducción
  * Traducciones y notas en español (en inglés en el curso de español).
  */
@@ -26,11 +29,23 @@ export interface LessonLine {
   /** Pronunciación en AFI (inglés, francés y español; generada en lessons/pron). */
   ipa: string | null;
   translation: string;
+  /** Audio pregenerado con voz neuronal (ruta relativa a /audio) o null: entonces, voz del sistema. */
+  audio?: string | null;
 }
 
 export interface LessonNote {
   refs: number[];
   text: string;
+}
+
+/** Expresión coloquial nueva que presenta la clase (sale en el diálogo). */
+export interface LessonExpression {
+  text: string;
+  pinyin: string | null;
+  ipa: string | null;
+  translation: string;
+  /** Audio pregenerado (ruta relativa a /audio) o null. */
+  audio: string | null;
 }
 
 export interface LessonExercise {
@@ -44,21 +59,44 @@ export interface Lesson {
   /** «A1-1.1», «A1-1.2». */
   id: string;
   moduleId: string;
-  /** 1 o 2 dentro del módulo (la 3 es el repaso, que se genera). */
+  /** 1…4: número del diálogo dentro del módulo (los repasos se generan). */
   index: number;
   title: string;
   theme: string;
   cast: Record<string, Voice>;
   lines: LessonLine[];
   notes: LessonNote[];
+  expressions: LessonExpression[];
   exercises: LessonExercise[];
 }
 
 export type LessonBank = Record<string, Lesson[]>;
 
-/** Clases por módulo: dos con diálogo y una de repaso. */
-export const LESSONS_PER_MODULE = 3;
-export const DIALOGUES_PER_MODULE = 2;
+/** Clases por módulo: cuatro con diálogo y dos de repaso (216 por idioma). */
+export const LESSONS_PER_MODULE = 6;
+export const DIALOGUES_PER_MODULE = 4;
+
+/** Una clase del módulo: un diálogo (índice en la lista del módulo) o un repaso de varios diálogos. */
+export type LessonSlot = { kind: "dialogue"; dialogue: number } | { kind: "review"; dialogues: number[]; part: number };
+
+/**
+ * Orden de las clases del módulo según los diálogos que tiene: con 4, «D D R D D R»; con 2 (o 3),
+ * «D D (D) R». Cada repaso recoge los diálogos que lo preceden desde el repaso anterior.
+ */
+export function modulePlan(dialogues: number): LessonSlot[] {
+  const out: LessonSlot[] = [];
+  let pending: number[] = [];
+  let part = 0;
+  for (let i = 0; i < dialogues; i++) {
+    out.push({ kind: "dialogue", dialogue: i });
+    pending.push(i);
+    if ((dialogues >= 4 && pending.length === 2) || i === dialogues - 1) {
+      out.push({ kind: "review", dialogues: pending, part: ++part });
+      pending = [];
+    }
+  }
+  return out;
+}
 
 /** Número de la clase en todo el curso («Lección 14»), como en Assimil. */
 export const lessonNumber = (mod: Pick<CourseModule, "order">, idx: number) => mod.order * LESSONS_PER_MODULE + idx + 1;
@@ -87,7 +125,7 @@ export function parseLessons(language: TargetLanguage, raw: string): LessonBank 
       const [moduleId, title, theme] = f;
       if (!MODULE_ID.test(moduleId)) fail("módulo desconocido", line);
       const index = (out[moduleId]?.length ?? 0) + 1;
-      cur = { id: `${moduleId}.${index}`, moduleId, index, title, theme, cast: {}, lines: [], notes: [], exercises: [] };
+      cur = { id: `${moduleId}.${index}`, moduleId, index, title, theme, cast: {}, lines: [], notes: [], expressions: [], exercises: [] };
       continue;
     }
     if (!cur) fail("línea fuera de una clase", line);
@@ -112,6 +150,14 @@ export function parseLessons(language: TargetLanguage, raw: string): LessonBank 
     }
     const fields = (s: string) => s.split("|").map((x) => x.trim());
     const want = language === "zh" ? 3 : 2;
+    if (line.startsWith("!")) {
+      const f = fields(line.slice(1));
+      if (f.length !== want || f.some((x) => !x)) fail(`expresión con ${f.length} campos`, line);
+      lesson.expressions.push(language === "zh"
+        ? { text: f[0], pinyin: f[1], ipa: null, translation: f[2], audio: null }
+        : { text: f[0], pinyin: null, ipa: null, translation: f[1], audio: null });
+      continue;
+    }
     if (line.startsWith("?")) {
       const f = fields(line.slice(1));
       if (f.length !== want || f.some((x) => !x)) fail(`ejercicio con ${f.length} campos`, line);
@@ -151,7 +197,7 @@ const PRON_LOADERS: Partial<Record<TargetLanguage, () => Promise<{ default: stri
   es: () => import("./pron/es"),
 };
 
-/** Añade a cada línea y ejercicio su AFI. Filas: «A1-1.1:3|AFI» (línea 3) o «A1-1.1:e2|AFI» (ejercicio 2). */
+/** Añade a cada línea, expresión y ejercicio su AFI. Filas: «A1-1.1:3|AFI» (línea 3), «A1-1.1:x1|AFI» (expresión 1) o «A1-1.1:e2|AFI» (ejercicio 2). */
 export function attachPronunciation(bank: LessonBank, raw: string): LessonBank {
   const map = new Map<string, string>();
   for (const row of raw.split("\n")) {
@@ -161,18 +207,61 @@ export function attachPronunciation(bank: LessonBank, raw: string): LessonBank {
   for (const lessons of Object.values(bank)) {
     for (const l of lessons) {
       for (const line of l.lines) line.ipa = map.get(`${l.id}:${line.n}`) ?? null;
+      l.expressions.forEach((e, i) => { e.ipa = map.get(`${l.id}:x${i + 1}`) ?? null; });
       l.exercises.forEach((e, i) => { e.ipa = map.get(`${l.id}:e${i + 1}`) ?? null; });
     }
   }
   return bank;
 }
 
+/**
+ * Audio pregenerado con voces neuronales (scripts/generar-audio-clases.py). Filas «A1-1.1:3|h» o
+ * «A1-1.1:x1|h», donde h resume el texto y la voz: el archivo es /audio/{idioma}/A1-1.1-3-h.mp3.
+ * Si el texto cambia y no se regenera, la huella ya no está y se usa la voz del sistema.
+ */
+export function attachAudio(language: TargetLanguage, bank: LessonBank, raw: string): LessonBank {
+  const map = new Map<string, string>();
+  for (const row of raw.split("\n")) {
+    const bar = row.indexOf("|");
+    if (bar > 0) map.set(row.slice(0, bar).trim(), row.slice(bar + 1).trim());
+  }
+  const file = (key: string, text: string) => {
+    const h = map.get(key);
+    return h && h === audioHash(text) ? `${language}/${key.replace(":", "-")}-${h}.mp3` : null;
+  };
+  for (const lessons of Object.values(bank)) {
+    for (const l of lessons) {
+      for (const line of l.lines) line.audio = file(`${l.id}:${line.n}`, `${l.cast[line.speaker]}|${line.text}`);
+      l.expressions.forEach((e, i) => { e.audio = file(`${l.id}:x${i + 1}`, `f|${e.text}`); });
+    }
+  }
+  return bank;
+}
+
+/** Huella corta (FNV-1a, 8 hex) del texto que se sintetiza; la misma que calcula el generador. */
+export function audioHash(s: string): string {
+  let h = 0x811c9dc5;
+  for (const b of new TextEncoder().encode(s)) {
+    h ^= b;
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h.toString(16).padStart(8, "0");
+}
+
+const AUDIO_LOADERS: Record<TargetLanguage, () => Promise<{ default: string }>> = {
+  fr: () => import("./audio/fr"),
+  en: () => import("./audio/en"),
+  es: () => import("./audio/es"),
+  zh: () => import("./audio/zh"),
+};
+
 const CACHE: Partial<Record<TargetLanguage, LessonBank>> = {};
 export async function loadLessons(language: TargetLanguage): Promise<LessonBank> {
   if (!CACHE[language]) {
-    const [text, pron] = await Promise.all([LOADERS[language](), PRON_LOADERS[language]?.()]);
-    const bank = parseLessons(language, text.default);
-    CACHE[language] = pron ? attachPronunciation(bank, pron.default) : bank;
+    const [text, pron, audio] = await Promise.all([LOADERS[language](), PRON_LOADERS[language]?.(), AUDIO_LOADERS[language]()]);
+    let bank = parseLessons(language, text.default);
+    if (pron) bank = attachPronunciation(bank, pron.default);
+    CACHE[language] = attachAudio(language, bank, audio.default);
   }
   return CACHE[language]!;
 }

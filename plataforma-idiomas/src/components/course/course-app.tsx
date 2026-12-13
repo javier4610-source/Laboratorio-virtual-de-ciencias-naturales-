@@ -27,7 +27,7 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, initia
   initialLanguage: TargetLanguage;
   initialLevel?: CefrLevel | null;
   initialModule?: string | null;
-  /** Clase del módulo (1, 2 o 3 = repaso), como en ?clase=2. */
+  /** Clase del módulo (1…6; la 3 y la 6 son repasos), como en ?clase=2. */
   initialLesson?: string | null;
 }) {
   const [language, setLanguage] = useState<TargetLanguage>(initialLanguage);
@@ -38,7 +38,7 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, initia
   const [bank, setBank] = useState<SentenceBank | null>(null);
   const [lessons, setLessons] = useState<LessonBank | null>(null);
   const parsedLesson = Number(initialLesson);
-  const [lesson, setLesson] = useState<number>(parsedLesson >= 1 && parsedLesson <= 3 ? parsedLesson - 1 : 0);
+  const [lesson, setLesson] = useState<number>(parsedLesson >= 1 && parsedLesson <= 6 ? parsedLesson - 1 : 0);
   const explainIn = LANGUAGES[language].defaultNative;
   const { progress, markDone, setLast, setListening } = useCourseProgress(language);
 
@@ -62,7 +62,7 @@ export function CourseApp({ initialLanguage, initialLevel, initialModule, initia
     url.searchParams.set("nivel", level);
     if (moduleId) {
       url.searchParams.set("m", moduleId);
-      url.searchParams.set("clase", String(lesson + 1));
+      if (lesson >= 0) url.searchParams.set("clase", String(lesson + 1));
     } else {
       url.searchParams.delete("m");
       url.searchParams.delete("clase");

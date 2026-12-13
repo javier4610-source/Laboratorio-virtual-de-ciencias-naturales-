@@ -1,6 +1,6 @@
 /**
- * Pronunciación (AFI) de las clases: una fila por línea de diálogo («A1-1.1:3») o ejercicio
- * («A1-1.1:e2»). ARCHIVO GENERADO por scripts/generar-pron-clases.py (espeak-ng): no editar a mano.
+ * Pronunciación (AFI) de las clases: una fila por línea de diálogo («A1-1.1:3»), expresión
+ * («A1-1.1:x1») o ejercicio («A1-1.1:e2»). ARCHIVO GENERADO por scripts/generar-pron-clases.py (espeak-ng): no editar a mano.
  */
 export default String.raw`
 A1-1.1:1|bɔ̃ʒuʁ | ʒə syi lea | e vu
@@ -11,6 +11,9 @@ A1-1.1:5|mwa osi | ʒə syiz etydjɑ̃t
 A1-1.1:6|sypɛʁ | nu sɔm dɑ̃ la mɛm klas
 A1-1.1:7|ɑ̃ʃɑ̃te | maʁk
 A1-1.1:8|ɑ̃ʃɑ̃te | a bjɛ̃toː
+A1-1.1:x1|e vu
+A1-1.1:x2|mwa osi
+A1-1.1:x3|a bjɛ̃toː
 A1-1.1:e1|ʒə syi pʁofɛsœʁ
 A1-1.1:e2|nu sɔmz etydjɑ̃
 A1-1.1:e3|vuz ɛt lea
@@ -22,6 +25,9 @@ A1-1.2:5|wi | ʒə syi də ljɔ̃ | ʒə syi sɛʁvœʁ dɑ̃ sə kafe
 A1-1.2:6|sɛt œ̃ ʒoli kafe
 A1-1.2:7|mɛʁsi | ty ɛz etydjɑ̃t
 A1-1.2:8|wi | ʒə syiz a lynivɛʁsite | ʒə syi tʁɛ kɔ̃tɑ̃t dɛtʁ isi
+A1-1.2:x1|saly
+A1-1.2:x2|ty ɛ nuvɛl isi
+A1-1.2:x3|mɛʁsi
 A1-1.2:e1|ɛl ɛt ɛspanjɔl
 A1-1.2:e2|il ɛ də ljɔ̃
 A1-1.2:e3|ty ɛ kɔ̃tɑ̃
@@ -33,6 +39,9 @@ A1-2.1:5|ty az osi œ̃ fʁɛʁ
 A1-2.1:6|wi | ʒe œ̃ ɡʁɑ̃ fʁɛʁ | il a vɛ̃t ɑ̃
 A1-2.1:7|vuz avez œ̃ ʃjɛ̃
 A1-2.1:8|nɔ̃ | nuz avɔ̃z œ̃ ʃa | il sapɛl minu
+A1-2.1:x1|vwasi
+A1-2.1:x2|sɛ ta sœʁ
+A1-2.1:x3|il sapɛl
 A1-2.1:e1|ʒe dø sœʁ
 A1-2.1:e2|mɔ̃ pɛʁ a sɛ̃kɑ̃t ɑ̃
 A1-2.1:e3|nuz avɔ̃z œ̃ ʃjɛ̃
@@ -44,6 +53,9 @@ A1-2.2:5|mwa | ʒe tʁɑ̃t ɑ̃ | ʒə syi vjø
 A1-2.2:6|mɛ nɔ̃ | ty a fɛ̃ | il i a œ̃ ɡato
 A1-2.2:7|wi | ʒe tʁɛ fɛ̃ | e ʒe swaf osi
 A1-2.2:8|vwala dy ʒy doʁɑ̃ʒ | bɔn fɛt
+A1-2.2:x1|ʒwajøz anivɛʁsɛʁ
+A1-2.2:x2|mɛ nɔ̃
+A1-2.2:x3|bɔn fɛt
 A1-2.2:e1|ʒe fɛ̃
 A1-2.2:e2|ty a kɛl aːʒ
 A1-2.2:e3|il i a œ̃ ɡato
@@ -55,6 +67,9 @@ A1-3.1:5|il i a kɔ̃bjɛ̃ də ʃɑ̃bʁ
 A1-3.1:6|il i a yn ʃɑ̃bʁ e œ̃ byʁo
 A1-3.1:7|e le twalɛt
 A1-3.1:8|le twalɛt sɔ̃t o fɔ̃ dy kulwaʁ | a kote də la sal də bɛ̃
+A1-3.1:x1|alɔʁ
+A1-3.1:x2|sɛ lyminø
+A1-3.1:x3|o fɔ̃ dy kulwaʁ
 A1-3.1:e1|vwasi la kyizin
 A1-3.1:e2|il i a yn tabl e dø ʃɛz
 A1-3.1:e3|la ʃɑ̃bʁ ɛt a ɡoʃ
@@ -66,6 +81,9 @@ A1-3.2:5|u ɛ lə kaje də natɑ̃
 A1-3.2:6|lə kaje ɛ syʁ la tabl | a kote də lɔʁdinatœʁ
 A1-3.2:7|e tɔ̃ sak
 A1-3.2:8|œ | lə sak ɛ su la ʃɛz
+A1-3.2:x1|kɛskə sɛ
+A1-3.2:x2|e sa
+A1-3.2:x3|œ
 A1-3.2:e1|sɛt yn ʃɛz
 A1-3.2:e2|sə sɔ̃ de livʁ
 A1-3.2:e3|lə sak ɛ su la tabl
@@ -77,6 +95,9 @@ A1-4.1:5|e sɔ̃ maʁi
 A1-4.1:6|il ɛ pətit e blɔ̃ | il ɛ tʁɛ dʁoːl
 A1-4.1:7|ilz ɔ̃ dez ɑ̃fɑ̃
 A1-4.1:8|wi | dø fij | ɛl sɔ̃ minjɔnz e œ̃ pø timid
+A1-4.1:x1|ɛl ɛ kɔmɑ̃
+A1-4.1:x2|tʁɛ sɛ̃patik
+A1-4.1:x3|œ̃ pø timid
 A1-4.1:e1|il ɛ ɡʁɑ̃t e bʁœ̃
 A1-4.1:e2|ɛl sɔ̃ tʁɛ sɛ̃patik
 A1-4.1:e3|la vwazin ɛ pətit e blɔ̃d
@@ -88,6 +109,9 @@ A1-4.2:5|e la ʁɔb ʁuʒ | ɛl ɛ kuʁt e leʒɛʁ
 A1-4.2:6|ɔ | ɛl ɛ paʁfɛt | ɛl kut kɔ̃bjɛ̃
 A1-4.2:7|kaʁɑ̃t øʁo
 A1-4.2:8|sə nɛ pa ʃɛʁ | ʒə la pʁɑ̃
+A1-4.2:x1|ʒə pø vuz ɛde
+A1-4.2:x2|ɛl kut kɔ̃bjɛ̃
+A1-4.2:x3|ʒə la pʁɑ̃
 A1-4.2:e1|la ʁɔb ɛ blø
 A1-4.2:e2|ɛl kut kɔ̃bjɛ̃
 A1-4.2:e3|sə nɛ pa ʃɛʁ
@@ -99,6 +123,9 @@ A1-5.1:5|e a midi
 A1-5.1:6|ʒə deʒøn avɛk me kɔlɛɡ | nu mɑ̃ʒɔ̃z o ʁɛstoʁɑ̃
 A1-5.1:7|e lə swaʁ | ty ʁəɡaʁd la tele
 A1-5.1:8|nɔ̃ | ʒekut də la myzik e ʒə paʁl avɛk mez ami
+A1-5.1:x1|lə matɛ̃
+A1-5.1:x2|yn taʁtin
+A1-5.1:x3|a midi
 A1-5.1:e1|ʒə tʁavaj a yit œʁ
 A1-5.1:e2|nu mɑ̃ʒɔ̃z o ʁɛstoʁɑ̃
 A1-5.1:e3|ty ekut də la myzik
@@ -110,6 +137,9 @@ A1-5.2:5|wi | ʒɛm boku le film davɑ̃tyʁ
 A1-5.2:6|mwa | ʒə detɛst le film doʁœʁ
 A1-5.2:7|alɔʁ | ɔ̃ ʁəɡaʁd yn komedi samdi
 A1-5.2:8|dakɔʁ | ʒɛm bjɛ̃ le komedi
+A1-5.2:x1|lə wikɛnd
+A1-5.2:x2|me kopɛ̃
+A1-5.2:x3|dakɔʁ
 A1-5.2:e1|ʒɛm boku lə sinema
 A1-5.2:e2|ty pʁefɛʁ lə fut
 A1-5.2:e3|ɔ̃ dɑ̃s samdi
@@ -121,6 +151,9 @@ A1-6.1:5|e kɔm bwasɔ̃ | dy vɛ̃
 A1-6.1:6|nɔ̃ mɛʁsi | ʒə nə bwa pa dalkɔl | yn o | sil vu plɛ
 A1-6.1:7|vu nə vule pa də dɛsɛʁ
 A1-6.1:8|nɔ̃ | sə nɛ pa nesɛsɛʁ | mɛʁsi
+A1-6.1:x1|vuz ave ʃwazi
+A1-6.1:x2|kɔm bwasɔ̃
+A1-6.1:x3|sil vu plɛ
 A1-6.1:e1|ʒə nə mɑ̃ʒ pa də pwasɔ̃
 A1-6.1:e2|ɛl nɛm pa lə vɛ̃
 A1-6.1:e3|nu nə vulɔ̃ pa də dɛsɛʁ
@@ -132,6 +165,9 @@ A1-6.2:5|sə nɛ pa ɡʁav | ɔ̃ pʁɑ̃ lə tʁɛ̃
 A1-6.2:6|ʒə nə kɔnɛ pa la ʁeʒjɔ̃ | sɛ lwɛ̃
 A1-6.2:7|nɔ̃ | sə nɛ pa lwɛ̃ | il i a yn ʁivjɛʁ e yn foʁɛ
 A1-6.2:8|paʁfɛ | oʒuʁdyi | pa də telefɔn e pa də stʁɛs
+A1-6.2:x1|bɔn ide
+A1-6.2:x2|sə nɛ pa ɡʁav
+A1-6.2:x3|pa də stʁɛs
 A1-6.2:e1|ʒə nə tʁavaj pa lə samdi
 A1-6.2:e2|il na pa də vwatyʁ
 A1-6.2:e3|sə nɛ pa lwɛ̃
@@ -824,4 +860,190 @@ C2-6.2:8|ladəsy | o mwɛ̃ | nu sɔm dakɔʁ | ʁɛst a lə tʁadyiʁ ɑ̃n akt
 C2-6.2:e1|tuʒuʁz ɛtil kil nɛ pa vəny
 C2-6.2:e2|ʁɛst a tʁuve yn solysjɔ̃
 C2-6.2:e3|pɛʁmɛtemwa də nyɑ̃se
+A1-1.3:1|saly kaʁim | sa va
+A1-1.3:2|sa va | e twa
+A1-1.3:3|bɔf | ʒə syi fatiɡe
+A1-1.3:4|ty ɛ malad
+A1-1.3:5|nɔ̃ | nɔ̃ | ʒə syi ʒyst kʁəve
+A1-1.3:6|kuʁaʒ | sɛ bjɛ̃toː lə wikɛnd
+A1-1.3:7|wi | øʁøzmɑ̃ | ale | a ply
+A1-1.3:8|saly | a ply
+A1-1.3:x1|sa va
+A1-1.3:x2|bɔf
+A1-1.3:x3|kʁəve
+A1-1.3:x4|kuʁaʒ
+A1-1.3:x5|a ply
+A1-1.3:e1|sa va | mɛʁsi
+A1-1.3:e2|ʒə syi kʁəve
+A1-1.3:e3|saly | a ply
+A1-1.4:1|bɔ̃ʒuʁ a tus | ʒə syi madam pəti | la diʁɛktʁis
+A1-1.4:2|bɔ̃ʒuʁ | madam | ʒə syi ʒyljɛ̃ | lə nuvo staʒjɛʁ
+A1-1.4:3|bjɛ̃vny | ʒyljɛ̃ | vwasi saʁa | ɛl ɛ kɔ̃tabl
+A1-1.4:4|saly ʒyljɛ̃ | ɔ̃ sə tytwa
+A1-1.4:5|wi | avɛk plɛziʁ
+A1-1.4:6|ty ɛ disi
+A1-1.4:7|nɔ̃ | ʒə syi bɛlʒ | ʒə syi də bʁyksɛl
+A1-1.4:8|kul | bɔ̃ | ɔ̃n ɛ vwazɛ̃ də byʁo
+A1-1.4:x1|bɔ̃ʒuʁ a tus
+A1-1.4:x2|bjɛ̃vny
+A1-1.4:x3|ɔ̃ sə tytwa
+A1-1.4:x4|avɛk plɛziʁ
+A1-1.4:x5|kul
+A1-1.4:e1|bjɛ̃vny a paʁi
+A1-1.4:e2|ɔ̃n ɛ kɔlɛɡ
+A1-1.4:e3|vuz ɛt la diʁɛktʁis
+A1-2.3:1|leo | sɛ ki syʁ la foto
+A1-2.3:2|sɛ mɔ̃ pəti fʁɛʁ | tɔm | il a diz ɑ̃
+A1-2.3:3|il ɛ tʁo minjɔ̃
+A1-2.3:4|minjɔ̃ | il ɛ penibl | wi
+A1-2.3:5|a bɔ̃ | puʁkwa
+A1-2.3:6|il a tuʒuʁ mɔ̃ telefɔn e il a me ʒø video
+A1-2.3:7|sɛ nɔʁmal | il a diz ɑ̃
+A1-2.3:8|bɔ̃ | dakɔʁ | il ɛt œ̃ pø minjɔ̃
+A1-2.3:x1|sɛ ki
+A1-2.3:x2|tʁo minjɔ̃
+A1-2.3:x3|penibl
+A1-2.3:x4|a bɔ̃
+A1-2.3:e1|il ɛ tʁo minjɔ̃ | tɔ̃ ʃa
+A1-2.3:e2|ma sœʁ ɛ penibl
+A1-2.3:e3|sɛ ki | sə ɡaʁsɔ̃
+A1-2.4:1|lyka | mɔ̃ ʃeʁi | ty a kɛl aːʒ mɛ̃tnɑ̃
+A1-2.4:2|ʒe dizyit ɑ̃ | mami
+A1-2.4:3|deʒa | lə tɑ̃ pas vit
+A1-2.4:4|mami | ty a fɛ̃ | il i a de kʁɛp
+A1-2.4:5|mjam | ʒadɔʁ le kʁɛp
+A1-2.4:6|mwa osi | ʒe yn fɛ̃ də lu
+A1-2.4:7|dusmɑ̃ | il i a de kʁɛp puʁ tulmɔ̃d
+A1-2.4:8|a | le ʒøn | tuʒuʁ fɛ̃
+A1-2.4:x1|mɔ̃ ʃeʁi
+A1-2.4:x2|lə tɑ̃ pas vit
+A1-2.4:x3|mjam
+A1-2.4:x4|yn fɛ̃ də lu
+A1-2.4:x5|dusmɑ̃
+A1-2.4:e1|ʒe yn fɛ̃ də lu
+A1-2.4:e2|mami a katʁvɛ̃z ɑ̃
+A1-2.4:e3|il i a de kʁɛp puʁ tulmɔ̃d
+A1-3.3:1|bjɛ̃vny ʃe mwa
+A1-3.3:2|wau | sɛ pəti mɛ sɛ sɛ̃pa
+A1-3.3:3|wi | sɛt œ̃ stydjo | lə li ɛ la | a kote də la fənɛtʁ
+A1-3.3:4|e la kyizin
+A1-3.3:5|la kyizin | sɛ lə pəti kwɛ̃ dɛʁjɛʁ la pɔʁt
+A1-3.3:6|sɛ minjɔ̃ | il i a yn sal də bɛ̃
+A1-3.3:7|wi | yn duʃ minyskyl | mɛ lə lwaje nɛ pa ʃɛʁ
+A1-3.3:8|a paʁi | sɛ ʒenjal
+A1-3.3:x1|ʃe mwa
+A1-3.3:x2|wau
+A1-3.3:x3|sɛ sɛ̃pa
+A1-3.3:x4|sɛ ʒenjal
+A1-3.3:e1|bjɛ̃vny ʃe mwa
+A1-3.3:e2|lə lwaje ɛ ʃɛʁ
+A1-3.3:e3|la duʃ ɛ minyskyl
+A1-3.4:1|nina | ty a vy me kle
+A1-3.4:2|ɑ̃kɔʁ | ɛl sɔ̃ syʁ la tabl
+A1-3.4:3|nɔ̃ | il ni a ʁjɛ̃ syʁ la tabl
+A1-3.4:4|dɑ̃ tɔ̃ sak | dɑ̃ lə mɑ̃to
+A1-3.4:5|nɔ̃ ply | ɔ la la | ʒə syiz ɑ̃ ʁətaʁ
+A1-3.4:6|atɑ̃ | ɛl sɔ̃ dɑ̃ la pɔʁt
+A1-3.4:7|a | kɛl idjo | mɛʁsi | ty ɛz œ̃n ɑ̃ʒ
+A1-3.4:8|də ʁjɛ̃ | ale | fil
+A1-3.4:x1|ɑ̃kɔʁ
+A1-3.4:x2|nɔ̃ ply
+A1-3.4:x3|ɔ la la
+A1-3.4:x4|ty ɛz œ̃n ɑ̃ʒ
+A1-3.4:x5|fil
+A1-3.4:e1|ʒə syiz ɑ̃ ʁətaʁ
+A1-3.4:e2|le kle sɔ̃ dɑ̃ la pɔʁt
+A1-3.4:e3|ty a vy mɔ̃ sak
+A1-4.3:1|ty a vy lə nuvo pʁɔf də mat
+A1-4.3:2|wi | il ɛ ɡʁɑ̃ | avɛk yn baʁb ʁus
+A1-4.3:3|il ɛ sɛ̃pa u il ɛ sevɛʁ
+A1-4.3:4|il ɛ sypɛʁ sɛ̃pa e tʁɛ dʁoːl
+A1-4.3:5|a | tɑ̃mjø | lɑ̃sjɛn pʁɔf etɛ tʁo stʁikt
+A1-4.3:6|e il ɛ ʒøn | il a vɛ̃tyit ɑ̃ | ʒə kʁwa
+A1-4.3:7|ty ɛ bjɛ̃n ɛ̃fɔʁme | twa
+A1-4.3:8|bɛn wi | sɛ mɔ̃ kuzɛ̃
+A1-4.3:x1|lə nuvo pʁɔf
+A1-4.3:x2|sypɛʁ sɛ̃pa
+A1-4.3:x3|tɑ̃mjø
+A1-4.3:x4|bɛn wi
+A1-4.3:e1|lə pʁɔf ɛ sypɛʁ sɛ̃pa
+A1-4.3:e2|ɛl a le ʃəvø ʁu
+A1-4.3:e3|tɑ̃mjø puʁ twa
+A1-4.4:1|bɔ̃ʒuʁ madam | ɛl sɔ̃ bɛl | me tomat
+A1-4.4:2|ɛl sɔ̃ bjɛ̃ ʁuʒ | sɛ kɔ̃bjɛ̃ lə kilo
+A1-4.4:3|tʁwaz øʁo lə kilo | e le fʁɛz sɔ̃ delisjøz
+A1-4.4:4|ɛl sɔ̃t œ̃ pø pətit | nɔ̃
+A1-4.4:5|pətit mɛ sykʁe | ɡute
+A1-4.4:6|ɛmɛmɛm | sɛ vʁɛ | œ̃ kilo də tomatz e yn baʁkɛt də fʁɛz
+A1-4.4:7|e avɛk səsi
+A1-4.4:8|sə səʁa tu | mɛʁsi
+A1-4.4:x1|sɛ kɔ̃bjɛ̃ lə kilo
+A1-4.4:x2|ɡute
+A1-4.4:x3|e avɛk səsi
+A1-4.4:x4|sə səʁa tu
+A1-4.4:e1|sɛ kɔ̃bjɛ̃ | le fʁɛz
+A1-4.4:e2|le tomat sɔ̃ ʁuʒ
+A1-4.4:e3|sə səʁa tu | mɛʁsi
+A1-5.3:1|teo | dəbu | il ɛ sɛt œʁ
+A1-5.3:2|ɑ̃kɔʁ sɛ̃k minyt
+A1-5.3:3|nɔ̃ | ty kɔmɑ̃s lekɔl a yit œʁ
+A1-5.3:4|peɛfɛf | ʒə detɛst le lœ̃di
+A1-5.3:5|ale | depɛʃtwa | lə pətideʒøne ɛ pʁɛ
+A1-5.3:6|il i a de kʁwasɑ̃
+A1-5.3:7|wi | e dy ʃokola ʃo
+A1-5.3:8|a | ʒaʁiv
+A1-5.3:x1|dəbu
+A1-5.3:x2|ɑ̃kɔʁ sɛ̃k minyt
+A1-5.3:x3|depɛʃtwa
+A1-5.3:x4|ʒaʁiv
+A1-5.3:e1|ʒə detɛst le lœ̃di
+A1-5.3:e2|lə pətideʒøne ɛ pʁɛ
+A1-5.3:e3|dəbu | il ɛ yit œʁ
+A1-5.4:1|manɔ̃ | kɛskə ty fɛ samdi
+A1-5.4:2|lə matɛ̃ | ʒə fɛ la ɡʁas matine
+A1-5.4:3|evidamɑ̃ | e lapʁɛmidi
+A1-5.4:4|ʒə ʒu o tenis avɛk ma sœʁ
+A1-5.4:5|e lə swaʁ | ty sɔʁ
+A1-5.4:6|wi | ʒə din ʃe dez ami | puʁkwa
+A1-5.4:7|il i a œ̃ kɔ̃sɛʁ sɛ̃pa dimɑ̃ʃ | ty vjɛ̃
+A1-5.4:8|kaʁemɑ̃ | ʒadɔʁ le kɔ̃sɛʁ
+A1-5.4:x1|ʒə fɛ la ɡʁas matine
+A1-5.4:x2|evidamɑ̃
+A1-5.4:x3|ty vjɛ̃
+A1-5.4:x4|kaʁemɑ̃
+A1-5.4:e1|lə dimɑ̃ʃ | ʒə fɛ la ɡʁas matine
+A1-5.4:e2|ʒə ʒu o tenis lə samdi
+A1-5.4:e3|ty vjɛ̃z o kɔ̃sɛʁ
+A1-6.3:1|liza | sa nə va pa | ty ɛ tut paːl
+A1-6.3:2|nɔ̃ | ʒə nə dɔʁ pa bjɛ̃n ɑ̃ sə momɑ̃
+A1-6.3:3|ty nə bwa pa tʁo də kafe
+A1-6.3:4|si | sɛ̃k kafe paʁ ʒuʁ | ʒə nɑ̃ pø ply
+A1-6.3:5|sə nɛ paz etɔnɑ̃ | sə swaʁ | pa də kafe
+A1-6.3:6|e pa dekʁɑ̃ nɔ̃ ply
+A1-6.3:7|ɛɡzaktəmɑ̃ | yn tizan e o li
+A1-6.3:8|ty a ʁɛzɔ̃ | bɔn nyi | dɔktœʁ
+A1-6.3:x1|sa nə va pa
+A1-6.3:x2|ɑ̃ sə momɑ̃
+A1-6.3:x3|ʒə nɑ̃ pø ply
+A1-6.3:x4|sə nɛ paz etɔnɑ̃
+A1-6.3:x5|o li
+A1-6.3:e1|ʒə nə dɔʁ pa bjɛ̃
+A1-6.3:e2|ty nə bwa pa də kafe | si
+A1-6.3:e3|ʒə nɑ̃ pø ply
+A1-6.4:1|mɔ̃n ɔʁdinatœʁ nə maʁʃ pa
+A1-6.4:2|il nɛ pa bʁɑ̃ʃe | pøtɛtʁ
+A1-6.4:3|si | il ɛ bʁɑ̃ʃe | mɛ lekʁɑ̃ ʁɛst nwaʁ
+A1-6.4:4|ty na paz esɛje də lə ʁədemaʁe
+A1-6.4:5|nɔ̃ | ʒə nə sɛ pa kɔmɑ̃ fɛʁ
+A1-6.4:6|bɔ̃ | lɛsmwa fɛʁ | vwala | sa maʁʃ
+A1-6.4:7|tɛz yn staʁ
+A1-6.4:8|mɛ nɔ̃ | sɛ la baz
+A1-6.4:x1|nə maʁʃ pa
+A1-6.4:x2|lɛsmwa fɛʁ
+A1-6.4:x3|sa maʁʃ
+A1-6.4:x4|tɛz yn staʁ
+A1-6.4:x5|sɛ la baz
+A1-6.4:e1|lə telefɔn nə maʁʃ pa
+A1-6.4:e2|ʒə nə sɛ pa kɔmɑ̃ fɛʁ
+A1-6.4:e3|sa maʁʃ | a dəmɛ̃
 `;

@@ -14,6 +14,9 @@ Marc: Enchanté ! À bientôt ! | ¡Encantado! ¡Hasta pronto!
 > 1: «Je suis» = yo soy / estoy. El verbo «être» sirve para los dos verbos españoles: ser y estar.
 > 3,4: Se empieza con «vous» (usted) y, entre jóvenes, se pasa enseguida a «tu» (tú): «Et toi ?».
 > 5,7: El femenino suele añadir una «e»: étudiant → étudiante, enchanté → enchantée. Se oye la «t» de étudiante.
+! Et vous ? | ¿Y usted? (para devolver la pregunta)
+! Moi aussi | Yo también
+! À bientôt ! | ¡Hasta pronto!
 ? Je suis professeur. | Soy profesor.
 ? Nous sommes étudiants. | Somos estudiantes.
 ? Vous êtes Léa ? | ¿Es usted Léa?
@@ -31,6 +34,9 @@ Inès: Oui, je suis à l'université. Je suis très contente d'être ici. | Sí,
 > 1: «Salut» es un saludo informal (hola / adiós), solo con amigos o gente joven.
 > 2,4: Las nacionalidades se escriben con minúscula: espagnole, français. Femenino: français → française.
 > 5: En francés no se dice «soy de camarero»: la profesión va sin artículo, «je suis serveur».
+! Salut ! | ¡Hola! / ¡Chao! (fam.)
+! Tu es nouvelle ici ? | ¿Eres nueva aquí?
+! Merci ! | ¡Gracias!
 ? Elle est espagnole. | Ella es española.
 ? Il est de Lyon. | Él es de Lyon.
 ? Tu es content ? | ¿Estás contento?
@@ -48,6 +54,9 @@ Paul: Non, nous avons un chat. Il s'appelle Minou. | No, tenemos un gato. Se lla
 > 2: «Mon» y «ma» = mi. Se elige según el género del sustantivo: mon père, ma mère.
 > 4,6: La edad se dice con «avoir» (tener), como en español: «elle a six ans».
 > 6: «Un grand frère» = un hermano mayor; «un petit frère» = un hermano menor.
+! Voici | Aquí está(n), este es…
+! c'est ta sœur ? | ¿es tu hermana? (para identificar a alguien)
+! Il s'appelle | Se llama
 ? J'ai deux sœurs. | Tengo dos hermanas.
 ? Mon père a cinquante ans. | Mi padre tiene cincuenta años.
 ? Nous avons un chien. | Tenemos un perro.
@@ -65,6 +74,9 @@ Julie: Voilà du jus d'orange. Bonne fête ! | Aquí tienes zumo de naranja. ¡Q
 > 3: «Tu as quel âge ?» = ¿qué edad tienes? Literalmente: «¿tienes qué edad?».
 > 6,7: Como en español, el hambre y la sed «se tienen»: avoir faim, avoir soif.
 > 6: «Il y a» = hay. Es una expresión fija y muy frecuente.
+! Joyeux anniversaire | Feliz cumpleaños
+! Mais non ! | ¡Qué va! ¡Que no!
+! Bonne fête ! | ¡Felicidades! (cumpleaños o santo)
 ? J'ai faim. | Tengo hambre.
 ? Tu as quel âge ? | ¿Cuántos años tienes?
 ? Il y a un gâteau. | Hay una tarta.
@@ -82,6 +94,9 @@ Sarah: Les toilettes sont au fond du couloir, à côté de la salle de bains. | 
 > 2: «Le» (masculino), «la» (femenino), «les» (plural). El género no siempre coincide con el español: «le canapé», «la table».
 > 1: «Nouvel» es la forma de «nouveau» ante una vocal: un nouvel appartement.
 > 7,8: «Les toilettes» siempre va en plural en francés.
+! Alors | Entonces, bueno… (muletilla)
+! C'est lumineux | Tiene mucha luz
+! au fond du couloir | al fondo del pasillo
 ? Voici la cuisine. | Esta es la cocina.
 ? Il y a une table et deux chaises. | Hay una mesa y dos sillas.
 ? La chambre est à gauche. | El dormitorio está a la izquierda.
@@ -99,6 +114,9 @@ Nathan: Euh… le sac est sous la chaise ! | Eh… ¡la mochila está debajo de 
 > 1: «Qu'est-ce que c'est ?» = ¿qué es esto? Se pronuncia [kɛskəsɛ], casi como una sola palabra.
 > 2,4: «C'est un…» para una cosa; «ce sont des…» para varias. «Des» es el plural de «un / une».
 > 6,8: «Sur» = sobre, encima de; «sous» = debajo de. Ojo: suenan parecidos, pero «sous» tiene el sonido [u].
+! qu'est-ce que c'est ? | ¿qué es esto?
+! Et ça ? | ¿Y esto? ¿Y eso?
+! Euh… | Eh… (duda)
 ? C'est une chaise. | Es una silla.
 ? Ce sont des livres. | Son unos libros.
 ? Le sac est sous la table. | La mochila está debajo de la mesa.
@@ -116,6 +134,9 @@ Camille: Oui, deux filles. Elles sont mignonnes et un peu timides. | Sí, dos hi
 > 3: «Elle est comment ?» = ¿cómo es (ella)? Pregunta muy útil para pedir una descripción.
 > 4,6: El adjetivo concuerda: grand → grande, brun → brune, blond → blonde. En plural se añade «s»: mignonnes.
 > 6: «Drôle» = gracioso, divertido. Los adjetivos que ya acaban en «e» no cambian en femenino.
+! Elle est comment ? | ¿Cómo es ella?
+! très sympathique | muy simpática
+! un peu timides | un poco tímidas
 ? Il est grand et brun. | Él es alto y moreno.
 ? Elles sont très sympathiques. | Ellas son muy simpáticas.
 ? La voisine est petite et blonde. | La vecina es baja y rubia.
@@ -133,6 +154,9 @@ Clara: Ce n'est pas cher. Je la prends ! | No es caro. ¡Me lo llevo!
 > 2,3: «La robe» es femenino en francés (el vestido en español): por eso «bleue, longue, courte, légère».
 > 5: Algunos femeninos cambian más: long → longue, léger → légère.
 > 8: «Je la prends» = me lo llevo (literalmente: lo tomo). «La» sustituye a «la robe».
+! je peux vous aider ? | ¿puedo ayudarle? (en tiendas)
+! Elle coûte combien ? | ¿Cuánto cuesta?
+! Je la prends ! | ¡Me la llevo!
 ? La robe est bleue. | El vestido es azul.
 ? Elle coûte combien ? | ¿Cuánto cuesta?
 ? Ce n'est pas cher. | No es caro.
@@ -150,6 +174,9 @@ Karim: Et le soir, tu regardes la télé ? | ¿Y por la noche, ves la tele?
 > 2,6,8: Los verbos en -er son los más regulares: je travaille, tu manges, nous mangeons, j'écoute. La -e, -es, -ent finales no se pronuncian.
 > 6: «Nous mangeons» lleva una «e» para conservar el sonido suave de la «g».
 > 4: «Je bois» viene de «boire» (beber), un verbo irregular muy útil.
+! le matin | por la mañana
+! une tartine | una tostada (con mantequilla o mermelada)
+! à midi | a mediodía
 ? Je travaille à huit heures. | Trabajo a las ocho.
 ? Nous mangeons au restaurant. | Comemos en el restaurante.
 ? Tu écoutes de la musique ? | ¿Escuchas música?
@@ -167,6 +194,9 @@ Manon: D'accord ! J'aime bien les comédies. | ¡De acuerdo! Me gustan bastante 
 > 1,2: «Aimer» = gustar / querer, pero la construcción es como en inglés: «j'aime», no «me gusta». Detrás, un infinitivo: j'adore danser.
 > 5,8: Escala: je déteste < je n'aime pas < j'aime bien < j'aime < j'adore.
 > 7: «On» = nosotros en la lengua hablada: «on regarde» = vemos.
+! le week-end | el fin de semana
+! mes copains | mis colegas, mis amigos (fam.)
+! D'accord ! | ¡Vale! ¡De acuerdo!
 ? J'aime beaucoup le cinéma. | Me gusta mucho el cine.
 ? Tu préfères le foot ? | ¿Prefieres el fútbol?
 ? On danse samedi ? | ¿Bailamos el sábado?
@@ -184,6 +214,9 @@ Alice: Non, ce n'est pas nécessaire. Merci ! | No, no hace falta. ¡Gracias!
 > 2,4: La negación rodea al verbo: ne + verbo + pas. Ante vocal, «ne» pasa a «n'»: je n'aime pas.
 > 2,6: Tras la negación, «du, de la, des, un» se convierten en «de» (o «d'»): pas de viande, pas d'alcool.
 > 6: Al hablar, los franceses suelen omitir el «ne»: «je bois pas». En la escritura se mantiene.
+! vous avez choisi ? | ¿ya han elegido? (camarero)
+! comme boisson | de beber
+! s'il vous plaît | por favor
 ? Je ne mange pas de poisson. | No como pescado.
 ? Elle n'aime pas le vin. | A ella no le gusta el vino.
 ? Nous ne voulons pas de dessert. | No queremos postre.
@@ -201,6 +234,9 @@ Zoé: Parfait. Aujourd'hui, pas de téléphone et pas de stress ! | Perfecto. Ho
 > 2: «Le dimanche» = los domingos (cada domingo). «Dimanche», sin artículo, es este domingo.
 > 5: «Ce n'est pas grave» = no pasa nada, no es grave. Muy útil para tranquilizar a alguien.
 > 8: En frases exclamativas se puede usar solo «pas de…»: pas de stress !
+! Bonne idée ! | ¡Buena idea!
+! Ce n'est pas grave | No pasa nada
+! pas de stress | nada de estrés
 ? Je ne travaille pas le samedi. | No trabajo los sábados.
 ? Il n'a pas de voiture. | Él no tiene coche.
 ? Ce n'est pas loin. | No está lejos.
@@ -1258,4 +1294,264 @@ Hôtelier: Là-dessus, au moins, nous sommes d'accord. Reste à le traduire en a
 ? Toujours est-il qu'il n'est pas venu. | El caso es que no vino.
 ? Reste à trouver une solution. | Queda por encontrar una solución.
 ? Permettez-moi de nuancer. | Permítame matizar.
+
+#! ───────────── Nuevos diálogos: 3.º y 4.º de cada módulo ─────────────
+#! ───────────── A1 ─────────────
+## A1-1 · Ça va ? · saludo
+@ Zoé=f Karim=m
+Zoé: Salut Karim ! Ça va ? | ¡Hola, Karim! ¿Qué tal?
+Karim: Ça va, et toi ? | Bien, ¿y tú?
+Zoé: Bof, je suis fatiguée. | Psé, estoy cansada.
+Karim: Tu es malade ? | ¿Estás enferma?
+Zoé: Non, non. Je suis juste crevée. | No, no. Solo estoy reventada.
+Karim: Courage ! C'est bientôt le week-end. | ¡Ánimo! Ya casi es fin de semana.
+Zoé: Oui, heureusement ! Allez, à plus ! | ¡Sí, menos mal! Venga, ¡hasta luego!
+Karim: Salut, à plus ! | ¡Chao, hasta luego!
+> 1,2: «Ça va ?» es la pregunta más frecuente del francés hablado; se responde «Ça va» o «Ça va bien».
+> 3: «Bof» expresa desgana o indiferencia, como el «psé» español.
+> 5: «Crevé(e)» (lit. pinchado) = agotado; es familiar. En registro neutro: «fatigué(e)».
+! Ça va ? | ¿Qué tal? ¿Todo bien?
+! Bof | Psé, regular (fam.)
+! crevée | reventada, agotada (fam.)
+! Courage ! | ¡Ánimo!
+! à plus ! | ¡hasta luego! (fam.)
+? Ça va, merci. | Bien, gracias.
+? Je suis crevé ! | ¡Estoy reventado!
+? Salut, à plus ! | ¡Chao, hasta luego!
+
+## A1-1 · Le premier jour · trabajo
+@ Madame_Petit=f Julien=m Sarah=f
+Madame_Petit: Bonjour à tous ! Je suis Madame Petit, la directrice. | ¡Buenos días a todos! Soy la señora Petit, la directora.
+Julien: Bonjour, madame. Je suis Julien, le nouveau stagiaire. | Buenos días, señora. Soy Julien, el nuevo becario.
+Madame_Petit: Bienvenue, Julien ! Voici Sarah. Elle est comptable. | ¡Bienvenido, Julien! Esta es Sarah. Es contable.
+Sarah: Salut Julien ! On se tutoie ? | ¡Hola, Julien! ¿Nos tuteamos?
+Julien: Oui, avec plaisir ! | ¡Sí, con mucho gusto!
+Sarah: Tu es d'ici ? | ¿Eres de aquí?
+Julien: Non, je suis belge. Je suis de Bruxelles. | No, soy belga. Soy de Bruselas.
+Sarah: Cool ! Bon, on est voisins de bureau. | ¡Guay! Bueno, somos vecinos de mesa.
+> 3: «Bienvenue» es invariable en el saludo: «Bienvenue, Julien !», «Bienvenue à tous !».
+> 4: «On se tutoie ?» = ¿nos tuteamos? Es la forma educada de proponer el «tu» a un colega.
+> 8: En la lengua hablada «on» sustituye casi siempre a «nous»: «on est voisins» = somos vecinos.
+! Bonjour à tous | Buenos días a todos
+! Bienvenue | Bienvenido(a)
+! On se tutoie ? | ¿Nos tuteamos?
+! avec plaisir | con mucho gusto
+! Cool ! | ¡Guay! (fam., del inglés)
+? Bienvenue à Paris ! | ¡Bienvenido a París!
+? On est collègues. | Somos compañeros de trabajo.
+? Vous êtes la directrice ? | ¿Es usted la directora?
+
+## A1-2 · Mon petit frère · familia
+@ Clara=f Léo=m
+Clara: Léo, c'est qui sur la photo ? | Léo, ¿quién es el de la foto?
+Léo: C'est mon petit frère, Tom. Il a dix ans. | Es mi hermano pequeño, Tom. Tiene diez años.
+Clara: Il est trop mignon ! | ¡Es monísimo!
+Léo: Mignon ? Il est pénible, oui ! | ¿Mono? ¡Es un pesado, eso es lo que es!
+Clara: Ah bon ? Pourquoi ? | ¿Ah, sí? ¿Por qué?
+Léo: Il a toujours mon téléphone et il a mes jeux vidéo ! | ¡Siempre tiene mi teléfono y tiene mis videojuegos!
+Clara: C'est normal, il a dix ans ! | ¡Es normal, tiene diez años!
+Léo: Bon, d'accord… il est un peu mignon. | Bueno, vale… es un poco mono.
+> 1: «C'est qui ?» es la forma hablada de «Qui est-ce ?» (¿quién es?).
+> 3: «Trop» delante de un adjetivo significa «muy» en el habla de los jóvenes: «trop mignon» = monísimo.
+> 4: «Pénible» se dice de una persona pesada, que molesta.
+! c'est qui ? | ¿quién es? (fam.)
+! trop mignon | monísimo (fam.)
+! pénible | pesado, insoportable
+! Ah bon ? | ¿Ah, sí? ¿En serio?
+? Il est trop mignon, ton chat ! | ¡Tu gato es monísimo!
+? Ma sœur est pénible. | Mi hermana es una pesada.
+? C'est qui, ce garçon ? | ¿Quién es ese chico?
+
+## A1-2 · La fête de famille · fiesta
+@ Mamie=f Lucas=m Anaïs=f
+Mamie: Lucas, mon chéri ! Tu as quel âge maintenant ? | ¡Lucas, cariño! ¿Cuántos años tienes ya?
+Lucas: J'ai dix-huit ans, Mamie. | Tengo dieciocho años, abuela.
+Mamie: Déjà ! Le temps passe vite ! | ¡Ya! ¡Cómo pasa el tiempo!
+Anaïs: Mamie, tu as faim ? Il y a des crêpes. | Abuela, ¿tienes hambre? Hay crepes.
+Mamie: Miam ! J'adore les crêpes. | ¡Mmm! Me encantan las crepes.
+Lucas: Moi aussi, j'ai une faim de loup ! | ¡Yo también, tengo un hambre de lobo!
+Anaïs: Doucement, il y a des crêpes pour tout le monde ! | ¡Tranquilo, hay crepes para todos!
+Mamie: Ah, les jeunes ! Toujours faim ! | ¡Ay, los jóvenes! ¡Siempre con hambre!
+> 1,2: «Mamie» y «Papi» son las formas cariñosas de «grand-mère» y «grand-père».
+> 3: «Le temps passe vite» = el tiempo pasa rápido; se dice al ver crecer a los niños.
+> 6: «Avoir une faim de loup» (tener un hambre de lobo): tener muchísima hambre.
+! mon chéri | cariño, mi vida
+! Le temps passe vite | Cómo pasa el tiempo
+! Miam ! | ¡Ñam! ¡Qué rico!
+! une faim de loup | un hambre de lobo
+! Doucement | Tranquilo, despacio
+? J'ai une faim de loup ! | ¡Tengo un hambre de lobo!
+? Mamie a quatre-vingts ans. | La abuela tiene ochenta años.
+? Il y a des crêpes pour tout le monde. | Hay crepes para todos.
+
+## A1-3 · Le studio · casa
+@ Inès=f Malik=m
+Malik: Bienvenue chez moi ! | ¡Bienvenida a mi casa!
+Inès: Waouh, c'est petit mais c'est sympa ! | ¡Hala, es pequeño pero está chulo!
+Malik: Oui, c'est un studio. Le lit est là, à côté de la fenêtre. | Sí, es un estudio. La cama está allí, al lado de la ventana.
+Inès: Et la cuisine ? | ¿Y la cocina?
+Malik: La cuisine, c'est le petit coin derrière la porte. | La cocina es el rinconcito detrás de la puerta.
+Inès: C'est mignon. Il y a une salle de bains ? | Es mono. ¿Hay un cuarto de baño?
+Malik: Oui, une douche minuscule. Mais le loyer n'est pas cher ! | Sí, una ducha minúscula. ¡Pero el alquiler no es caro!
+Inès: À Paris ? C'est génial ! | ¿En París? ¡Es genial!
+> 1: «Chez moi» = en mi casa. «Chez» + persona indica la casa de alguien: chez Inès, chez mes parents.
+> 2: «Waouh» expresa admiración. «Sympa» (de sympathique) se dice de personas y de lugares agradables.
+> 7: «Le loyer» = el alquiler. Un «studio» es un piso de una sola habitación.
+! chez moi | en mi casa
+! Waouh | ¡Hala! ¡Guau!
+! c'est sympa | está chulo, es agradable (fam.)
+! C'est génial ! | ¡Es genial!
+? Bienvenue chez moi ! | ¡Bienvenido a mi casa!
+? Le loyer est cher. | El alquiler es caro.
+? La douche est minuscule. | La ducha es minúscula.
+
+## A1-3 · Où sont mes clés ? · casa
+@ Paul=m Nina=f
+Paul: Nina, tu as vu mes clés ? | Nina, ¿has visto mis llaves?
+Nina: Encore ? Elles sont sur la table ? | ¿Otra vez? ¿Están en la mesa?
+Paul: Non, il n'y a rien sur la table. | No, no hay nada en la mesa.
+Nina: Dans ton sac ? Dans le manteau ? | ¿En tu bolso? ¿En el abrigo?
+Paul: Non plus. Oh là là, je suis en retard ! | Tampoco. ¡Madre mía, llego tarde!
+Nina: Attends… Elles sont dans la porte ! | Espera… ¡Están en la puerta!
+Paul: Ah, quel idiot ! Merci, tu es un ange ! | ¡Ay, qué tonto! ¡Gracias, eres un ángel!
+Nina: De rien. Allez, file ! | De nada. ¡Venga, corre!
+> 1: «Tu as vu… ?» (¿has visto…?) es un pasado que estudiarás en el nivel A2; aquí basta con reconocerlo.
+> 5: «Oh là là» expresa sorpresa o preocupación; los franceses lo dicen muchísimo.
+> 8: «File !» (de filer, irse rápido) = ¡corre, vete ya!
+! Encore ? | ¿Otra vez?
+! Non plus | Tampoco
+! Oh là là | ¡Madre mía! ¡Ay, ay, ay!
+! tu es un ange | eres un ángel
+! File ! | ¡Corre! ¡Vete ya! (fam.)
+? Je suis en retard ! | ¡Llego tarde!
+? Les clés sont dans la porte. | Las llaves están en la puerta.
+? Tu as vu mon sac ? | ¿Has visto mi bolso?
+
+## A1-4 · Le nouveau prof · escuela
+@ Emma=f Hugo=m
+Emma: Tu as vu le nouveau prof de maths ? | ¿Has visto al nuevo profe de mates?
+Hugo: Oui ! Il est grand, avec une barbe rousse. | ¡Sí! Es alto, con una barba pelirroja.
+Emma: Il est sympa ou il est sévère ? | ¿Es majo o es severo?
+Hugo: Il est super sympa et très drôle. | Es supermajo y muy gracioso.
+Emma: Ah, tant mieux ! L'ancienne prof était trop stricte. | ¡Ah, mejor! La antigua profe era demasiado estricta.
+Hugo: Et il est jeune. Il a vingt-huit ans, je crois. | Y es joven. Tiene veintiocho años, creo.
+Emma: Tu es bien informé, toi ! | ¡Qué bien informado estás, tú!
+Hugo: Ben oui, c'est mon cousin ! | ¡Pues claro, es mi primo!
+> 1: «Prof» y «maths» son abreviaturas habituales de «professeur» y «mathématiques».
+> 4: «Super» delante de un adjetivo lo refuerza: super sympa, super cher.
+> 8: «Ben» es la forma hablada de «bien» como muletilla: «ben oui» = pues sí, pues claro.
+! le nouveau prof | el nuevo profe
+! super sympa | supermajo (fam.)
+! tant mieux | mejor, me alegro
+! Ben oui | Pues sí, pues claro (fam.)
+? Le prof est super sympa. | El profe es supermajo.
+? Elle a les cheveux roux. | Tiene el pelo pelirrojo.
+? Tant mieux pour toi ! | ¡Mejor para ti!
+
+## A1-4 · Au marché · compras
+@ Vendeur=m Cliente=f
+Vendeur: Bonjour madame ! Elles sont belles, mes tomates ! | ¡Buenos días, señora! ¡Qué bonitos mis tomates!
+Cliente: Elles sont bien rouges. C'est combien le kilo ? | Están bien rojos. ¿Cuánto vale el kilo?
+Vendeur: Trois euros le kilo. Et les fraises sont délicieuses ! | Tres euros el kilo. ¡Y las fresas están deliciosas!
+Cliente: Elles sont un peu petites, non ? | Son un poco pequeñas, ¿no?
+Vendeur: Petites mais sucrées ! Goûtez ! | ¡Pequeñas pero dulces! ¡Pruebe!
+Cliente: Mmm, c'est vrai ! Un kilo de tomates et une barquette de fraises. | ¡Mmm, es verdad! Un kilo de tomates y una tarrina de fresas.
+Vendeur: Et avec ceci ? | ¿Algo más?
+Cliente: Ce sera tout, merci. | Nada más, gracias.
+> 2: «C'est combien… ?» es la forma más corriente de preguntar el precio.
+> 5: «Goûtez !» es el imperativo de «goûter» (probar). El adjetivo concuerda: petites, sucrées (femenino plural).
+> 7,8: «Et avec ceci ?» y «Ce sera tout» son las fórmulas fijas del comercio francés.
+! C'est combien le kilo ? | ¿Cuánto vale el kilo?
+! Goûtez ! | ¡Pruebe!
+! Et avec ceci ? | ¿Algo más? (en las tiendas)
+! Ce sera tout | Nada más (al pagar)
+? C'est combien, les fraises ? | ¿Cuánto valen las fresas?
+? Les tomates sont rouges. | Los tomates son rojos.
+? Ce sera tout, merci. | Nada más, gracias.
+
+## A1-5 · Le réveil · rutina
+@ Maman=f Théo=m
+Maman: Théo, debout ! Il est sept heures ! | ¡Théo, arriba! ¡Son las siete!
+Théo: Encore cinq minutes… | Cinco minutitos más…
+Maman: Non, tu commences l'école à huit heures. | No, empiezas el colegio a las ocho.
+Théo: Pff… Je déteste les lundis. | Pff… Odio los lunes.
+Maman: Allez, dépêche-toi ! Le petit-déjeuner est prêt. | ¡Venga, date prisa! El desayuno está listo.
+Théo: Il y a des croissants ? | ¿Hay cruasanes?
+Maman: Oui, et du chocolat chaud. | Sí, y chocolate caliente.
+Théo: Ah ! J'arrive ! | ¡Ah! ¡Ya voy!
+> 1: «Debout !» = ¡arriba!, ¡en pie!; es la forma típica de despertar a alguien.
+> 5: «Dépêche-toi !» (date prisa) es un imperativo con pronombre; lo verás en A2.
+> 8: «J'arrive !» (literalmente «llego») significa «¡ya voy!».
+! debout ! | ¡arriba! ¡en pie!
+! Encore cinq minutes | Cinco minutitos más
+! dépêche-toi ! | ¡date prisa!
+! J'arrive ! | ¡Ya voy!
+? Je déteste les lundis. | Odio los lunes.
+? Le petit-déjeuner est prêt. | El desayuno está listo.
+? Debout, il est huit heures ! | ¡Arriba, son las ocho!
+
+## A1-5 · Le samedi de Manon · ocio
+@ Manon=f Ali=m
+Ali: Manon, qu'est-ce que tu fais samedi ? | Manon, ¿qué haces el sábado?
+Manon: Le matin, je fais la grasse matinée. | Por la mañana, me quedo durmiendo hasta tarde.
+Ali: Évidemment ! Et l'après-midi ? | ¡Claro! ¿Y por la tarde?
+Manon: Je joue au tennis avec ma sœur. | Juego al tenis con mi hermana.
+Ali: Et le soir, tu sors ? | ¿Y por la noche, sales?
+Manon: Oui, je dîne chez des amis. Pourquoi ? | Sí, ceno en casa de unos amigos. ¿Por qué?
+Ali: Il y a un concert sympa dimanche. Tu viens ? | Hay un concierto chulo el domingo. ¿Vienes?
+Manon: Carrément ! J'adore les concerts. | ¡Claro que sí! Me encantan los conciertos.
+> 2: «Faire la grasse matinée» = quedarse en la cama hasta tarde.
+> 4: «Jouer à» + deporte: je joue au tennis, au foot; «jouer de» + instrumento: je joue du piano.
+> 8: «Carrément !» (fam.) = ¡totalmente!, ¡claro que sí! Sirve para aceptar con entusiasmo.
+! je fais la grasse matinée | me quedo en la cama hasta tarde
+! Évidemment ! | ¡Claro! ¡Evidentemente!
+! Tu viens ? | ¿Vienes?
+! Carrément ! | ¡Claro que sí! ¡Totalmente! (fam.)
+? Le dimanche, je fais la grasse matinée. | El domingo me quedo en la cama hasta tarde.
+? Je joue au tennis le samedi. | Juego al tenis los sábados.
+? Tu viens au concert ? | ¿Vienes al concierto?
+
+## A1-6 · Je n'en peux plus · salud
+@ Lisa=f Marc=m
+Marc: Lisa, ça ne va pas ? Tu es toute pâle. | Lisa, ¿no estás bien? Estás muy pálida.
+Lisa: Non, je ne dors pas bien en ce moment. | No, no duermo bien últimamente.
+Marc: Tu ne bois pas trop de café ? | ¿No beberás demasiado café?
+Lisa: Si, cinq cafés par jour… Je n'en peux plus. | Sí, cinco cafés al día… No puedo más.
+Marc: Ce n'est pas étonnant ! Ce soir, pas de café. | ¡No me extraña! Esta noche, nada de café.
+Lisa: Et pas d'écran non plus ? | ¿Y tampoco pantallas?
+Marc: Exactement. Une tisane et au lit ! | Exacto. ¡Una infusión y a la cama!
+Lisa: Tu as raison. Bonne nuit, docteur ! | Tienes razón. ¡Buenas noches, doctor!
+> 3,4: A una pregunta negativa se responde «si» (sí) y no «oui»: «Tu ne bois pas… ? — Si !».
+> 4: «Je n'en peux plus» = no puedo más, estoy al límite.
+> 7: «Au lit !» = ¡a la cama! Una «tisane» es una infusión de hierbas.
+! ça ne va pas ? | ¿no estás bien?
+! en ce moment | últimamente, en este momento
+! Je n'en peux plus | No puedo más
+! Ce n'est pas étonnant | No me extraña
+! au lit ! | ¡a la cama!
+? Je ne dors pas bien. | No duermo bien.
+? Tu ne bois pas de café ? — Si ! | ¿No bebes café? — ¡Sí!
+? Je n'en peux plus ! | ¡No puedo más!
+
+## A1-6 · Rien ne marche ! · tecnologia
+@ Pierre=m Aya=f
+Pierre: Mon ordinateur ne marche pas ! | ¡Mi ordenador no funciona!
+Aya: Il n'est pas branché, peut-être ? | ¿A lo mejor no está enchufado?
+Pierre: Si, il est branché. Mais l'écran reste noir. | Sí, está enchufado. Pero la pantalla sigue negra.
+Aya: Tu n'as pas essayé de le redémarrer ? | ¿No has probado a reiniciarlo?
+Pierre: Non… je ne sais pas comment faire. | No… no sé cómo hacerlo.
+Aya: Bon, laisse-moi faire. Voilà, ça marche ! | Bueno, déjame a mí. ¡Ya está, funciona!
+Pierre: T'es une star ! | ¡Eres una crack!
+Aya: Mais non, c'est la base ! | ¡Qué va, es lo básico!
+> 1: «Marcher» (andar) significa también «funcionar»: ça marche = funciona; y también «¡vale!».
+> 6: «Laisse-moi faire» = déjame a mí. «Voilà» cierra una acción: ¡ya está!
+> 7: «T'es» es la pronunciación relajada de «tu es», muy frecuente al hablar.
+! ne marche pas | no funciona
+! laisse-moi faire | déjame a mí
+! ça marche | funciona; ¡vale! (fam.)
+! T'es une star ! | ¡Eres un(a) crack! (fam.)
+! c'est la base | es lo básico (fam.)
+? Le téléphone ne marche pas. | El teléfono no funciona.
+? Je ne sais pas comment faire. | No sé cómo hacerlo.
+? Ça marche, à demain ! | ¡Vale, hasta mañana!
 `;

@@ -32,7 +32,7 @@ def espeak(text: str, lang: str) -> str:
 # pronunciación francesa habitual. Si aparece uno nuevo, el script se detiene para añadirlo aquí.
 FR_ANGLICISMS = {
     "alɡəɹɪθmz": "alɡɔʁitm", "dʒʊəɹi": "ʒyʁi", "fʊt": "fut", "neɪθən": "natɑ̃",
-    "steɪk": "stɛk", "stɹɛs": "stʁɛs", "wiːkɛnd": "wikɛnd", "maθs": "mat", "diːdʒeɪ": "didʒi", "kəʊtʃ": "kotʃ",
+    "steɪk": "stɛk", "stɹɛs": "stʁɛs", "wiːkɛnd": "wikɛnd", "maθs": "mat", "diːdʒeɪ": "didʒi", "kəʊtʃ": "kotʃ", "dəhab": "dab",
     # Vocabulario coloquial (y algunas palabras francesas que espeak toma por inglesas).
     "θjuːn": "tyn", "kuːl": "kul", "bjuːək": "bœʁk", "dɒs": "do", "waɪfaɪ": "wifi", "bʌɡə": "bœɡe",
     "laɪkə": "lajke", "kaftə": "kafte", "blɛd": "blɛd", "hazbiːn": "ɛzbin", "blɪŋblɪŋ": "bliŋbliŋ",

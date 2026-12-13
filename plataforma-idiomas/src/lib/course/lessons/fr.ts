@@ -503,6 +503,10 @@ Anaïs: Oui, de justesse. J'étais la dernière passagère à monter. | Sí, por
 > 2,4: El imperfecto pinta el decorado (j'étais, je faisais la queue); el passé composé cuenta lo que ocurre de repente (j'ai ouvert).
 > 6: Las descripciones de estados y emociones van en imperfecto: j'étais paniquée, je tremblais.
 > 8: «Avait trouvé» es pluscuamperfecto: una acción anterior a otra pasada.
+! Qu'est-ce qui s'est passé ? | ¿Qué ha pasado?
+! je faisais la queue | estaba haciendo cola
+! Quelle chance ! | ¡Qué suerte!
+! de justesse | por los pelos
 ? J'attendais le bus quand il a commencé à pleuvoir. | Esperaba el autobús cuando empezó a llover.
 ? Il faisait nuit et nous étions fatigués. | Era de noche y estábamos cansados.
 ? Elle a ouvert la porte et elle a crié. | Abrió la puerta y gritó.
@@ -521,6 +525,9 @@ Fanny: Nous avons pris un café et nous avons discuté pendant trois heures ! | 
 > 3,5: «Soudain» (de repente) introduce casi siempre un passé composé que interrumpe la escena en imperfecto.
 > 7: «Venir de» + infinitivo = acabar de: elle venait de rentrer = acababa de volver.
 > 9: Una acción con duración cerrada («pendant trois heures») va en passé composé.
+! Tu ne devineras jamais | No te lo vas a creer, nunca lo adivinarás
+! Oui, et ? | Sí, ¿y?
+! Incroyable | Increíble
 ? Je me promenais quand il m'a appelé. | Paseaba cuando me llamó.
 ? Elle venait de partir. | Acababa de irse.
 ? Nous avons discuté pendant une heure. | Estuvimos hablando durante una hora.
@@ -538,6 +545,9 @@ Hugo: Pas encore… Je vais l'écrire maintenant, promis ! | Todavía no… ¡La
 > 2,5,7: Pronombres de complemento directo: le, la, les (l' ante vocal): je l'ai acheté, tu les as invités.
 > 3,6: Pronombres de complemento indirecto: lui (a él / a ella), leur (a ellos): je leur ai envoyé un message.
 > 3,4: Con dos pronombres, el directo va primero ante «lui / leur»: je vais le lui donner = se lo voy a dar.
+! Pas encore | Todavía no
+! Très bien | Muy bien
+! Appelle-les | Llámalos
 ? Je l'ai vu hier. | Lo vi ayer.
 ? Tu lui as téléphoné ? | ¿Le llamaste?
 ? Je vais le leur dire. | Se lo voy a decir.
@@ -556,6 +566,9 @@ Patrick: Bien sûr, je te la prête. | Claro, te lo presto.
 > 3,5: Con «avoir», el participio concuerda con el complemento directo si va delante: je les ai posées (las llaves, femenino plural).
 > 7,8: Me, te, nous, vous sirven a la vez de directo e indirecto: je te remercie, tu me prêtes.
 > 9: Orden con dos pronombres: me / te / nous / vous van antes que le / la / les: je te la prête.
+! Je te remercie | Te lo agradezco
+! Tu me prêtes | ¿Me prestas…?
+! Bien sûr | Claro, por supuesto
 ? Je ne les trouve pas. | No las encuentro.
 ? Il nous a prêté sa voiture. | Nos prestó su coche.
 ? Tu me la donnes ? | ¿Me la das?
@@ -573,6 +586,9 @@ Grégoire: Un discours ? Il faut que j'y réfléchisse ! | ¿Un discurso? ¡Teng
 > 1,2,5: «Il faut que» + subjuntivo = hay que / tengo que. Subjuntivos irregulares: venir → vienne, être → sois, faire → fasse.
 > 3,6,7: Tras «vouloir que», «aimer que», «je voudrais que» se usa el subjuntivo, como en español.
 > 6,7: Ojo: donde el español pone imperfecto de subjuntivo (enviaras), el francés hablado usa el presente: que tu m'envoies.
+! Je voudrais bien | Me encantaría (pero…)
+! Il faut que j'y réfléchisse | Tengo que pensármelo
+! un petit discours | un pequeño discurso
 ? Il faut que tu partes. | Tienes que irte.
 ? Je veux que vous soyez à l'heure. | Quiero que lleguéis puntuales.
 ? Il faut que je fasse les courses. | Tengo que hacer la compra.
@@ -590,6 +606,9 @@ Professeure: Non, c'est interdit. Mais il faut que vous ayez deux stylos. | No, 
 > 2,4: Subjuntivo de verbos con dos raíces: voir → que je voie / que vous voyiez; prendre → que je prenne / que vous preniez.
 > 6: «Il est important que», «il est nécessaire que» también piden subjuntivo.
 > 5: Si el sujeto es el mismo, se usa el infinitivo: j'ai peur de ne pas avoir le temps (no «que je n'aie pas»).
+! J'ai peur de | Me da miedo…, temo…
+! Ne panique pas | No te agobies
+! c'est interdit | está prohibido
 ? Il est important que tu dormes. | Es importante que duermas.
 ? Elle veut que nous écrivions. | Quiere que escribamos.
 ? Il faut que vous ayez un stylo. | Hace falta que tengáis un bolígrafo.
@@ -608,6 +627,9 @@ Ludivine: Promis ! Je t'apporterai des épices du monde entier. | ¡Prometido! T
 > 2,7: Futuro simple = infinitivo + -ai, -as, -a, -ons, -ez, -ont: j'habiterai, je voyagerai.
 > 2,3,4,8: Raíces irregulares: avoir → aur-, faire → fer-, être → ser-, voir → verr-, venir → viendr-.
 > 1: «Dans dix ans» = dentro de diez años. «Il y a dix ans» = hace diez años.
+! nos propres patrons | nuestros propios jefes
+! Ce sera beaucoup de travail | Será mucho trabajo
+! du monde entier | de todo el mundo
 ? Je serai médecin. | Seré médico.
 ? Nous aurons une maison. | Tendremos una casa.
 ? Tu viendras demain ? | ¿Vendrás mañana?
@@ -626,6 +648,9 @@ Présentatrice: Nous vous le dirons dans le bulletin de vendredi. | Se lo diremo
 > 2,8: Verbos del tiempo en futuro: pleuvoir → il pleuvra, neiger → il neigera, faire → il fera.
 > 6,7,8: Más raíces irregulares: vouloir → voudr-, pouvoir → pourr-, savoir → saur-.
 > 8: Tras «quand» con sentido futuro, el francés usa futuro (no subjuntivo como el español): quand il fera beau = cuando haga buen tiempo.
+! Bonne nouvelle | Buena noticia
+! partout | en todas partes
+! Légèrement | Ligeramente
 ? Il pleuvra demain. | Mañana lloverá.
 ? Nous pourrons sortir. | Podremos salir.
 ? Quand tu viendras, on ira au parc. | Cuando vengas, iremos al parque.
@@ -643,6 +668,9 @@ Inès: Non, c'est un couple dont les enfants sont mes amis qui l'a achetée. | N
 > 2,3: «Qui» es sujeto del verbo que sigue (la dame qui est devant); «que» es complemento directo (la personne que j'aimais).
 > 2,6: «Où» sirve para el lugar y también para el tiempo: le jour où je suis né.
 > 5,8: «Dont» sustituye a «de + nombre»: parler de quelque chose → le jardin dont tu parlais. También equivale a «cuyo».
+! C'est quoi | ¿Qué es…? (fam.)
+! le plus au monde | más que a nada en el mundo
+! tous mes étés | todos mis veranos
 ? C'est le livre que je lis. | Es el libro que leo.
 ? Voici l'ami dont je t'ai parlé. | Aquí está el amigo del que te hablé.
 ? C'est la ville où je suis né. | Es la ciudad donde nací.
@@ -660,6 +688,9 @@ Stéphane: Il y a la salle où on range les archives… | Está la sala donde gu
 > 4: Tras una preposición, para personas se usa «qui»: sur qui, avec qui, pour qui.
 > 6,7: «Ce qui», «ce que», «ce dont» = lo que: ce qui m'impressionne (sujeto), ce dont il a besoin (avoir besoin de).
 > 1: «Celui qui / celle qui» = el que / la que.
+! le nouveau | el nuevo (en el trabajo)
+! sur qui on peut compter | con quien se puede contar
+! Ce qui m'impressionne | Lo que me impresiona
 ? C'est quelqu'un avec qui je travaille. | Es alguien con quien trabajo.
 ? Ce qui me plaît, c'est le calme. | Lo que me gusta es la calma.
 ? C'est ce dont j'ai besoin. | Es lo que necesito.
@@ -677,6 +708,9 @@ Christine: Non, je n'en ai pas besoin. Merci ! | No, no necesito nada más. ¡Gr
 > 2,3,4: «En» sustituye a un nombre con «du, de la, des» o con una cantidad: tu en veux ? / j'en achète deux.
 > 5,6: «Y» sustituye a un lugar (à, en, dans…): j'y vais = voy (allí).
 > 8: «En» también sustituye a «de + cosa»: avoir besoin de → j'en ai besoin.
+! Il reste du fromage ? | ¿Queda queso?
+! J'y vais | Voy, me voy
+! Prends-en deux | Coge dos
 ? J'en veux un peu. | Quiero un poco.
 ? Nous y allons demain. | Vamos (allí) mañana.
 ? Il n'y en a plus. | Ya no hay.
@@ -695,6 +729,9 @@ Arthur: Je n'en sais rien… Je vais y réfléchir ! | No sé… ¡Lo pensaré!
 > 1,2,9: «Y» sustituye a «à + cosa»: penser à → j'y pense; réfléchir à → je vais y réfléchir.
 > 6: «Se souvenir de» → je m'en souviens = me acuerdo (de ello).
 > 9: «Je n'en sais rien» = no tengo ni idea. Expresión fija muy frecuente.
+! Je m'en souviendrai toute ma vie | Lo recordaré toda la vida
+! Je n'en sais rien | No tengo ni idea
+! Je vais y réfléchir | Me lo pensaré
 ? J'y pense souvent. | Pienso en ello a menudo.
 ? Je m'en souviens. | Me acuerdo.
 ? Elle en a rapporté trois. | Trajo tres.
@@ -1863,4 +1900,285 @@ Sarah: Arrête de te prendre la tête ! Tout va bien se passer. | ¡Deja de come
 ? Sois patient ! | ¡Ten paciencia!
 ? Ne te prends pas la tête ! | ¡No te comas la cabeza!
 ? Détends-toi, tout va bien. | Relájate, todo va bien.
+
+#! ───────────── B1 ─────────────
+## B1-1 · J'ai halluciné ! · transporte
+@ Kevin=m Amel=f
+Amel: T'as une tête bizarre. Qu'est-ce qui t'arrive ? | Tienes una cara rara. ¿Qué te pasa?
+Kevin: Tu vas pas me croire. Ce matin, je prenais le métro, comme d'hab… | No te lo vas a creer. Esta mañana cogía el metro, como siempre…
+Amel: Et alors ? | ¿Y qué?
+Kevin: Un mec est monté avec un perroquet sur l'épaule ! | ¡Un tío se subió con un loro en el hombro!
+Amel: Sérieux ? | ¿En serio?
+Kevin: Je te jure ! Et pendant que tout le monde le regardait, le perroquet a commencé à chanter. | ¡Te lo juro! Y mientras todo el mundo lo miraba, el loro empezó a cantar.
+Amel: Non ! Il chantait quoi ? | ¡No! ¿Qué cantaba?
+Kevin: La Marseillaise ! J'ai halluciné. Tout le wagon a applaudi. | ¡La Marsellesa! Flipé. Todo el vagón aplaudió.
+Amel: C'est un truc de ouf ! T'as filmé ? | ¡Es una locura! ¿Lo grabaste?
+Kevin: Évidemment ! Du coup, la vidéo tourne déjà sur les réseaux. | ¡Claro! Así que el vídeo ya circula por las redes.
+> 2,6: Imparfait para el decorado (je prenais, tout le monde regardait) y passé composé para los hechos (un mec est monté, a commencé).
+> 2: «Comme d'hab» (de «comme d'habitude») = como siempre. «Tu vas pas me croire» pierde el «ne», como casi siempre al hablar.
+> 8,9: «J'ai halluciné» (fam.) = flipé; «un truc de ouf» = una locura. «Du coup» = así que, por eso; es la muletilla del francés actual.
+! Qu'est-ce qui t'arrive ? | ¿Qué te pasa?
+! comme d'hab | como siempre (fam.)
+! un mec | un tío, un tipo (fam.)
+! Sérieux ? | ¿En serio? (fam.)
+! J'ai halluciné | Flipé (fam.)
+! un truc de ouf | una locura, algo increíble (argot)
+! Du coup | Así que, entonces (muletilla)
+? Je dormais quand le téléphone a sonné. | Dormía cuando sonó el teléfono.
+? C'était un truc de ouf ! | ¡Fue una locura!
+? Du coup, je suis arrivé en retard. | Así que llegué tarde.
+
+## B1-1 · Le coup de foudre · amistad
+@ Julie=f Mathieu=m
+Mathieu: Alors, comment tu as rencontré Sofiane ? | Bueno, ¿cómo conociste a Sofiane?
+Julie: C'est une drôle d'histoire. Il pleuvait des cordes et j'attendais le bus. | Es una historia curiosa. Llovía a cántaros y yo esperaba el autobús.
+Mathieu: Et il t'a proposé son parapluie ? Trop classique ! | ¿Y te ofreció su paraguas? ¡Demasiado clásico!
+Julie: Non ! Il courait pour attraper le bus et il m'a renversé son café dessus. | ¡No! Corría para coger el autobús y me tiró su café encima.
+Mathieu: Aïe, la honte ! | ¡Ay, qué vergüenza!
+Julie: Il était tellement gêné qu'il m'a invitée à prendre un autre café… | Estaba tan avergonzado que me invitó a otro café…
+Mathieu: Et là, coup de foudre ? | ¿Y ahí, flechazo?
+Julie: Pas tout de suite. Mais on a parlé pendant deux heures et j'ai raté trois bus ! | No enseguida. ¡Pero hablamos dos horas y perdí tres autobuses!
+Mathieu: C'est mignon. Ça fait combien de temps maintenant ? | Qué bonito. ¿Cuánto tiempo hace ya?
+Julie: Deux ans. Et il renverse toujours son café ! | Dos años. ¡Y sigue tirándose el café encima!
+> 2: «Il pleut des cordes» (llueven cuerdas) = llueve a cántaros.
+> 5: «La honte !» (fam.) = ¡qué vergüenza! Se dice de una situación ridícula.
+> 7: «Le coup de foudre» (golpe de rayo) = el flechazo, el amor a primera vista.
+! C'est une drôle d'histoire | Es una historia curiosa
+! Il pleuvait des cordes | Llovía a cántaros
+! la honte | qué vergüenza (fam.)
+! coup de foudre | flechazo
+! Ça fait combien de temps | ¿Cuánto tiempo hace…?
+? Il pleuvait des cordes ce matin. | Llovía a cántaros esta mañana.
+? Ça a été le coup de foudre. | Fue un flechazo.
+? J'ai raté le bus parce que je parlais. | Perdí el autobús porque estaba hablando.
+
+## B1-2 · Je te le prête · amistad
+@ Tom=m Élise=f
+Tom: Élise, tu peux me prêter ton vélo ce week-end ? | Élise, ¿me puedes prestar tu bici este fin de semana?
+Élise: Mon vélo ? La dernière fois, tu me l'as rendu avec un pneu crevé ! | ¿Mi bici? ¡La última vez me la devolviste con una rueda pinchada!
+Tom: Je sais, je sais… Mais je l'ai fait réparer, non ? | Lo sé, lo sé… Pero la mandé arreglar, ¿no?
+Élise: Mouais. Et mon livre ? Tu ne me l'as jamais rendu. | Mmm, ya. ¿Y mi libro? Nunca me lo devolviste.
+Tom: Ah, ton livre… je l'ai prêté à ma sœur. | Ah, tu libro… se lo presté a mi hermana.
+Élise: Tu te fiches de moi ? | ¿Me estás tomando el pelo?
+Tom: Je vais le lui demander ce soir, promis ! | ¡Se lo voy a pedir esta noche, prometido!
+Élise: Bon, je te le prête, le vélo. Mais c'est la dernière fois ! | Bueno, te la presto, la bici. ¡Pero es la última vez!
+Tom: T'es la meilleure ! Je t'en dois une. | ¡Eres la mejor! Te debo una.
+> 2,8: Doble pronombre: primero el indirecto «me/te/nous/vous», después el directo «le/la/les»: tu me l'as rendu, je te le prête.
+> 5,7: Con «lui/leur» el orden cambia: le/la/les van delante: je le lui demande.
+> 6: «Tu te fiches de moi ?» (fam.) = ¿me tomas el pelo? «Mouais» es un «oui» poco convencido.
+! un pneu crevé | una rueda pinchada
+! Je sais, je sais | Lo sé, lo sé
+! Mouais | Mmm, ya (sí poco convencido)
+! Tu te fiches de moi ? | ¿Me tomas el pelo? (fam.)
+! c'est la dernière fois | es la última vez
+! Je t'en dois une | Te debo una
+? Je te le rends demain. | Te lo devuelvo mañana.
+? Elle me l'a prêté. | Ella me lo prestó.
+? Je vais le lui dire. | Se lo voy a decir.
+
+## B1-2 · Le cadeau surprise · fiesta
+@ Camille=f Nathan=m
+Camille: Pour l'anniversaire de Lucie, on lui offre quoi ? | Para el cumpleaños de Lucie, ¿qué le regalamos?
+Nathan: Un week-end à la mer ? On le lui annonce pendant la fête. | ¿Un fin de semana en el mar? Se lo anunciamos durante la fiesta.
+Camille: Excellente idée ! Mais chut, il ne faut pas qu'elle le sache. | ¡Excelente idea! Pero chis, no tiene que enterarse.
+Nathan: Évidemment. Tu as parlé à ses parents ? | Por supuesto. ¿Has hablado con sus padres?
+Camille: Oui, je leur ai téléphoné hier. Ils participent aussi. | Sí, los llamé ayer. Ellos también participan.
+Nathan: Génial. Et la carte, qui va l'écrire ? | Genial. ¿Y la tarjeta, quién la va a escribir?
+Camille: Toi ! Tu écris mieux que moi. Moi, je m'occupe du gâteau. | ¡Tú! Escribes mejor que yo. Yo me encargo de la tarta.
+Nathan: Ça roule. Et surtout, on ne vend pas la mèche ! | Hecho. Y sobre todo, ¡no nos vamos de la lengua!
+> 2: «On le lui annonce» = se lo anunciamos (le = el viaje, lui = a Lucie).
+> 3: «Chut !» = ¡chis!, ¡silencio!
+> 8: «Ça roule» (fam.) = vale, todo en orden. «Vendre la mèche» = irse de la lengua, revelar un secreto.
+! on lui offre quoi ? | ¿qué le regalamos?
+! Chut | ¡Chis!
+! je m'occupe du gâteau | me encargo de la tarta
+! Ça roule | Vale, hecho (fam.)
+! on ne vend pas la mèche | no nos vamos de la lengua
+? On lui offre un livre. | Le regalamos un libro.
+? Je leur ai écrit un message. | Les escribí un mensaje.
+? Ne vends pas la mèche ! | ¡No te vayas de la lengua!
+
+## B1-3 · Il faut que je bosse · trabajo
+@ Raphaël=m Inès=f
+Inès: Tu viens boire un verre après le boulot ? | ¿Vienes a tomar algo después del curro?
+Raphaël: J'aimerais bien, mais il faut que je bosse sur le dossier Martin. | Me gustaría, pero tengo que currar en el expediente Martin.
+Inès: Encore ? Ton chef veut que tu fasses des heures sup' tous les soirs ? | ¿Otra vez? ¿Tu jefe quiere que hagas horas extra todas las noches?
+Raphaël: En ce moment, oui. Il faut que tout soit prêt lundi. | Últimamente, sí. Todo tiene que estar listo el lunes.
+Inès: Ça craint. Il faut que tu lui dises non de temps en temps ! | Qué mal rollo. ¡Tienes que decirle que no de vez en cuando!
+Raphaël: Facile à dire. J'ai pas envie qu'il me prenne en grippe. | Es fácil decirlo. No quiero que me coja manía.
+Inès: Bon, je comprends. Mais vendredi, je veux que tu viennes, d'accord ? | Bueno, lo entiendo. Pero el viernes quiero que vengas, ¿vale?
+Raphaël: Vendredi, c'est sûr. Je te le promets. | El viernes, seguro. Te lo prometo.
+> 2: «Bosser» y «le boulot» son las palabras familiares para «travailler» y «le travail».
+> 3,7: Tras «vouloir que», «il faut que», el verbo va en subjuntivo: que tu fasses, que tu viennes, que tout soit.
+> 5: «Ça craint» (fam.) = es un rollo, qué mal. «Prendre quelqu'un en grippe» = cogerle manía a alguien.
+! après le boulot | después del curro (fam.)
+! il faut que je bosse | tengo que currar (fam.)
+! des heures sup' | horas extra (fam.)
+! Ça craint | Qué mal rollo (fam.)
+! Facile à dire | Es fácil decirlo
+! me prenne en grippe | me coja manía
+? Il faut que je finisse ce rapport. | Tengo que terminar este informe.
+? Je veux que tu viennes ce soir. | Quiero que vengas esta noche.
+? Ça craint, ce temps ! | ¡Qué asco de tiempo!
+
+## B1-3 · Les règles de la coloc · casa
+@ Margaux=f Ludo=m Sacha=m
+Margaux: Bon, il faut qu'on parle de la vaisselle. | Bueno, tenemos que hablar de los platos.
+Ludo: Oh là, ça sent la réunion de crise… | Uy, esto huele a reunión de crisis…
+Margaux: Exactement. Il faut que chacun lave ses assiettes le jour même. | Exacto. Cada uno tiene que lavar sus platos el mismo día.
+Sacha: C'est pas moi, c'est Ludo qui laisse tout traîner ! | ¡No soy yo, es Ludo el que lo deja todo tirado!
+Ludo: N'importe quoi ! Bon… un peu, peut-être. | ¡Qué dices! Bueno… un poco, quizá.
+Margaux: Et je voudrais aussi qu'on fasse un planning pour le ménage. | Y también quisiera que hiciéramos un calendario para la limpieza.
+Sacha: Pas de problème. Mais il faut que ce soit équitable. | No hay problema. Pero tiene que ser justo.
+Ludo: OK, OK. Mais il faut que vous arrêtiez de manger mes yaourts ! | Vale, vale. ¡Pero tenéis que dejar de comeros mis yogures!
+Margaux: Touché ! | ¡Touché!
+> 1: «La coloc» (de «colocation») = el piso compartido; «un(e) coloc» = un compañero de piso.
+> 4: «Laisser traîner» = dejar las cosas tiradas por ahí.
+> 5: «N'importe quoi !» = ¡qué tontería!, ¡qué dices! Sirve para rechazar algo absurdo.
+! la réunion de crise | la reunión de crisis
+! le jour même | el mismo día
+! laisse tout traîner | lo deja todo tirado
+! N'importe quoi ! | ¡Qué dices! ¡Qué tontería!
+! Pas de problème | No hay problema
+! Touché ! | ¡Touché! ¡Me has pillado!
+? Il faut qu'on fasse la vaisselle. | Tenemos que fregar los platos.
+? N'importe quoi, c'est pas vrai ! | ¡Qué tontería, no es verdad!
+? Je voudrais que tu ranges ta chambre. | Quisiera que ordenaras tu habitación.
+
+## B1-4 · On verra bien · trabajo
+@ Sofia=f Lucas=m
+Lucas: Alors, ton entretien d'embauche, c'est quand ? | Bueno, ¿tu entrevista de trabajo es cuándo?
+Sofia: Jeudi. Je stresse, j'ai jamais fait ça en français. | El jueves. Estoy nerviosa, nunca he hecho eso en francés.
+Lucas: Ça ira, t'inquiète. Tu leur parleras de ton expérience à Madrid. | Irá bien, no te preocupes. Les hablarás de tu experiencia en Madrid.
+Sofia: Et s'ils me posent des questions difficiles ? | ¿Y si me hacen preguntas difíciles?
+Lucas: Tu prendras ton temps. Tu respireras et tu réfléchiras avant de répondre. | Te tomarás tu tiempo. Respirarás y pensarás antes de responder.
+Sofia: Et si je n'ai pas le poste ? | ¿Y si no consigo el puesto?
+Lucas: Tu en trouveras un autre. Mais je suis sûr que tu l'auras. | Encontrarás otro. Pero estoy seguro de que lo conseguirás.
+Sofia: Bon, on verra bien. Merci pour ton soutien ! | Bueno, ya veremos. ¡Gracias por tu apoyo!
+Lucas: Et après, on fêtera ça ! | ¡Y después lo celebraremos!
+> 1: «Un entretien d'embauche» = una entrevista de trabajo.
+> 3: «T'inquiète» (fam., de «ne t'inquiète pas») = tranquilo, no te preocupes. «Ça ira» = irá bien.
+> 8: «On verra bien» = ya veremos. El futuro simple se forma con el infinitivo + -ai, -as, -a…: tu prendras, tu réfléchiras.
+! entretien d'embauche | entrevista de trabajo
+! Ça ira | Irá bien
+! t'inquiète | tranquilo, no te preocupes (fam.)
+! Tu prendras ton temps | Te tomarás tu tiempo
+! on verra bien | ya veremos
+! ton soutien | tu apoyo
+? Je te téléphonerai demain. | Te llamaré mañana.
+? T'inquiète, ça ira ! | ¡Tranquila, irá bien!
+? On verra bien ce qu'ils diront. | Ya veremos lo que dicen.
+
+## B1-4 · La voyante · ocio
+@ Madame_Irma=f Benoît=m
+Madame_Irma: Asseyez-vous. Donnez-moi votre main… | Siéntese. Deme la mano…
+Benoît: Alors ? Je serai riche ? | ¿Y bien? ¿Seré rico?
+Madame_Irma: Patience… Je vois un voyage. Vous partirez loin, très loin. | Paciencia… Veo un viaje. Se irá lejos, muy lejos.
+Benoît: En vacances ou pour le travail ? | ¿De vacaciones o por trabajo?
+Madame_Irma: Je vois aussi une femme brune. Vous la rencontrerez au printemps. | Veo también a una mujer morena. La conocerá en primavera.
+Benoît: Ma femme est brune… et on se connaît depuis dix ans. | Mi mujer es morena… y nos conocemos desde hace diez años.
+Madame_Irma: Euh… Alors vous la redécouvrirez ! | Eh… ¡Entonces la redescubrirá!
+Benoît: Mouais. C'est du pipeau, tout ça ! | Mmm. ¡Todo esto es un camelo!
+Madame_Irma: Ce sera cinquante euros, monsieur. | Serán cincuenta euros, señor.
+> 2,3: Futuro simple de verbos irregulares: être → je serai, voir → je verrai, avoir → j'aurai.
+> 8: «C'est du pipeau» (fam.) = es un camelo, es mentira.
+> 9: «Ce sera…» es la forma educada y habitual de anunciar un precio.
+! Asseyez-vous | Siéntese
+! Patience | Paciencia
+! très loin | muy lejos
+! C'est du pipeau | Es un camelo (fam.)
+! Ce sera cinquante euros | Serán cincuenta euros
+? Vous rencontrerez quelqu'un. | Conocerá a alguien.
+? Je serai riche un jour. | Seré rico algún día.
+? Tout ça, c'est du pipeau ! | ¡Todo eso es un camelo!
+
+## B1-5 · Le resto dont tout le monde parle · restaurante
+@ Clara=f Yann=m
+Clara: C'est ici, le resto dont tout le monde parle ? | ¿Es aquí el restaurante del que habla todo el mundo?
+Yann: Oui ! Le chef qui l'a ouvert vient de gagner un prix. | ¡Sí! El chef que lo abrió acaba de ganar un premio.
+Clara: Et le plat qu'il faut absolument goûter, c'est lequel ? | ¿Y el plato que hay que probar sin falta, cuál es?
+Yann: Le canard aux figues. C'est une tuerie, paraît-il. | El pato con higos. Está de muerte, al parecer.
+Clara: Et ce que je vois là, c'est la file d'attente ? | ¿Y eso que veo ahí es la cola?
+Yann: Euh… oui. On en a pour une heure, au moins. | Eh… sí. Nos queda una hora, por lo menos.
+Clara: Une heure ! Je connais une crêperie où on mange super bien. | ¡Una hora! Conozco una crepería donde se come superbién.
+Yann: Celle qui est près du canal ? Allez, on y va ! | ¿La que está cerca del canal? ¡Venga, vamos!
+> 1: «Dont» sustituye a un complemento con «de»: on parle de ce resto → le resto dont on parle.
+> 4: «C'est une tuerie» (fam.) = está buenísimo, de muerte. «Paraît-il» = según dicen.
+> 6: «On en a pour une heure» = tenemos para una hora.
+! dont tout le monde parle | del que habla todo el mundo
+! C'est une tuerie | Está de muerte (fam.)
+! paraît-il | según dicen, al parecer
+! la file d'attente | la cola
+! On en a pour une heure | Tenemos para una hora
+! on y va | vamos
+? C'est le film dont je t'ai parlé. | Es la película de la que te hablé.
+? Ce gâteau, c'est une tuerie ! | ¡Este pastel está de muerte!
+? C'est la ville où je suis né. | Es la ciudad donde nací.
+
+## B1-5 · Le pote qui sait tout · amistad
+@ Nina=f Karim=m
+Nina: Tu connais Gaspard, le gars qui sait tout sur tout ? | ¿Conoces a Gaspard, el chaval que lo sabe todo de todo?
+Karim: Celui avec qui tu as fait le voyage en Italie ? | ¿Ese con el que hiciste el viaje a Italia?
+Nina: Lui-même. Ce qui m'agace, c'est qu'il a toujours raison. | El mismo. Lo que me molesta es que siempre tiene razón.
+Karim: Ha ha, c'est un Monsieur Je-sais-tout ! | ¡Ja, ja, es un sabelotodo!
+Nina: Exactement. Le musée où on est allés, il en connaissait l'histoire par cœur. | Exacto. El museo al que fuimos, se sabía su historia de memoria.
+Karim: C'est plutôt pratique, non ? | Es bastante práctico, ¿no?
+Nina: Oui, mais ce dont j'avais envie, c'était de me perdre un peu ! | Sí, ¡pero lo que me apetecía era perderme un poco!
+Karim: Je vois. La prochaine fois, pars avec quelqu'un qui n'a pas de guide ! | Ya veo. ¡La próxima vez vete con alguien que no lleve guía!
+> 1: «Un gars» (se pronuncia «ga») = un chaval, un tipo. Es familiar.
+> 3,7: «Ce qui» (sujeto) y «ce dont» (con «de») introducen una idea: ce qui m'agace, ce dont j'avais envie.
+> 4: «Monsieur Je-sais-tout» = el sabelotodo. «Par cœur» = de memoria.
+! le gars | el chaval, el tipo (fam.)
+! Lui-même | El mismo
+! Ce qui m'agace | Lo que me molesta
+! Monsieur Je-sais-tout | el sabelotodo
+! par cœur | de memoria
+! C'est plutôt pratique | Es bastante práctico
+? C'est l'ami avec qui je voyage. | Es el amigo con el que viajo.
+? Ce qui m'agace, c'est le bruit. | Lo que me molesta es el ruido.
+? Je connais ce poème par cœur. | Me sé este poema de memoria.
+
+## B1-6 · J'en ai marre ! · ciudad
+@ Paul=m Agathe=f
+Paul: J'en ai marre de Paris ! Le bruit, la pollution, les bouchons… | ¡Estoy harto de París! El ruido, la contaminación, los atascos…
+Agathe: Tu dis ça tous les lundis. | Dices eso todos los lunes.
+Paul: Cette fois, c'est sérieux. Je pense partir à la campagne. | Esta vez va en serio. Estoy pensando en irme al campo.
+Agathe: Toi, à la campagne ? Tu y tiendras une semaine ! | ¿Tú, en el campo? ¡Aguantarás allí una semana!
+Paul: Pourquoi ? Il y a de l'air pur, de l'espace… | ¿Por qué? Hay aire puro, espacio…
+Agathe: Et des cinémas ? Des bars ? Il y en a combien, dans ton village de rêve ? | ¿Y cines? ¿Bares? ¿Cuántos hay en tu pueblo de ensueño?
+Paul: Euh… il n'y en a pas. Mais il y a des vaches ! | Eh… no hay. ¡Pero hay vacas!
+Agathe: Laisse tomber, tu en auras vite marre aussi ! | ¡Déjalo, también te hartarás pronto!
+> 1,8: «En avoir marre (de)» (fam.) = estar harto (de). «En» sustituye a «de + algo»: tu en auras marre.
+> 4: «Y» sustituye a un lugar: tu y tiendras = aguantarás allí.
+> 8: «Laisse tomber !» = ¡déjalo!, ¡olvídalo!
+! J'en ai marre | Estoy harto (fam.)
+! les bouchons | los atascos
+! c'est sérieux | va en serio
+! de rêve | de ensueño
+! Laisse tomber | ¡Déjalo! ¡Olvídalo!
+? J'en ai marre de ce travail ! | ¡Estoy harto de este trabajo!
+? Il y en a trois. | Hay tres.
+? Laisse tomber, ce n'est pas grave. | Déjalo, no es grave.
+
+## B1-6 · Au supermarché · compras
+@ Hélène=f Bruno=m
+Hélène: Tu as pris des œufs ? | ¿Has cogido huevos?
+Bruno: Oui, j'en ai pris une douzaine. Et du lait, il en faut ? | Sí, he cogido una docena. ¿Y leche, hace falta?
+Hélène: Il en reste un peu, mais prends-en une bouteille. | Queda un poco, pero coge una botella.
+Bruno: Et pour le dîner de ce soir ? | ¿Y para la cena de esta noche?
+Hélène: J'ai envie de faire une quiche. Tu peux aller chercher des lardons ? | Me apetece hacer una quiche. ¿Puedes ir a por unos tacos de beicon?
+Bruno: J'y cours ! C'est quel rayon ? | ¡Voy corriendo! ¿Qué pasillo es?
+Hélène: Le rayon frais, au fond à gauche. Et ne reviens pas avec des bonbons ! | La sección de frescos, al fondo a la izquierda. ¡Y no vuelvas con caramelos!
+Bruno: Trop tard, j'en ai déjà mis trois paquets dans le chariot ! | ¡Demasiado tarde, ya he metido tres paquetes en el carro!
+> 2,3: «En» sustituye a un sustantivo con partitivo o cantidad: j'en ai pris une douzaine, prends-en une bouteille.
+> 6: «J'y cours !» = ¡voy corriendo! (y = allí).
+> 6,7: «Le rayon» = la sección o el pasillo de una tienda.
+! une douzaine | una docena
+! J'ai envie de | Me apetece
+! J'y cours | Voy corriendo
+! C'est quel rayon ? | ¿Qué pasillo es?
+! Trop tard | Demasiado tarde
+? J'en voudrais un kilo. | Querría un kilo.
+? Il n'en reste plus. | Ya no queda.
+? J'ai envie d'une glace. | Me apetece un helado.
 `;

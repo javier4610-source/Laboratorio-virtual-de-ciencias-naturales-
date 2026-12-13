@@ -2170,4 +2170,590 @@ Leo: Stop it! I can't breathe! | ¡Para! ¡No puedo respirar!
 ? I was singing when he walked in. | Estaba cantando cuando entró.
 ? That's a first! | ¡Es la primera vez!
 ? Mine was worse. | Lo mío fue peor.
+
+#! ───────────── B1 ─────────────
+## B1-1 · The flatmate from hell · casa
+@ Lauren=f Kev=m
+Lauren: Have you seen the kitchen? It's a tip! | ¿Has visto la cocina? ¡Es una pocilga!
+Kev: Don't look at me. I've just got back from work. | A mí no me mires. Acabo de llegar del trabajo.
+Lauren: Well, somebody has used every single pan and hasn't washed any of them. | Pues alguien ha usado todas las sartenes y no ha lavado ni una.
+Kev: Dave. He had friends over last night. | Dave. Anoche trajo a unos amigos.
+Lauren: Again? That's the third time this week. I've had it up to here! | ¿Otra vez? Es la tercera vez esta semana. ¡Estoy hasta el moño!
+Kev: Have you talked to him about it? | ¿Has hablado con él?
+Lauren: Loads of times. He always says, « I'll do it tomorrow. » He never has. | Un montón de veces. Siempre dice: «Lo hago mañana». Nunca lo ha hecho.
+Kev: Right, let's have it out with him tonight. Enough is enough. | Vale, vamos a cantarle las cuarenta esta noche. Ya está bien.
+> 1,3: Present perfect para resultados visibles ahora: Somebody has used every pan.
+> 4: Con un momento concreto del pasado (last night) se usa el pasado simple: He had friends over.
+> 1,5,8: «A tip» (GB, fam.) = una pocilga. «I've had it up to here» = estoy hasta el moño. «Have it out with someone» = cantarle las cuarenta. «Enough is enough» = ya está bien.
+! It's a tip! | ¡Es una pocilga! (GB, fam.)
+! Don't look at me | A mí no me mires
+! every single | todos y cada uno
+! had friends over | trajo a unos amigos
+! I've had it up to here! | ¡Estoy hasta el moño!
+! have it out with him | cantarle las cuarenta
+! Enough is enough | Ya está bien
+? I've just got back from work. | Acabo de llegar del trabajo.
+? Enough is enough! | ¡Ya está bien!
+? Have you talked to him? | ¿Has hablado con él?
+
+## B1-1 · The influencer · tecnologia
+@ Priya=f Callum=m
+Callum: Have you heard? My cousin has just hit a million followers! | ¿Te has enterado? ¡Mi prima acaba de llegar al millón de seguidores!
+Priya: No way! What does she post? | ¡No puede ser! ¿Qué publica?
+Callum: Cooking videos. She started two years ago, filming in her tiny kitchen. | Vídeos de cocina. Empezó hace dos años, grabando en su cocina diminuta.
+Priya: And has she made any money? | ¿Y ha ganado dinero?
+Callum: Tons. She's already signed deals with three brands. | Montones. Ya ha firmado acuerdos con tres marcas.
+Priya: Wow, she's really made it. Did she quit her job? | Vaya, sí que ha triunfado. ¿Dejó su trabajo?
+Callum: Yes, last month. She says she's never been happier. | Sí, el mes pasado. Dice que nunca ha sido tan feliz.
+Priya: Good for her. I've been posting for a year and I've got forty followers. | Me alegro por ella. Yo llevo un año publicando y tengo cuarenta seguidores.
+Callum: Forty-one. I've just followed you! | Cuarenta y uno. ¡Te acabo de seguir!
+> 1,9: «Just» con present perfect = acabar de: has just hit, I've just followed.
+> 3,6,7: «Two years ago», «last month»: momento concreto → pasado simple.
+> 5,6: «Already» = ya. «Make it» = triunfar, conseguirlo.
+! Have you heard? | ¿Te has enterado?
+! hit a million followers | llegar al millón de seguidores
+! her tiny kitchen | su cocina diminuta
+! Tons | Montones (fam.)
+! signed deals | firmado acuerdos
+! she's really made it | sí que ha triunfado
+! she's never been happier | nunca ha sido tan feliz
+? Have you heard the news? | ¿Te has enterado de la noticia?
+? She's really made it. | Sí que ha triunfado.
+? I've just followed you. | Te acabo de seguir.
+
+## B1-2 · The camping trip · naturaleza
+@ Holly=f Dan=m
+Holly: If we leave at six, we'll get the best spot by the lake. | Si salimos a las seis, cogeremos el mejor sitio junto al lago.
+Dan: Six in the morning? You're having a laugh! | ¿A las seis de la mañana? ¡Me estás tomando el pelo!
+Holly: I'm dead serious. If we arrive late, all the good spots will be gone. | Lo digo muy en serio. Si llegamos tarde, no quedará ni un buen sitio.
+Dan: Fine. But if it rains, I'm staying in the tent all day. | Vale. Pero si llueve, me quedo en la tienda todo el día.
+Holly: It won't rain. I've checked the forecast. | No va a llover. He mirado el pronóstico.
+Dan: And what if we see a bear? | ¿Y si vemos un oso?
+Holly: Dan, there are no bears in Devon! | ¡Dan, en Devon no hay osos!
+Dan: Just in case. If I hear a noise, I'm waking you up. | Por si acaso. Si oigo un ruido, te despierto.
+Holly: You're such a wimp! | ¡Eres un gallina!
+> 1,3: Primer condicional: if + presente, will + infinitivo, para situaciones reales o probables.
+> 4,8: También se usa el presente continuo con valor de futuro: If it rains, I'm staying in the tent.
+> 2,3,9: «You're having a laugh!» = ¡me tomas el pelo! «Dead serious» = muy en serio. «A wimp» = un gallina.
+! the best spot | el mejor sitio
+! You're having a laugh! | ¡Me estás tomando el pelo! (GB)
+! I'm dead serious | Lo digo muy en serio
+! will be gone | no quedará
+! Just in case | Por si acaso
+! You're such a wimp! | ¡Eres un gallina!
+? If it rains, we'll stay inside. | Si llueve, nos quedaremos dentro.
+? I'm dead serious. | Lo digo muy en serio.
+? Take an umbrella, just in case. | Coge un paraguas, por si acaso.
+
+## B1-2 · The exam warning · escuela
+@ Teacher=f Aiden=m
+Teacher: Aiden, if you don't hand in your essay by Friday, you'll fail the module. | Aiden, si no entregas tu redacción antes del viernes, suspenderás la asignatura.
+Aiden: Friday? But I've got football practice every day this week! | ¿El viernes? ¡Pero tengo entrenamiento de fútbol todos los días esta semana!
+Teacher: That's your call. But unless you get it done, you'll have to retake the year. | Tú decides. Pero si no lo terminas, tendrás que repetir curso.
+Aiden: OK, OK. If I write it tonight, will you check it tomorrow? | Vale, vale. Si la escribo esta noche, ¿me la revisa mañana?
+Teacher: If you send it before nine, I'll have a look. | Si la mandas antes de las nueve, le echaré un vistazo.
+Aiden: Cheers, miss. You're a lifesaver. | Gracias, profe. Me salva la vida.
+Teacher: Don't thank me yet. If it's copied from the internet, I'll know. | No me des las gracias todavía. Si está copiada de internet, lo sabré.
+Aiden: I wouldn't dare! | ¡No me atrevería!
+> 1,3: «Unless» = si no, a menos que: unless you get it done = if you don't get it done.
+> 4,5: Primer condicional en preguntas: If I write it tonight, will you check it?
+> 3,6: «That's your call» = tú decides. «A lifesaver» = un salvavidas. «Miss» es como los alumnos británicos llaman a las profesoras.
+! hand in | entregar
+! That's your call | Tú decides
+! get it done | terminarlo
+! retake the year | repetir curso
+! I'll have a look | le echaré un vistazo
+! You're a lifesaver | Me salvas la vida
+! I wouldn't dare! | ¡No me atrevería!
+? If you don't study, you'll fail. | Si no estudias, suspenderás.
+? That's your call. | Tú decides.
+? You're a lifesaver! | ¡Me salvas la vida!
+
+## B1-3 · The flat viewing · casa
+@ Agent=m Hannah=f
+Agent: This is the flat that I mentioned on the phone. It's the one with the balcony. | Este es el piso que le mencioné por teléfono. Es el del balcón.
+Hannah: Oh, it's lovely! Is that the bedroom which faces the park? | ¡Oh, es precioso! ¿Ese es el dormitorio que da al parque?
+Agent: Exactly. And the bathroom, which was renovated last year, is next to it. | Exacto. Y el baño, que se reformó el año pasado, está al lado.
+Hannah: What about the neighbours? | ¿Y los vecinos?
+Agent: There's an elderly couple downstairs who keep themselves to themselves. | Abajo hay una pareja mayor que va a lo suyo.
+Hannah: Sounds ideal. What's the catch? | Suena ideal. ¿Dónde está la trampa?
+Agent: No catch. The owner, whose son lived here, just wants a reliable tenant. | No hay trampa. El dueño, cuyo hijo vivía aquí, solo quiere un inquilino fiable.
+Hannah: Then I'll take it before somebody else snaps it up! | ¡Entonces me lo quedo antes de que alguien me lo quite!
+> 1,2: Relativos especificativos: that, which (cosas), who (personas). Sin comas.
+> 3,7: Relativos explicativos, entre comas, añaden información: the bathroom, which was renovated…; the owner, whose son…
+> 5,6,8: «Keep themselves to themselves» = ir a lo suyo. «What's the catch?» = ¿dónde está la trampa? «Snap up» = quitar de las manos.
+! the one with the balcony | el del balcón
+! faces the park | da al parque
+! keep themselves to themselves | van a lo suyo
+! What's the catch? | ¿Dónde está la trampa?
+! No catch | No hay trampa
+! a reliable tenant | un inquilino fiable
+! snaps it up | me lo quite de las manos
+? The woman who lives upstairs is a doctor. | La mujer que vive arriba es médica.
+? What's the catch? | ¿Dónde está la trampa?
+? That's the man whose car was stolen. | Ese es el hombre cuyo coche robaron.
+
+## B1-3 · The old photo album · recuerdos
+@ Gran=f Ethan=m
+Ethan: Gran, who's the man who's wearing the funny hat? | Abuela, ¿quién es el hombre que lleva el sombrero tan gracioso?
+Gran: That's your great-grandad. He was the man who built this house. | Es tu bisabuelo. Fue el hombre que construyó esta casa.
+Ethan: Seriously? With his own hands? | ¿En serio? ¿Con sus propias manos?
+Gran: Every brick. And this is the car that he drove to our wedding. | Cada ladrillo. Y este es el coche que llevó a nuestra boda.
+Ethan: It's a beauty! Where is it now? | ¡Es una preciosidad! ¿Dónde está ahora?
+Gran: It's in the garage that nobody opens. It hasn't moved in forty years. | En el garaje que nadie abre. No se ha movido en cuarenta años.
+Ethan: Gran, you're sitting on a gold mine! | ¡Abuela, estás sentada sobre una mina de oro!
+Gran: Maybe, but it's the place where my memories live. It's not for sale. | Puede, pero es el lugar donde viven mis recuerdos. No está en venta.
+> 1,2: «Who» para personas: the man who's wearing…, the man who built…
+> 4,6: «That» para cosas; cuando es complemento puede omitirse: the car (that) he drove.
+> 8: «Where» para lugares: the place where my memories live.
+! the funny hat | el sombrero tan gracioso
+! great-grandad | bisabuelo
+! With his own hands? | ¿Con sus propias manos?
+! Every brick | Cada ladrillo
+! It's a beauty! | ¡Es una preciosidad!
+! sitting on a gold mine | sentada sobre una mina de oro
+! It's not for sale | No está en venta
+? This is the house where I grew up. | Esta es la casa donde crecí.
+? It's not for sale. | No está en venta.
+? He built it with his own hands. | La construyó con sus propias manos.
+
+## B1-4 · The dancing lessons · ocio
+@ Megan=f Tom=m
+Megan: I've decided to take salsa lessons. Do you fancy joining me? | He decidido apuntarme a clases de salsa. ¿Te apetece venir conmigo?
+Tom: Me? I can't stand dancing. I've got two left feet! | ¿Yo? No soporto bailar. ¡Soy un pato mareado!
+Megan: That's the point of lessons! You learn to dance. | ¡Para eso son las clases! Aprendes a bailar.
+Tom: I tried dancing at my sister's wedding. It was a disaster. | Intenté bailar en la boda de mi hermana. Fue un desastre.
+Megan: Come on. I promise not to laugh. | Venga. Prometo no reírme.
+Tom: Hmm. I don't mind trying once, but I refuse to wear tight trousers. | Mmm. No me importa probar una vez, pero me niego a ponerme pantalones ajustados.
+Megan: Deal! I'm really looking forward to seeing your moves. | ¡Trato hecho! Tengo muchas ganas de ver cómo te mueves.
+Tom: Don't get your hopes up. | No te hagas ilusiones.
+> 1,5,6: Verbos + to + infinitivo: decide to, promise to, refuse to.
+> 2,6,7: Verbos + -ing: can't stand, don't mind, look forward to (aquí «to» es preposición).
+> 2,8: «Have two left feet» = ser patoso bailando. «Don't get your hopes up» = no te hagas ilusiones.
+! Do you fancy joining me? | ¿Te apetece venir conmigo?
+! I've got two left feet! | ¡Soy un pato mareado!
+! That's the point | Para eso es
+! It was a disaster | Fue un desastre
+! tight trousers | pantalones ajustados
+! really looking forward to | tengo muchas ganas de
+! Don't get your hopes up | No te hagas ilusiones
+? I can't stand waiting. | No soporto esperar.
+? I'm looking forward to seeing you. | Tengo ganas de verte.
+? Don't get your hopes up. | No te hagas ilusiones.
+
+## B1-4 · Quitting social media · tecnologia
+@ Fiona=f Jack=m
+Jack: You haven't posted anything for weeks. Is everything OK? | No has publicado nada en semanas. ¿Va todo bien?
+Fiona: Everything's great! I decided to quit social media for a month. | ¡Todo va genial! Decidí dejar las redes sociales durante un mes.
+Jack: Wow. Was it hard to stop scrolling? | Vaya. ¿Te costó dejar de mirar el móvil?
+Fiona: The first week, yes. I kept reaching for my phone without thinking. | La primera semana, sí. No paraba de coger el móvil sin darme cuenta.
+Jack: And now? | ¿Y ahora?
+Fiona: Now I've started reading again. And I've stopped comparing myself to others. | Ahora he vuelto a leer. Y he dejado de compararme con los demás.
+Jack: Sounds like a game-changer. Do you miss anything? | Parece que te ha cambiado la vida. ¿Echas algo de menos?
+Fiona: Only the cat videos. I'm human, after all. | Solo los vídeos de gatos. Al fin y al cabo, soy humana.
+Jack: Fair play to you. I'd never manage it. | Chapó. Yo nunca lo conseguiría.
+> 3,6: «Stop + -ing» = dejar de hacer algo: stop scrolling, stopped comparing.
+> 4: «Keep + -ing» = no parar de: I kept reaching for my phone.
+> 7,9: «A game-changer» = algo que lo cambia todo. «Fair play to you!» (GB, Irl.) = ¡chapó!
+! Is everything OK? | ¿Va todo bien?
+! quit social media | dejar las redes sociales
+! stop scrolling | dejar de mirar el móvil
+! I kept reaching for my phone | no paraba de coger el móvil
+! a game-changer | algo que lo cambia todo
+! I'm human, after all | Al fin y al cabo, soy humana
+! Fair play to you | Chapó, bien hecho
+? I stopped scrolling at night. | Dejé de mirar el móvil por la noche.
+? It's a game-changer. | Lo cambia todo.
+? Fair play to you! | ¡Chapó!
+
+## B1-5 · The long-distance runner · deporte
+@ Reporter=f Runner=m
+Reporter: You've just won the city marathon! How long have you been training for this? | ¡Acaba de ganar el maratón de la ciudad! ¿Cuánto tiempo lleva entrenando para esto?
+Runner: I've been training for about eight months. Six days a week. | Llevo unos ocho meses entrenando. Seis días a la semana.
+Reporter: And have you always been a runner? | ¿Y siempre ha sido corredor?
+Runner: No! I've only been running for three years. Before that, I was a couch potato. | ¡No! Solo llevo tres años corriendo. Antes era un vago de sofá.
+Reporter: What changed? | ¿Qué cambió?
+Runner: My doctor told me to get moving. I've been hooked ever since. | Mi médico me dijo que me pusiera en marcha. Desde entonces estoy enganchado.
+Reporter: You must be shattered now. | Ahora debe de estar reventado.
+Runner: I'm knackered, but I've been dreaming about this moment for ages. It feels unreal! | Estoy hecho polvo, pero llevo siglos soñando con este momento. ¡Parece irreal!
+> 1,2,4: Present perfect continuous con «for» y «since» para acciones que empezaron antes y siguen: I've been training for eight months.
+> 3: Con verbos de estado (be) usamos el present perfect simple: have you always been…?
+> 4,6,8: «A couch potato» = un vago de sofá. «Be hooked» = estar enganchado. «Shattered / knackered» (GB) = reventado, hecho polvo.
+! How long have you been training | Cuánto tiempo lleva entrenando
+! a couch potato | un vago de sofá
+! get moving | ponerme en marcha
+! I've been hooked ever since | Desde entonces estoy enganchado
+! shattered | reventado (GB, fam.)
+! I'm knackered | Estoy hecho polvo (GB, fam.)
+! It feels unreal! | ¡Parece irreal!
+? I've been running for three years. | Llevo tres años corriendo.
+? I'm knackered. | Estoy hecho polvo.
+? He's a couch potato. | Es un vago de sofá.
+
+## B1-5 · Waiting for the plumber · casa
+@ Rachel=f Plumber=m
+Rachel: Finally! I've been waiting for you since eight o'clock! | ¡Por fin! ¡Le estoy esperando desde las ocho!
+Plumber: Sorry, love. I've been stuck in traffic for an hour. | Lo siento, guapa. Llevo una hora atascado en el tráfico.
+Rachel: The pipe under the sink has been leaking all night. | La tubería de debajo del fregadero ha estado goteando toda la noche.
+Plumber: Let's have a look… Oh dear. Has anyone been using this tap? | Echemos un vistazo… Vaya. ¿Alguien ha estado usando este grifo?
+Rachel: My son. He's been washing his football boots in it. | Mi hijo. Ha estado lavando sus botas de fútbol aquí.
+Plumber: That explains it. The drain is full of mud. | Eso lo explica. El desagüe está lleno de barro.
+Rachel: Unbelievable! Can you fix it? | ¡Increíble! ¿Puede arreglarlo?
+Plumber: Piece of cake. Give me ten minutes and it'll be good as new. | Pan comido. Deme diez minutos y quedará como nuevo.
+> 1,2: «Since» + momento de inicio (since eight o'clock); «for» + duración (for an hour).
+> 3,5: Present perfect continuous para una actividad reciente que explica un resultado actual: has been leaking, he's been washing.
+> 8: «Piece of cake» = pan comido. «Good as new» = como nuevo.
+! stuck in traffic | atascado en el tráfico
+! has been leaking | ha estado goteando
+! That explains it | Eso lo explica
+! full of mud | lleno de barro
+! Unbelievable! | ¡Increíble!
+! Piece of cake | Pan comido
+! good as new | como nuevo
+? I've been waiting since eight. | Estoy esperando desde las ocho.
+? It's a piece of cake. | Es pan comido.
+? It's good as new. | Está como nuevo.
+
+## B1-6 · Growing up in the eighties · recuerdos
+@ Dad=m Ruby=f
+Ruby: Dad, what did you use to do for fun when you were a kid? | Papá, ¿qué hacías para divertirte cuando eras niño?
+Dad: We used to play outside until it got dark. No phones, no internet. | Jugábamos fuera hasta que oscurecía. Sin móviles, sin internet.
+Ruby: Sounds boring! | ¡Qué aburrido!
+Dad: Not at all! We would build dens in the woods and ride our bikes everywhere. | ¡Para nada! Hacíamos cabañas en el bosque e íbamos en bici a todas partes.
+Ruby: Did you use to listen to music? | ¿Escuchabas música?
+Dad: All the time. I used to record songs from the radio onto cassettes. | Todo el rato. Grababa canciones de la radio en casetes.
+Ruby: Cassettes? That's so old school! | ¿Casetes? ¡Qué antiguo!
+Dad: Old school? Those were the days, young lady. | ¿Antiguo? Aquellos sí que eran buenos tiempos, jovencita.
+> 1,2,6: «Used to» + infinitivo para hábitos y estados del pasado que ya no existen.
+> 4: «Would» + infinitivo también expresa acciones repetidas en el pasado (no estados).
+> 7,8: «Old school» = de la vieja escuela, antiguo. «Those were the days» = qué tiempos aquellos.
+! for fun | para divertirte
+! until it got dark | hasta que oscurecía
+! Sounds boring! | ¡Qué aburrido!
+! build dens | hacer cabañas
+! That's so old school! | ¡Qué antiguo!
+! Those were the days | Qué tiempos aquellos
+! young lady | jovencita
+? We used to play outside. | Jugábamos fuera.
+? Those were the days! | ¡Qué tiempos aquellos!
+? That's so old school. | Eso es muy antiguo.
+
+## B1-6 · The reformed rebel · amistad
+@ Kirsty=f Matt=m
+Kirsty: I can't believe you're a bank manager now. You used to be such a rebel! | No me puedo creer que ahora seas director de banco. ¡Antes eras un rebelde!
+Matt: Don't remind me. I used to have green hair and a skateboard. | No me lo recuerdes. Tenía el pelo verde y un monopatín.
+Kirsty: And you would skip class every Friday to go to the skate park. | Y te saltabas las clases todos los viernes para ir al parque de patinaje.
+Matt: Guilty as charged. Did you use to cover for me? | Culpable. ¿Tú me cubrías?
+Kirsty: Every single time! I'd tell the teacher you were at the dentist. | ¡Siempre! Le decía al profe que estabas en el dentista.
+Matt: Ha! You were a true friend. I owe you one. | ¡Ja! Eras una amiga de verdad. Te debo una.
+Kirsty: You owe me about fifty. | Me debes unas cincuenta.
+Matt: Fair. Lunch is on me, then. | Es justo. La comida corre de mi cuenta, entonces.
+> 1,2: «Used to be/have»: estados del pasado. Con estados no se puede usar «would».
+> 3,5: «Would» + infinitivo: acciones habituales en el pasado: you would skip class, I'd tell the teacher.
+> 4,6,8: «Guilty as charged» = culpable. «Cover for someone» = cubrir a alguien. «I owe you one» = te debo una. «It's on me» = invito yo.
+! such a rebel | todo un rebelde
+! Don't remind me | No me lo recuerdes
+! skip class | saltarse las clases
+! Guilty as charged | Culpable, lo reconozco
+! cover for me | cubrirme
+! I owe you one | Te debo una
+! Lunch is on me | La comida corre de mi cuenta
+? I used to have long hair. | Tenía el pelo largo.
+? Don't remind me! | ¡No me lo recuerdes!
+? I owe you one. | Te debo una.
+
+#! ───────────── B2 ─────────────
+## B2-1 · The museum heist · noticias
+@ Anchor=f Detective=m
+Anchor: Detective, what exactly was stolen from the museum last night? | Inspector, ¿qué se robó exactamente del museo anoche?
+Detective: Three paintings were taken, including a Turner worth twelve million pounds. | Se llevaron tres cuadros, entre ellos un Turner valorado en doce millones de libras.
+Anchor: How did the thieves get in? | ¿Cómo entraron los ladrones?
+Detective: A window on the roof was smashed, and the alarm had been switched off. | Rompieron una ventana del tejado y la alarma estaba desconectada.
+Anchor: An inside job, then? | Entonces, ¿fue alguien de dentro?
+Detective: That hasn't been ruled out. All the staff are being interviewed as we speak. | No se ha descartado. Se está interrogando a todo el personal en este momento.
+Anchor: Have any suspects been arrested? | ¿Se ha detenido a algún sospechoso?
+Detective: Not yet, but we've got a few leads. The paintings will be found, mark my words. | Todavía no, pero tenemos algunas pistas. Los cuadros aparecerán, se lo aseguro.
+> 2,4: Voz pasiva en pasado: were taken, was smashed; pluscuamperfecto pasivo: had been switched off.
+> 6,7: Pasiva con present perfect (hasn't been ruled out) y presente continuo (are being interviewed).
+> 5,6,8: «An inside job» = un trabajo desde dentro. «As we speak» = en este momento. «Mark my words» = acuérdese de lo que le digo.
+! worth twelve million pounds | valorado en doce millones de libras
+! An inside job | Un trabajo desde dentro
+! hasn't been ruled out | no se ha descartado
+! as we speak | en este momento
+! we've got a few leads | tenemos algunas pistas
+! mark my words | acuérdese de lo que le digo
+? The car was stolen last night. | Robaron el coche anoche.
+? It hasn't been ruled out. | No se ha descartado.
+? Mark my words! | ¡Acuérdate de lo que te digo!
+
+## B2-1 · Fake news · tecnologia
+@ Lecturer=f Student=m
+Student: Did you see that story about the shark in the flooded supermarket? | ¿Vio la noticia del tiburón en el supermercado inundado?
+Lecturer: I did. The photo was shared two million times before it was exposed as fake. | Sí. La foto se compartió dos millones de veces antes de que se demostrara que era falsa.
+Student: How was it made? | ¿Cómo la hicieron?
+Lecturer: It was edited with a free app. Then it was posted by an account that had been set up the day before. | Se editó con una aplicación gratuita. Luego la publicó una cuenta que se había creado el día anterior.
+Student: I fell for it hook, line and sinker. | Me lo tragué con anzuelo y todo.
+Lecturer: Don't beat yourself up. Millions of people were fooled. | No te machaques. Engañaron a millones de personas.
+Student: How can we avoid being taken in? | ¿Cómo podemos evitar que nos engañen?
+Lecturer: Check the source, and take anything that seems too good to be true with a pinch of salt. | Comprueba la fuente, y tómate con pinzas todo lo que parezca demasiado bueno para ser verdad.
+> 2,4: Pasiva en pasado: was shared, was exposed, was edited, had been set up.
+> 6,7: «Be fooled / be taken in» = ser engañado.
+> 5,6,8: «Fall for something hook, line and sinker» = tragárselo todo. «Don't beat yourself up» = no te machaques. «Take with a pinch of salt» = tomar con pinzas.
+! exposed as fake | se demostró que era falsa
+! I fell for it hook, line and sinker | Me lo tragué con anzuelo y todo
+! Don't beat yourself up | No te machaques
+! taken in | engañados
+! too good to be true | demasiado bueno para ser verdad
+! with a pinch of salt | con pinzas
+? The photo was shared millions of times. | La foto se compartió millones de veces.
+? Don't beat yourself up. | No te machaques.
+? Take it with a pinch of salt. | Tómatelo con pinzas.
+
+## B2-2 · Winning the lottery · ocio
+@ Gemma=f Ali=m
+Gemma: What would you do if you won the lottery? | ¿Qué harías si te tocara la lotería?
+Ali: First, I'd quit my job. Then I'd buy a house by the sea. | Primero, dejaría mi trabajo. Luego me compraría una casa junto al mar.
+Gemma: Wouldn't you get bored without work? | ¿No te aburrirías sin trabajar?
+Ali: Not a chance! I'd travel the world and learn to surf. | ¡Ni de broma! Viajaría por el mundo y aprendería a hacer surf.
+Gemma: I think if I were rich, I'd still work. I'd just choose something I loved. | Creo que si fuera rica, seguiría trabajando. Solo elegiría algo que me encantara.
+Ali: Like what? | ¿Como qué?
+Gemma: I'd open a bookshop with a café. Even if it lost money, I wouldn't care. | Abriría una librería con cafetería. Aunque perdiera dinero, me daría igual.
+Ali: That's so you. And would you tell anyone you'd won? | Eso es muy tuyo. ¿Y le dirías a alguien que te había tocado?
+Gemma: No way. I'd keep it under my hat. Except from you, obviously. | Ni hablar. Lo mantendría en secreto. Excepto a ti, claro.
+> 1,2: Segundo condicional: if + pasado, would + infinitivo, para situaciones hipotéticas.
+> 5: «If I were» es la forma preferida en inglés cuidado (también se oye «if I was»).
+> 4,8,9: «Not a chance!» = ¡ni de broma! «That's so you» = eso es muy tuyo. «Keep it under my hat» = mantenerlo en secreto.
+! won the lottery | te tocara la lotería
+! by the sea | junto al mar
+! Not a chance! | ¡Ni de broma!
+! travel the world | viajar por el mundo
+! I wouldn't care | me daría igual
+! That's so you | Eso es muy tuyo
+! keep it under my hat | mantenerlo en secreto
+? If I won the lottery, I'd travel. | Si me tocara la lotería, viajaría.
+? Not a chance! | ¡Ni de broma!
+? Keep it under your hat. | Que quede entre nosotros.
+
+## B2-2 · The awkward dilemma · amistad
+@ Isla=f Finn=m
+Isla: Can I ask you something? What would you do if you saw your best mate's partner on a dating app? | ¿Te puedo preguntar algo? ¿Qué harías si vieras a la pareja de tu mejor amigo en una app de citas?
+Finn: Whoa. That's a tricky one. Is this hypothetical? | Uf. Esa es complicada. ¿Es hipotético?
+Isla: Let's say it is. | Digamos que sí.
+Finn: If I were you, I'd tell her. I'd want to know if it were me. | Yo que tú, se lo diría. Yo querría saberlo si fuera yo.
+Isla: But what if there were an innocent explanation? I'd feel awful. | ¿Pero y si hubiera una explicación inocente? Me sentiría fatal.
+Finn: Then you could ask him first. If he came clean, you wouldn't need to say anything. | Entonces podrías preguntarle a él primero. Si confesara, no tendrías que decir nada.
+Isla: And if he denied it? | ¿Y si lo negara?
+Finn: Then I'd spill the tea. A true friend wouldn't keep quiet. | Entonces lo soltaría todo. Un verdadero amigo no se callaría.
+> 1,4: Segundo condicional para dilemas imaginarios: What would you do if…?
+> 5,6,7: «What if…?» = ¿y si…? Pasado en la condición, «would/could» en el resultado.
+> 2,6,8: «A tricky one» = una difícil. «Come clean» = confesar. «Spill the tea» (fam.) = contar el chisme.
+! Can I ask you something? | ¿Te puedo preguntar algo?
+! a dating app | una app de citas
+! That's a tricky one | Esa es complicada
+! Let's say it is | Digamos que sí
+! I'd feel awful | Me sentiría fatal
+! came clean | confesara
+! spill the tea | contar el chisme (fam.)
+! keep quiet | callarse
+? If I were you, I'd tell her. | Yo que tú, se lo diría.
+? He came clean. | Confesó.
+? That's a tricky one. | Esa es complicada.
+
+## B2-3 · The road not taken · recuerdos
+@ Laura=f Steve=m
+Laura: Do you ever regret not becoming a musician? | ¿Te arrepientes alguna vez de no haberte hecho músico?
+Steve: Sometimes. If I had taken that scholarship, I would have studied in Vienna. | A veces. Si hubiera aceptado esa beca, habría estudiado en Viena.
+Laura: Why didn't you? | ¿Por qué no lo hiciste?
+Steve: My dad got ill. If he hadn't needed me, I'd have gone in a heartbeat. | Mi padre se puso enfermo. Si no me hubiera necesitado, me habría ido sin pensarlo.
+Laura: That must have been tough. | Debió de ser duro.
+Steve: It was. I wish I'd kept playing, at least as a hobby. | Lo fue. Ojalá hubiera seguido tocando, al menos como afición.
+Laura: It's never too late, you know. | Nunca es tarde, ¿sabes?
+Steve: You're right. Maybe I'll dust off the old piano this weekend. | Tienes razón. Quizá desempolve el viejo piano este fin de semana.
+> 2,4: Tercer condicional: if + had + participio, would have + participio, para un pasado que no ocurrió.
+> 6: «I wish I'd…» = ojalá hubiera… (lamento sobre el pasado).
+> 4,7,8: «In a heartbeat» = sin pensarlo. «It's never too late» = nunca es tarde. «Dust off» = desempolvar.
+! in a heartbeat | sin pensarlo
+! That must have been tough | Debió de ser duro
+! as a hobby | como afición
+! It's never too late | Nunca es tarde
+! dust off | desempolvar
+? If I had known, I would have come. | Si lo hubiera sabido, habría venido.
+? I wish I'd kept playing. | Ojalá hubiera seguido tocando.
+? It's never too late. | Nunca es tarde.
+
+## B2-3 · The football final · deporte
+@ Sean=m Abby=f
+Sean: I still can't get over it. If the referee hadn't given that penalty, we'd have won! | Todavía no lo supero. ¡Si el árbitro no hubiera pitado ese penalti, habríamos ganado!
+Abby: Come off it, it was a clear foul. | Venga ya, fue falta clarísima.
+Sean: Clear? He took a dive! | ¿Clarísima? ¡Se tiró a la piscina!
+Abby: Even so, if our striker had scored that open goal, the penalty wouldn't have mattered. | Aun así, si nuestro delantero hubiera metido ese gol a puerta vacía, el penalti no habría importado.
+Sean: Don't remind me. I wish he'd passed the ball instead. | No me lo recuerdes. Ojalá hubiera pasado el balón.
+Abby: And I wish we hadn't bought those overpriced tickets. | Y yo ojalá no hubiéramos comprado esas entradas tan caras.
+Sean: It's all water under the bridge now. | Ya es agua pasada.
+Abby: Says the man who's been moaning about it for three days! | ¡Lo dice el que lleva tres días quejándose!
+> 1,4: Tercer condicional: If the referee hadn't given…, we'd have won.
+> 5,6: «Wish» + pluscuamperfecto para lamentos: I wish he'd passed; I wish we hadn't bought.
+> 2,3,7: «Come off it!» = ¡venga ya! «Take a dive» = tirarse (en fútbol). «Water under the bridge» = agua pasada.
+! I still can't get over it | Todavía no lo supero
+! Come off it | Venga ya
+! He took a dive! | ¡Se tiró a la piscina!
+! that open goal | ese gol a puerta vacía
+! overpriced tickets | entradas tan caras
+! water under the bridge | agua pasada
+! moaning about it | quejándose
+? I can't get over it. | No lo supero.
+? Come off it! | ¡Venga ya!
+? It's water under the bridge. | Es agua pasada.
+
+## B2-4 · The job offer · trabajo
+@ Mum=f Owen=m
+Mum: So what did the company say on the phone? | ¿Y qué te dijo la empresa por teléfono?
+Owen: The HR woman said they were really impressed with my interview. | La de recursos humanos dijo que les había impresionado mucho mi entrevista.
+Mum: That's brilliant! Did she offer you the job? | ¡Estupendo! ¿Te ofreció el puesto?
+Owen: She said they would send me a contract by Friday. | Dijo que me mandarían un contrato antes del viernes.
+Mum: And the salary? Did you ask? | ¿Y el sueldo? ¿Preguntaste?
+Owen: I asked if there was any room for negotiation. She told me to put it in writing. | Pregunté si había margen para negociar. Me dijo que lo pusiera por escrito.
+Mum: Smart move. Did she mention when you'd start? | Bien hecho. ¿Mencionó cuándo empezarías?
+Owen: She said they needed someone as soon as possible. I'm over the moon, Mum! | Dijo que necesitaban a alguien lo antes posible. ¡Estoy que no quepo en mí, mamá!
+Mum: You deserve it, love. Now, let's crack open the champagne! | Te lo mereces, cariño. ¡Ahora, abramos el champán!
+> 2,4: Estilo indirecto: el presente pasa a pasado (they are → they were) y «will» pasa a «would».
+> 6: Preguntas indirectas con «if»: I asked if there was…; órdenes con «tell + to»: she told me to put it in writing.
+> 7,9: «Smart move» = bien hecho, jugada inteligente. «Crack open» = abrir (una botella) para celebrar.
+! The HR woman | La de recursos humanos
+! really impressed | muy impresionados
+! room for negotiation | margen para negociar
+! put it in writing | ponerlo por escrito
+! Smart move | Bien hecho
+! as soon as possible | lo antes posible
+! You deserve it | Te lo mereces
+! crack open the champagne | abrir el champán
+? She said they would call me. | Dijo que me llamarían.
+? He asked if I was free. | Preguntó si estaba libre.
+? You deserve it! | ¡Te lo mereces!
+
+## B2-4 · Lost in translation · viaje
+@ Tour_Guide=f Tourist=m
+Tourist: Excuse me, the waiter said something and everyone laughed. What did he say? | Perdone, el camarero ha dicho algo y todos se han reído. ¿Qué ha dicho?
+Tour_Guide: He said that your accent reminded him of his grandfather. | Ha dicho que tu acento le recordaba al de su abuelo.
+Tourist: Oh. Is that a compliment? | Ah. ¿Es un cumplido?
+Tour_Guide: Sort of. He added that his grandfather was a famous actor. | Más o menos. Ha añadido que su abuelo era un actor famoso.
+Tourist: Ha! And what did he ask me before that? | ¡Ja! ¿Y qué me ha preguntado antes?
+Tour_Guide: He asked whether you wanted the house special. You said yes. | Te ha preguntado si querías la especialidad de la casa. Has dicho que sí.
+Tourist: What is it? | ¿Qué es?
+Tour_Guide: Snails. He told me he'd never seen a tourist order them so enthusiastically. | Caracoles. Me ha dicho que nunca había visto a un turista pedirlos con tanto entusiasmo.
+Tourist: Well, when in Rome! | ¡Bueno, allá donde fueres, haz lo que vieres!
+> 2,4: Estilo indirecto con cambio de tiempos: reminds → reminded, is → was.
+> 6: Pregunta indirecta con «whether» (= if): He asked whether you wanted…
+> 8: Present perfect → pluscuamperfecto: I've never seen → he'd never seen. «When in Rome» = allá donde fueres…
+! everyone laughed | todos se han reído
+! reminded him of | le recordaba a
+! Is that a compliment? | ¿Es un cumplido?
+! Sort of | Más o menos
+! the house special | la especialidad de la casa
+! so enthusiastically | con tanto entusiasmo
+! when in Rome! | ¡allá donde fueres…!
+? He said I reminded him of his son. | Dijo que le recordaba a su hijo.
+? She asked whether I was hungry. | Me preguntó si tenía hambre.
+? Sort of. | Más o menos.
+
+## B2-5 · The empty office · trabajo
+@ Nadia=f Pete=m
+Nadia: Where is everyone? The office is deserted. | ¿Dónde está todo el mundo? La oficina está desierta.
+Pete: They must be at the meeting in the conference room. | Deben de estar en la reunión de la sala de conferencias.
+Nadia: It can't be the meeting. That was cancelled this morning. | No puede ser la reunión. Esa se canceló esta mañana.
+Pete: Then they might have gone for an early lunch. | Entonces puede que hayan ido a comer pronto.
+Nadia: At eleven? Something fishy is going on. | ¿A las once? Aquí hay gato encerrado.
+Pete: Wait, it's your birthday, isn't it? They could be planning a surprise! | Espera, es tu cumpleaños, ¿verdad? ¡Puede que estén preparando una sorpresa!
+Nadia: Oh no. You must be right. I hate surprises! | Ay, no. Debes de tener razón. ¡Odio las sorpresas!
+Pete: Act surprised. And whatever you do, don't let the cat out of the bag! | Hazte la sorprendida. ¡Y pase lo que pase, no te vayas de la lengua!
+> 2,7: «Must» = deducción casi segura (debe de); «can't» = imposibilidad.
+> 4,6: «Might / could» = posibilidad: they might have gone; they could be planning.
+> 5,8: «Something fishy is going on» = aquí hay gato encerrado. «Let the cat out of the bag» = irse de la lengua.
+! Where is everyone? | ¿Dónde está todo el mundo?
+! deserted | desierta
+! an early lunch | comer pronto
+! Something fishy is going on | Aquí hay gato encerrado
+! I hate surprises! | ¡Odio las sorpresas!
+! Act surprised | Hazte la sorprendida
+! don't let the cat out of the bag | no te vayas de la lengua
+? They must be at home. | Deben de estar en casa.
+? Something fishy is going on. | Aquí hay gato encerrado.
+? Don't let the cat out of the bag! | ¡No te vayas de la lengua!
+
+## B2-5 · The strange footprints · naturaleza
+@ Ranger=f Hiker=m
+Hiker: Look at these footprints! They're enormous. They can't be a dog's. | ¡Mira estas huellas! Son enormes. No pueden ser de un perro.
+Ranger: No, they must be a deer's. Look at the shape of the hoof. | No, deben de ser de un ciervo. Fíjate en la forma de la pezuña.
+Hiker: A deer? But they look really fresh. | ¿Un ciervo? Pero parecen muy recientes.
+Ranger: It must have passed by a few minutes ago. The mud is still wet. | Debe de haber pasado hace unos minutos. El barro aún está húmedo.
+Hiker: Could it still be nearby? | ¿Podría seguir cerca?
+Ranger: It might be. Keep your voice down and we may catch a glimpse of it. | Puede. Habla bajo y quizá lo veamos un momento.
+Hiker: There! Behind that tree! Oh my word, it's huge! | ¡Allí! ¡Detrás de ese árbol! ¡Madre mía, es enorme!
+Ranger: A red deer stag. You've struck lucky. Most visitors never see one. | Un ciervo rojo macho. Has tenido suerte. La mayoría de visitantes nunca ve uno.
+> 1,2: «Can't be» y «must be» para deducciones sobre el presente.
+> 4: «Must have + participio» para deducciones sobre el pasado: it must have passed by.
+> 6,7,8: «Keep your voice down» = habla bajo. «Catch a glimpse» = ver un instante. «Strike lucky» = tener suerte.
+! the shape of the hoof | la forma de la pezuña
+! they look really fresh | parecen muy recientes
+! Keep your voice down | Habla bajo
+! catch a glimpse | ver un instante
+! Oh my word | Madre mía
+! You've struck lucky | Has tenido suerte
+! Most visitors | La mayoría de visitantes
+? It must have rained last night. | Debe de haber llovido anoche.
+? Keep your voice down! | ¡Habla bajo!
+? We struck lucky. | Tuvimos suerte.
+
+## B2-6 · The wedding preparations · fiesta
+@ Bride=f Best_Man=m
+Bride: Right, checklist. Have you had your suit altered? | Vale, lista de comprobación. ¿Te han arreglado el traje?
+Best_Man: Yep, I had it taken in last week. It fits like a glove. | Sí, me lo estrecharon la semana pasada. Me queda como un guante.
+Bride: And the rings? | ¿Y los anillos?
+Best_Man: I'm having them engraved. I'll pick them up on Thursday. | Me los están grabando. Los recojo el jueves.
+Bride: Brilliant. I'm getting my hair done at seven on the big day. | Genial. Me peinan a las siete el gran día.
+Best_Man: Seven? You'll be up with the larks! | ¿A las siete? ¡Vas a madrugar como las gallinas!
+Bride: Tell me about it. Oh, and have you got the speech written? | Ni me lo digas. Ah, ¿y tienes escrito el discurso?
+Best_Man: Almost. I'm getting my sister to proofread it. No embarrassing stories, I promise. | Casi. Le voy a pedir a mi hermana que lo revise. Sin historias vergonzosas, lo prometo.
+Bride: Cross your heart? | ¿Me lo juras?
+Best_Man: Well… maybe just one. | Bueno… quizá solo una.
+> 1,2,4: Causativo: have + objeto + participio (alguien lo hace por nosotros): had it taken in, having them engraved.
+> 5,8: «Get» + objeto + participio (más coloquial); «get someone to do» = conseguir que alguien haga algo.
+> 2,6,7,9: «Fit like a glove» = quedar como un guante. «Be up with the larks» = madrugar mucho. «Tell me about it» = ni me lo digas. «Cross your heart?» = ¿me lo juras?
+! It fits like a glove | Me queda como un guante
+! the big day | el gran día
+! up with the larks | madrugar muchísimo
+! Tell me about it | Ni me lo digas
+! No embarrassing stories | Sin historias vergonzosas
+! Cross your heart? | ¿Me lo juras?
+! maybe just one | quizá solo una
+? I had my suit cleaned. | Me limpiaron el traje.
+? I'm getting my hair done. | Me están peinando.
+? Tell me about it! | ¡Ni me lo digas!
+
+## B2-6 · The car service · transporte
+@ Mechanic=m Diane=f
+Diane: Hi. I need to get my car serviced. It's making a funny noise. | Hola. Necesito que me revisen el coche. Hace un ruido raro.
+Mechanic: What kind of noise? | ¿Qué tipo de ruido?
+Diane: A sort of rattle when I brake. | Una especie de traqueteo cuando freno.
+Mechanic: Hmm. You should have the brakes checked straight away. | Mmm. Debería hacer que le revisaran los frenos inmediatamente.
+Diane: How much will it set me back? | ¿Cuánto me va a costar?
+Mechanic: If we just have the pads replaced, about a hundred quid. | Si solo cambiamos las pastillas, unas cien libras.
+Diane: And if it's something worse? | ¿Y si es algo peor?
+Mechanic: Then it could cost an arm and a leg. But let's not jump the gun. | Entonces podría costar un ojo de la cara. Pero no adelantemos acontecimientos.
+Diane: Fine. Can I get it done by tomorrow? | Vale. ¿Me lo pueden tener para mañana?
+Mechanic: No worries. We'll give you a ring when it's ready. | Sin problema. La llamamos cuando esté listo.
+> 1,4,6: Causativo para servicios: get my car serviced, have the brakes checked, have the pads replaced.
+> 5,6: «Set someone back» (fam.) = costar. «Quid» (GB, fam.) = libra.
+> 8,10: «Cost an arm and a leg» = costar un ojo de la cara. «Jump the gun» = precipitarse. «Give someone a ring» = llamar.
+! a funny noise | un ruido raro
+! A sort of rattle | Una especie de traqueteo
+! straight away | inmediatamente
+! How much will it set me back? | ¿Cuánto me va a costar? (fam.)
+! a hundred quid | cien libras (GB, fam.)
+! cost an arm and a leg | costar un ojo de la cara
+! let's not jump the gun | no adelantemos acontecimientos
+! give you a ring | la llamamos
+? I need to get my car serviced. | Necesito que me revisen el coche.
+? It cost an arm and a leg. | Costó un ojo de la cara.
+? I'll give you a ring. | Te llamo.
 `;

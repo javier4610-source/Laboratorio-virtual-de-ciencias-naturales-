@@ -2041,4 +2041,269 @@ export default String.raw`
 ? 我家离公司很远。 | wǒ jiā lí gōng sī hěn yuǎn | Mi casa está lejos de la empresa.
 ? 从我家到公司要一个小时。 | cóng wǒ jiā dào gōng sī yào yí gè xiǎo shí | De mi casa a la empresa hay una hora.
 ? 我七点就出门了。 | wǒ qī diǎn jiù chū mén le | Ya salgo a las siete.
+
+## B1-1 · 你会开车吗？ · transporte
+@ 小林=m 安娜=f
+安娜: 小林，你会开车吗？ | xiǎo lín nǐ huì kāi chē ma | Xiaolin, ¿sabes conducir?
+小林: 会是会，但是我还没有驾照。 | huì shì huì dàn shì wǒ hái méi yǒu jià zhào | Saber, sé, pero todavía no tengo carné.
+安娜: 那你不能开车上路啊。 | nà nǐ bù néng kāi chē shàng lù a | Entonces no puedes conducir por la calle.
+小林: 是啊，下个月考试，我心里没底。 | shì a xià gè yuè kǎo shì wǒ xīn lǐ méi dǐ | Ya, el examen es el mes que viene y no lo tengo nada claro.
+安娜: 你可以去驾校多练练。 | nǐ kě yǐ qù jià xiào duō liàn lian | Puedes ir a la autoescuela a practicar más.
+小林: 我每个周末都去，教练说我太紧张了。 | wǒ měi ge zhōu mò dōu qù jiào liàn shuō wǒ tài jǐn zhāng le | Voy todos los fines de semana; el profesor dice que estoy demasiado nervioso.
+安娜: 别紧张，熟能生巧嘛！ | bié jǐn zhāng shú néng shēng qiǎo ma | No te pongas nervioso, ¡la práctica hace al maestro!
+小林: 借你吉言！考过了我请你吃饭。 | jiè nǐ jí yán kǎo guo le wǒ qǐng nǐ chī fàn | ¡Ojalá tengas razón! Si apruebo, te invito a comer.
+安娜: 一言为定！我等着呢。 | yì yán wéi dìng wǒ děng zhe ne | ¡Trato hecho! Te tomo la palabra.
+> 1,2: «会» = saber hacer algo aprendido (conducir, nadar, hablar un idioma).
+> 3,5: «能» = poder por circunstancias; «可以» = poder, tener permiso u opción.
+> 7,8: «熟能生巧» = la práctica hace al maestro. «借你吉言» = ojalá se cumpla lo que dices.
+! 会是会 | huì shì huì | saber, sé (pero…)
+! 心里没底 | xīn lǐ méi dǐ | no lo tengo claro, no me siento seguro
+! 熟能生巧 | shú néng shēng qiǎo | la práctica hace al maestro
+! 借你吉言 | jiè nǐ jí yán | ¡ojalá tengas razón!
+! 我等着呢 | wǒ děng zhe ne | te tomo la palabra
+? 你会开车吗？ | nǐ huì kāi chē ma | ¿Sabes conducir?
+? 我还没有驾照。 | wǒ hái méi yǒu jià zhào | Todavía no tengo carné de conducir.
+? 你可以去驾校练练。 | nǐ kě yǐ qù jià xiào liàn liàn | Puedes ir a la autoescuela a practicar.
+
+## B1-1 · 这儿可以拍照吗？ · cultura
+@ 丽莎=f 工作人员=m
+丽莎: 您好，请问这儿可以拍照吗？ | nín hǎo qǐng wèn zhèr kě yǐ pāi zhào ma | Hola, perdone, ¿se pueden hacer fotos aquí?
+工作人员: 可以拍，但是不能用闪光灯。 | kě yǐ pāi dàn shì bù néng yòng shǎn guāng dēng | Sí, pero no se puede usar flash.
+丽莎: 明白了。我能摸一下这个花瓶吗？ | míng bai le wǒ néng mō yí xià zhè ge huā píng ma | Entendido. ¿Puedo tocar este jarrón?
+工作人员: 那可不行！这是明朝的，碰不得。 | nà kě bù xíng zhè shì míng cháo de pèng bu de | ¡Eso sí que no! Es de la dinastía Ming, no se toca.
+丽莎: 哎哟，不好意思，我不知道。 | āi yō bù hǎo yì si wǒ bù zhī dao | Ay, perdón, no lo sabía.
+工作人员: 没事儿。您会说中文，真不简单！ | méi shìr nín huì shuō zhōng wén zhēn bù jiǎn dān | No pasa nada. Habla usted chino, ¡qué mérito!
+丽莎: 过奖了，我只会说一点儿。 | guò jiǎng le wǒ zhǐ huì shuō yì diǎnr | Me halaga, solo hablo un poco.
+工作人员: 二楼还有书法展，您可以去看看。 | èr lóu hái yǒu shū fǎ zhǎn nín kě yǐ qù kàn kan | En el segundo piso hay una exposición de caligrafía, puede ir a verla.
+> 1,2: «可以» pide y da permiso; «不能» lo prohíbe.
+> 4: «那可不行» = eso sí que no. «碰不得» = no se puede tocar.
+> 6,7: «真不简单» = ¡qué mérito! La respuesta modesta típica es «过奖了».
+! 那可不行 | nà kě bù xíng | ¡eso sí que no!
+! 碰不得 | pèng bu de | no se toca
+! 没事儿 | méi shìr | no pasa nada
+! 真不简单 | zhēn bù jiǎn dān | ¡qué mérito!
+! 过奖了 | guò jiǎng le | me halaga usted
+? 这儿可以拍照吗？ | zhèr kě yǐ pāi zhào ma | ¿Se pueden hacer fotos aquí?
+? 不能用闪光灯。 | bù néng yòng shǎn guāng dēng | No se puede usar flash.
+? 我只会说一点儿中文。 | wǒ zhǐ huì shuō yì diǎnr zhōng wén | Solo hablo un poco de chino.
+
+## B1-2 · 大扫除 · casa
+@ 妈妈=f 小雨=f
+妈妈: 小雨，快把你的房间收拾一下！ | xiǎo yǔ kuài bǎ nǐ de fáng jiān shōu shi yí xià | Xiaoyu, ¡ordena tu habitación ya!
+小雨: 妈，我正忙着呢，等一会儿吧。 | mā wǒ zhèng máng zhe ne děng yí huìr ba | Mamá, estoy ocupada, luego.
+妈妈: 等什么等！客人马上就到了。 | děng shén me děng kè rén mǎ shàng jiù dào le | ¡Nada de luego! Los invitados llegan ahora mismo.
+小雨: 好吧好吧。我先把衣服放进衣柜里。 | hǎo ba hǎo ba wǒ xiān bǎ yī fu fàng jìn yī guì lǐ | Vale, vale. Primero meto la ropa en el armario.
+妈妈: 还有，把桌子上的书放回书架上。 | hái yǒu bǎ zhuō zi shàng de shū fàng huí shū jià shàng | Y pon los libros de la mesa otra vez en la estantería.
+小雨: 知道啦！垃圾呢？ | zhī dao la lā jī ne | ¡Que sí! ¿Y la basura?
+妈妈: 把垃圾拿下楼扔了。 | bǎ lā jī ná xià lóu rēng le | Baja la basura y tírala.
+小雨: 遵命！还有什么吩咐？ | zūn mìng hái yǒu shén me fēn fu | ¡A sus órdenes! ¿Algo más?
+妈妈: 你这孩子，嘴真贫！ | nǐ zhè hái zi zuǐ zhēn pín | ¡Qué niña más respondona!
+> 1,4,5: «把 + objeto + verbo + resultado»: «把衣服放进衣柜里». Se usa cuando se hace algo con un objeto concreto.
+> 3: «等什么等！» = ¡nada de esperar! Repetir el verbo con 什么 rechaza la idea.
+> 8,9: «遵命» = a sus órdenes (en broma). «嘴贫» = respondón, que siempre tiene una salida.
+! 收拾一下 | shōu shi yí xià | ordenar un poco
+! 等什么等 | děng shén me děng | ¡nada de esperar!
+! 知道啦 | zhī dao la | ¡que sí, ya lo sé!
+! 遵命 | zūn mìng | ¡a sus órdenes!
+! 嘴真贫 | zuǐ zhēn pín | ¡qué respondón!
+? 把你的房间收拾一下。 | bǎ nǐ de fáng jiān shōu shi yí xià | Ordena tu habitación.
+? 把书放回书架上。 | bǎ shū fàng huí shū jià shàng | Pon los libros otra vez en la estantería.
+? 把垃圾拿下楼。 | bǎ lā jī ná xià lóu | Baja la basura.
+
+## B1-2 · 寄快递 · compras
+@ 大卫=m 快递员=m
+大卫: 师傅，我想寄一个包裹到广州。 | shī fu wǒ xiǎng jì yí gè bāo guǒ dào guǎng zhōu | Maestro, quiero enviar un paquete a Cantón.
+快递员: 好，先把东西放在秤上。 | hǎo xiān bǎ dōng xi fàng zài chèng shàng | Vale, primero ponga el paquete en la báscula.
+大卫: 里面有一个杯子，容易碎。 | lǐ miàn yǒu yí gè bēi zi róng yì suì | Dentro hay una taza, se rompe fácilmente.
+快递员: 那我把它包得结实一点儿。 | nà wǒ bǎ tā bāo de jiē shi yì diǎnr | Entonces lo embalo bien fuerte.
+大卫: 太好了。什么时候能到？ | tài hǎo le shén me shí hou néng dào | Estupendo. ¿Cuándo llegará?
+快递员: 后天就到。请把地址和电话写在这儿。 | hòu tiān jiù dào qǐng bǎ dì zhǐ hé diàn huà xiě zài zhèr | Pasado mañana. Escriba aquí la dirección y el teléfono.
+大卫: 写好了。多少钱？ | xiě hǎo le duō shao qián | Ya está. ¿Cuánto es?
+快递员: 十八块。扫码付就行。 | shí bā kuài sǎo mǎ fù jiù xíng | Dieciocho yuanes. Puede pagar con el código.
+大卫: 好嘞，辛苦了！ | hǎo lei xīn kǔ le | ¡Perfecto, gracias por el esfuerzo!
+> 1: «师傅» = maestro: trato respetuoso para trabajadores y técnicos.
+> 2,6: «把 + objeto + 放在/写在 + lugar»: poner o escribir algo en un sitio.
+> 8,9: «扫码» = escanear el código QR para pagar. «辛苦了» = gracias por el trabajo.
+! 容易碎 | róng yì suì | frágil
+! 扫码付就行 | sǎo mǎ fù jiù xíng | basta con pagar escaneando el código
+! 好嘞 | hǎo lei | ¡perfecto!, ¡marchando!
+! 辛苦了 | xīn kǔ le | gracias por el esfuerzo
+? 把东西放在秤上。 | bǎ dōng xi fàng zài chèng shàng | Ponga el paquete en la báscula.
+? 请把地址写在这儿。 | qǐng bǎ dì zhǐ xiě zài zhèr | Escriba aquí la dirección, por favor.
+? 后天就到。 | hòu tiān jiù dào | Llega pasado mañana.
+
+## B1-3 · 你唱得真好！ · fiesta
+@ 小美=f 马克=m
+小美: 马克，你刚才唱得真好！ | mǎ kè nǐ gāng cái chàng de zhēn hǎo | Mark, ¡has cantado genial!
+马克: 哪儿啊，我唱得一般。 | nǎr a wǒ chàng de yì bān | Qué va, canto regular.
+小美: 别谦虚了，大家都听呆了。 | bié qiān xū le dà jiā dōu tīng dāi le | No seas modesto, todos se han quedado boquiabiertos.
+马克: 你跳舞跳得才好呢！ | nǐ tiào wǔ tiào de cái hǎo ne | ¡La que baila bien de verdad eres tú!
+小美: 我小时候学过几年。 | wǒ xiǎo shí hou xué guo jǐ nián | De pequeña estudié unos años.
+马克: 难怪跳得这么专业。 | nán guài tiào de zhè me zhuān yè | Por eso bailas tan profesional.
+小美: 下次去唱歌，你可得多唱几首。 | xià cì qù chàng gē nǐ kě děi duō chàng jǐ shǒu | La próxima vez que vayamos al karaoke, tienes que cantar más.
+马克: 没问题，不过你得请我喝奶茶！ | méi wèn tí bú guò nǐ děi qǐng wǒ hē nǎi chá | Sin problema, ¡pero tú me invitas a un té con leche!
+小美: 成交！ | chéng jiāo | ¡Hecho!
+> 1,2: «Verbo + 得 + valoración» = cómo se hace algo: «唱得真好».
+> 4: Con objeto se repite el verbo: «跳舞跳得才好呢».
+> 3: «听呆了» = quedarse embobado escuchando.
+! 哪儿啊 | nǎr a | ¡qué va!
+! 别谦虚了 | bié qiān xū le | no seas modesto
+! 听呆了 | tīng dāi le | quedarse boquiabierto
+! 可得多唱几首 | kě děi duō chàng jǐ shǒu | tienes que cantar más canciones
+! 成交 | chéng jiāo | ¡hecho!, ¡trato!
+? 你唱得真好！ | nǐ chàng de zhēn hǎo | ¡Cantas muy bien!
+? 她跳舞跳得很好。 | tā tiào wǔ tiào de hěn hǎo | Ella baila muy bien.
+? 我唱得一般。 | wǒ chàng de yì bān | Canto regular.
+
+## B1-3 · 面试怎么样？ · trabajo
+@ 王明=m 李丽=f
+李丽: 王明，面试面得怎么样？ | wáng míng miàn shì miàn de zěn me yàng | Wang Ming, ¿qué tal la entrevista?
+王明: 别提了，我说得太快，脑子一片空白。 | bié tí le wǒ shuō de tài kuài nǎo zi yí piàn kòng bái | Ni me hables, hablé demasiado rápido y me quedé en blanco.
+李丽: 他们问了什么问题？ | tā men wèn le shén me wèn tí | ¿Qué preguntas te hicieron?
+王明: 问我为什么想来这家公司，我回答得乱七八糟。 | wèn wǒ wèi shén me xiǎng lái zhè jiā gōng sī wǒ huí dá de luàn qī bā zāo | Por qué quería venir a esta empresa; contesté fatal.
+李丽: 也许没你想得那么糟呢。 | yě xǔ méi nǐ xiǎng de nà me zāo ne | A lo mejor no fue tan mal como piensas.
+王明: 但愿吧。最后经理笑得很开心。 | dàn yuàn ba zuì hòu jīng lǐ xiào de hěn kāi xīn | Ojalá. Al final el gerente se reía muy contento.
+李丽: 那是好兆头啊！ | nà shì hǎo zhào tou a | ¡Eso es buena señal!
+王明: 希望如此，等通知吧。 | xī wàng rú cǐ děng tōng zhī ba | Eso espero, a esperar la respuesta.
+> 1,2: «Verbo + 得 + valoración»: «说得太快», «回答得乱七八糟».
+> 2: «别提了» = ni me hables. «脑子一片空白» = quedarse en blanco.
+> 4: «乱七八糟» = un desastre, todo desordenado.
+! 别提了 | bié tí le | ¡ni me hables!
+! 脑子一片空白 | nǎo zi yí piàn kòng bái | me quedé en blanco
+! 乱七八糟 | luàn qī bā zāo | hecho un desastre
+! 但愿吧 | dàn yuàn ba | ojalá
+! 好兆头 | hǎo zhào tou | buena señal
+? 我说得太快了。 | wǒ shuō de tài kuài le | Hablé demasiado rápido.
+? 我回答得不好。 | wǒ huí dá de bù hǎo | Contesté mal.
+? 经理笑得很开心。 | jīng lǐ xiào de hěn kāi xīn | El gerente se reía muy contento.
+
+## B1-4 · 作业写完了吗？ · escuela
+@ 爸爸=m 小林=m
+爸爸: 小林，作业写完了吗？ | xiǎo lín zuò yè xiě wán le ma | Xiaolin, ¿has terminado los deberes?
+小林: 数学写完了，作文还没写好。 | shù xué xiě wán le zuò wén hái méi xiě hǎo | Los de matemáticas sí, la redacción aún no.
+爸爸: 那你还玩手机？ | nà nǐ hái wán shǒu jī | ¿Y todavía estás con el móvil?
+小林: 我在查资料呢，没玩！ | wǒ zài chá zī liào ne méi wán | ¡Estoy buscando información, no jugando!
+爸爸: 是吗？我怎么看见你在看视频？ | shì ma wǒ zěn me kàn jiàn nǐ zài kàn shì pín | ¿Ah, sí? ¿Y por qué te he visto viendo vídeos?
+小林: 被你看见了……我就看了五分钟。 | bèi nǐ kàn jiàn le wǒ jiù kàn le wǔ fēn zhōng | Me has pillado… solo fueron cinco minutos.
+爸爸: 先把作文写好，再玩。 | xiān bǎ zuò wén xiě hǎo zài wán | Primero termina bien la redacción, luego juegas.
+小林: 好吧，我听懂了，现在就写。 | hǎo ba wǒ tīng dǒng le xiàn zài jiù xiě | Vale, entendido, me pongo ahora mismo.
+> 1,2: El complemento de resultado indica cómo acaba la acción: «写完» = terminar de escribir, «写好» = escribirlo bien.
+> 5: «看见» = ver (y percibir), resultado de «看».
+> 8: «听懂» = entender lo que se oye.
+! 写完了吗 | xiě wán le ma | ¿has terminado (de escribir)?
+! 被你看见了 | bèi nǐ kàn jiàn le | ¡me has pillado!
+! 现在就写 | xiàn zài jiù xiě | me pongo ahora mismo
+! 我听懂了 | wǒ tīng dǒng le | entendido
+? 数学作业写完了。 | shù xué zuò yè xiě wán le | He terminado los deberes de matemáticas.
+? 作文还没写好。 | zuò wén hái méi xiě hǎo | La redacción todavía no está bien terminada.
+? 我看见你了。 | wǒ kàn jiàn nǐ le | Te he visto.
+
+## B1-4 · 钥匙找到了吗？ · rutina
+@ 安娜=f 丽莎=f
+安娜: 丽莎，你看见我的钥匙了吗？ | lì shā nǐ kàn jiàn wǒ de yào shi le ma | Lisa, ¿has visto mis llaves?
+丽莎: 没看见。你又找不着了？ | méi kàn jiàn nǐ yòu zhǎo bu zhe le | No. ¿Otra vez no las encuentras?
+安娜: 我记得放在桌子上了，怎么没了？ | wǒ jì de fàng zài zhuō zi shàng le zěn me méi le | Me acuerdo de haberlas dejado en la mesa, ¿cómo es que no están?
+丽莎: 包里找过了吗？ | bāo lǐ zhǎo guo le ma | ¿Has mirado en el bolso?
+安娜: 找遍了，都没有！我要迟到了！ | zhǎo biàn le dōu méi yǒu wǒ yào chí dào le | ¡He buscado por todas partes y nada! ¡Voy a llegar tarde!
+丽莎: 等等，你手里拿的是什么？ | děng deng nǐ shǒu lǐ ná de shì shén me | Espera, ¿qué tienes en la mano?
+安娜: 天哪，钥匙在我手里！ | tiān na yào shi zài wǒ shǒu lǐ | ¡Madre mía, las llaves están en mi mano!
+丽莎: 你呀，真是骑驴找驴！ | nǐ ya zhēn shì qí lǘ zhǎo lǘ | ¡Mira que eres! Buscas el burro montada en él.
+> 1: «看见» = ver (resultado), «找到» = encontrar (resultado de buscar).
+> 5: «找遍了» = buscar por todas partes.
+> 8: «骑驴找驴» = buscar el burro montado en él: buscar algo que tienes encima.
+! 你又找不着了 | nǐ yòu zhǎo bu zhe le | ¿otra vez no lo encuentras?
+! 怎么没了 | zěn me méi le | ¿cómo es que no está?
+! 找遍了 | zhǎo biàn le | lo he buscado por todas partes
+! 骑驴找驴 | qí lǘ zhǎo lǘ | buscar algo que llevas encima
+? 你看见我的钥匙了吗？ | nǐ kàn jiàn wǒ de yào shi le ma | ¿Has visto mis llaves?
+? 我找遍了。 | wǒ zhǎo biàn le | He buscado por todas partes.
+? 钥匙找到了。 | yào shi zhǎo dào le | He encontrado las llaves.
+
+## B1-5 · 你学中文多长时间了？ · amistad
+@ 马克=m 小美=f
+小美: 马克，你学中文学了多长时间了？ | mǎ kè nǐ xué zhōng wén xué le duō cháng shí jiān le | Mark, ¿cuánto tiempo llevas estudiando chino?
+马克: 学了两年了，可是还说得不太好。 | xué le liǎng nián le kě shì hái shuō de bú tài hǎo | Llevo dos años, pero aún no lo hablo muy bien.
+小美: 你太谦虚了，说得挺地道的！ | nǐ tài qiān xū le shuō de tǐng dì dào de | Eres muy modesto, ¡hablas con mucha naturalidad!
+马克: 我每天练一个小时口语。 | wǒ měi tiān liàn yí gè xiǎo shí kǒu yǔ | Practico la expresión oral una hora al día.
+小美: 坚持两年，真不容易。 | jiān chí liǎng nián zhēn bù róng yì | Aguantar dos años no es nada fácil.
+马克: 有时候也想放弃，学汉字学得头都大了。 | yǒu shí hou yě xiǎng fàng qì xué hàn zì xué de tóu dōu dà le | A veces quiero tirar la toalla, los caracteres me dan dolor de cabeza.
+小美: 慢慢来，功夫不负有心人。 | màn man lái gōng fu bú fù yǒu xīn rén | Poco a poco, el esfuerzo siempre tiene recompensa.
+马克: 谢谢你的鼓励，我会坚持下去的。 | xiè xie nǐ de gǔ lì wǒ huì jiān chí xià qù de | Gracias por los ánimos, seguiré adelante.
+> 1,2: Complemento de duración: «学了两年了» = llevo dos años estudiando. El segundo 了 indica que sigue.
+> 4: La duración va después del verbo: «练一个小时».
+> 6,7: «头都大了» = me estalla la cabeza. «功夫不负有心人» = el esfuerzo siempre se recompensa.
+! 说得挺地道的 | shuō de tǐng dì dào de | hablas con mucha naturalidad
+! 真不容易 | zhēn bù róng yì | no es nada fácil
+! 头都大了 | tóu dōu dà le | me estalla la cabeza
+! 慢慢来 | màn man lái | poco a poco
+! 功夫不负有心人 | gōng fu bú fù yǒu xīn rén | el esfuerzo siempre tiene recompensa
+? 我学了两年中文。 | wǒ xué le liǎng nián zhōng wén | He estudiado chino dos años.
+? 我每天练一个小时。 | wǒ měi tiān liàn yí gè xiǎo shí | Practico una hora al día.
+? 我会坚持下去的。 | wǒ huì jiān chí xià qù de | Seguiré adelante.
+
+## B1-5 · 等了半天 · restaurante
+@ 顾客=m 服务员=f
+顾客: 服务员！我们等了半天了，菜怎么还没上？ | fú wù yuán wǒ men děng le bàn tiān le cài zěn me hái méi shàng | ¡Camarera! Llevamos un siglo esperando, ¿por qué no llegan los platos?
+服务员: 不好意思，今天客人特别多。 | bù hǎo yì si jīn tiān kè rén tè bié duō | Perdone, hoy hay muchísimos clientes.
+顾客: 我们点菜点了四十分钟了！ | wǒ men diǎn cài diǎn le sì shí fēn zhōng le | ¡Pedimos hace cuarenta minutos!
+服务员: 我马上去厨房催一下。 | wǒ mǎ shàng qù chú fáng cuī yí xià | Voy enseguida a la cocina a meter prisa.
+顾客: 快点儿吧，孩子饿得直哭。 | kuài diǎnr ba hái zi è de zhí kū | Rápido, que el niño llora de hambre.
+服务员: 真抱歉！先送您一份小菜。 | zhēn bào qiàn xiān sòng nín yí fèn xiǎo cài | ¡Lo siento muchísimo! Les invito a un aperitivo.
+顾客: 好吧，这还差不多。 | hǎo ba zhè hái chà bu duō | Bueno, así está mejor.
+服务员: 您的菜来了，请慢用！ | nín de cài lái le qǐng màn yòng | Aquí tienen sus platos, ¡que aproveche!
+> 1,3: Duración + 了 final: la espera continúa: «等了半天了», «点了四十分钟了».
+> 1: «半天» = medio día, pero aquí significa «muchísimo tiempo».
+> 7,8: «这还差不多» = eso ya está mejor. «请慢用» = que aproveche.
+! 等了半天了 | děng le bàn tiān le | llevamos un siglo esperando
+! 催一下 | cuī yí xià | meter prisa
+! 饿得直哭 | è de zhí kū | llorar de hambre
+! 这还差不多 | zhè hái chà bu duō | así está mejor
+! 请慢用 | qǐng màn yòng | ¡que aproveche!
+? 我们等了半天了。 | wǒ men děng le bàn tiān le | Llevamos muchísimo tiempo esperando.
+? 我们点菜点了四十分钟了。 | wǒ men diǎn cài diǎn le sì shí fēn zhōng le | Pedimos hace cuarenta minutos.
+? 今天客人特别多。 | jīn tiān kè rén tè bié duō | Hoy hay muchísimos clientes.
+
+## B1-6 · 因为下雨 · deporte
+@ 小林=m 王明=m
+小林: 今天的比赛怎么取消了？ | jīn tiān de bǐ sài zěn me qǔ xiāo le | ¿Por qué han cancelado el partido de hoy?
+王明: 因为雨太大了，所以操场上全是水。 | yīn wèi yǔ tài dà le suǒ yǐ cāo chǎng shàng quán shì shuǐ | Porque llovía muchísimo, así que el campo está lleno de agua.
+小林: 太扫兴了！我准备了一个星期。 | tài sǎo xìng le wǒ zhǔn bèi le yí gè xīng qī | ¡Qué chasco! Me había preparado una semana.
+王明: 虽然取消了，但是下周还会补赛。 | suī rán qǔ xiāo le dàn shì xià zhōu hái huì bǔ sài | Aunque se ha cancelado, la semana que viene se recupera.
+小林: 那还好。我们去体育馆打篮球吧？ | nà hái hǎo wǒ men qù tǐ yù guǎn dǎ lán qiú ba | Bueno, menos mal. ¿Vamos al pabellón a jugar al baloncesto?
+王明: 行啊，反正闲着也是闲着。 | xíng a fǎn zhèng xián zhe yě shì xián zhe | Vale, total, no tenemos nada que hacer.
+小林: 输了的请喝饮料！ | shū le de qǐng hē yǐn liào | ¡El que pierda invita a las bebidas!
+王明: 你就等着请客吧！ | nǐ jiù děng zhe qǐng kè ba | ¡Ve preparando la cartera!
+> 2: «因为…所以…» = porque… así que… En chino se suelen usar los dos.
+> 4: «虽然…但是…» = aunque… (pero)… Ambas partes se marcan.
+> 6: «闲着也是闲着» = total, no tenemos nada mejor que hacer.
+! 太扫兴了 | tài sǎo xìng le | ¡qué chasco!
+! 那还好 | nà hái hǎo | bueno, menos mal
+! 闲着也是闲着 | xián zhe yě shì xián zhe | total, no tenemos nada que hacer
+! 你就等着请客吧 | nǐ jiù děng zhe qǐng kè ba | ve preparando la cartera
+? 因为下雨，所以比赛取消了。 | yīn wèi xià yǔ suǒ yǐ bǐ sài qǔ xiāo le | Como llovía, se canceló el partido.
+? 虽然取消了，但是下周补赛。 | suī rán qǔ xiāo le dàn shì xià zhōu bǔ sài | Aunque se canceló, se recupera la semana que viene.
+? 我准备了一个星期。 | wǒ zhǔn bèi le yí gè xīng qī | Me preparé una semana.
+
+## B1-6 · 虽然很累 · salud
+@ 医生=f 大卫=m
+医生: 你哪儿不舒服？ | nǐ nǎr bù shū fu | ¿Qué le pasa?
+大卫: 最近总是头疼，晚上也睡不好。 | zuì jìn zǒng shì tóu téng wǎn shang yě shuì bù hǎo | Últimamente siempre me duele la cabeza y por la noche duermo mal.
+医生: 工作压力大吗？ | gōng zuò yā lì dà ma | ¿Tiene mucho estrés en el trabajo?
+大卫: 挺大的。虽然很累，但是每天都加班。 | tǐng dà de suī rán hěn lèi dàn shì měi tiān dōu jiā bān | Bastante. Aunque estoy agotado, hago horas extra cada día.
+医生: 因为你休息得太少，所以身体吃不消了。 | yīn wèi nǐ xiū xi de tài shǎo suǒ yǐ shēn tǐ chī bu xiāo le | Como descansa demasiado poco, su cuerpo ya no aguanta.
+大卫: 那我该怎么办？ | nà wǒ gāi zěn me bàn | ¿Y qué debo hacer?
+医生: 早点儿睡觉，多运动，别老盯着电脑。 | zǎo diǎnr shuì jiào duō yùn dòng bié lǎo dīng zhe diàn nǎo | Acostarse pronto, hacer más ejercicio y no estar siempre pegado al ordenador.
+大卫: 说起来容易，做起来难啊。 | shuō qǐ lái róng yì zuò qǐ lái nán a | Es fácil decirlo, pero difícil hacerlo.
+医生: 身体是革命的本钱，你得重视！ | shēn tǐ shì gé mìng de běn qián nǐ děi zhòng shì | La salud es lo primero, ¡tómeselo en serio!
+> 4,5: «虽然…但是…» (concesión) y «因为…所以…» (causa).
+> 5: «吃不消» = no poder soportar.
+> 9: «身体是革命的本钱» = la salud es el capital de la revolución: sin salud no hay nada.
+! 你哪儿不舒服 | nǐ nǎr bù shū fu | ¿qué le pasa?, ¿dónde le duele?
+! 吃不消 | chī bu xiāo | no aguantar más
+! 别老盯着电脑 | bié lǎo dīng zhe diàn nǎo | no estés siempre pegado al ordenador
+! 说起来容易，做起来难 | shuō qǐ lái róng yì zuò qǐ lái nán | del dicho al hecho hay mucho trecho
+! 身体是革命的本钱 | shēn tǐ shì gé mìng de běn qián | la salud es lo primero
+? 我最近总是头疼。 | wǒ zuì jìn zǒng shì tóu téng | Últimamente siempre me duele la cabeza.
+? 虽然很累，但是每天都加班。 | suī rán hěn lèi dàn shì měi tiān dōu jiā bān | Aunque estoy cansado, hago horas extra cada día.
+? 因为休息得少，所以身体不好。 | yīn wèi xiū xi de shǎo suǒ yǐ shēn tǐ bù hǎo | Como descanso poco, no estoy bien de salud.
 `;

@@ -32,7 +32,7 @@ def espeak(text: str, lang: str) -> str:
 # pronunciación francesa habitual. Si aparece uno nuevo, el script se detiene para añadirlo aquí.
 FR_ANGLICISMS = {
     "alɡəɹɪθmz": "alɡɔʁitm", "dʒʊəɹi": "ʒyʁi", "fʊt": "fut", "neɪθən": "natɑ̃",
-    "steɪk": "stɛk", "stɹɛs": "stʁɛs", "wiːkɛnd": "wikɛnd", "maθs": "mat", "diːdʒeɪ": "didʒi", "kəʊtʃ": "kotʃ", "dəhab": "dab", "sʌp": "syp",
+    "steɪk": "stɛk", "stɹɛs": "stʁɛs", "wiːkɛnd": "wikɛnd", "maθs": "mat", "diːdʒeɪ": "didʒi", "kəʊtʃ": "kotʃ", "dəhab": "dab", "sʌp": "syp", "planɪŋ": "planiŋ",
     # Vocabulario coloquial (y algunas palabras francesas que espeak toma por inglesas).
     "θjuːn": "tyn", "kuːl": "kul", "bjuːək": "bœʁk", "dɒs": "do", "waɪfaɪ": "wifi", "bʌɡə": "bœɡe",
     "laɪkə": "lajke", "kaftə": "kafte", "blɛd": "blɛd", "hazbiːn": "ɛzbin", "blɪŋblɪŋ": "bliŋbliŋ",
@@ -40,10 +40,14 @@ FR_ANGLICISMS = {
 }
 
 
+MISSING: set[str] = set()
+
+
 def switch(m: re.Match) -> str:
     word = m.group(1).replace("ˈ", "").replace("ˌ", "")
     if word not in FR_ANGLICISMS:
-        sys.exit(f"Anglicismo sin pronunciación francesa: {word} (añádelo a FR_ANGLICISMS)")
+        MISSING.add(word)  # se informa de todos al final
+        return word
     return FR_ANGLICISMS[word]
 
 
@@ -100,6 +104,8 @@ def generate(lang: str) -> int:
         n += 1
         text = line[colon + 1:].split("|")[0].strip()
         rows.append(f"{lesson}:{n}|{tidy(espeak(clean_text(text), lang), lang)}")
+    if MISSING:
+        sys.exit(f"Anglicismos sin pronunciación francesa (añádelos a FR_ANGLICISMS): {sorted(MISSING)}")
     for r in rows:
         if "`" in r or "${" in r:
             sys.exit(f"Carácter no permitido en {r}")

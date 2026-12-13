@@ -1581,4 +1581,593 @@ Principal: All things considered, yes. | Considerándolo todo, sí.
 ? I wouldn't go that far. | Yo no iría tan lejos.
 ? Even so, it's worth trying. | Aun así, vale la pena intentarlo.
 ? In a nutshell, it works. | En pocas palabras, funciona.
+
+#! ───────────── A1 ─────────────
+## A1-1 · The new neighbour · saludo
+@ Kate=f Sam=m
+Sam: Hey there! Are you the new neighbour? | ¡Hola! ¿Eres la nueva vecina?
+Kate: Yes, I am! I'm Kate. I'm in number twelve. | ¡Sí! Soy Kate. Vivo en el número doce.
+Sam: Welcome to the street! I'm Sam. I'm in number ten. | ¡Bienvenida a la calle! Soy Sam. Vivo en el número diez.
+Kate: Cheers, Sam! Are you from here? | ¡Gracias, Sam! ¿Eres de aquí?
+Sam: No, I'm not. I'm from Wales. And you? Are you English? | No. Soy de Gales. ¿Y tú? ¿Eres inglesa?
+Kate: No, I'm Irish. I'm a nurse at the hospital. | No, soy irlandesa. Soy enfermera en el hospital.
+Sam: Cool. I'm a cook. My café is on the corner. | Guay. Soy cocinero. Mi cafetería está en la esquina.
+Kate: Brilliant! I love coffee. | ¡Genial! Me encanta el café.
+Sam: Come and say hi. The first coffee is free! | Ven a saludar. ¡El primer café es gratis!
+> 1,4: «Hey there!» y «Cheers!» son muy informales. «Cheers» significa «gracias» en el Reino Unido (y también «¡salud!»).
+> 5,6: Nacionalidades con «to be»: I'm Irish, Are you English? Se escriben con mayúscula.
+> 8,9: «Brilliant!» = ¡genial! (GB). «Say hi» = saludar.
+! Hey there! | ¡Hola! (fam.)
+! Welcome to the street! | ¡Bienvenida a la calle!
+! Cheers | Gracias (GB, fam.)
+! on the corner | en la esquina
+! Brilliant! | ¡Genial! (GB)
+! say hi | saludar
+? I'm from Wales. | Soy de Gales.
+? Are you a nurse? | ¿Eres enfermera?
+? Cheers, mate! | ¡Gracias, tío!
+
+## A1-1 · First day at work · trabajo
+@ Mr_Patel=m Grace=f
+Mr_Patel: Good morning! You're Grace, right? | ¡Buenos días! Eres Grace, ¿verdad?
+Grace: Yes, that's right. Good morning, Mr Patel. | Sí, exacto. Buenos días, señor Patel.
+Mr_Patel: Please, call me Raj. Welcome to the team! | Por favor, llámame Raj. ¡Bienvenida al equipo!
+Grace: Thank you, Raj. I'm a bit nervous. | Gracias, Raj. Estoy un poco nerviosa.
+Mr_Patel: Don't worry, we're all friendly here. This is your desk. | No te preocupes, aquí somos todos simpáticos. Esta es tu mesa.
+Grace: Great. Who is that man? | Genial. ¿Quién es ese hombre?
+Mr_Patel: That's Leo. He's the manager. He's very funny. | Es Leo. Es el gerente. Es muy gracioso.
+Grace: And the woman next to him? | ¿Y la mujer que está a su lado?
+Mr_Patel: That's Amy. She's new too. Have a great first day! | Es Amy. También es nueva. ¡Que tengas un buen primer día!
+> 1,2: «…, right?» al final convierte una frase en pregunta de confirmación. «That's right» = exacto.
+> 3: «Call me Raj» = llámame Raj; en el trabajo se pasa rápido al nombre de pila.
+> 5,7: «We're», «he's», «she's»: formas contraídas de «to be».
+! You're Grace, right? | Eres Grace, ¿verdad?
+! that's right | exacto
+! call me Raj | llámame Raj
+! Welcome to the team! | ¡Bienvenida al equipo!
+! a bit nervous | un poco nerviosa
+! Don't worry | No te preocupes
+! Have a great first day! | ¡Que tengas un buen primer día!
+? You're Sam, right? | Eres Sam, ¿verdad?
+? I'm a bit nervous. | Estoy un poco nervioso.
+? Welcome to the team! | ¡Bienvenido al equipo!
+
+## A1-2 · The family dog · familia
+@ Mia=f Jake=m
+Jake: Aw, what a cute dog! Is he yours? | ¡Ay, qué perro tan mono! ¿Es tuyo?
+Mia: Yes, he's our family dog. His name is Biscuit. | Sí, es el perro de la familia. Se llama Biscuit.
+Jake: How old is he? | ¿Cuántos años tiene?
+Mia: He's three. He's younger than my little sister! | Tres. ¡Es más pequeño que mi hermana pequeña!
+Jake: Ha! How old is your sister? | ¡Ja! ¿Cuántos años tiene tu hermana?
+Mia: She's five. She loves Biscuit. They're best mates. | Cinco. Adora a Biscuit. Son muy amigos.
+Jake: And who walks him? | ¿Y quién lo saca a pasear?
+Mia: My dad, every morning. My brother is too lazy! | Mi padre, cada mañana. ¡Mi hermano es demasiado vago!
+Jake: Typical big brother! | ¡Típico de hermano mayor!
+> 1: «What a cute dog!» = ¡qué perro tan mono! Exclamación con «what a» + adjetivo + nombre.
+> 3,5: La edad se dice con «to be»: He's three. She's five. ¡No con «have»!
+> 6,8: «Mates» (GB, fam.) = amigos. «Lazy» = vago.
+! what a cute dog! | ¡qué perro tan mono!
+! Is he yours? | ¿Es tuyo?
+! my little sister | mi hermana pequeña
+! best mates | muy amigos (GB, fam.)
+! too lazy | demasiado vago
+! big brother | hermano mayor
+? What a cute cat! | ¡Qué gato tan mono!
+? My sister is five. | Mi hermana tiene cinco años.
+? They're best mates. | Son muy amigos.
+
+## A1-2 · A family video call · telefono
+@ Grandad=m Lily=f
+Lily: Hi, Grandad! Can you see me? | ¡Hola, abuelo! ¿Me ves?
+Grandad: Hello, sweetheart! Yes, I can see you. You look great! | ¡Hola, cielo! Sí, te veo. ¡Estás estupenda!
+Lily: Thanks! Look, this is my husband, Carlos. | ¡Gracias! Mira, este es mi marido, Carlos.
+Grandad: Nice to meet you at last, Carlos! | ¡Por fin te conozco, Carlos!
+Lily: And this is our baby, Rosa. She's six months old. | Y esta es nuestra bebé, Rosa. Tiene seis meses.
+Grandad: Oh, she's gorgeous! She has your eyes. | ¡Oh, es preciosa! Tiene tus ojos.
+Lily: Where's Grandma? | ¿Dónde está la abuela?
+Grandad: She's in the garden. Hang on, I'll get her. | Está en el jardín. Espera, voy a buscarla.
+> 1,2: «Grandad» y «Grandma» son las formas cariñosas de abuelo y abuela. «Sweetheart» = cielo, cariño.
+> 5: Los meses de edad también con «to be»: She's six months old.
+> 6,8: «Gorgeous» = preciosa. «Hang on» (fam.) = espera un momento.
+! Can you see me? | ¿Me ves?
+! sweetheart | cielo, cariño
+! You look great! | ¡Estás estupenda!
+! at last | por fin
+! she's gorgeous | es preciosa
+! She has your eyes | Tiene tus ojos
+! Hang on | Espera (fam.)
+? Can you hear me? | ¿Me oyes?
+? You look great! | ¡Estás estupendo!
+? Hang on a minute. | Espera un momento.
+
+## A1-3 · The lost keys · casa
+@ Emma=f Joe=m
+Emma: Joe, where are the car keys? | Joe, ¿dónde están las llaves del coche?
+Joe: Are they on the table? | ¿Están en la mesa?
+Emma: No, they aren't. There's a cup and an apple on the table. | No. Hay una taza y una manzana en la mesa.
+Joe: Look in your bag. | Mira en tu bolso.
+Emma: No… There's a phone, a wallet and an umbrella. No keys! | No… Hay un móvil, una cartera y un paraguas. ¡Ni rastro de llaves!
+Joe: Hmm. What about the sofa? | Mmm. ¿Y el sofá?
+Emma: Oh, here they are! Under the cushion. | ¡Ah, aquí están! Debajo del cojín.
+Joe: Phew! Now hurry up, we're late! | ¡Uf! ¡Ahora date prisa, que llegamos tarde!
+> 3,5: «A» delante de sonido consonante (a cup), «an» delante de sonido vocal (an apple, an umbrella).
+> 4,7: «Look in» = mirar dentro de. «Here they are!» = ¡aquí están!
+> 8: «Hurry up!» = ¡date prisa! «We're late» = llegamos tarde.
+! What about | ¿Y…?
+! No keys! | ¡Ni rastro de las llaves!
+! here they are! | ¡aquí están!
+! Phew! | ¡Uf!
+! hurry up | date prisa
+! we're late | llegamos tarde
+? There's an apple on the table. | Hay una manzana en la mesa.
+? Here they are! | ¡Aquí están!
+? Hurry up! | ¡Date prisa!
+
+## A1-3 · Moving day · casa
+@ Ella=f Max=m
+Max: OK, where does this box go? | Vale, ¿dónde va esta caja?
+Ella: What's in it? | ¿Qué hay dentro?
+Max: Books, a lamp and an old clock. It's really heavy! | Libros, una lámpara y un reloj viejo. ¡Pesa muchísimo!
+Ella: Put it in the study, next to the desk. | Ponla en el despacho, al lado de la mesa.
+Max: Done. And this one? | Hecho. ¿Y esta?
+Ella: That's the kitchen box. Plates, cups and a kettle. | Esa es la caja de la cocina. Platos, tazas y un hervidor.
+Max: A kettle! Great, let's have a cuppa. | ¡Un hervidor! Genial, tomemos un té.
+Ella: Good thinking. We need a break. | Buena idea. Necesitamos un descanso.
+> 3,6: Sustantivos con «a» o «an»: a lamp, an old clock (sonido vocal en «old»).
+> 5: «Done» = hecho, listo.
+> 7,8: «A cuppa» (GB, fam.) = una taza de té. «Good thinking» = buena idea.
+! where does this box go? | ¿dónde va esta caja?
+! really heavy | pesa muchísimo
+! Done | Hecho
+! a cuppa | un té (GB, fam.)
+! Good thinking | Bien pensado
+! We need a break | Necesitamos un descanso
+? Put it next to the desk. | Ponlo al lado de la mesa.
+? Let's have a cuppa. | Tomemos un té.
+? I need a break. | Necesito un descanso.
+
+## A1-4 · Morning person? · rutina
+@ Chloe=f Ryan=m
+Chloe: You look sleepy, Ryan. | Tienes cara de sueño, Ryan.
+Ryan: I am. I'm not a morning person. I get up at seven, but I wake up at ten! | Sí. No soy de mañanas. Me levanto a las siete, ¡pero me despierto a las diez!
+Chloe: Ha! I love mornings. I go for a run every day at six. | ¡Ja! Me encantan las mañanas. Salgo a correr cada día a las seis.
+Ryan: Six? You're crazy! | ¿A las seis? ¡Estás loca!
+Chloe: Then I have a shower and breakfast. My sister sleeps until nine. | Luego me ducho y desayuno. Mi hermana duerme hasta las nueve.
+Ryan: Lucky her. Does she work? | Qué suerte tiene. ¿Trabaja?
+Chloe: Yes, she works from home. She starts at half past nine. | Sí, trabaja desde casa. Empieza a las nueve y media.
+Ryan: That's the dream! | ¡Eso es el sueño de cualquiera!
+> 2,3: Presente simple para la rutina: I get up, I go for a run.
+> 5,7: En tercera persona se añade -s: she sleeps, she works, she starts.
+> 2,8: «A morning person» = una persona madrugadora. «That's the dream!» = ¡eso es lo ideal!
+! You look sleepy | Tienes cara de sueño
+! a morning person | una persona madrugadora
+! go for a run | salir a correr
+! You're crazy! | ¡Estás loca!
+! Lucky her | Qué suerte tiene
+! from home | desde casa
+! That's the dream! | ¡Eso es lo ideal!
+? She works from home. | Trabaja desde casa.
+? I'm not a morning person. | No soy madrugador.
+? He goes for a run every day. | Sale a correr cada día.
+
+## A1-4 · At the gym · deporte
+@ Trainer=f Paul=m
+Trainer: Hi Paul! How often do you exercise? | ¡Hola, Paul! ¿Con qué frecuencia haces ejercicio?
+Paul: Not much. I usually watch TV after work. | No mucho. Normalmente veo la tele después del trabajo.
+Trainer: OK. Do you walk to work? | Vale. ¿Vas andando al trabajo?
+Paul: No, I drive. My office is far away. | No, voy en coche. Mi oficina está lejos.
+Trainer: Right. Let's start slowly. Three times a week, thirty minutes. | Bien. Empecemos poco a poco. Tres veces por semana, treinta minutos.
+Paul: Only thirty minutes? Easy peasy! | ¿Solo treinta minutos? ¡Está chupado!
+Trainer: We'll see! First, twenty squats. Go! | ¡Ya veremos! Primero, veinte sentadillas. ¡Vamos!
+Paul: Twenty? I'm dying after five! | ¿Veinte? ¡Me muero a la quinta!
+Trainer: No pain, no gain! | ¡Sin esfuerzo no hay recompensa!
+> 1,5: «How often…?» pregunta por la frecuencia; se responde con «three times a week», «every day», «usually».
+> 2: Los adverbios de frecuencia van delante del verbo: I usually watch TV.
+> 6,9: «Easy peasy!» = ¡está chupado! «No pain, no gain» = sin esfuerzo no hay recompensa.
+! How often | ¿Con qué frecuencia…?
+! after work | después del trabajo
+! far away | lejos
+! Let's start slowly | Empecemos poco a poco
+! Easy peasy! | ¡Está chupado! (fam.)
+! We'll see! | ¡Ya veremos!
+! I'm dying | Me muero
+! No pain, no gain! | ¡Sin esfuerzo no hay recompensa!
+? I usually walk to work. | Normalmente voy andando al trabajo.
+? How often do you swim? | ¿Con qué frecuencia nadas?
+? It's easy peasy! | ¡Está chupado!
+
+## A1-5 · Can't talk now! · telefono
+@ Jess=f Mark=m
+Mark: Hi Jess! Are you busy? | ¡Hola, Jess! ¿Estás ocupada?
+Jess: Sorry, I can't talk now. I'm driving. | Lo siento, ahora no puedo hablar. Estoy conduciendo.
+Mark: Oh! Are you using the speaker? | ¡Ah! ¿Estás usando el manos libres?
+Jess: Yes, I am. What's up? | Sí. ¿Qué pasa?
+Mark: I'm making pizza tonight. Are you coming? | Esta noche hago pizza. ¿Vienes?
+Jess: Yes, please! I'm going to the shops now. Do you need anything? | ¡Sí, por favor! Ahora voy a las tiendas. ¿Necesitas algo?
+Mark: Some cheese, please. And drinks! | Un poco de queso, por favor. ¡Y bebidas!
+Jess: No problem. See you later! | Sin problema. ¡Hasta luego!
+> 2,5: Presente continuo para lo que pasa ahora o planes cercanos: I'm driving, I'm making pizza tonight.
+> 4: «What's up?» (fam.) = ¿qué pasa?, ¿qué tal?
+> 8: «See you later!» = ¡hasta luego!
+! Are you busy? | ¿Estás ocupada?
+! I can't talk now | Ahora no puedo hablar
+! What's up? | ¿Qué pasa? (fam.)
+! Yes, please! | ¡Sí, por favor!
+! Do you need anything? | ¿Necesitas algo?
+! See you later! | ¡Hasta luego!
+? I'm driving now. | Ahora estoy conduciendo.
+? What's up? | ¿Qué pasa?
+? See you later! | ¡Hasta luego!
+
+## A1-5 · Party time · fiesta
+@ Olivia=f Harry=m
+Harry: Wow, this party is amazing! | ¡Hala, esta fiesta es increíble!
+Olivia: I know! Look, everyone is dancing. | ¡Ya ves! Mira, todo el mundo está bailando.
+Harry: Who's that guy? He's singing really loudly. | ¿Quién es ese tío? Está cantando muy alto.
+Olivia: That's my cousin, Dan. He's having a great time! | Es mi primo, Dan. ¡Se lo está pasando genial!
+Harry: Ha! And why is your friend crying? | ¡Ja! ¿Y por qué llora tu amiga?
+Olivia: She isn't crying. She's laughing! She's watching Dan. | No está llorando. ¡Se está riendo! Está mirando a Dan.
+Harry: Are you having fun? | ¿Te lo estás pasando bien?
+Olivia: Yes! Come on, let's dance! | ¡Sí! ¡Venga, vamos a bailar!
+> 2,3: Presente continuo: everyone is dancing, he's singing.
+> 4,7: «Have a great time» y «have fun» = pasarlo bien. Con «have» en este sentido sí se usa la forma -ing.
+> 3,8: «Guy» (fam.) = tío, chico. «Come on!» = ¡venga!
+! this party is amazing! | ¡esta fiesta es increíble!
+! I know! | ¡Ya ves!
+! that guy | ese tío (fam.)
+! having a great time | pasándolo genial
+! having fun | pasándolo bien
+! Come on | Venga
+? Are you having fun? | ¿Te lo estás pasando bien?
+? She's laughing. | Se está riendo.
+? Come on, let's go! | ¡Venga, vámonos!
+
+## A1-6 · Is there a pharmacy? · ciudad
+@ Tourist=f Local=m
+Tourist: Sorry to bother you. Is there a pharmacy around here? | Perdone que le moleste. ¿Hay una farmacia por aquí?
+Local: Yes, there is. There's one on King Street. | Sí. Hay una en King Street.
+Tourist: Is it far? | ¿Está lejos?
+Local: No, it's just round the corner. Two minutes on foot. | No, está a la vuelta de la esquina. A dos minutos a pie.
+Tourist: Great. Are there any cash machines near it? | Genial. ¿Hay cajeros cerca?
+Local: There are two, opposite the bank. | Hay dos, enfrente del banco.
+Tourist: Thanks a lot! You're a star. | ¡Muchas gracias! Es usted un sol.
+Local: You're welcome. Have a nice day! | De nada. ¡Que tenga un buen día!
+> 1,2: «Is there…?» para preguntar si hay algo (singular); «Are there any…?» para el plural.
+> 4: «Just round the corner» = a la vuelta de la esquina. «On foot» = a pie.
+> 7: «You're a star!» (fam.) = ¡eres un sol!
+! Sorry to bother you | Perdone que le moleste
+! around here | por aquí
+! just round the corner | a la vuelta de la esquina
+! on foot | a pie
+! cash machines | cajeros
+! Thanks a lot! | ¡Muchas gracias!
+! You're a star | Eres un sol (fam.)
+! You're welcome | De nada
+? Is there a pharmacy near here? | ¿Hay una farmacia cerca de aquí?
+? It's just round the corner. | Está a la vuelta de la esquina.
+? Thanks a lot! | ¡Muchas gracias!
+
+## A1-6 · At the market · compras
+@ Stallholder=m Customer=f
+Stallholder: Morning, love! What can I get you? | ¡Buenos días, guapa! ¿Qué le pongo?
+Customer: Are there any strawberries today? | ¿Hay fresas hoy?
+Stallholder: Sorry, there aren't any. But there are some lovely cherries. | Lo siento, no hay. Pero hay unas cerezas estupendas.
+Customer: OK, some cherries, please. And is there any lettuce? | Vale, unas cerezas, por favor. ¿Y hay lechuga?
+Stallholder: Yes, there's some here. Anything else? | Sí, aquí tiene. ¿Algo más?
+Customer: Some tomatoes, please. How much is that? | Unos tomates, por favor. ¿Cuánto es?
+Stallholder: Six pounds fifty, please. | Seis libras con cincuenta, por favor.
+Customer: Here you go. Keep the change. | Tenga. Quédese con el cambio.
+Stallholder: Ta, love! See you next week! | ¡Gracias, guapa! ¡Hasta la semana que viene!
+> 2,3: «Some» en frases afirmativas, «any» en preguntas y negaciones.
+> 1,5: «What can I get you?» = ¿qué le pongo? «Anything else?» = ¿algo más?
+> 9: «Ta» (GB, muy fam.) = gracias. «Love» es un apelativo cariñoso muy común en tiendas y mercados británicos.
+! Morning | Buenos días (fam.)
+! What can I get you? | ¿Qué le pongo?
+! Anything else? | ¿Algo más?
+! How much is that? | ¿Cuánto es?
+! Here you go | Tenga, aquí tiene
+! Keep the change | Quédese con el cambio
+! Ta | Gracias (GB, muy fam.)
+? There aren't any strawberries. | No hay fresas.
+? How much is that? | ¿Cuánto es?
+? Keep the change. | Quédese con el cambio.
+
+#! ───────────── A2 ─────────────
+## A2-1 · The festival · fiesta
+@ Becky=f Liam=m
+Becky: So, how was the festival? | ¿Y qué tal el festival?
+Liam: Epic! We saw six bands and danced all night. | ¡Épico! Vimos seis grupos y bailamos toda la noche.
+Becky: Lucky thing! Did you camp? | ¡Qué suerte! ¿Acampasteis?
+Liam: Yeah, but it rained on Saturday and our tent flooded. | Sí, pero el sábado llovió y se nos inundó la tienda.
+Becky: Oh no! Where did you sleep? | ¡Oh, no! ¿Dónde dormisteis?
+Liam: In the car. I didn't sleep a wink. | En el coche. No pegué ojo.
+Becky: Was it worth it? | ¿Mereció la pena?
+Liam: Totally. I met the lead singer of my favourite band! | Totalmente. ¡Conocí al cantante de mi grupo favorito!
+Becky: Shut up! Did you get a selfie? | ¡No me digas! ¿Te hiciste un selfie?
+Liam: Of course I did. Look! | Claro que sí. ¡Mira!
+> 2,4,8: Pasado simple: verbos regulares en -ed (danced, rained, flooded) e irregulares (saw, met).
+> 6: Negación en pasado con «didn't» + infinitivo: I didn't sleep. «Not sleep a wink» = no pegar ojo.
+> 9: «Shut up!» entre amigos y con entonación de sorpresa significa «¡no me digas!», no «cállate».
+! Epic! | ¡Épico! (fam.)
+! Lucky thing! | ¡Qué suerte!
+! I didn't sleep a wink | No pegué ojo
+! Was it worth it? | ¿Mereció la pena?
+! Totally | Totalmente
+! Shut up! | ¡No me digas! (fam.)
+! Of course I did | Claro que sí
+? I didn't sleep a wink. | No pegué ojo.
+? Was it worth it? | ¿Mereció la pena?
+? We danced all night. | Bailamos toda la noche.
+
+## A2-1 · The first date · amistad
+@ Zara=f Ollie=m
+Zara: Spill the beans! How did your date go? | ¡Cuéntamelo todo! ¿Qué tal tu cita?
+Ollie: Well, it started badly. I arrived late and spilled water on her dress. | Pues empezó mal. Llegué tarde y le tiré agua en el vestido.
+Zara: Oops! What did she say? | ¡Uy! ¿Qué dijo?
+Ollie: She laughed. Then we ordered food and talked for three hours. | Se rió. Luego pedimos comida y hablamos durante tres horas.
+Zara: Three hours! So you hit it off? | ¡Tres horas! ¿Así que conectasteis?
+Ollie: Yeah, we really clicked. We like the same music and films. | Sí, conectamos de verdad. Nos gusta la misma música y las mismas pelis.
+Zara: Did you pay? | ¿Pagaste tú?
+Ollie: No, we split the bill. And then I walked her home. | No, pagamos a medias. Y luego la acompañé a casa.
+Zara: Aww! Are you seeing her again? | ¡Oooh! ¿La vas a volver a ver?
+Ollie: Saturday. Fingers crossed! | El sábado. ¡Crucemos los dedos!
+> 1: «Spill the beans!» = ¡suéltalo!, ¡cuéntamelo todo!
+> 2,4: Pasado de verbos regulares: arrived, spilled, laughed, ordered, talked.
+> 5,6,8: «Hit it off» y «click» = conectar, caerse bien. «Split the bill» = pagar a medias.
+! Spill the beans! | ¡Cuéntamelo todo!
+! it started badly | empezó mal
+! Oops! | ¡Uy!
+! you hit it off | conectasteis
+! we really clicked | conectamos de verdad
+! we split the bill | pagamos a medias
+! walked her home | la acompañé a casa
+! Fingers crossed! | ¡Crucemos los dedos!
+? We split the bill. | Pagamos a medias.
+? They really clicked. | Conectaron de verdad.
+? Fingers crossed! | ¡Crucemos los dedos!
+
+## A2-2 · Choosing a hotel · viaje
+@ Nina=f Adam=m
+Nina: Which hotel do you prefer, the Royal or the Sunset? | ¿Qué hotel prefieres, el Royal o el Sunset?
+Adam: The Royal is closer to the beach, but it's way more expensive. | El Royal está más cerca de la playa, pero es muchísimo más caro.
+Nina: How much more? | ¿Cuánto más?
+Adam: A hundred pounds a night. It's a total rip-off! | Cien libras por noche. ¡Es un auténtico robo!
+Nina: Hmm. What about the reviews? | Mmm. ¿Y las reseñas?
+Adam: The Sunset has better reviews. People say the breakfast is the best in town. | El Sunset tiene mejores reseñas. La gente dice que el desayuno es el mejor de la ciudad.
+Nina: And the rooms? | ¿Y las habitaciones?
+Adam: Smaller, but cleaner and quieter. | Más pequeñas, pero más limpias y tranquilas.
+Nina: Sounds like a no-brainer. Let's book the Sunset! | Pues está clarísimo. ¡Reservemos el Sunset!
+> 2,8: Comparativos: closer, smaller, cleaner, quieter (cortos, -er); more expensive (largos, more).
+> 6: Superlativo: the best (irregular, de «good»).
+> 2,4,9: «Way more» (fam.) = muchísimo más. «A rip-off» = un timo. «A no-brainer» = algo que no requiere pensar.
+! way more expensive | muchísimo más caro (fam.)
+! How much more? | ¿Cuánto más?
+! a total rip-off | un auténtico robo (fam.)
+! the best in town | el mejor de la ciudad
+! a no-brainer | algo clarísimo (fam.)
+! Let's book | Reservemos
+? It's way cheaper. | Es muchísimo más barato.
+? That's a rip-off! | ¡Eso es un timo!
+? It's the best café in town. | Es la mejor cafetería de la ciudad.
+
+## A2-2 · The cooking competition · comida
+@ Judge=f Contestant=m
+Judge: Right, let's taste your soup. Mmm… It's spicier than the first one. | Bien, probemos tu sopa. Mmm… Es más picante que la primera.
+Contestant: Too spicy? | ¿Demasiado picante?
+Judge: No, it's spot on. And the bread is lighter than yesterday's. | No, está en su punto. Y el pan es más ligero que el de ayer.
+Contestant: Thanks! I used a different flour. | ¡Gracias! Usé una harina diferente.
+Judge: But your dessert is not as good as your soup. It's a bit too sweet. | Pero tu postre no es tan bueno como tu sopa. Está un poco demasiado dulce.
+Contestant: Oh no. Is it the worst one? | Oh, no. ¿Es el peor?
+Judge: No, no. Overall, your menu is the most creative today. | No, no. En general, tu menú es el más creativo de hoy.
+Contestant: Seriously? I'm over the moon! | ¿En serio? ¡Estoy en una nube!
+> 1,3: Comparativo + «than»: spicier than, lighter than.
+> 5: «Not as… as» = no tan… como: not as good as.
+> 3,7,8: «Spot on» = perfecto, en su punto. «Overall» = en general. «Over the moon» = loco de contento.
+! let's taste | probemos
+! Too spicy? | ¿Demasiado picante?
+! it's spot on | está en su punto
+! a bit too sweet | un poco demasiado dulce
+! the worst one | el peor
+! Overall | En general
+! I'm over the moon! | ¡Estoy en una nube!
+? It's spot on! | ¡Está perfecto!
+? This soup is spicier than that one. | Esta sopa es más picante que esa.
+? She was over the moon. | Estaba loca de contento.
+
+## A2-3 · New Year's resolutions · recuerdos
+@ Tara=f Rob=m
+Tara: So, any New Year's resolutions? | Bueno, ¿algún propósito de Año Nuevo?
+Rob: Loads! I'm going to get fit and I'm going to learn Italian. | ¡Un montón! Voy a ponerme en forma y voy a aprender italiano.
+Tara: Same as last year, then? | ¿Los mismos que el año pasado, entonces?
+Rob: Very funny. This year it's different. I've already joined a gym. | Qué graciosa. Este año es diferente. Ya me he apuntado a un gimnasio.
+Tara: Good on you! I'm going to stop buying clothes online. | ¡Bien por ti! Yo voy a dejar de comprar ropa por internet.
+Rob: Really? You'll never manage it! | ¿En serio? ¡No lo vas a conseguir nunca!
+Tara: Hey! I will. I'll delete all the apps tonight. | ¡Oye! Lo conseguiré. Esta noche borro todas las aplicaciones.
+Rob: I bet you a coffee you'll give up by February. | Te apuesto un café a que lo dejas antes de febrero.
+Tara: You're on! | ¡Acepto!
+> 2,5: «Going to» para planes ya decididos: I'm going to get fit.
+> 6,7: «Will» para predicciones y decisiones en el momento: You'll never manage it; I'll delete the apps.
+> 2,5,9: «Loads» (fam.) = un montón. «Good on you!» = ¡bien por ti! «You're on!» = ¡trato hecho!, ¡acepto la apuesta!
+! New Year's resolutions | propósitos de Año Nuevo
+! Loads! | ¡Un montón! (fam.)
+! get fit | ponerme en forma
+! Same as last year | Lo mismo que el año pasado
+! Good on you! | ¡Bien por ti!
+! I bet you | Te apuesto
+! You're on! | ¡Acepto! (fam.)
+? I'm going to get fit. | Voy a ponerme en forma.
+? I bet you a coffee. | Te apuesto un café.
+? You're on! | ¡Acepto!
+
+## A2-3 · Weekend plans · ocio
+@ Sophie=f Charlie=m
+Charlie: What are you up to this weekend? | ¿Qué vas a hacer este fin de semana?
+Sophie: Not much. I'm going to chill at home. What about you? | No mucho. Voy a relajarme en casa. ¿Y tú?
+Charlie: I'm going to the zoo with my nephews. Fancy coming? | Voy al zoo con mis sobrinos. ¿Te apetece venir?
+Sophie: The zoo? Hmm… Will there be penguins? | ¿El zoo? Mmm… ¿Habrá pingüinos?
+Charlie: Loads of them! And a new baby elephant. | ¡Montones! Y un elefante bebé nuevo.
+Sophie: OK, you've talked me into it. I'll come! | Vale, me has convencido. ¡Iré!
+Charlie: Great. We're leaving at ten. I'll pick you up. | Genial. Salimos a las diez. Te recojo.
+Sophie: Perfect. I'll bring snacks for the kids. | Perfecto. Llevaré algo de picar para los niños.
+> 1,2: «What are you up to?» = ¿qué vas a hacer?, ¿qué haces? «Chill» (fam.) = relajarse.
+> 3: «Fancy coming?» (GB, fam.) = ¿te apetece venir?
+> 6,7,8: «Will» para ofrecimientos y decisiones rápidas: I'll come, I'll pick you up, I'll bring snacks.
+! What are you up to | ¿Qué vas a hacer?
+! Not much | No mucho
+! chill at home | relajarme en casa (fam.)
+! Fancy coming? | ¿Te apetece venir? (GB, fam.)
+! Loads of them! | ¡Montones!
+! you've talked me into it | me has convencido
+! I'll pick you up | Te recojo
+? Fancy a coffee? | ¿Te apetece un café?
+? I'm going to chill at home. | Voy a relajarme en casa.
+? I'll pick you up at ten. | Te recojo a las diez.
+
+## A2-4 · The driving test · transporte
+@ Examiner=m Leah=f
+Examiner: Good morning. Can you read that number plate over there? | Buenos días. ¿Puede leer esa matrícula de allí?
+Leah: Yes, I can. It's BX52 TFR. | Sí. Es BX52 TFR.
+Examiner: Good. Now, you must check your mirrors before you start. | Bien. Ahora, tiene que mirar los retrovisores antes de arrancar.
+Leah: Right. Mirrors… signal… OK. | Vale. Retrovisores… intermitente… OK.
+Examiner: Turn left here. Careful, you mustn't go over thirty. | Gire a la izquierda aquí. Cuidado, no puede pasar de treinta.
+Leah: Sorry! I'm a bit jumpy today. | ¡Perdón! Hoy estoy un poco nerviosa.
+Examiner: Take it slow. Can you park between those two cars? | Tómeselo con calma. ¿Puede aparcar entre esos dos coches?
+Leah: I'll give it a go… Done! | Lo intentaré… ¡Hecho!
+Examiner: Well done. You've passed! | Muy bien. ¡Ha aprobado!
+Leah: No way! Can I hug you? | ¡No puede ser! ¿Puedo abrazarle?
+> 1,7: «Can» para habilidad y para pedir: Can you read…?, Can I hug you?
+> 3,5: «Must» = obligación; «mustn't» = prohibición (no confundir con «don't have to», no es necesario).
+> 6,8: «Jumpy» (fam.) = nervioso. «Give it a go» = intentarlo. «Well done» = muy bien, enhorabuena.
+! number plate | matrícula
+! check your mirrors | mirar los retrovisores
+! a bit jumpy | un poco nerviosa (fam.)
+! Take it slow | Tómeselo con calma
+! I'll give it a go | Lo intentaré
+! Well done | Muy bien, enhorabuena
+! You've passed! | ¡Ha aprobado!
+? You mustn't park here. | No puede aparcar aquí.
+? I'll give it a go. | Lo intentaré.
+? Well done! | ¡Muy bien!
+
+## A2-4 · House rules · casa
+@ Landlady=f Student=m
+Landlady: Welcome! Before you unpack, here are the house rules. | ¡Bienvenido! Antes de deshacer la maleta, estas son las normas de la casa.
+Student: Sure, fire away. | Claro, dispare.
+Landlady: You must take your shoes off inside. And you can't smoke in the house. | Tiene que quitarse los zapatos dentro. Y no puede fumar en la casa.
+Student: No problem, I don't smoke. Can I have friends round? | Sin problema, no fumo. ¿Puedo invitar a amigos?
+Landlady: Yes, you can, but they have to leave by eleven. | Sí, pero tienen que irse antes de las once.
+Student: Fair enough. Do I have to cook my own meals? | Me parece justo. ¿Tengo que cocinar yo?
+Landlady: No, you don't have to. Dinner is at seven. But you have to wash up. | No, no hace falta. La cena es a las siete. Pero tiene que fregar.
+Student: Deal! Could I use the washing machine? | ¡Trato hecho! ¿Podría usar la lavadora?
+Landlady: Of course. Make yourself at home! | Por supuesto. ¡Está en su casa!
+> 3,5: «Must» y «have to» = obligación; «can't» = prohibición.
+> 6,7: «Don't have to» = no es necesario.
+> 2,4,9: «Fire away!» = ¡adelante, pregunte/diga! «Have friends round» = invitar a amigos a casa. «Make yourself at home» = está en su casa.
+! house rules | normas de la casa
+! fire away | adelante, dispare
+! take your shoes off | quitarse los zapatos
+! have friends round | invitar a amigos a casa
+! Fair enough | Me parece justo
+! wash up | fregar
+! Make yourself at home! | ¡Está en su casa!
+? You don't have to cook. | No hace falta que cocines.
+? Can I have friends round? | ¿Puedo invitar a amigos?
+? Make yourself at home! | ¡Estás en tu casa!
+
+## A2-5 · Have you ever tried sushi? · restaurante
+@ Yuki=f Ben=m
+Yuki: Have you ever tried sushi, Ben? | ¿Has probado alguna vez el sushi, Ben?
+Ben: Never. I've never eaten raw fish. It's not my cup of tea. | Nunca. Nunca he comido pescado crudo. No es lo mío.
+Yuki: Come on, give it a try! It's delicious. | ¡Venga, pruébalo! Está delicioso.
+Ben: Hmm… Have you ever eaten haggis? | Mmm… ¿Has comido alguna vez haggis?
+Yuki: Yes, I have! In Edinburgh. It was surprisingly good. | ¡Sí! En Edimburgo. Estaba sorprendentemente bueno.
+Ben: Fine. I'll try one piece… | Vale. Probaré un trozo…
+Yuki: Well? | ¿Y bien?
+Ben: Oh my God, it's amazing! Why have I never tried this? | ¡Madre mía, está buenísimo! ¿Cómo es que nunca lo había probado?
+Yuki: Told you! | ¡Te lo dije!
+> 1,2: Present perfect con «ever» (alguna vez) y «never» (nunca) para experiencias.
+> 5: Si damos detalles (cuándo, dónde), pasamos al pasado simple: It was surprisingly good.
+> 2,3,9: «Not my cup of tea» = no es lo mío. «Give it a try» = pruébalo. «Told you!» = ¡te lo dije!
+! It's not my cup of tea | No es lo mío
+! give it a try | pruébalo
+! surprisingly good | sorprendentemente bueno
+! Well? | ¿Y bien?
+! Oh my God | Madre mía
+! Told you! | ¡Te lo dije!
+? Have you ever tried sushi? | ¿Has probado alguna vez el sushi?
+? Football is not my cup of tea. | El fútbol no es lo mío.
+? Give it a try! | ¡Pruébalo!
+
+## A2-5 · The job interview · trabajo
+@ Manager=f Jamal=m
+Manager: Have you ever worked in a shop, Jamal? | ¿Has trabajado alguna vez en una tienda, Jamal?
+Jamal: Yes, I have. I've worked in two clothes shops. | Sí. He trabajado en dos tiendas de ropa.
+Manager: Great. Have you ever dealt with an angry customer? | Genial. ¿Te has encontrado alguna vez con un cliente enfadado?
+Jamal: Loads of times! I always stay calm and listen. | ¡Muchísimas veces! Siempre mantengo la calma y escucho.
+Manager: Good. Have you ever used this kind of till? | Bien. ¿Has usado alguna vez este tipo de caja registradora?
+Jamal: No, I haven't. But I'm a quick learner. | No. Pero aprendo rápido.
+Manager: I like your attitude. When can you start? | Me gusta tu actitud. ¿Cuándo puedes empezar?
+Jamal: As soon as you like! | ¡Cuando usted quiera!
+Manager: Monday, then. You've got the job! | El lunes, entonces. ¡El puesto es tuyo!
+> 1,3,5: «Have you ever…?» pregunta por la experiencia; respuesta corta: Yes, I have / No, I haven't.
+> 3: «Deal with» = tratar con, gestionar; su participio es irregular: dealt.
+> 6,8,9: «A quick learner» = alguien que aprende rápido. «As soon as you like» = cuando quiera. «You've got the job!» = ¡el puesto es tuyo!
+! Loads of times! | ¡Muchísimas veces!
+! stay calm | mantener la calma
+! I'm a quick learner | Aprendo rápido
+! I like your attitude | Me gusta tu actitud
+! When can you start? | ¿Cuándo puedes empezar?
+! As soon as you like! | ¡Cuando quiera!
+! You've got the job! | ¡El puesto es tuyo!
+? Have you ever worked in a café? | ¿Has trabajado alguna vez en una cafetería?
+? I'm a quick learner. | Aprendo rápido.
+? When can you start? | ¿Cuándo puedes empezar?
+
+## A2-6 · The accident · salud
+@ Nurse=f Josh=m
+Nurse: So, Josh, what happened to your arm? | Bueno, Josh, ¿qué te ha pasado en el brazo?
+Josh: I was riding my bike to work when a cat ran into the road. | Iba en bici al trabajo cuando un gato se cruzó en la carretera.
+Nurse: Oh dear. Were you going fast? | Vaya. ¿Ibas rápido?
+Josh: Not really. But I was looking at my phone… | No mucho. Pero estaba mirando el móvil…
+Nurse: Ah. That explains a lot. | Ah. Eso explica muchas cosas.
+Josh: I know, I know. Lesson learned. Is it broken? | Lo sé, lo sé. Lección aprendida. ¿Está roto?
+Nurse: Luckily, no. It's just a sprain. You'll be right as rain in two weeks. | Por suerte, no. Es solo un esguince. En dos semanas estarás como nuevo.
+Josh: Phew! And the cat was fine, by the way. | ¡Uf! Y el gato está bien, por cierto.
+> 2,3,4: Pasado continuo (was/were + -ing) para la acción en curso; pasado simple para la que la interrumpe: I was riding when a cat ran…
+> 5,6: «That explains a lot» = eso lo explica todo. «Lesson learned» = lección aprendida.
+> 7: «Right as rain» = como nuevo, perfectamente.
+! what happened to your arm? | ¿qué te ha pasado en el brazo?
+! ran into the road | se cruzó en la carretera
+! That explains a lot | Eso explica muchas cosas
+! I know, I know | Lo sé, lo sé
+! Lesson learned | Lección aprendida
+! Luckily | Por suerte
+! right as rain | como nuevo
+? I was cooking when the phone rang. | Estaba cocinando cuando sonó el teléfono.
+? Lesson learned! | ¡Lección aprendida!
+? You'll be right as rain. | Estarás como nuevo.
+
+## A2-6 · The embarrassing moment · recuerdos
+@ Amber=f Leo=m
+Amber: What's your most embarrassing moment ever? | ¿Cuál es tu momento más vergonzoso?
+Leo: Oh, easy. I was giving a presentation at work when my trousers split! | Ah, fácil. Estaba dando una presentación en el trabajo cuando se me rajó el pantalón.
+Amber: No way! What were you doing? | ¡No puede ser! ¿Qué estabas haciendo?
+Leo: I was bending down to pick up a pen. Everyone was looking at me. | Me estaba agachando para coger un bolígrafo. Todo el mundo me estaba mirando.
+Amber: I'm cringing for you! What did you do? | ¡Qué vergüenza ajena! ¿Qué hiciste?
+Leo: I just laughed and said, « Well, that's a first! » | Me reí y dije: «Bueno, ¡esto es nuevo!».
+Amber: Legend! Mine was worse. I was singing in the shower when the plumber walked in. | ¡Eres un crack! Lo mío fue peor. Estaba cantando en la ducha cuando entró el fontanero.
+Leo: Stop it! I can't breathe! | ¡Para! ¡No puedo respirar!
+> 2,7: Pasado continuo + «when» + pasado simple: I was giving a presentation when my trousers split.
+> 3,4: Pregunta y respuesta en pasado continuo: What were you doing? I was bending down.
+> 5,6,7: «I'm cringing» = qué vergüenza ajena. «That's a first!» = ¡es la primera vez! «Legend!» (fam.) = ¡crack!
+! most embarrassing moment ever | momento más vergonzoso
+! my trousers split | se me rajó el pantalón
+! I'm cringing for you! | ¡Qué vergüenza ajena!
+! that's a first! | ¡es la primera vez!
+! Legend! | ¡Crack! (fam.)
+! Mine was worse | Lo mío fue peor
+! Stop it! | ¡Para!
+? I was singing when he walked in. | Estaba cantando cuando entró.
+? That's a first! | ¡Es la primera vez!
+? Mine was worse. | Lo mío fue peor.
 `;

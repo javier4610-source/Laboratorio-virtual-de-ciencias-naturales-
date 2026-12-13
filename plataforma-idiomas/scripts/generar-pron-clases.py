@@ -32,7 +32,7 @@ def espeak(text: str, lang: str) -> str:
 # pronunciación francesa habitual. Si aparece uno nuevo, el script se detiene para añadirlo aquí.
 FR_ANGLICISMS = {
     "alɡəɹɪθmz": "alɡɔʁitm", "dʒʊəɹi": "ʒyʁi", "fʊt": "fut", "neɪθən": "natɑ̃",
-    "steɪk": "stɛk", "stɹɛs": "stʁɛs", "wiːkɛnd": "wikɛnd",
+    "steɪk": "stɛk", "stɹɛs": "stʁɛs", "wiːkɛnd": "wikɛnd", "maθs": "mat", "diːdʒeɪ": "didʒi", "kəʊtʃ": "kotʃ", "dəhab": "dab", "sʌp": "syp", "planɪŋ": "planiŋ", "buːmə": "bumœʁ", "meɪlz": "mɛl", "dɛdlaɪn": "dɛdlajn",
     # Vocabulario coloquial (y algunas palabras francesas que espeak toma por inglesas).
     "θjuːn": "tyn", "kuːl": "kul", "bjuːək": "bœʁk", "dɒs": "do", "waɪfaɪ": "wifi", "bʌɡə": "bœɡe",
     "laɪkə": "lajke", "kaftə": "kafte", "blɛd": "blɛd", "hazbiːn": "ɛzbin", "blɪŋblɪŋ": "bliŋbliŋ",
@@ -40,10 +40,14 @@ FR_ANGLICISMS = {
 }
 
 
+MISSING: set[str] = set()
+
+
 def switch(m: re.Match) -> str:
     word = m.group(1).replace("ˈ", "").replace("ˌ", "")
     if word not in FR_ANGLICISMS:
-        sys.exit(f"Anglicismo sin pronunciación francesa: {word} (añádelo a FR_ANGLICISMS)")
+        MISSING.add(word)  # se informa de todos al final
+        return word
     return FR_ANGLICISMS[word]
 
 
@@ -73,7 +77,7 @@ def generate(lang: str) -> int:
     body = src[src.index("String.raw`") + len("String.raw`"): src.rindex("`")]
     counts: dict[str, int] = {}
     lesson = None
-    n = e = 0
+    n = e = x = 0
     rows: list[str] = []
     for raw in body.split("\n"):
         line = raw.strip()
@@ -82,9 +86,14 @@ def generate(lang: str) -> int:
         if line.startswith("## "):
             mod = line[3:].split("·")[0].strip()
             counts[mod] = counts.get(mod, 0) + 1
-            lesson, n, e = f"{mod}.{counts[mod]}", 0, 0
+            lesson, n, e, x = f"{mod}.{counts[mod]}", 0, 0, 0
             continue
         if line.startswith("@") or line.startswith(">"):
+            continue
+        if line.startswith("!"):
+            x += 1
+            text = line[1:].split("|")[0].strip()
+            rows.append(f"{lesson}:x{x}|{tidy(espeak(clean_text(text), lang), lang)}")
             continue
         if line.startswith("?"):
             e += 1
@@ -95,11 +104,13 @@ def generate(lang: str) -> int:
         n += 1
         text = line[colon + 1:].split("|")[0].strip()
         rows.append(f"{lesson}:{n}|{tidy(espeak(clean_text(text), lang), lang)}")
+    if MISSING:
+        sys.exit(f"Anglicismos sin pronunciación francesa (añádelos a FR_ANGLICISMS): {sorted(MISSING)}")
     for r in rows:
         if "`" in r or "${" in r:
             sys.exit(f"Carácter no permitido en {r}")
-    head = ("/**\n * Pronunciación (AFI) de las clases: una fila por línea de diálogo («A1-1.1:3») o ejercicio\n"
-            " * («A1-1.1:e2»). ARCHIVO GENERADO por scripts/generar-pron-clases.py (espeak-ng): no editar a mano.\n */\n")
+    head = ("/**\n * Pronunciación (AFI) de las clases: una fila por línea de diálogo («A1-1.1:3»), expresión\n"
+            " * («A1-1.1:x1») o ejercicio («A1-1.1:e2»). ARCHIVO GENERADO por scripts/generar-pron-clases.py (espeak-ng): no editar a mano.\n */\n")
     (LESSONS / "pron" / f"{lang}.ts").write_text(head + "export default String.raw`\n" + "\n".join(rows) + "\n`;\n", encoding="utf-8")
     return len(rows)
 

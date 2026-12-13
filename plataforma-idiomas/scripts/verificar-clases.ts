@@ -1,12 +1,13 @@
 /**
- * Verifica las clases tipo Assimil: 2 diálogos por módulo en los 4 idiomas (A1→C2), reparto con voz,
- * longitud mínima según el nivel, notas que remiten a líneas existentes, ejercicios, pinyin completo,
- * temas con ilustración, uso del vocabulario y huecos generables.
- * PARCIAL=1 permite módulos sin clases (mientras se escriben).
+ * Verifica las clases tipo Assimil: 4 diálogos por módulo en los 4 idiomas (A1→C2), es decir, 216 clases
+ * por idioma con los repasos; reparto con voz, longitud mínima según el nivel, notas que remiten a líneas
+ * existentes, expresiones nuevas (al menos 3 por diálogo, presentes en el texto y nunca vistas antes en
+ * el curso), ejercicios, pinyin completo, temas con ilustración, uso del vocabulario y huecos generables.
+ * PARCIAL=1 permite módulos con menos diálogos (mientras se escriben).
  */
 import assert from "node:assert/strict";
 import { courseModules, highlightWords, moduleWords } from "../src/lib/course";
-import { DIALOGUES_PER_MODULE, gapItems, loadLessons } from "../src/lib/course/lessons";
+import { DIALOGUES_PER_MODULE, LESSONS_PER_MODULE, gapItems, loadLessons } from "../src/lib/course/lessons";
 import { LESSON_THEMES } from "../src/components/course/lesson-art";
 import { loadBigDeck } from "../src/lib/srs/decks/mil";
 import { demoWords, registerBigDeck } from "../src/lib/srs/demo-deck";
@@ -29,11 +30,15 @@ async function main() {
     let lessons = 0;
     let lines = 0;
     let hits = 0;
+    let exprs = 0;
     const titles = new Set<string>();
+    // Expresiones ya presentadas en el curso (se recorren los módulos en orden).
+    const seenExpr = new Map<string, string>();
+    const norm = (t: string) => t.toLowerCase().replace(/[’']/g, "'").replace(/[^\p{L}\p{N}']+/gu, " ").trim();
     for (const m of mods) {
       const list = bank[m.id] ?? [];
-      if (PARCIAL && !list.length) continue;
-      assert.equal(list.length, DIALOGUES_PER_MODULE, `${lang} ${m.id}: ${list.length} clases (se esperan ${DIALOGUES_PER_MODULE})`);
+      if (PARCIAL) assert.ok(list.length >= 2, `${lang} ${m.id}: ${list.length} diálogos`);
+      else assert.equal(list.length, DIALOGUES_PER_MODULE, `${lang} ${m.id}: ${list.length} diálogos (se esperan ${DIALOGUES_PER_MODULE})`);
       // Vocabulario del curso hasta este módulo (el del nivel y los anteriores).
       const modWords = mods.filter((x) => x.order <= m.order).flatMap((x) => moduleWords(words, x));
       for (const l of list) {
@@ -57,6 +62,26 @@ async function main() {
         assert.ok(l.notes.length >= 2, `${where}: mínimo 2 notas`);
         for (const n of l.notes) for (const r of n.refs) assert.ok(r >= 1 && r <= l.lines.length, `${where}: nota remite a la línea ${r}`);
         assert.ok(l.exercises.length >= 3, `${where}: mínimo 3 ejercicios`);
+        // Expresiones nuevas: al menos 3, que salgan en el diálogo y que no se hayan presentado antes.
+        if (!PARCIAL || l.expressions.length) {
+          assert.ok(l.expressions.length >= 3, `${where}: ${l.expressions.length} expresiones nuevas (mín. 3)`);
+          const dialogue = norm(l.lines.map((x) => x.text).join(" | "));
+          for (const e of l.expressions) {
+            const k = norm(e.text);
+            assert.ok(k.length >= 2, `${where}: expresión vacía`);
+            assert.ok(lang === "zh" ? dialogue.replace(/ /g, "").includes(k.replace(/ /g, "")) : ` ${dialogue} `.includes(` ${k} `), `${where}: «${e.text}» no aparece en el diálogo`);
+            assert.ok(!seenExpr.has(k), `${where}: «${e.text}» ya se presentó en ${seenExpr.get(k)}`);
+            seenExpr.set(k, l.id);
+            if (lang !== "zh") assert.ok(e.ipa && !/[A-Z0-9]/.test(e.ipa), `${where}: «${e.text}» sin pronunciación (npm run generar:pron-clases)`);
+            else {
+              const han = e.text.match(HAN)?.length ?? 0;
+              const syls = (e.pinyin ?? "").replace(/[^\p{L}\s]/gu, " ").trim().split(/\s+/).filter(Boolean);
+              const erhua = syls.filter((y) => /r$/.test(y) && !/^[eēéěè]r$/.test(y)).length;
+              assert.equal(syls.length + erhua, han, `${where}: pinyin de la expresión «${e.text}»`);
+            }
+            exprs++;
+          }
+        }
         if (lang === "zh") {
           for (const x of [...l.lines, ...l.exercises]) {
             const han = x.text.match(HAN)?.length ?? 0;
@@ -85,8 +110,10 @@ async function main() {
         lines += l.lines.length;
       }
     }
-    if (!PARCIAL) assert.equal(lessons, 72, `${lang}: 72 clases`);
-    console.log(`${lang}: ${lessons} clases, ${lines} líneas de diálogo, ${hits} palabras del vocabulario enlazadas`);
+    if (!PARCIAL) assert.equal(lessons, 36 * DIALOGUES_PER_MODULE, `${lang}: ${36 * DIALOGUES_PER_MODULE} diálogos`);
+    const total = lessons + Math.ceil(lessons / 2);
+    if (!PARCIAL) assert.ok(total >= 200 && total === 36 * LESSONS_PER_MODULE, `${lang}: ${total} clases en total`);
+    console.log(`${lang}: ${lessons} diálogos (${total} clases con los repasos), ${lines} líneas, ${exprs} expresiones nuevas, ${hits} palabras del vocabulario enlazadas`);
   }
   console.log("Clases verificadas.");
 }

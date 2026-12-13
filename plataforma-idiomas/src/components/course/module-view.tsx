@@ -56,7 +56,7 @@ export function ModuleView({
   bank?: SentenceBank | null;
   /** Clases de todos los módulos (null mientras se cargan). */
   lessons?: LessonBank | null;
-  /** Abre el módulo directamente en esta clase (0, 1 o 2 = repaso). */
+  /** Abre el módulo directamente en esta clase (0…5; −1 = la última). */
   initialLesson?: number | null;
   done: boolean;
   prev: CourseModule | null;

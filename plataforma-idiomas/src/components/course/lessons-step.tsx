@@ -1,15 +1,16 @@
 "use client";
 /**
- * Paso «Clases» de un módulo, con el método Assimil: diálogo completo con audio (una voz por
- * personaje), traducción, notas, ejercicios y, en la tercera clase, el repaso con la «segunda ola».
+ * Paso «Clases» de un módulo, con el método Assimil: seis clases (diálogo, diálogo, repaso, diálogo,
+ * diálogo, repaso). Cada diálogo trae audio (una voz por personaje), traducción, pronunciación, notas,
+ * expresiones coloquiales nuevas y ejercicios; los repasos, la «segunda ola».
  * Los botones «Clase anterior / siguiente» recorren todo el curso (cruzan de módulo y de nivel).
  */
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, ArrowRight, AudioLines, Check, Eye, EyeOff, Gauge, Loader2, Play, RotateCcw, Square, Volume2, Waves } from "lucide-react";
+import { ArrowLeft, ArrowRight, AudioLines, Check, Eye, EyeOff, Gauge, Loader2, MessageSquareQuote, Play, RotateCcw, Square, Volume2, Waves } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { LessonArt } from "./lesson-art";
 import { highlightWords, normalizeAnswer, type CourseModule } from "@/lib/course";
-import { gapItems, lessonNumber, type Lesson, type LessonLine } from "@/lib/course/lessons";
+import { gapItems, lessonNumber, modulePlan, type Lesson, type LessonExpression, type LessonLine } from "@/lib/course/lessons";
 import { LANGUAGES } from "@/lib/languages";
 import { useDialogue, type DialogueRate } from "@/lib/speech/use-dialogue";
 import type { WordContent } from "@/lib/srs/types";
@@ -46,7 +47,7 @@ export function LessonsStep({
 }: {
   language: TargetLanguage;
   mod: CourseModule;
-  /** Las dos clases con diálogo del módulo (null mientras se cargan). */
+  /** Las clases con diálogo del módulo (null mientras se cargan). */
   lessons: Lesson[] | null;
   lexicon: WordContent[];
   lessonIdx: number;
@@ -59,40 +60,52 @@ export function LessonsStep({
   const info = LANGUAGES[language];
   const audio = useDialogue(info.variant);
   const { seen, mark } = useSeenLessons(language);
-  const ids = [`${mod.id}.1`, `${mod.id}.2`, `${mod.id}.R`];
+  const plan = useMemo(() => modulePlan(lessons?.length ?? 0), [lessons]);
+  const ids = plan.map((p) => (p.kind === "dialogue" ? `${mod.id}.${p.dialogue + 1}` : `${mod.id}.R${p.part}`));
+  const last = plan.length - 1;
+  // −1 = la última clase del módulo (al llegar con «Clase anterior» desde el módulo siguiente).
+  const idx = lessonIdx < 0 ? Math.max(0, last) : Math.min(lessonIdx, Math.max(0, last));
+
+  useEffect(() => {
+    if (lessons && lessonIdx !== idx) onLesson(idx);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lessons, lessonIdx, idx]);
 
   useEffect(() => {
     audio.stop();
-    if (lessons) mark(ids[lessonIdx]);
+    if (lessons && ids[idx]) mark(ids[idx]);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lessonIdx, lessons]);
+  }, [idx, lessons]);
 
   if (!lessons) {
     return <p className="flex items-center gap-2 text-muted-foreground"><Loader2 className="size-4 animate-spin" /> Cargando las clases…</p>;
   }
 
-  const tabs = [...lessons.map((l) => l.title), "Repaso y segunda ola"];
-  const goPrev = () => (lessonIdx > 0 ? onLesson(lessonIdx - 1) : prev && onOpenAt(prev, 2));
-  const goNext = () => (lessonIdx < 2 ? onLesson(lessonIdx + 1) : next && onOpenAt(next, 0));
-  const number = lessonNumber(mod, lessonIdx);
+  const slot = plan[idx];
+  const tabs = plan.map((p) => (p.kind === "dialogue" ? lessons[p.dialogue].title : `Repaso${plan.filter((x) => x.kind === "review").length > 1 ? ` ${p.part}` : ""} y segunda ola`));
+  // Al volver al módulo anterior se abre su última clase (el último repaso).
+  const goPrev = () => (idx > 0 ? onLesson(idx - 1) : prev && onOpenAt(prev, -1));
+  const goNext = () => (idx < last ? onLesson(idx + 1) : next && onOpenAt(next, 0));
+  const number = lessonNumber(mod, idx);
 
   return (
     <div className="space-y-6" data-testid="module-lessons">
-      <ol className="grid gap-2 sm:grid-cols-3" aria-label="Clases del módulo">
+      <ol className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3" aria-label="Clases del módulo">
         {tabs.map((t, i) => (
           <li key={ids[i]}>
             <button
               type="button"
               onClick={() => onLesson(i)}
-              aria-current={i === lessonIdx ? "true" : undefined}
+              aria-current={i === idx ? "true" : undefined}
               data-testid="lesson-tab"
+              data-kind={plan[i].kind}
               className={cn(
                 "flex w-full items-center gap-2 rounded-xl border px-3 py-2 text-left text-sm transition-colors",
-                i === lessonIdx ? "accent-chip border-transparent font-semibold" : "border-border bg-background/70 text-muted-foreground hover:text-foreground",
+                i === idx ? "accent-chip border-transparent font-semibold" : "border-border bg-background/70 text-muted-foreground hover:text-foreground",
               )}
             >
               <span className={cn("grid size-6 shrink-0 place-items-center rounded-full text-xs", seen.has(ids[i]) ? "accent-solid" : "bg-muted")}>
-                {seen.has(ids[i]) && i !== lessonIdx ? <Check className="size-3.5" /> : i + 1}
+                {seen.has(ids[i]) && i !== idx ? <Check className="size-3.5" /> : plan[i].kind === "review" ? <RotateCcw className="size-3.5" /> : i + 1}
               </span>
               <span className="min-w-0 truncate">{t}</span>
             </button>
@@ -100,18 +113,18 @@ export function LessonsStep({
         ))}
       </ol>
 
-      {lessonIdx < 2 ? (
-        <LessonView key={lessons[lessonIdx].id} language={language} lesson={lessons[lessonIdx]} number={number} lexicon={lexicon} audio={audio} />
+      {slot.kind === "dialogue" ? (
+        <LessonView key={lessons[slot.dialogue].id} language={language} lesson={lessons[slot.dialogue]} number={number} lexicon={lexicon} audio={audio} />
       ) : (
-        <ReviewView key={`${mod.id}.R`} language={language} mod={mod} lessons={lessons} number={number} audio={audio} />
+        <ReviewView key={ids[idx]} language={language} mod={mod} lessons={slot.dialogues.map((d) => lessons[d])} number={number} audio={audio} />
       )}
 
       <nav aria-label="Navegación entre clases" className="flex items-center justify-between gap-2 border-t border-border pt-4">
-        <Button variant="outline" onClick={goPrev} disabled={lessonIdx === 0 && !prev} data-testid="lesson-prev">
+        <Button variant="outline" onClick={goPrev} disabled={idx === 0 && !prev} data-testid="lesson-prev">
           <ArrowLeft /> Clase anterior
         </Button>
         <span className="text-sm text-muted-foreground" data-testid="lesson-number">Lección {number}</span>
-        <Button onClick={goNext} disabled={lessonIdx === 2 && !next} data-testid="lesson-next">
+        <Button onClick={goNext} disabled={idx === last && !next} data-testid="lesson-next">
           Clase siguiente <ArrowRight />
         </Button>
       </nav>
@@ -168,7 +181,7 @@ function LessonView({ language, lesson, number, lexicon, audio }: {
     <article className="space-y-6" data-testid="lesson" data-lesson={lesson.id}>
       <header className="grid items-center gap-5 md:grid-cols-[1fr_minmax(0,320px)]">
         <div>
-          <p className="accent-text text-sm font-semibold tracking-[0.14em] uppercase">Lección {number} · Clase {lesson.index}</p>
+          <p className="accent-text text-sm font-semibold tracking-[0.14em] uppercase">Lección {number} · Diálogo {lesson.index}</p>
           <h2 className="font-serif text-2xl font-semibold" data-testid="lesson-title">{lesson.title}</h2>
           <details className="mt-3 rounded-xl border border-border bg-background/60 p-3 text-sm">
             <summary className="cursor-pointer font-medium">Cómo estudiar esta clase (método Assimil)</summary>
@@ -208,20 +221,24 @@ function LessonView({ language, lesson, number, lexicon, audio }: {
           ))}
           {" "}— cada personaje tiene su propia voz.
         </p>
-        <ol className="space-y-2" data-testid="dialogue">
+        <ol className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card shadow-sm" data-testid="dialogue">
           {lesson.lines.map((l) => {
             const active = audio.state.key?.endsWith(lesson.id) && audio.state.line === l.n;
+            const tone = SPEAKER_TONES[speakers.indexOf(l.speaker) % SPEAKER_TONES.length];
             return (
               <li
                 key={l.n}
                 data-testid="dialogue-line"
                 data-active={active ? "true" : undefined}
-                className={cn("grid grid-cols-[2rem_1fr_auto] items-start gap-2 rounded-xl border p-3 transition-colors", active ? "accent-chip border-transparent" : "border-border bg-background/60")}
+                className={cn("grid grid-cols-[2.25rem_1fr_auto] items-start gap-3 px-4 py-3 transition-colors", active ? "accent-chip" : "hover:bg-muted/40")}
               >
-                <span className="pt-0.5 text-sm font-semibold text-muted-foreground tabular-nums">{l.n}</span>
+                <span aria-hidden className={cn("mt-0.5 grid size-9 place-items-center rounded-full border-2 border-current bg-background text-sm font-bold", tone)}>
+                  {speakerName(l.speaker).trim().charAt(0).toUpperCase()}
+                </span>
                 <div className="min-w-0">
-                  <p className="text-xs font-semibold tracking-wide uppercase">
-                    <span className={SPEAKER_TONES[speakers.indexOf(l.speaker) % SPEAKER_TONES.length]}>{speakerName(l.speaker)}</span>
+                  <p className="flex items-baseline gap-2 text-xs font-semibold tracking-wide uppercase">
+                    <span className={tone}>{speakerName(l.speaker)}</span>
+                    <span className="font-normal text-muted-foreground tabular-nums normal-case">· {l.n}</span>
                   </p>
                   <p className={cn("text-lg leading-snug", language === "zh" && "font-cjk text-xl")} lang={language}>
                     <Highlighted text={l.text} lexicon={lexicon} language={language} />
@@ -255,9 +272,39 @@ function LessonView({ language, lesson, number, lexicon, audio }: {
         </section>
       )}
 
+      {lesson.expressions.length > 0 && <ExpressionsView language={language} lessonId={lesson.id} items={lesson.expressions} audio={audio} />}
+
       <TranslateExercise language={language} lesson={lesson} audio={audio} />
       {gaps.length > 0 && <GapExercise language={language} lessonId={lesson.id} items={gaps} />}
     </article>
+  );
+}
+
+/** Expresiones coloquiales nuevas de la clase: aparecen en el diálogo y no han salido antes en el curso. */
+function ExpressionsView({ language, lessonId, items, audio, title = "Expresiones nuevas" }: {
+  language: TargetLanguage; lessonId: string; items: LessonExpression[]; audio: Audio; title?: string;
+}) {
+  return (
+    <section className="rounded-2xl border border-border bg-card p-4 shadow-xs" aria-labelledby={`expr-${lessonId}`} data-testid="lesson-expressions">
+      <div className="flex items-center gap-2">
+        <MessageSquareQuote className="accent-text size-5" aria-hidden />
+        <h3 id={`expr-${lessonId}`} className="font-semibold">{title}</h3>
+        <span className="ml-auto text-xs text-muted-foreground">Coloquiales, como se dicen en la calle</span>
+      </div>
+      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+        {items.map((e, i) => (
+          <li key={i} className="flex items-start gap-3 rounded-xl border border-border bg-background/60 p-3" data-testid="lesson-expression">
+            <SayButton playing={audio.state.key === `x:${lessonId}:${i}`} label={`Escuchar «${e.text}»`} onClick={() => void audio.say(`x:${lessonId}:${i}`, e.text, 1, e.audio)} />
+            <div className="min-w-0">
+              <p className={cn("font-semibold", language === "zh" && "font-cjk text-lg")} lang={language}>{e.text}</p>
+              {e.pinyin && <p className="text-sm text-muted-foreground">{e.pinyin}</p>}
+              {e.ipa && <p className="font-ipa text-sm text-muted-foreground">/{e.ipa}/</p>}
+              <p className="text-sm">{e.translation}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -354,7 +401,7 @@ function GapExercise({ language, lessonId, items }: { language: TargetLanguage; 
   );
 }
 
-/** Tercera clase del módulo: notas de repaso y «segunda ola» (del español al idioma meta). */
+/** Clase de repaso: notas y expresiones de los diálogos que repasa y «segunda ola» (del español al idioma meta). */
 function ReviewView({ language, mod, lessons, number, audio }: {
   language: TargetLanguage; mod: CourseModule; lessons: Lesson[]; number: number; audio: Audio;
 }) {
@@ -366,7 +413,7 @@ function ReviewView({ language, mod, lessons, number, audio }: {
           <p className="accent-text text-sm font-semibold tracking-[0.14em] uppercase">Lección {number} · Repaso</p>
           <h2 className="font-serif text-2xl font-semibold">Repaso y segunda ola</h2>
           <p className="mt-2 text-muted-foreground">
-            Como en las lecciones de repaso de Assimil, recoge lo esencial de las dos clases de «{mod.title}» y te
+            Como en las lecciones de repaso de Assimil, recoge lo esencial de {lessons.length === 1 ? "la clase anterior" : `las ${lessons.length} clases anteriores`} de «{mod.title}» y te
             propone la <strong className="text-foreground">segunda ola</strong>: ahora vas tú del español al {LANGUAGES[language].name.toLowerCase()}.
           </p>
         </div>
@@ -380,10 +427,14 @@ function ReviewView({ language, mod, lessons, number, audio }: {
         <p className="mt-1 text-sm text-muted-foreground">Gramática del módulo: <strong className="text-foreground">{mod.grammar.title}</strong>. {mod.grammar.explanation}</p>
         <ul className="mt-3 space-y-2 text-sm" data-testid="review-notes">
           {lessons.flatMap((l) => l.notes.map((n, i) => (
-            <li key={`${l.id}-${i}`} className="flex gap-2"><span className="accent-chip h-fit shrink-0 rounded-md px-1.5 py-0.5 text-xs font-semibold">Clase {l.index}</span><span>{n.text}</span></li>
+            <li key={`${l.id}-${i}`} className="flex gap-2"><span className="accent-chip h-fit shrink-0 rounded-md px-1.5 py-0.5 text-xs font-semibold">Diálogo {l.index}</span><span>{n.text}</span></li>
           )))}
         </ul>
       </section>
+
+      {lessons.some((l) => l.expressions.length > 0) && (
+        <ExpressionsView language={language} lessonId={`R-${lessons[0].id}`} items={lessons.flatMap((l) => l.expressions)} audio={audio} title="Expresiones que ya conoces" />
+      )}
 
       {lessons.map((l) => (
         <section key={l.id} className="space-y-2">

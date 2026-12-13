@@ -31,7 +31,7 @@ const q = (language?: TargetLanguage, level?: CefrLevel) => {
 export const MODULES: ModuleInfo[] = [
   {
     key: "curso", label: "Curso guiado", short: "Curso", icon: GraduationCap, accent: "var(--brand-2)", testId: "course-link",
-    description: "De A1 a C2 en 36 módulos por idioma: vocabulario, gramática, escucha y conversación, con «Anterior» y «Siguiente».",
+    description: "216 clases por idioma, de A1 a C2: diálogos con voces naturales, expresiones y jerga nuevas en cada clase, gramática, escucha y conversación.",
     href: (l, n) => `/curso${q(l, n)}`,
   },
   {

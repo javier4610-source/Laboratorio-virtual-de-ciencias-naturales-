@@ -36,6 +36,22 @@ import esF from "../src/lib/srs/decks/mil/es-f";
 import zhD from "../src/lib/srs/decks/mil/zh-d";
 import zhE from "../src/lib/srs/decks/mil/zh-e";
 import zhF from "../src/lib/srs/decks/mil/zh-f";
+import frG from "../src/lib/srs/decks/mil/fr-g";
+import frH from "../src/lib/srs/decks/mil/fr-h";
+import frI from "../src/lib/srs/decks/mil/fr-i";
+import frJ from "../src/lib/srs/decks/mil/fr-j";
+import enG from "../src/lib/srs/decks/mil/en-g";
+import enH from "../src/lib/srs/decks/mil/en-h";
+import enI from "../src/lib/srs/decks/mil/en-i";
+import enJ from "../src/lib/srs/decks/mil/en-j";
+import esG from "../src/lib/srs/decks/mil/es-g";
+import esH from "../src/lib/srs/decks/mil/es-h";
+import esI from "../src/lib/srs/decks/mil/es-i";
+import esJ from "../src/lib/srs/decks/mil/es-j";
+import zhG from "../src/lib/srs/decks/mil/zh-g";
+import zhH from "../src/lib/srs/decks/mil/zh-h";
+import zhI from "../src/lib/srs/decks/mil/zh-i";
+import zhJ from "../src/lib/srs/decks/mil/zh-j";
 import { cardFromRow, clozeTarget, distractors, splitCloze, tonesFromMarked, type CardDetailRow } from "../src/lib/srs/content";
 import { hanCount } from "../src/lib/lexico/pinyin";
 import { DEFAULT_PARAMS, type TrainerCard } from "../src/lib/srs/types";
@@ -329,12 +345,15 @@ test("Contenido: huecos, distractores y filas de la base de datos", () => {
 
 // ---------------------------------------------------------------------------
 // Va al final: registrar la ampliación cambia demoWords() para el resto del proceso.
-test("Ampliación: 1.ª tanda (+1000) y 2.ª tanda (+2000) por idioma, de A1 a C2, sin repetir", () => {
+test("Ampliación: 1.ª (+1000), 2.ª (+2000) y 3.ª tanda coloquial (+1000) por idioma, de A1 a C2, sin repetir", () => {
   const SRC: Record<TargetLanguage, string[]> = {
     fr: [frA, frB, frC], en: [enA, enB, enC], es: [esA, esB, esC], zh: [zhA, zhB, zhC],
   };
   const SRC2: Record<TargetLanguage, string[]> = {
     fr: [frD, frE, frF], en: [enD, enE, enF], es: [esD, esE, esF], zh: [zhD, zhE, zhF],
+  };
+  const SRC3: Record<TargetLanguage, string[]> = {
+    fr: [frG, frH, frI, frJ], en: [enG, enH, enI, enJ], es: [esG, esH, esI, esJ], zh: [zhG, zhH, zhI, zhJ],
   };
   for (const lang of ["fr", "en", "es", "zh"] as TargetLanguage[]) {
     const base = demoWords(lang, lang === "es" ? "en" : "es");
@@ -342,18 +361,23 @@ test("Ampliación: 1.ª tanda (+1000) y 2.ª tanda (+2000) por idioma, de A1 a C
     const w2 = parseCompact(lang, SRC2[lang].join("\n"), 2);
     assert.ok(w1.length >= 1000, `${lang}: solo ${w1.length} palabras en la 1.ª tanda`);
     assert.ok(w2.length >= 2000, `${lang}: solo ${w2.length} palabras en la 2.ª tanda`);
+    const w3 = parseCompact(lang, SRC3[lang].join("\n"), 3);
+    assert.ok(w3.length >= 1000, `${lang}: solo ${w3.length} expresiones en la 3.ª tanda (coloquial)`);
+    assert.ok(w3.every((e) => e.wave === 3), `${lang}: 3.ª tanda mal marcada`);
     for (const lv of LEVELS) {
       assert.ok(w1.filter((e) => e.level === lv).length >= 50, `${lang}: pocas palabras en ${lv} (1.ª)`);
       assert.ok(w2.filter((e) => e.level === lv).length >= 150, `${lang}: pocas palabras en ${lv} (2.ª)`);
+      assert.ok(w3.filter((e) => e.level === lv).length >= 90, `${lang}: pocas expresiones en ${lv} (3.ª)`);
     }
     assert.ok(w2.every((e) => e.wave === 2) && w1.every((e) => e.wave === 1), `${lang}: tanda mal marcada`);
-    const big = [...w1, ...w2];
+    const big = [...w1, ...w2, ...w3];
     const key = (e: { lemma: string; pos: string }) => `${e.lemma.toLowerCase()}|${e.pos}`;
     const seen = new Set(base.map(key));
     for (const e of big) {
       assert.ok(!seen.has(key(e)), `${lang}: «${e.lemma}» (${e.pos}) repetida`);
       seen.add(key(e));
       assert.ok(!/[/\[\]]/.test(e.phon), `${lang}/${e.lemma}: fonética con barras`);
+      assert.ok(e.phon && e.phon !== "*", `${lang}/${e.lemma}: fonética pendiente`);
       assert.ok(Object.values(e.tr).every((t) => t && t.length > 0), `${lang}/${e.lemma}: sin traducción`);
     }
     registerBigDeck(lang, big);

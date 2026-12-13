@@ -5,7 +5,7 @@
  * Los botones «Clase anterior / siguiente» recorren todo el curso (cruzan de módulo y de nivel).
  */
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, Gauge, Loader2, Play, RotateCcw, Square, Volume2, Waves } from "lucide-react";
+import { ArrowLeft, ArrowRight, AudioLines, Check, Eye, EyeOff, Gauge, Loader2, Play, RotateCcw, Square, Volume2, Waves } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { LessonArt } from "./lesson-art";
 import { highlightWords, normalizeAnswer, type CourseModule } from "@/lib/course";
@@ -198,7 +198,9 @@ function LessonView({ language, lesson, number, lexicon, audio }: {
           </Button>
           <Toggle on={rate === 0.75} onClick={() => setRate(rate === 1 ? 0.75 : 1)} testId="dialogue-slow"><Gauge className="size-4" /> Lento</Toggle>
           <Toggle on={showTr} onClick={() => setShowTr(!showTr)} testId="dialogue-translation">{showTr ? <Eye className="size-4" /> : <EyeOff className="size-4" />} Traducción</Toggle>
-          {language === "zh" && <Toggle on={showPinyin} onClick={() => setShowPinyin(!showPinyin)} testId="dialogue-pinyin">Pinyin</Toggle>}
+          {language === "zh"
+            ? <Toggle on={showPinyin} onClick={() => setShowPinyin(!showPinyin)} testId="dialogue-pinyin">Pinyin</Toggle>
+            : <Toggle on={showPinyin} onClick={() => setShowPinyin(!showPinyin)} testId="dialogue-pron"><AudioLines className="size-4" /> Pronunciación</Toggle>}
         </div>
         <p className="text-xs text-muted-foreground">
           Reparto: {speakers.map((s, i) => (
@@ -225,6 +227,11 @@ function LessonView({ language, lesson, number, lexicon, audio }: {
                     <Highlighted text={l.text} lexicon={lexicon} language={language} />
                   </p>
                   {l.pinyin && showPinyin && <p className="text-sm text-muted-foreground" data-testid="line-pinyin">{l.pinyin}</p>}
+                  {l.ipa && showPinyin && (
+                    <p className="font-ipa text-sm text-muted-foreground" data-testid="line-ipa">
+                      <span className="sr-only">Pronunciación: </span>/{l.ipa}/
+                    </p>
+                  )}
                   {showTr && <p className="text-sm text-muted-foreground italic" data-testid="line-translation">{l.translation}</p>}
                 </div>
                 <SayButton playing={audio.state.key === `l:${lesson.id}:${l.n}`} label={`Escuchar la línea ${l.n}`} onClick={() => void audio.play(`l:${lesson.id}:${l.n}`, [l], lesson.cast, rate)} />
@@ -283,6 +290,7 @@ function TranslateExercise({ language, lesson, audio }: { language: TargetLangua
             <div className="min-w-0 flex-1">
               <p className={cn("font-medium", language === "zh" && "font-cjk text-lg")} lang={language}>{e.text}</p>
               {e.pinyin && <p className="text-sm text-muted-foreground">{e.pinyin}</p>}
+              {e.ipa && <p className="font-ipa text-sm text-muted-foreground" data-testid="exercise-ipa">/{e.ipa}/</p>}
               {open.has(i) && <p className="text-sm text-success" data-testid="exercise-answer">{e.translation}</p>}
             </div>
             {!open.has(i) && (

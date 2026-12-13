@@ -1,6 +1,6 @@
-/** Verifica el curso: 6 módulos por nivel en los 4 idiomas, vocabulario (dos tandas), frases, ejemplos y ejercicios. */
+/** Verifica el curso: 6 módulos por nivel en los 4 idiomas, vocabulario (tres tandas, la 3.ª coloquial), frases, ejemplos y ejercicios. */
 import assert from "node:assert/strict";
-import { COURSE_LEVELS, courseModules, highlightWords, listeningItems, moduleWords, normalizeAnswer, verdict } from "../src/lib/course";
+import { COURSE_LEVELS, courseModules, highlightWords, isColloquial, listeningItems, moduleWords, normalizeAnswer, verdict } from "../src/lib/course";
 import { loadSentences } from "../src/lib/course/sentences";
 import { loadBigDeck } from "../src/lib/srs/decks/mil";
 import { demoWords, registerBigDeck } from "../src/lib/srs/demo-deck";
@@ -13,6 +13,7 @@ async function main() {
   for (const lang of LANGS) {
     const big = await loadBigDeck(lang);
     assert.ok(big.filter((e) => e.wave === 2).length >= 2000, `${lang}: falta la 2.ª tanda`);
+    assert.ok(big.filter((e) => e.wave === 3).length >= 1000, `${lang}: faltan las expresiones coloquiales`);
     registerBigDeck(lang, big);
     const bank = await loadSentences(lang);
     let hits = 0;
@@ -37,8 +38,9 @@ async function main() {
         const w = moduleWords(words, m);
         minWords = Math.min(minWords, w.length);
         assert.ok(w.length >= 10, `${lang} ${m.id}: solo ${w.length} palabras`);
-        // Las dos tandas y la base se reparten por todos los módulos.
+        // Las tres tandas y la base se reparten por todos los módulos.
         assert.ok(w.some((x) => x.wave === 2), `${lang} ${m.id}: sin palabras de la 2.ª tanda`);
+        assert.ok(w.some(isColloquial), `${lang} ${m.id}: sin expresiones coloquiales`);
         const sentences = bank[m.id] ?? [];
         assert.equal(sentences.length, 8, `${lang} ${m.id}: 8 frases completas`);
         for (const f of sentences) {

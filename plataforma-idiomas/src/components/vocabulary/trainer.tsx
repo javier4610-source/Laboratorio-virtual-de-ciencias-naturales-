@@ -561,6 +561,7 @@ function StudyCard({ card, pool, params, showPhonetics, busy, speak, speakingKey
             <p className="flex items-center gap-3 text-xl font-medium" data-testid="answer-translation">
               {w.emoji && <span className="text-4xl leading-none" aria-hidden>{w.emoji}</span>}
               <span>{w.translations.join(" · ")}</span>
+              {w.wave === 3 && <Badge tone="accent" data-testid="colloquial-badge">Coloquial</Badge>}
             </p>
             {w.definition && <p className="mt-1 text-sm text-muted-foreground" lang={w.language}>{w.definition}</p>}
             {w.example && card.type !== "cloze" && (

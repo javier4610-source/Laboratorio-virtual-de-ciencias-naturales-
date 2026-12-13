@@ -38,6 +38,13 @@ async function main() {
       const modWords = mods.filter((x) => x.order <= m.order).flatMap((x) => moduleWords(words, x));
       for (const l of list) {
         const where = `${lang} ${l.id}`;
+        if (lang !== "zh") {
+          // Pronunciación (AFI) generada para cada línea y ejercicio: si falta, hay que regenerarla.
+          for (const x of [...l.lines, ...l.exercises]) {
+            assert.ok(x.ipa && x.ipa.length >= 2, `${where}: sin pronunciación para «${x.text}» (npm run generar:pron-clases)`);
+            assert.ok(!/[A-Z0-9]/.test(x.ipa!), `${where}: pronunciación con letras o cifras sin convertir «${x.ipa}»`);
+          }
+        }
         assert.ok(!titles.has(l.title), `${where}: título repetido «${l.title}»`);
         titles.add(l.title);
         assert.ok(themes.has(l.theme), `${where}: tema sin ilustración «${l.theme}»`);

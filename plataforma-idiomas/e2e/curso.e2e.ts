@@ -58,6 +58,10 @@ test.describe("Curso guiado por módulos", () => {
     await page.getByTestId("step-next").click();
     await expect(page.getByTestId("module-word").first()).toBeVisible();
     expect(await page.getByTestId("module-word").count()).toBeGreaterThanOrEqual(10);
+    // Expresiones coloquiales y jerga, en su propia sección.
+    const coll = page.getByTestId("module-colloquial");
+    await expect(coll).toBeVisible();
+    await expect(coll.locator('[data-colloquial="true"]').first()).toBeVisible();
 
     // Frases completas del nivel, con el vocabulario enlazado y traducciones plegables.
     await page.getByTestId("step-next").click();

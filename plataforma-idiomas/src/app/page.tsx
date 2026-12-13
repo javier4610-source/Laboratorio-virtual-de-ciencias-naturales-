@@ -37,12 +37,12 @@ const STEPS = [
 
 export default function Home() {
   const grammarPoints = Object.values(GRAMMAR).reduce((n, g) => n + g.length, 0);
-  const exercises = Object.values(GRAMMAR).flat().reduce((n, p) => n + p.exercises.length, 0);
   const stats = [
     { value: "4", label: "idiomas" },
+    { value: "864", label: "clases con diálogo" },
+    { value: "+3000", label: "expresiones y jerga" },
     { value: "+4400", label: "palabras con audio" },
     { value: String(grammarPoints), label: "temas de gramática" },
-    { value: String(exercises), label: "ejercicios" },
     { value: String(SCENARIOS.length), label: "escenas de roleplay" },
   ];
 
@@ -86,7 +86,7 @@ export default function Home() {
 
         {/* ── Cifras ── */}
         <section aria-label="La plataforma en cifras" className="border-y border-border bg-card/60">
-          <dl className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 py-8 sm:grid-cols-3 lg:grid-cols-5">
+          <dl className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 py-8 sm:grid-cols-3 lg:grid-cols-6">
             {stats.map((s) => (
               <div key={s.label} className="text-center">
                 <dt className="sr-only">{s.label}</dt>
@@ -138,7 +138,7 @@ export default function Home() {
                     key={m.key}
                     href={m.href()}
                     style={accentStyle(m.accent)}
-                    className={`card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-sm ${i === 0 ? "lg:row-span-2" : ""}`}
+                    className={`card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-sm `}
                     data-testid={`module-card-${m.key}`}
                   >
                     <span className="accent-soft pointer-events-none absolute -top-10 -right-10 size-36 rounded-full" aria-hidden />

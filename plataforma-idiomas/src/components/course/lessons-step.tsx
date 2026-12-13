@@ -221,20 +221,24 @@ function LessonView({ language, lesson, number, lexicon, audio }: {
           ))}
           {" "}— cada personaje tiene su propia voz.
         </p>
-        <ol className="space-y-2" data-testid="dialogue">
+        <ol className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card shadow-sm" data-testid="dialogue">
           {lesson.lines.map((l) => {
             const active = audio.state.key?.endsWith(lesson.id) && audio.state.line === l.n;
+            const tone = SPEAKER_TONES[speakers.indexOf(l.speaker) % SPEAKER_TONES.length];
             return (
               <li
                 key={l.n}
                 data-testid="dialogue-line"
                 data-active={active ? "true" : undefined}
-                className={cn("grid grid-cols-[2rem_1fr_auto] items-start gap-2 rounded-xl border p-3 transition-colors", active ? "accent-chip border-transparent" : "border-border bg-background/60")}
+                className={cn("grid grid-cols-[2.25rem_1fr_auto] items-start gap-3 px-4 py-3 transition-colors", active ? "accent-chip" : "hover:bg-muted/40")}
               >
-                <span className="pt-0.5 text-sm font-semibold text-muted-foreground tabular-nums">{l.n}</span>
+                <span aria-hidden className={cn("mt-0.5 grid size-9 place-items-center rounded-full border-2 border-current bg-background text-sm font-bold", tone)}>
+                  {speakerName(l.speaker).trim().charAt(0).toUpperCase()}
+                </span>
                 <div className="min-w-0">
-                  <p className="text-xs font-semibold tracking-wide uppercase">
-                    <span className={SPEAKER_TONES[speakers.indexOf(l.speaker) % SPEAKER_TONES.length]}>{speakerName(l.speaker)}</span>
+                  <p className="flex items-baseline gap-2 text-xs font-semibold tracking-wide uppercase">
+                    <span className={tone}>{speakerName(l.speaker)}</span>
+                    <span className="font-normal text-muted-foreground tabular-nums normal-case">· {l.n}</span>
                   </p>
                   <p className={cn("text-lg leading-snug", language === "zh" && "font-cjk text-xl")} lang={language}>
                     <Highlighted text={l.text} lexicon={lexicon} language={language} />

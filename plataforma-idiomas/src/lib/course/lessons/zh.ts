@@ -1622,7 +1622,7 @@ export default String.raw`
 ## A1-3 · 这家饭馆很好吃 · restaurante
 @ 王明=m 李丽=f
 王明: 这家饭馆怎么样？ | zhè jiā fàn guǎn zěn me yàng | ¿Qué tal este restaurante?
-李丽: 很好！菜很好吃，也不贵。 | hěn hǎo cài hěn hǎo chī yě bù guì | ¡Muy bien! La comida está muy rica y no es cara.
+李丽: 很好！菜很好吃，也不贵。 | hěn hǎo cài hěn hǎo chī yě bú guì | ¡Muy bien! La comida está muy rica y no es cara.
 王明: 人多不多？ | rén duō bu duō | ¿Hay mucha gente?
 李丽: 人很多，所以要早点儿来。 | rén hěn duō suǒ yǐ yào zǎo diǎnr lái | Mucha, por eso hay que venir pronto.
 王明: 服务员怎么样？ | fú wù yuán zěn me yàng | ¿Y los camareros?
@@ -1784,4 +1784,261 @@ export default String.raw`
 ? 明天下雨。 | míng tiān xià yǔ | Mañana llueve.
 ? 我在公园跑步。 | wǒ zài gōng yuán pǎo bù | Corro en el parque.
 ? 下午在图书馆学习。 | xià wǔ zài tú shū guǎn xué xí | Por la tarde estudio en la biblioteca.
+
+## A2-1 · 你吃了吗？ · rutina
+@ 小林=m 丽莎=f
+小林: 丽莎，你吃早饭了吗？ | lì shā nǐ chī zǎo fàn le ma | Lisa, ¿has desayunado?
+丽莎: 还没吃呢，我起晚了。 | hái méi chī ne wǒ qǐ wǎn le | Todavía no, me he levantado tarde.
+小林: 你昨天几点睡的觉？ | nǐ zuó tiān jǐ diǎn shuì de jiào | ¿A qué hora te acostaste ayer?
+丽莎: 一点多。我看了三集电视剧。 | yì diǎn duō wǒ kàn le sān jí diàn shì jù | Pasada la una. Vi tres capítulos de una serie.
+小林: 你又熬夜了！ | nǐ yòu áo yè le | ¡Otra vez trasnochando!
+丽莎: 没办法，太好看了，停不下来。 | méi bàn fǎ tài hǎo kàn le tíng bu xià lái | No pude evitarlo, estaba tan buena que no podía parar.
+小林: 我买了两个包子，给你一个。 | wǒ mǎi le liǎng gè bāo zi gěi nǐ yí gè | He comprado dos baozi, toma uno.
+丽莎: 你真是我的救星！ | nǐ zhēn shì wǒ de jiù xīng | ¡Eres mi salvador!
+> 1,2: «了» marca una acción completada. La negación es «没 + verbo», sin 了: «还没吃呢».
+> 5: «熬夜» = trasnochar, quedarse despierto hasta tarde.
+> 8: «救星» = salvador: se dice en broma cuando alguien te saca de un apuro.
+! 还没吃呢 | hái méi chī ne | todavía no he comido
+! 起晚了 | qǐ wǎn le | me he levantado tarde
+! 又熬夜了 | yòu áo yè le | ¡otra vez trasnochando!
+! 停不下来 | tíng bu xià lái | no puedo parar
+! 救星 | jiù xīng | salvador (en broma)
+? 我吃早饭了。 | wǒ chī zǎo fàn le | He desayunado.
+? 我还没吃呢。 | wǒ hái méi chī ne | Todavía no he comido.
+? 我看了三集电视剧。 | wǒ kàn le sān jí diàn shì jù | Vi tres capítulos de una serie.
+
+## A2-1 · 手机丢了 · telefono
+@ 安娜=f 王明=m
+安娜: 糟糕！我的手机不见了！ | zāo gāo wǒ de shǒu jī bú jiàn le | ¡Vaya! ¡Mi móvil ha desaparecido!
+王明: 别慌，你最后在哪儿用了？ | bié huāng nǐ zuì hòu zài nǎr yòng le | Que no cunda el pánico, ¿dónde lo usaste por última vez?
+安娜: 在咖啡馆。我给朋友发了一条短信。 | zài kā fēi guǎn wǒ gěi péng you fā le yì tiáo duǎn xìn | En la cafetería. Le mandé un mensaje a una amiga.
+王明: 然后呢？ | rán hòu ne | ¿Y luego?
+安娜: 然后我上了出租车…… | rán hòu wǒ shàng le chū zū chē | Luego me subí a un taxi…
+王明: 我给你的手机打个电话试试。 | wǒ gěi nǐ de shǒu jī dǎ gè diàn huà shì shi | Voy a llamar a tu móvil a ver.
+安娜: 怎么样？通了吗？ | zěn me yàng tōng le ma | ¿Qué? ¿Da tono?
+王明: 通了！司机接了，他说马上送回来。 | tōng le sī jī jiē le tā shuō mǎ shàng sòng huí lái | ¡Sí! Lo ha cogido el taxista, dice que lo trae enseguida.
+安娜: 谢天谢地！ | xiè tiān xiè dì | ¡Gracias a Dios!
+> 1: «不见了» = ha desaparecido, no lo encuentro.
+> 3,5: «了» tras el verbo indica acciones terminadas en el pasado: «发了一条短信», «上了出租车».
+> 9: «谢天谢地» = ¡gracias al cielo!, gran alivio.
+! 糟糕 | zāo gāo | ¡vaya!, ¡qué desastre!
+! 别慌 | bié huāng | que no cunda el pánico
+! 打个电话试试 | dǎ gè diàn huà shì shi | llamar a ver qué pasa
+! 谢天谢地 | xiè tiān xiè dì | ¡gracias a Dios!
+? 我的手机不见了。 | wǒ de shǒu jī bú jiàn le | Mi móvil ha desaparecido.
+? 我给朋友发了一条短信。 | wǒ gěi péng you fā le yì tiáo duǎn xìn | Le mandé un mensaje a un amigo.
+? 司机接了电话。 | sī jī jiē le diàn huà | El taxista cogió el teléfono.
+
+## A2-2 · 你吃过北京烤鸭吗？ · comida
+@ 大卫=m 李丽=f
+李丽: 大卫，你吃过北京烤鸭吗？ | dà wèi nǐ chī guo běi jīng kǎo yā ma | David, ¿has comido alguna vez pato laqueado?
+大卫: 没吃过。好吃吗？ | méi chī guo hǎo chī ma | Nunca. ¿Está bueno?
+李丽: 好吃极了！来北京不吃烤鸭，太可惜了。 | hǎo chī jí le lái běi jīng bù chī kǎo yā tài kě xī le | ¡Buenísimo! Venir a Pekín y no comer pato es una pena.
+大卫: 你吃过几次？ | nǐ chī guo jǐ cì | ¿Cuántas veces lo has comido?
+李丽: 数不清了！我最喜欢那家老店。 | shǔ bu qīng le wǒ zuì xǐ huan nà jiā lǎo diàn | ¡He perdido la cuenta! Mi favorito es aquel restaurante antiguo.
+大卫: 那今天晚上我们去尝尝？ | nà jīn tiān wǎn shang wǒ men qù cháng chang | ¿Entonces vamos a probarlo esta noche?
+李丽: 好啊，我请客！ | hǎo a wǒ qǐng kè | ¡Vale, invito yo!
+大卫: 下次我请你！ | xià cì wǒ qǐng nǐ | ¡La próxima vez invito yo!
+> 1,2: «过» indica experiencia: «吃过» = haber comido alguna vez. Negación: «没吃过».
+> 3: «…极了» = extremadamente: «好吃极了».
+> 7: «我请客» = invito yo. Muy importante en la cultura china de las comidas.
+! 好吃极了 | hǎo chī jí le | ¡buenísimo!
+! 太可惜了 | tài kě xī le | ¡qué pena!
+! 数不清了 | shǔ bu qīng le | he perdido la cuenta
+! 我请客 | wǒ qǐng kè | invito yo
+! 下次我请你 | xià cì wǒ qǐng nǐ | la próxima invito yo
+? 我没吃过烤鸭。 | wǒ méi chī guo kǎo yā | Nunca he comido pato laqueado.
+? 你吃过几次？ | nǐ chī guo jǐ cì | ¿Cuántas veces lo has comido?
+? 今天我请客。 | jīn tiān wǒ qǐng kè | Hoy invito yo.
+
+## A2-2 · 人山人海 · viaje
+@ 小美=f 马克=m
+小美: 马克，你去过长城吗？ | mǎ kè nǐ qù guo cháng chéng ma | Mark, ¿has estado en la Gran Muralla?
+马克: 去过一次，可是那天人山人海。 | qù guo yí cì kě shì nà tiān rén shān rén hǎi | Una vez, pero aquel día había un mar de gente.
+小美: 你是周末去的吧？ | nǐ shì zhōu mò qù de ba | Fuiste en fin de semana, ¿no?
+马克: 对，是国庆节。 | duì shì guó qìng jié | Sí, era el Día Nacional.
+小美: 怪不得！节假日千万别去。 | guài bu de jié jià rì qiān wàn bié qù | ¡Normal! En los festivos ni se te ocurra ir.
+马克: 你去过哪些地方？ | nǐ qù guo nǎ xiē dì fang | ¿Qué sitios has visitado tú?
+小美: 我去过西安和桂林，桂林的风景美极了。 | wǒ qù guo xī ān hé guì lín guì lín de fēng jǐng měi jí le | He estado en Xi'an y en Guilin; el paisaje de Guilin es precioso.
+马克: 我还没去过桂林，下次带我去吧！ | wǒ hái méi qù guo guì lín xià cì dài wǒ qù ba | Aún no he estado en Guilin, ¡llévame la próxima vez!
+> 2: «人山人海» = montañas y mares de gente: un gentío enorme.
+> 5: «怪不得» = con razón, no me extraña. «千万别…» = ni se te ocurra…
+> 8: «还没…过» = todavía no he… nunca.
+! 人山人海 | rén shān rén hǎi | un mar de gente
+! 怪不得 | guài bu de | ¡con razón!
+! 千万别去 | qiān wàn bié qù | ni se te ocurra ir
+! 美极了 | měi jí le | precioso
+! 带我去吧 | dài wǒ qù ba | ¡llévame!
+? 我去过长城。 | wǒ qù guo cháng chéng | He estado en la Gran Muralla.
+? 我还没去过桂林。 | wǒ hái méi qù guo guì lín | Todavía no he estado en Guilin.
+? 节假日人山人海。 | jié jià rì rén shān rén hǎi | En los festivos hay un mar de gente.
+
+## A2-3 · 你在干什么呢？ · ocio
+@ 小雨=f 小林=m
+小林: 喂，小雨，你在干什么呢？ | wèi xiǎo yǔ nǐ zài gàn shén me ne | Oye, Xiaoyu, ¿qué estás haciendo?
+小雨: 我在打游戏呢，怎么了？ | wǒ zài dǎ yóu xì ne zěn me le | Estoy jugando a un videojuego, ¿qué pasa?
+小林: 我们在公园踢足球，你来不来？ | wǒ men zài gōng yuán tī zú qiú nǐ lái bù lái | Estamos jugando al fútbol en el parque, ¿vienes o no?
+小雨: 外面正在下雨吧？ | wài miàn zhèng zài xià yǔ ba | Fuera está lloviendo, ¿no?
+小林: 雨停了，现在出太阳了。 | yǔ tíng le xiàn zài chū tài yáng le | Ya ha parado, ahora ha salido el sol.
+小雨: 好吧，等我十分钟。 | hǎo ba děng wǒ shí fēn zhōng | Bueno, espérame diez minutos.
+小林: 快点儿啊，我们都在等你！ | kuài diǎnr a wǒ men dōu zài děng nǐ | ¡Date prisa, te estamos esperando todos!
+小雨: 知道了，马上到！ | zhī dao le mǎ shàng dào | ¡Vale, voy enseguida!
+> 1,2: «在 + verbo (+ 呢)» = estar haciendo algo ahora: «在打游戏呢».
+> 4: «正在» refuerza que la acción ocurre en este momento.
+> 8: «知道了» = entendido, vale. «马上到» = llego enseguida.
+! 你在干什么呢 | nǐ zài gàn shén me ne | ¿qué estás haciendo?
+! 怎么了 | zěn me le | ¿qué pasa?
+! 你来不来 | nǐ lái bù lái | ¿vienes o no?
+! 等我十分钟 | děng wǒ shí fēn zhōng | espérame diez minutos
+! 马上到 | mǎ shàng dào | ¡llego enseguida!
+? 我在打游戏呢。 | wǒ zài dǎ yóu xì ne | Estoy jugando a un videojuego.
+? 外面正在下雨。 | wài miàn zhèng zài xià yǔ | Fuera está lloviendo.
+? 我们都在等你。 | wǒ men dōu zài děng nǐ | Todos te estamos esperando.
+
+## A2-3 · 爸爸在做饭 · casa
+@ 妈妈=f 小美=f
+妈妈: 小美，你爸爸在干什么？ | xiǎo měi nǐ bà ba zài gàn shén me | Xiaomei, ¿qué está haciendo tu padre?
+小美: 他在厨房做饭呢。 | tā zài chú fáng zuò fàn ne | Está cocinando en la cocina.
+妈妈: 他做饭？太阳从西边出来了！ | tā zuò fàn tài yáng cóng xī biān chū lái le | ¿Él cocinando? ¡Esto sí que es raro!
+小美: 他说今天是你们的结婚纪念日。 | tā shuō jīn tiān shì nǐ men de jié hūn jì niàn rì | Dice que hoy es vuestro aniversario de boda.
+妈妈: 哎呀，我都忘了！ | āi yā wǒ dōu wàng le | ¡Ay, se me había olvidado por completo!
+小美: 他正在做你最爱吃的红烧鱼。 | tā zhèng zài zuò nǐ zuì ài chī de hóng shāo yú | Está haciendo tu plato favorito, pescado guisado.
+妈妈: 闻起来真香！他真有心。 | wén qǐ lái zhēn xiāng tā zhēn yǒu xīn | ¡Huele de maravilla! Qué detallista.
+小美: 嘘，别说了，他过来了！ | xū bié shuō le tā guò lái le | ¡Chis, calla, que viene!
+> 3: «太阳从西边出来了» = el sol sale por el oeste: algo rarísimo que nunca pasa.
+> 6: «最爱吃的» = lo que más le gusta comer.
+> 7: «有心» = detallista, atento.
+! 太阳从西边出来了 | tài yáng cóng xī biān chū lái le | ¡esto sí que es raro!
+! 我都忘了 | wǒ dōu wàng le | se me había olvidado por completo
+! 真有心 | zhēn yǒu xīn | ¡qué detallista!
+! 嘘 | xū | ¡chis!
+? 爸爸在厨房做饭。 | bà ba zài chú fáng zuò fàn | Papá está cocinando en la cocina.
+? 他正在做红烧鱼。 | tā zhèng zài zuò hóng shāo yú | Está haciendo pescado guisado.
+? 今天是结婚纪念日。 | jīn tiān shì jié hūn jì niàn rì | Hoy es el aniversario de boda.
+
+## A2-4 · 我想学做饭 · cultura
+@ 丽莎=f 王明=m
+丽莎: 王明，放假你想做什么？ | wáng míng fàng jià nǐ xiǎng zuò shén me | Wang Ming, ¿qué quieres hacer en vacaciones?
+王明: 我想学做中国菜。你呢？ | wǒ xiǎng xué zuò zhōng guó cài nǐ ne | Quiero aprender a cocinar comida china. ¿Y tú?
+丽莎: 我要去云南旅行，我早就想去了。 | wǒ yào qù yún nán lǚ xíng wǒ zǎo jiù xiǎng qù le | Voy a ir de viaje a Yunnan, hace tiempo que quiero ir.
+王明: 你一个人去吗？ | nǐ yí gè rén qù ma | ¿Vas sola?
+丽莎: 不，我要跟两个朋友一起去。 | bù wǒ yào gēn liǎng gè péng you yì qǐ qù | No, voy con dos amigas.
+王明: 真羡慕你们！ | zhēn xiàn mù nǐ men | ¡Qué envidia me dais!
+丽莎: 你也一起来吧，人多热闹！ | nǐ yě yì qǐ lái ba rén duō rè nao | ¡Vente tú también, cuantos más mejor!
+王明: 我考虑考虑。 | wǒ kǎo lǜ kǎo lǜ | Me lo pensaré.
+> 1,2: «想 + verbo» = querer, tener ganas de: «我想学做中国菜».
+> 3,5: «要 + verbo» expresa un plan decidido: «我要去云南».
+> 7: «人多热闹» = con más gente hay más ambiente: cuantos más, mejor.
+! 我早就想去了 | wǒ zǎo jiù xiǎng qù le | hace mucho que quiero ir
+! 真羡慕你们 | zhēn xiàn mù nǐ men | ¡qué envidia!
+! 人多热闹 | rén duō rè nao | cuantos más, mejor
+! 我考虑考虑 | wǒ kǎo lǜ kǎo lǜ | me lo pensaré
+? 我想学做中国菜。 | wǒ xiǎng xué zuò zhōng guó cài | Quiero aprender a cocinar comida china.
+? 我要去云南旅行。 | wǒ yào qù yún nán lǚ xíng | Voy a ir de viaje a Yunnan.
+? 你一个人去吗？ | nǐ yí gè rén qù ma | ¿Vas solo?
+
+## A2-4 · 我要减肥 · salud
+@ 小林=m 小美=f
+小林: 小美，你不吃蛋糕吗？ | xiǎo měi nǐ bù chī dàn gāo ma | Xiaomei, ¿no comes tarta?
+小美: 不吃了，我要减肥。 | bù chī le wǒ yào jiǎn féi | No, quiero adelgazar.
+小林: 你又不胖，减什么肥啊？ | nǐ yòu bú pàng jiǎn shén me féi a | Si no estás gorda, ¿para qué vas a adelgazar?
+小美: 夏天快到了，我想穿漂亮的裙子。 | xià tiān kuài dào le wǒ xiǎng chuān piào liang de qún zi | Ya viene el verano y quiero ponerme vestidos bonitos.
+小林: 那你打算怎么减？ | nà nǐ dǎ suàn zěn me jiǎn | ¿Y cómo piensas hacerlo?
+小美: 我要每天跑步，晚上不吃饭。 | wǒ yào měi tiān pǎo bù wǎn shang bù chī fàn | Voy a correr cada día y no cenar.
+小林: 说得容易！明天你就饿了。 | shuō de róng yì míng tiān nǐ jiù è le | ¡Del dicho al hecho! Mañana tendrás hambre.
+小美: 那……今天先吃一小块吧！ | nà jīn tiān xiān chī yì xiǎo kuài ba | Bueno… ¡hoy me como un trocito!
+> 2: «要» aquí indica decisión: «我要减肥» = voy a ponerme a dieta.
+> 3: «减什么肥啊？» = ¿qué dieta ni qué dieta? 什么 dentro del verbo expresa desacuerdo.
+> 5: «打算» = tener pensado, planear.
+! 减什么肥啊 | jiǎn shén me féi a | ¿qué dieta ni qué dieta?
+! 夏天快到了 | xià tiān kuài dào le | ya viene el verano
+! 你打算怎么减 | nǐ dǎ suàn zěn me jiǎn | ¿cómo piensas adelgazar?
+! 今天先吃一小块吧 | jīn tiān xiān chī yì xiǎo kuài ba | hoy me como un trocito
+? 我要减肥。 | wǒ yào jiǎn féi | Quiero adelgazar.
+? 我打算每天跑步。 | wǒ dǎ suàn měi tiān pǎo bù | Pienso correr cada día.
+? 我想穿漂亮的裙子。 | wǒ xiǎng chuān piào liang de qún zi | Quiero ponerme vestidos bonitos.
+
+## A2-5 · 哪个手机好？ · tecnologia
+@ 大卫=m 售货员=f
+大卫: 这两个手机，哪个好？ | zhè liǎng gè shǒu jī nǎ ge hǎo | De estos dos móviles, ¿cuál es mejor?
+售货员: 这个比那个新，照相也比那个好。 | zhè ge bǐ nà ge xīn zhào xiàng yě bǐ nà ge hǎo | Este es más nuevo que aquel y hace mejores fotos.
+大卫: 价钱呢？ | jià qián ne | ¿Y el precio?
+售货员: 这个比那个贵五百块。 | zhè ge bǐ nà ge guì wǔ bǎi kuài | Este cuesta quinientos más que aquel.
+大卫: 那个电池怎么样？ | nà ge diàn chí zěn me yàng | ¿Qué tal la batería de aquel?
+售货员: 那个电池没有这个大。 | nà ge diàn chí méi yǒu zhè ge dà | La batería de aquel no es tan grande como la de este.
+大卫: 一分钱一分货啊。 | yì fēn qián yì fēn huò a | Lo barato sale caro.
+售货员: 您说得太对了！ | nín shuō de tài duì le | ¡Tiene toda la razón!
+> 2,4: «A 比 B + adjetivo»: «这个比那个新». La diferencia va al final: «贵五百块».
+> 6: «A 没有 B + adjetivo» = A no es tan … como B.
+> 7: «一分钱一分货» = cada céntimo vale su producto: la calidad se paga.
+! 哪个好 | nǎ ge hǎo | ¿cuál es mejor?
+! 价钱呢 | jià qián ne | ¿y el precio?
+! 一分钱一分货 | yì fēn qián yì fēn huò | la calidad se paga
+! 您说得太对了 | nín shuō de tài duì le | ¡tiene toda la razón!
+? 这个比那个贵。 | zhè ge bǐ nà ge guì | Este es más caro que aquel.
+? 那个没有这个大。 | nà ge méi yǒu zhè ge dà | Aquel no es tan grande como este.
+? 照相比那个好。 | zhào xiàng bǐ nà ge hǎo | Hace mejores fotos que aquel.
+
+## A2-5 · 南方和北方 · clima
+@ 马克=m 李丽=f
+马克: 李丽，你觉得北京冷还是上海冷？ | lǐ lì nǐ jué de běi jīng lěng hái shì shàng hǎi lěng | Li Li, ¿qué crees que es más frío, Pekín o Shanghái?
+李丽: 北京比上海冷多了，可是北京有暖气。 | běi jīng bǐ shàng hǎi lěng duō le kě shì běi jīng yǒu nuǎn qì | Pekín es mucho más frío, pero en Pekín hay calefacción.
+马克: 上海没有暖气吗？ | shàng hǎi méi yǒu nuǎn qì ma | ¿En Shanghái no hay?
+李丽: 一般没有，所以冬天在家里比外面还冷！ | yì bān méi yǒu suǒ yǐ dōng tiān zài jiā lǐ bǐ wài miàn hái lěng | Normalmente no, ¡así que en invierno dentro de casa hace más frío que fuera!
+马克: 真的假的？ | zhēn de jiǎ de | ¿En serio?
+李丽: 真的！上海的冬天又湿又冷。 | zhēn de shàng hǎi de dōng tiān yòu shī yòu lěng | ¡En serio! El invierno de Shanghái es húmedo y frío.
+马克: 那我还是冬天去北京吧。 | nà wǒ hái shì dōng tiān qù běi jīng ba | Entonces mejor voy a Pekín en invierno.
+李丽: 记得多穿点儿衣服！ | jì de duō chuān diǎnr yī fu | ¡Acuérdate de abrigarte!
+> 2: «比…多了» = mucho más…: «冷多了».
+> 4: «比…还…» = todavía más… que.
+> 6: «又…又…» = …y… a la vez: «又湿又冷».
+! 冷多了 | lěng duō le | mucho más frío
+! 真的假的 | zhēn de jiǎ de | ¿en serio?
+! 又湿又冷 | yòu shī yòu lěng | húmedo y frío
+! 多穿点儿衣服 | duō chuān diǎnr yī fu | abrígate
+? 北京比上海冷。 | běi jīng bǐ shàng hǎi lěng | Pekín es más frío que Shanghái.
+? 家里比外面还冷。 | jiā lǐ bǐ wài miàn hái lěng | Dentro de casa hace aún más frío que fuera.
+? 上海的冬天又湿又冷。 | shàng hǎi de dōng tiān yòu shī yòu lěng | El invierno de Shanghái es húmedo y frío.
+
+## A2-6 · 去火车站怎么走？ · ciudad
+@ 安娜=f 路人=m
+安娜: 请问，去火车站怎么走？ | qǐng wèn qù huǒ chē zhàn zěn me zǒu | Perdone, ¿cómo se va a la estación de tren?
+路人: 火车站离这儿挺远的，你最好坐地铁。 | huǒ chē zhàn lí zhèr tǐng yuǎn de nǐ zuì hǎo zuò dì tiě | La estación está bastante lejos de aquí, mejor coge el metro.
+安娜: 地铁站在哪儿？ | dì tiě zhàn zài nǎr | ¿Dónde está la estación de metro?
+路人: 一直往前走，到红绿灯往右拐就是。 | yì zhí wǎng qián zǒu dào hóng lǜ dēng wǎng yòu guǎi jiù shì | Todo recto, y en el semáforo a la derecha.
+安娜: 从这儿到地铁站要走多久？ | cóng zhèr dào dì tiě zhàn yào zǒu duō jiǔ | ¿Cuánto se tarda andando de aquí a la estación de metro?
+路人: 五分钟左右。坐二号线，三站就到。 | wǔ fēn zhōng zuǒ yòu zuò èr hào xiàn sān zhàn jiù dào | Unos cinco minutos. Coge la línea 2, son tres paradas.
+安娜: 太感谢了！ | tài gǎn xiè le | ¡Muchísimas gracias!
+路人: 不客气，一路顺风！ | bú kè qi yí lù shùn fēng | De nada, ¡buen viaje!
+> 2: «A 离 B 远/近» expresa distancia: «火车站离这儿挺远的».
+> 5: «从…到…» = desde… hasta…
+> 8: «一路顺风» = buen viaje (literalmente «viento a favor todo el camino»).
+! 你最好坐地铁 | nǐ zuì hǎo zuò dì tiě | mejor coge el metro
+! 往右拐 | wǎng yòu guǎi | girar a la derecha
+! 五分钟左右 | wǔ fēn zhōng zuǒ yòu | unos cinco minutos
+! 一路顺风 | yí lù shùn fēng | ¡buen viaje!
+? 火车站离这儿很远。 | huǒ chē zhàn lí zhèr hěn yuǎn | La estación está lejos de aquí.
+? 一直往前走。 | yì zhí wǎng qián zǒu | Siga todo recto.
+? 从这儿到地铁站要五分钟。 | cóng zhèr dào dì tiě zhàn yào wǔ fēn zhōng | De aquí a la estación de metro son cinco minutos.
+
+## A2-6 · 你家离公司远吗？ · trabajo
+@ 张经理=f 大卫=m
+张经理: 大卫，你今天怎么又迟到了？ | dà wèi nǐ jīn tiān zěn me yòu chí dào le | David, ¿por qué has vuelto a llegar tarde hoy?
+大卫: 对不起，路上堵车堵得厉害。 | duì bu qǐ lù shàng dǔ chē dǔ de lì hai | Lo siento, había un atasco tremendo.
+张经理: 你家离公司远吗？ | nǐ jiā lí gōng sī yuǎn ma | ¿Vives lejos de la empresa?
+大卫: 挺远的，从我家到公司要一个小时。 | tǐng yuǎn de cóng wǒ jiā dào gōng sī yào yí gè xiǎo shí | Bastante, de mi casa a la empresa hay una hora.
+张经理: 你可以早点儿出门啊。 | nǐ kě yǐ zǎo diǎnr chū mén a | Podrías salir antes de casa.
+大卫: 我七点就出门了！ | wǒ qī diǎn jiù chū mén le | ¡Salgo a las siete!
+张经理: 那你考虑搬家吧，公司附近有不少房子。 | nà nǐ kǎo lǜ bān jiā ba gōng sī fù jìn yǒu bù shǎo fáng zi | Pues plantéate mudarte, cerca de la empresa hay bastantes pisos.
+大卫: 好主意，这个周末我就去看看。 | hǎo zhǔ yi zhè ge zhōu mò wǒ jiù qù kàn kan | Buena idea, este fin de semana voy a mirar.
+> 1: «怎么又…了？» = ¿cómo es que otra vez…? Expresa reproche.
+> 3,4: «离» para la distancia y «从…到…» para el trayecto.
+> 6: «就» destaca que algo ocurre pronto: «七点就出门了».
+! 怎么又迟到了 | zěn me yòu chí dào le | ¿otra vez llegas tarde?
+! 堵车 | dǔ chē | atasco
+! 早点儿出门 | zǎo diǎnr chū mén | salir antes de casa
+! 你考虑搬家吧 | nǐ kǎo lǜ bān jiā ba | plantéate mudarte
+? 我家离公司很远。 | wǒ jiā lí gōng sī hěn yuǎn | Mi casa está lejos de la empresa.
+? 从我家到公司要一个小时。 | cóng wǒ jiā dào gōng sī yào yí gè xiǎo shí | De mi casa a la empresa hay una hora.
+? 我七点就出门了。 | wǒ qī diǎn jiù chū mén le | Ya salgo a las siete.
 `;

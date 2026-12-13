@@ -15,6 +15,10 @@ Anna: I'm from Madrid. See you in class! | Soy de Madrid. ¡Nos vemos en clase!
 > 1,2: «I'm» es la contracción de «I am». En la conversación casi siempre se usa la forma corta: I'm, you're, she's.
 > 3,4: En las preguntas, el verbo «to be» va delante del sujeto: Are you a student? Se responde con «Yes, I am» (nunca «Yes, I'm»).
 > 6: «She» (ella) y «he» (él). «Her name is…» = su nombre (de ella) es…
+! Nice to meet you | Encantado de conocerte
+! Me too! | ¡Yo también!
+! And you? | ¿Y tú?
+! See you in class! | ¡Nos vemos en clase!
 ? I'm a student. | Soy estudiante.
 ? Are you from Spain? | ¿Eres de España?
 ? She's very nice. | Ella es muy simpática.
@@ -33,6 +37,10 @@ Receptionist: Good night, sir. Enjoy your stay! | Buenas noches, señor. ¡Disfr
 > 1,8: «Good evening» es un saludo; «good night» solo se usa para despedirse o al irse a dormir.
 > 4: Negación de «to be»: I'm not, you aren't, he isn't. «Not» va detrás del verbo.
 > 3,5: «To be» traduce a la vez «ser» y «estar»: I'm on holiday (estoy), it's on the second floor (está).
+! Good evening | Buenas tardes / noches
+! on business | por negocios
+! on holiday | de vacaciones
+! Enjoy your stay! | ¡Disfrute de su estancia!
 ? I'm not tired. | No estoy cansado.
 ? Is breakfast included? | ¿Está incluido el desayuno?
 ? We're on holiday. | Estamos de vacaciones.
@@ -50,6 +58,10 @@ Lucy: She's forty-five, and my dad is fifty. | Tiene cuarenta y cinco y mi padre
 > 2,4,6: Ojo: en inglés la edad va con «to be», no con «tener»: she's twelve (years old).
 > 5,7: Para preguntar la edad: How old are you? = ¿Cuántos años tienes?
 > 1,2,6: «This / these» (esto, estos) para lo cercano; «that / those» (eso, esos) para lo lejano.
+! Who's this | ¿Quién es…?
+! They look young! | ¡Parecen jóvenes!
+! your mum | tu madre (GB, fam.)
+! my dad | mi padre (fam.)
 ? I'm twenty-five years old. | Tengo veinticinco años.
 ? How old is your brother? | ¿Cuántos años tiene tu hermano?
 ? These are my parents. | Estos son mis padres.
@@ -67,6 +79,10 @@ Grandma: Here's some lemonade. Your cousins are in the garden. | Aquí tienes li
 > 6,7: Hambre, sed, frío o calor van también con «to be»: I'm hungry, I'm thirsty, I'm cold.
 > 3: «How old are you today?» Para los cumpleaños es la forma natural de preguntar cuántos se cumplen.
 > 6,8: «There's» = hay (singular). «Here's» = aquí tienes.
+! Come in, come in | Pasa, pasa
+! This is for you | Esto es para ti
+! You're very kind | Eres muy amable
+! Here's some lemonade | Aquí tienes limonada
 ? Are you hungry? | ¿Tienes hambre?
 ? I'm thirty today. | Hoy cumplo treinta.
 ? She's cold. | Tiene frío.
@@ -84,6 +100,10 @@ Kate: Yes! The umbrella is from my mum. It's an old family joke. | ¡Sí! El par
 > 2,4,7: «A» delante de consonante (a sofa, a desk); «an» delante de sonido vocálico (an oven, an umbrella).
 > 4,6,8: «The» = el, la, los, las. Se usa cuando ya sabemos de qué cosa hablamos: the kitchen, the umbrella.
 > 4: «On the left» = a la izquierda; «on the right» = a la derecha.
+! So this is | Así que esto es
+! on the left | a la izquierda
+! next to the bathroom | al lado del baño
+! an old family joke | una vieja broma familiar
 ? There's a table in the kitchen. | Hay una mesa en la cocina.
 ? It's an old house. | Es una casa vieja.
 ? The bathroom is on the right. | El baño está a la derecha.
@@ -102,6 +122,10 @@ Miss_Hill: Yes, it is. Exercise three, please. | Sí. El ejercicio tres, por fav
 > 3,4,8: Lo que cuenta es el sonido, no la letra: an eraser, an exercise; pero a university (suena «yu»).
 > 5: «Here you are» = aquí tienes, toma. Se dice al dar algo a alguien.
 > 7: «On» = sobre, en (una superficie); «next to» = al lado de.
+! Can I borrow | ¿Me prestas…?
+! Here you are | Aquí tienes
+! on page ten | en la página diez
+! for homework | de deberes
 ? I have a pencil. | Tengo un lápiz.
 ? Open the book, please. | Abre el libro, por favor.
 ? The map is on the wall. | El mapa está en la pared.
@@ -119,6 +143,10 @@ Sarah: I cook dinner and my husband washes the dishes. | Hago la cena y mi marid
 > 2,6,8: En presente simple, la tercera persona singular (he, she, it) añade -s: he starts, she works. Con -sh, -ch, -o se añade -es: washes, teaches.
 > 1,3,5: Las preguntas se hacen con «do» / «does»: Do you have…? Does he work…? Con «does», el verbo va sin -s.
 > 6: Negación: don't / doesn't + verbo: he doesn't work.
+! What time do you get up | ¿A qué hora te levantas?
+! That's early | Es temprano
+! take the bus | coger el autobús
+! washes the dishes | friega los platos
 ? She works in a hospital. | Ella trabaja en un hospital.
 ? Does he teach English? | ¿Él enseña inglés?
 ? I don't have breakfast. | No desayuno.
@@ -137,6 +165,10 @@ Josh: On Sundays, we always have lunch with my grandparents. | Los domingos siem
 > 2,4,5,7,9: Adverbios de frecuencia: always (siempre), usually (normalmente), often (a menudo), sometimes (a veces), never (nunca). Van delante del verbo.
 > 1,9: «On Saturdays» = los sábados (cada sábado). Los días de la semana se escriben con mayúscula.
 > 3,4: Respuesta corta: Yes, I do / No, I don't.
+! sleep late | dormir hasta tarde
+! go swimming | ir a nadar
+! all day | todo el día
+! have lunch | comer, almorzar
 ? I always get up early. | Siempre me levanto temprano.
 ? He never plays football. | Él nunca juega al fútbol.
 ? Do you swim on Sundays? | ¿Nadas los domingos?
@@ -155,6 +187,11 @@ Mum: Good luck with the exam, love! | ¡Suerte con el examen, cariño!
 > 1,2,4: Presente continuo = «to be» + verbo con -ing. Describe lo que pasa en este momento: I'm studying.
 > 4,6: Ortografía: dance → dancing (se pierde la e); shine → shining; run → running (se dobla la consonante).
 > 8: En negativo: I'm not having fun = no me estoy divirtiendo.
+! it's Mum | soy mamá (al teléfono)
+! my roommate | mi compañero de cuarto
+! Sounds nice | Suena bien
+! Good luck | Buena suerte
+! love | cariño (fam.)
 ? I'm reading a book. | Estoy leyendo un libro.
 ? Is it raining? | ¿Está lloviendo?
 ? They're not watching TV. | No están viendo la tele.
@@ -172,6 +209,10 @@ Paul: Because I'm sitting in the sun with you! | ¡Porque estoy sentado al sol c
 > 2,3,4: Presente continuo en plural: they are (they're) flying, the ducks are swimming.
 > 5,7: Preguntas con partícula interrogativa: What is she doing? Why are you smiling?
 > 8: «Sitting» dobla la t: sit → sitting. «Sentado» en inglés es una acción en curso: I'm sitting.
+! Everybody is outside | Todo el mundo está fuera
+! a beautiful day | un día precioso
+! flying a kite | volando una cometa
+! I think | creo
 ? The children are playing. | Los niños están jugando.
 ? What are you doing? | ¿Qué estás haciendo?
 ? She's painting a picture. | Está pintando un cuadro.
@@ -189,6 +230,10 @@ Local: There are two buses every hour. The stop is over there. | Hay dos autobus
 > 1,2,6: «There is» (there's) = hay, con singular; «there are» = hay, con plural.
 > 3,4: «Some» en frases afirmativas; «any» en preguntas y negaciones: are there any…? / there aren't any…
 > 6: «Opposite» = enfrente de; «next to» = al lado de; «over there» = allí.
+! Excuse me | Perdone
+! near here | cerca de aquí
+! over there | allí
+! every hour | cada hora
 ? There's a park near my house. | Hay un parque cerca de mi casa.
 ? Are there any shops? | ¿Hay alguna tienda?
 ? There aren't any buses today. | Hoy no hay autobuses.
@@ -206,6 +251,10 @@ Mark: Right. Milk, eggs, bananas, bread and cheese. That's it! | Vale. Leche, hu
 > 1,2,5: Con sustantivos incontables (milk, bread, cheese) se usa «is»: is there any milk?
 > 4,6,7: «Some» = algo de, algunos; «a little» = un poco (incontables).
 > 1,6: «Let's» + verbo = hagamos, vamos a: let's make, let's buy.
+! Let's make a shopping list | Hagamos una lista de la compra
+! a little bread | un poco de pan
+! Let's buy some more | Compremos más
+! That's it! | ¡Ya está!
 ? Is there any milk? | ¿Hay leche?
 ? There are some eggs. | Hay algunos huevos.
 ? We need some bread. | Necesitamos pan.
@@ -225,6 +274,10 @@ Chris: Not really. I didn't finish the cleaning! | No mucho. ¡No terminé la li
 > 2,4,7: Pasado simple de los verbos regulares: + -ed: visited, walked, stayed, cleaned.
 > 3,4: Irregulares frecuentes: go → went, eat → ate, have → had. Hay que aprenderlos de memoria.
 > 1,3,9: Preguntas y negaciones con «did» / «didn't» + verbo en infinitivo: Did you go? / I didn't finish.
+! Did you have a good weekend? | ¿Pasaste un buen fin de semana?
+! What about you? | ¿Y tú?
+! Sounds relaxing | Suena relajante
+! Not really | No mucho
 ? I visited my grandmother. | Visité a mi abuela.
 ? Did you watch the film? | ¿Viste la película?
 ? We didn't go to the beach. | No fuimos a la playa.
@@ -243,6 +296,11 @@ Peter: Poor you! Let me make you a cup of tea. | ¡Pobrecita! Déjame prepararte
 > 2,4: Más irregulares: leave → left, take → took, get → got, know → knew.
 > 2,5: «To be» en pasado: I/he/she/it was; you/we/they were.
 > 4: Conectores para contar: first (primero), then (luego), so (así que), after that (después).
+! You look tired | Pareces cansado
+! What happened? | ¿Qué pasó?
+! got lost | nos perdimos
+! went straight to bed | me fui directo a la cama
+! Poor you! | ¡Pobrecito!
 ? The train left at eight. | El tren salió a las ocho.
 ? I took a taxi. | Cogí un taxi.
 ? Was it expensive? | ¿Fue caro?
@@ -261,6 +319,11 @@ Customer: Then I'll take the cheaper one! | ¡Entonces me llevo el más barato!
 > 2,6: Comparativo de adjetivos cortos: + -er: cheaper, faster, bigger (se dobla la g). Seguido de «than»: cheaper than.
 > 7: Adjetivos largos: more / the most: more popular, the most popular.
 > 3,4: Irregulares: good → better → the best; bad → worse → the worst. «As… as» = tan… como.
+! Which one is better | ¿Cuál es mejor?
+! much better | mucho mejor
+! It lasts longer | Dura más
+! for everyday use | para el día a día
+! I'll take | Me llevo
 ? This phone is cheaper than that one. | Este móvil es más barato que ese.
 ? It's the best camera. | Es la mejor cámara.
 ? She's as tall as her brother. | Es tan alta como su hermano.
@@ -278,6 +341,10 @@ Ryan: Quieter than my street, that's for sure! | Más tranquilo que mi calle, ¡
 > 3,5: Adjetivos acabados en -y: la y pasa a i: noisy → noisier, healthy → healthier.
 > 6,7: Superlativo: the + -est / the most: the quietest, the most boring. Detrás: «in the world», «I know».
 > 4: «More» también acompaña a sustantivos: more jobs = más trabajo.
+! Would you prefer | ¿Preferirías…?
+! True | Cierto
+! the most boring place in the world | el sitio más aburrido del mundo
+! that's for sure | eso seguro
 ? The city is noisier than the village. | La ciudad es más ruidosa que el pueblo.
 ? It's the most boring film. | Es la película más aburrida.
 ? The air is cleaner here. | Aquí el aire es más limpio.
@@ -295,6 +362,11 @@ Sophie: Thanks! I'll bring you a souvenir. | ¡Gracias! Te traeré un recuerdo.
 > 1,2,4: «Going to» + verbo: planes ya decididos. I'm going to visit Scotland.
 > 5: También predicciones con pruebas: it's going to be cold (miramos el pronóstico, el cielo…).
 > 6,7,8: «Will» ('ll): decisiones tomadas en el momento, ofrecimientos y promesas: I'll take a jacket, I'll lend you…
+! my best friend | mi mejor amigo
+! Fantastic | Fantástico
+! Good idea | Buena idea
+! you know | ¿sabes?
+! if you want | si quieres
 ? I'm going to study tonight. | Voy a estudiar esta noche.
 ? It's going to rain. | Va a llover.
 ? I'll help you. | Te ayudaré.
@@ -312,6 +384,10 @@ Tim: OK, I'll do it. But I won't sing! | Vale, lo haré. ¡Pero no voy a cantar!
 > 4,8: «I'll do it» = lo haré. «Will» para aceptar o decidir en el momento de hablar.
 > 7: «Will» para predicciones basadas en la opinión: it'll be short, everyone will love it.
 > 8: Negación de «will»: won't (= will not). I won't sing = no cantaré.
+! She's retiring | Se jubila
+! if you like | si te parece
+! make a speech | dar un discurso
+! I'll do it | Lo haré
 ? I'll organise the music. | Me encargo de la música.
 ? It won't be difficult. | No será difícil.
 ? We're going to buy a cake. | Vamos a comprar una tarta.
@@ -330,6 +406,10 @@ Coach: Of course. But you mustn't use it without a trainer the first time. | Cla
 > 1,2,8: «Can» = poder / saber hacer algo. «Could» es su pasado: I couldn't swim = no sabía nadar.
 > 5,9: «Must» expresa una obligación o norma; «mustn't» una prohibición (no debes).
 > 6,7: «Have to» = tener que; «don't have to» = no hace falta (no es obligatorio). ¡No confundir con «mustn't»!
+! not very well | no muy bien
+! No problem | No hay problema
+! It's the rule | Es la norma
+! Of course | Por supuesto
 ? Can you drive? | ¿Sabes conducir?
 ? You mustn't smoke here. | Aquí no se puede fumar.
 ? You don't have to come. | No hace falta que vengas.
@@ -347,6 +427,10 @@ Mother: All right, one o'clock. But you mustn't be late! | Está bien, a la una.
 > 1,5: Para pedir permiso: Can I…? (informal), Could I…? (más cortés).
 > 4: «Can't» también expresa prohibición: you can't drive fast = no puedes ir rápido.
 > 3,6: «Have to» es una obligación externa (las circunstancias); «must», a menudo, la de quien habla.
+! pick up | recoger
+! you must be careful | tienes que tener cuidado
+! phone charger | cargador del móvil
+! All right | Vale, de acuerdo
 ? Can I use your phone? | ¿Puedo usar tu teléfono?
 ? I have to go to the airport. | Tengo que ir al aeropuerto.
 ? Could I sit here? | ¿Podría sentarme aquí?
@@ -364,6 +448,10 @@ Marco: You can take the train! It's very easy. | ¡Puedes coger el tren! Es muy 
 > 1,2,3: Present perfect = have / has + participio. Con «ever» (alguna vez) y «never» (nunca) habla de experiencias sin decir cuándo.
 > 1,2: «Been» es el participio de «be»: have you been to London? = ¿has estado en Londres?
 > 5: Participios irregulares: fly → flown, leave → left, see → seen.
+! Lucky you! | ¡Qué suerte!
+! travelled abroad | viajado al extranjero
+! Why not? | ¿Por qué no?
+! I'm afraid of | Me dan miedo
 ? Have you ever eaten sushi? | ¿Has comido sushi alguna vez?
 ? I've never been to Paris. | Nunca he estado en París.
 ? She's visited London twice. | Ha visitado Londres dos veces.
@@ -381,6 +469,11 @@ Harry: Me neither. Maybe this is the year! | Yo tampoco. ¡A lo mejor este es el
 > 2,5: Para contar una experiencia: present perfect (I've met). Para dar detalles de cuándo o cómo: pasado simple (he was really friendly).
 > 6,7: Participios: win → won, do → done, meet → met.
 > 8: «Me neither» = yo tampoco (tras una frase negativa); «me too» = yo también.
+! Let's play a game | Juguemos a un juego
+! No way! | ¡No me digas!
+! Cool! | ¡Guay!
+! Me neither | Yo tampoco
+! Maybe this is the year | Quizá este sea el año
 ? I've met a famous singer. | He conocido a un cantante famoso.
 ? Have you ever won a prize? | ¿Has ganado alguna vez un premio?
 ? I've never done that. | Nunca he hecho eso.
@@ -399,6 +492,10 @@ Detective: Thank you, Mr Green. That's very useful. | Gracias, señor Green. Es 
 > 1,2,4: Pasado continuo = was / were + -ing. Describe una acción en curso en un momento del pasado.
 > 6: «While» + pasado continuo; la acción breve que interrumpe va en pasado simple: someone knocked.
 > 8: El pasado continuo describe el escenario: it was raining hard.
+! last night | anoche
+! anything strange | algo raro
+! raining hard | lloviendo fuerte
+! That's very useful | Eso es muy útil
 ? I was watching TV. | Estaba viendo la tele.
 ? What were you doing? | ¿Qué estabas haciendo?
 ? While I was cooking, the phone rang. | Mientras cocinaba, sonó el teléfono.
@@ -417,6 +514,11 @@ Amy: Not with my little brothers fighting! | ¡No con mis hermanos pequeños pel
 > 2: «When» + pasado simple para la acción breve que interrumpe: when the lights went out.
 > 4,5,6: Pasado continuo en preguntas: Why was she screaming?
 > 7: «Light» tiene un pasado irregular: lit. We lit some candles = encendimos unas velas.
+! the lights went out | se fue la luz
+! Oh no! | ¡Oh, no!
+! in the dark | a oscuras
+! a horror film | una película de terror
+! That sounds romantic | Suena romántico
 ? I was having a shower when the phone rang. | Me estaba duchando cuando sonó el teléfono.
 ? Why were you laughing? | ¿Por qué te reías?
 ? We were having dinner. | Estábamos cenando.
@@ -436,6 +538,11 @@ Boss: No, have lunch first! The clients have waited all week; they can wait an h
 > 1,2,7,8: Present perfect con «just» (acabar de), «already» (ya) y «yet» (ya / todavía, en preguntas y negaciones). El resultado importa ahora.
 > 3,4,6: Con un momento terminado (yesterday, on Monday, last month) se usa el pasado simple, nunca el present perfect.
 > 9: «All week» con present perfect: un periodo que llega hasta ahora.
+! sales report | informe de ventas
+! checked them twice | los he revisado dos veces
+! Not yet | Todavía no
+! right now | ahora mismo
+! it can wait | puede esperar
 ? I've just arrived. | Acabo de llegar.
 ? Have you finished yet? | ¿Has terminado ya?
 ? I called her yesterday. | La llamé ayer.
@@ -453,6 +560,10 @@ Zoe: Completely. I've even started to speak like a local! | Totalmente. ¡Inclus
 > 1,2: «How long have you…?» + «since» (desde un momento) o «for» (durante un periodo): since 2019, for five years. El español usa presente: vivo aquí desde…
 > 2,4,6: Los hechos terminados del pasado van en pasado simple: I moved, I met, it rained.
 > 7: «Get used to» = acostumbrarse a.
+! quite a few | bastantes
+! at the beginning | al principio
+! got used to it | te has acostumbrado
+! like a local | como uno de aquí
 ? I've worked here for three years. | Trabajo aquí desde hace tres años.
 ? She moved to London in 2020. | Se mudó a Londres en 2020.
 ? Have you got used to the weather? | ¿Te has acostumbrado al tiempo?
@@ -470,6 +581,11 @@ Ellie: Very funny. If I'm late, you can have my sandwich! | Muy gracioso. ¡Si l
 > 2,3,4: Primer condicional: if + presente, will + verbo. Situaciones reales o probables en el futuro.
 > 3,4: Nunca «will» detrás de «if»: if it rains (no «if it will rain»), igual que en español: si llueve.
 > 7: «Unless» = a menos que, si no: unless you set an alarm = si no pones una alarma.
+! The forecast says | El pronóstico dice
+! instead | en su lugar
+! Good plan | Buen plan
+! Deal | Trato hecho
+! Very funny | Muy gracioso
 ? If it rains, we'll stay at home. | Si llueve, nos quedaremos en casa.
 ? I'll call you if I'm late. | Te llamaré si llego tarde.
 ? Unless you hurry, you'll miss the bus. | Si no te das prisa, perderás el autobús.
@@ -488,6 +604,10 @@ Patient: I'll try. If it doesn't work, I'll come back. | Lo intentaré. Si no fu
 > 4,6,8: Primer condicional para consejos y consecuencias: if you sleep more, you'll have more energy.
 > 1: «Should» = debería. Sirve para pedir y dar consejos.
 > 9: Negación en la parte con «if»: if it doesn't work.
+! What should I do? | ¿Qué debería hacer?
+! until late | hasta tarde
+! It's that simple | Así de sencillo
+! I'll try | Lo intentaré
 ? If you walk every day, you'll feel better. | Si caminas todos los días, te sentirás mejor.
 ? What should I do? | ¿Qué debería hacer?
 ? If it doesn't work, call me. | Si no funciona, llámame.
@@ -505,6 +625,10 @@ Steve: Ah, that explains everything! | ¡Ah, eso lo explica todo!
 > 1,2,3: «Who» para personas, «which» para cosas, «that» para ambas: the man who lives…, the dog that barks…
 > 5: «Where» para lugares: the school where my mother studied.
 > 7: «Whose» = cuyo: the dog whose owner works at night.
+! next door | de al lado
+! The one who | El que
+! a retired teacher | un profesor jubilado
+! that explains everything | eso lo explica todo
 ? She's the woman who helped me. | Es la mujer que me ayudó.
 ? This is the book that I bought. | Este es el libro que compré.
 ? That's the house where I grew up. | Esa es la casa donde crecí.
@@ -523,6 +647,10 @@ Traveller: I must thank her. She's the person who saved my day! | Tengo que darl
 > 3: «Which» = que, para cosas: a backpack which has a red logo.
 > 5,6: Si el relativo es complemento, se puede omitir: a book (that) I was reading, the backpack (that) you're looking for.
 > 8,9: Como sujeto, el relativo no se omite: a woman who works…
+! Can you describe it? | ¿Puede describirla?
+! brought it in | la trajo
+! you're looking for | que está buscando
+! saved my day | me ha salvado el día
 ? The bag that I lost is black. | La bolsa que perdí es negra.
 ? Is this the book you wanted? | ¿Es este el libro que querías?
 ? The man who called is my uncle. | El hombre que llamó es mi tío.
@@ -540,6 +668,11 @@ Carlos: Not at all. I'll stop to get you at seven. | En absoluto. Pararé a reco
 > 1,2,6,7: Tras enjoy, avoid, mind, y tras preposiciones (good at), el verbo va en -ing: I enjoy cooking.
 > 2,3,7: Tras decide, want, promise, learn, would love: to + infinitivo: I've decided to take…
 > 8: «Stop to do» = parar para hacer algo; «stop doing» = dejar de hacer algo.
+! free time | tiempo libre
+! That sounds fun! | ¡Suena divertido!
+! I'd love to | Me encantaría
+! Do you mind | ¿Te importa…?
+! Not at all | En absoluto
 ? I enjoy reading. | Me gusta leer.
 ? She decided to leave. | Decidió irse.
 ? Do you mind waiting? | ¿Te importa esperar?
@@ -557,6 +690,11 @@ Ruth: Exactly. And remember to drink lots of water. | Exacto. Y acuérdate de be
 > 2,3: «Stop doing» y «give up doing» = dejar de hacer algo.
 > 4,5: Can't stand, keep, end up + -ing: I keep trying = lo intento una y otra vez.
 > 7,8: «Remember doing» = recordar algo que pasó; «remember to do» = acordarse de hacer algo.
+! What's your secret? | ¿Cuál es tu secreto?
+! give up | dejar (un hábito)
+! I couldn't stand | No soportaba
+! end up | acabar (haciendo)
+! It helps | Ayuda
 ? I stopped smoking last year. | Dejé de fumar el año pasado.
 ? Remember to call your mum. | Acuérdate de llamar a tu madre.
 ? I keep forgetting his name. | Siempre se me olvida su nombre.
@@ -574,6 +712,11 @@ Woman: And there's another one right behind it. Typical! | Y hay otro justo detr
 > 1,2,4: Present perfect continuous = have been + -ing: una actividad que empezó en el pasado y continúa ahora. Equivale a «llevar + gerundio».
 > 3: «It's been raining all morning» = lleva lloviendo toda la mañana.
 > 6: «Since then» = desde entonces.
+! Oh dear | Vaya
+! my feet hurt | me duelen los pies
+! here it comes | aquí viene
+! Finally! | ¡Por fin!
+! Typical! | ¡Típico!
 ? I've been waiting for an hour. | Llevo una hora esperando.
 ? It's been raining since yesterday. | Lleva lloviendo desde ayer.
 ? How long have you been studying English? | ¿Cuánto tiempo llevas estudiando inglés?
@@ -591,6 +734,11 @@ Husband: Perfect. I've been dreaming about dinner for hours! | ¡Perfecto! ¡Lle
 > 1,2: El present perfect continuous explica el resultado visible de una actividad reciente: you look exhausted → I've been painting.
 > 6: Si contamos cuánto se ha hecho, usamos el present perfect simple: I've painted two walls.
 > 8: Algunos verbos de estado (know, like, want) no suelen ir en continuo.
+! You look exhausted | Pareces agotado
+! That's why | Por eso
+! A bit of both | Un poco de las dos cosas
+! Leave it for tomorrow | Déjalo para mañana
+! dinner's ready | la cena está lista
 ? I've been working all day. | He estado trabajando todo el día.
 ? She's written three emails. | Ha escrito tres correos.
 ? What have you been doing? | ¿Qué has estado haciendo?
@@ -608,6 +756,11 @@ Aunt_Mary: We waited! We didn't use to get so stressed about it. | ¡Esperábamo
 > 2,6: «Used to» + verbo: costumbres o estados del pasado que ya no existen. Equivale al pretérito imperfecto.
 > 4,6: «Would» + verbo: acciones repetidas en el pasado (no estados): I would wait for the postman.
 > 8: Negación: didn't use to (sin -d).
+! what was life like | cómo era la vida
+! Very different! | ¡Muy diferente!
+! turn up | aparecer
+! What if | ¿Y si…?
+! get so stressed | estresarse tanto
 ? I used to live in Paris. | Antes vivía en París.
 ? We would play in the street. | Jugábamos en la calle.
 ? He didn't use to like coffee. | Antes no le gustaba el café.
@@ -625,6 +778,11 @@ Rob: Exactly. I still draw all the time, but I don't hide it anymore. | Exacto. 
 > 2: «Used to have» describe un estado pasado (aquí no se puede usar «would»).
 > 5: Pregunta: Did you use to…? (sin -d).
 > 8: «Not… anymore» = ya no.
+! Which one is you? | ¿Cuál eres tú?
+! get into trouble | meterte en líos
+! at least once a month | al menos una vez al mes
+! paid off | han dado fruto
+! all the time | todo el tiempo
 ? I used to have long hair. | Antes tenía el pelo largo.
 ? Did you use to play football? | ¿Jugabas al fútbol antes?
 ? She doesn't live here anymore. | Ella ya no vive aquí.
@@ -644,6 +802,10 @@ Guide: It's expected to be finished next spring. | Se espera que esté terminada
 > 1,3: Voz pasiva = be + participio: was built, was destroyed. Se usa cuando importa la acción más que quien la hace.
 > 1,4: «By» introduce al agente: designed by a young engineer.
 > 7,8,9: Pasiva en otros tiempos: is being turned (continuo), will be opened (futuro), is expected to be (se espera que).
+! during the war | durante la guerra
+! It's being turned into | Se está convirtiendo en
+! It's expected to be finished | Se espera que esté terminado
+! next spring | la próxima primavera
 ? The castle was built in 1200. | El castillo se construyó en 1200.
 ? English is spoken all over the world. | El inglés se habla en todo el mundo.
 ? The road is being repaired. | Están reparando la carretera.
@@ -661,6 +823,9 @@ Reporter: Airport staff have been told that flights may be resumed tomorrow morn
 > 2,3: Present perfect pasivo: have been cancelled, have been affected.
 > 4: «It's estimated / it's said / it's believed that…» = se calcula / se dice / se cree que… Típico del lenguaje periodístico.
 > 8: Con verbos de dos objetos, la persona puede ser sujeto de la pasiva: staff have been told = al personal se le ha dicho.
+! We're going live | Conectamos en directo
+! stuck here | atrapados aquí
+! looked after | atendidos
 ? The flight has been cancelled. | Se ha cancelado el vuelo.
 ? It's believed that he left the country. | Se cree que salió del país.
 ? Food is being distributed. | Se está repartiendo comida.
@@ -678,6 +843,10 @@ Fiona: That would be harder… but I'd still talk about it seriously. | Eso ser�
 > 2,3,4: Segundo condicional: if + pasado simple, would + verbo. Situaciones imaginarias o poco probables. Equivale a «si + imperfecto de subjuntivo».
 > 2: «If I were you» = yo en tu lugar. Con «be» se prefiere «were» para todas las personas.
 > 4,6: «Could» como condicional de «can»: you could visit them = podrías visitarlos.
+! If I were you | Yo que tú
+! It's not that easy | No es tan fácil
+! work out | salir bien
+! think less of you | pensaría peor de ti
 ? If I had more money, I'd travel. | Si tuviera más dinero, viajaría.
 ? If I were you, I'd say yes. | Yo en tu lugar diría que sí.
 ? What would you do? | ¿Qué harías?
@@ -695,6 +864,10 @@ Student: Honestly? If I lived in the countryside, I'd find it very difficult. | 
 > 1,3: «Imagine / suppose» + pasado para situaciones hipotéticas: imagine there were no cars.
 > 4,6: Could y might también aparecen en la oración principal: we could turn them into parks.
 > 6,8: El orden se puede invertir: it wouldn't be a problem if governments invested more.
+! Imagine there were | Imagina que no hubiera
+! bike lanes | carriles bici
+! long distances | largas distancias
+! Honestly? | ¿Sinceramente?
 ? If there were no cars, the air would be cleaner. | Si no hubiera coches, el aire sería más limpio.
 ? I'd find it difficult. | Me resultaría difícil.
 ? We could build more parks. | Podríamos construir más parques.
@@ -712,6 +885,11 @@ Mia: I know. I wish I'd asked you. Next time, I will. | Lo sé. Ojalá te lo hub
 > 4,6,7: Tercer condicional: if + past perfect, would have + participio. Habla de un pasado que ya no se puede cambiar.
 > 2,8: «I wish» + past perfect = ojalá hubiera… (lamento sobre el pasado).
 > 7: «Could have» + participio = podría haber…
+! How did the exam go? | ¿Qué tal el examen?
+! Badly | Mal
+! fallen asleep | quedado dormido
+! run out of time | quedado sin tiempo
+! Next time, I will | La próxima vez, lo haré
 ? If I had known, I would have come. | Si lo hubiera sabido, habría venido.
 ? I wish I had listened. | Ojalá hubiera escuchado.
 ? You could have told me. | Podrías habérmelo dicho.
@@ -729,6 +907,10 @@ Partner: So maybe it wasn't such a bad thing after all. | Así que quizá no fue
 > 2,3,6: Tercer condicional en negativo: if you hadn't stopped…
 > 4: «I wish we hadn't…» = ojalá no hubiéramos…
 > 5: «I wish I could» + verbo = ojalá pudiera (presente imaginario).
+! I can't believe | No me puedo creer
+! OK, OK | Vale, vale
+! that lovely couple | esa pareja tan maja
+! after all | al fin y al cabo
 ? If we hadn't stopped, we would have arrived on time. | Si no hubiéramos parado, habríamos llegado a tiempo.
 ? I wish I hadn't said that. | Ojalá no hubiera dicho eso.
 ? I wish I could fly. | Ojalá pudiera volar.
@@ -746,6 +928,9 @@ Kelly: She said she would be here by eleven. She asked if you could save her a s
 > 2,4: En estilo indirecto, los tiempos retroceden: «I'm going to be late» → she said she was going to be late; «my car has broken down» → her car had broken down.
 > 4,6: «Say» sin persona (she said that…); «tell» con persona (she told me that…).
 > 6,8: Órdenes y peticiones: ask / tell + persona + to + verbo. Preguntas sí/no: asked if…
+! broken down | averiado
+! on the motorway | en la autopista
+! save her a seat | guardarle un sitio
 ? She said she was tired. | Dijo que estaba cansada.
 ? He told me he had finished. | Me dijo que había terminado.
 ? She asked me to wait. | Me pidió que esperara.
@@ -763,6 +948,10 @@ Lisa: Well, the manager told me not to believe everything Tom says! | Bueno, ¡e
 > 3,4: will → would; am going to → was going to.
 > 5: Preguntas indirectas con «whether» o «if», y orden normal de la frase: he asked me whether I spoke German.
 > 8: Orden negativa: told me not to + verbo.
+! Guess what | ¿A que no sabes…?
+! looking for volunteers | buscando voluntarios
+! A little | Un poco
+! not to believe everything | no creerme todo
 ? He asked me whether I was free. | Me preguntó si estaba libre.
 ? She told me not to worry. | Me dijo que no me preocupara.
 ? He said he would help. | Dijo que ayudaría.
@@ -780,6 +969,10 @@ Frank: It must be. Her grandson must have taken it for a ride! | Debe de serlo. 
 > 1,5,8: «Must» = deducción casi segura: must be (presente), must have + participio (pasado).
 > 2,6: «Might / may / could have» + participio = puede que haya…, quizá…
 > 3: «Can't have» + participio = no puede haber… (casi seguro que no).
+! Calm down | Tranquilízate
+! I'm sure | Estoy seguro
+! Let's ask them | Preguntémosles
+! for a ride | a dar una vuelta
 ? She must be tired. | Debe de estar cansada.
 ? He might have forgotten. | Puede que se le haya olvidado.
 ? They can't have left yet. | No pueden haberse ido todavía.
@@ -797,6 +990,10 @@ Scientist: Yes. It might have been me, actually… | Sí. A lo mejor fui yo, la 
 > 2,3,4: Deducción en presente: could be, might be (posibilidad); can't be (imposibilidad); must be (certeza).
 > 6: Deducción pasiva: must have been left open.
 > 7: «Should have» + participio = debería haber… (crítica sobre el pasado).
+! a loud bang | un golpe fuerte
+! fallen off a shelf | caído de una estantería
+! knocked over | tiró
+! actually | en realidad
 ? It could be the wind. | Podría ser el viento.
 ? Something must have fallen. | Algo ha debido de caerse.
 ? You should have told me. | Deberías habérmelo dicho.
@@ -814,6 +1011,11 @@ Client: Yes, please. And can I get a coffee while I wait? | Sí, por favor. ¿Y 
 > 2,3,4: Causativo: have / get + objeto + participio: algo que otra persona hace por nosotros. I had my hair cut = me corté el pelo (en la peluquería).
 > 4,6: «Get something done» es más informal que «have something done».
 > 2: Ojo: «I cut my hair» significa que me lo corté yo mismo.
+! What would you like today? | ¿Qué desea hoy?
+! Not too short | No muy corto
+! it's been months | hace meses
+! It still fits! | ¡Todavía me queda bien!
+! as well | también
 ? I had my car repaired. | Me arreglaron el coche.
 ? She's getting her nails done. | Se está haciendo las uñas.
 ? We need to have the roof fixed. | Tenemos que arreglar el tejado.
@@ -831,6 +1033,10 @@ Builder: Sensible. I'll have my assistant send you our price list today. | Sensa
 > 1,3,5: Causativo en distintos tiempos: we're having… renovated, we had them inspected, we'll get… repaired.
 > 8: «Have someone do something» = hacer que alguien haga algo: I'll have my assistant send you…
 > 6: «Get something sorted (out)» = solucionar algo (informal).
+! the whole house | toda la casa
+! sorted out | solucionado
+! Eventually | Con el tiempo
+! Sensible | Sensato
 ? We had the walls painted. | Nos pintaron las paredes.
 ? I'll have him call you. | Haré que te llame.
 ? They're getting the kitchen replaced. | Les están cambiando la cocina.
@@ -850,6 +1056,11 @@ Edward: Under no circumstances would I sleep in a tent in that wind! | ¡Yo no d
 > 2,4: Tras adverbios negativos al principio (never, hardly, rarely, seldom), se invierte sujeto y auxiliar: never have I seen. Es un recurso enfático y formal.
 > 6: «Only when / only after…» + inversión en la oración principal: only when we reached the refuge did I realise.
 > 8,9: Not only… but also; under no circumstances + inversión.
+! Breathtaking | Impresionante
+! I'm jealous | Qué envidia
+! a storm hit us | nos pilló una tormenta
+! Without a doubt | Sin duda
+! Under no circumstances | Bajo ningún concepto
 ? Never have I felt so tired. | Nunca me había sentido tan cansado.
 ? Hardly had I arrived when it started raining. | Apenas había llegado cuando empezó a llover.
 ? Not only is it cheap, but it's also fast. | No solo es barato, sino también rápido.
@@ -867,6 +1078,11 @@ Manager: I understand. Were you to stay with us again, the next night would be o
 > 3,4,5: At no point, rarely, little + inversión: little did I know = no tenía ni idea.
 > 7: «Should + sujeto + verbo» sustituye a «if» en registro formal: should this happen again = si esto volviera a ocurrir.
 > 8: «Were + sujeto + to» = si… (condicional formal): were you to stay with us again.
+! make a formal complaint | presentar una queja formal
+! I'm sorry to hear that | Lamento oír eso
+! What seems to be the problem? | ¿Cuál parece ser el problema?
+! take my business elsewhere | me iré a la competencia
+! on us | invita la casa
 ? At no point did he apologise. | En ningún momento se disculpó.
 ? Should you need help, call me. | Si necesita ayuda, llámeme.
 ? Little did they know the truth. | Poco sabían ellos la verdad.
@@ -884,6 +1100,11 @@ Rebecca: You're right. What I'll do is speak to her tomorrow. | Tienes razón. L
 > 2,5,8: Oración escindida con «what»: What I need is… = lo que necesito es… Destaca la información nueva.
 > 4,6: «It is / was… who / that…» destaca un elemento: it's my manager who decides.
 > 7: «The thing is (that)…» = la cosa es que…, introduce el punto clave en la conversación.
+! working late | trabajando hasta tarde
+! a few days off | unos días libres
+! very strict | muy estricta
+! The thing is | La cosa es que
+! You're right | Tienes razón
 ? What I want is a coffee. | Lo que quiero es un café.
 ? It was John who called. | Fue John quien llamó.
 ? What worries me is the cost. | Lo que me preocupa es el coste.
@@ -901,6 +1122,10 @@ Sophia: The reason I said yes was the coffee you owed me! | ¡La razón por la q
 > 2,7: It was… that…: it was at Mark's party that we first spoke.
 > 4: «All I remember is…» = lo único que recuerdo es…
 > 5,8: «That's when / that's why / the reason (why)… is…» son otras formas de destacar.
+! Do you remember | ¿Te acuerdas de…?
+! spilling coffee | derramando café
+! asked for your number | te pedí el número
+! you owed me | me debías
 ? All I need is time. | Lo único que necesito es tiempo.
 ? That's when I knew. | Ahí fue cuando lo supe.
 ? It was her smile that I noticed. | Fue su sonrisa lo que me llamó la atención.
@@ -918,6 +1143,10 @@ Diana: So am I. If I lived in New York, I wouldn't have this garden! | Y yo. ¡S
 > 2: Condicional mixto: pasado irreal → consecuencia presente: if I had accepted it, I would be living…
 > 6: Al revés: rasgo presente → consecuencia pasada: if I were more ambitious, I would have taken it.
 > 4,8: Compara con el tercer y el segundo condicional puros.
+! that offer | esa oferta
+! without thinking | sin pensarlo
+! I'm glad | Me alegro
+! So am I | Yo también
 ? If I had studied medicine, I would be a doctor now. | Si hubiera estudiado medicina, ahora sería médico.
 ? If she were braver, she would have spoken. | Si fuera más valiente, habría hablado.
 ? If we hadn't moved, we wouldn't know each other. | Si no nos hubiéramos mudado, no nos conoceríamos.
@@ -935,6 +1164,11 @@ Founder: Failure is expensive, but it's the best teacher I've had. | El fracaso 
 > 2,6: Condicionales mixtos: if we had raised more funds, we would still be… / if I hadn't failed, I wouldn't know…
 > 4: «If I were less stubborn» describe un rasgo permanente del presente.
 > 2: «Run out of» = quedarse sin.
+! What went wrong? | ¿Qué salió mal?
+! still be in business | seguiríamos en el negocio
+! less stubborn | menos testarudo
+! That's a mature way of looking at it | Es una forma madura de verlo
+! the best teacher | el mejor maestro
 ? If I had saved money, I would be rich now. | Si hubiera ahorrado, ahora sería rico.
 ? If I hadn't failed, I wouldn't know this. | Si no hubiera fracasado, no sabría esto.
 ? We ran out of time. | Nos quedamos sin tiempo.
@@ -952,6 +1186,10 @@ Engineer: Thank you. Written by our new intern, actually. | Gracias. Los redact�
 > 2: «Having + participio» marca una acción anterior: having tested it = tras haberlo probado.
 > 4,8: El participio pasado sustituye a una oración pasiva: impressed by the design = como estaban impresionados por el diseño.
 > 5,6,7: El participio en -ing expresa causa o circunstancia; también abrevia relativas: the documents (that were) sent…
+! Knowing them | Conociéndolos
+! Not wanting to rush | Sin querer precipitarme
+! Wise | Sensato
+! by the way | por cierto
 ? Having finished, she left. | Tras terminar, se fue.
 ? Built in 1900, the house is very old. | Construida en 1900, la casa es muy antigua.
 ? Not knowing the way, we got lost. | Como no sabíamos el camino, nos perdimos.
@@ -970,6 +1208,11 @@ Editor: Exactly. The subject must be the same in both parts. | Exacto. El sujeto
 > 2,4: Las oraciones de participio son típicas de la narrativa escrita: walking home…, abandoned for years…
 > 7,8,9: El sujeto implícito del participio debe coincidir con el de la oración principal; si no, el resultado es ambiguo o absurdo («dangling participle»).
 > 6: «Keep something moving» = mantener algo en movimiento.
+! The opening is striking | El comienzo es impactante
+! It sets the scene | Sitúa la escena
+! a local legend | una leyenda local
+! That's the idea | Esa es la idea
+! keep the rhythm moving | mantienen el ritmo
 ? Walking home, I met an old friend. | Volviendo a casa, me encontré con un viejo amigo.
 ? Abandoned for years, the house was in ruins. | Abandonada durante años, la casa estaba en ruinas.
 ? Opening the door, she saw the cat. | Al abrir la puerta, vio al gato.
@@ -987,6 +1230,11 @@ Researcher: Indeed. Fewer notifications, less stress. | Exacto. Menos notificaci
 > 1,2,5,7: Information, advice, knowledge son incontables en inglés: no llevan plural ni «an». Para contarlos: a piece of advice, a piece of information.
 > 2,4,6: Much / a great deal of / little (incontables) frente a many / few (contables). A little / a few = un poco, unos pocos (sentido positivo).
 > 8: Fewer + contable plural; less + incontable.
+! nowadays | hoy en día
+! a great deal of | una gran cantidad de
+! the average person | la persona media
+! reliable sources | fuentes fiables
+! we could all use | que nos vendría bien a todos
 ? I need some advice. | Necesito un consejo.
 ? There were few people. | Había poca gente.
 ? Less sugar, fewer problems. | Menos azúcar, menos problemas.
@@ -1004,6 +1252,10 @@ Leader: Every member brings enough for three days. The rest is delivered by boat
 > 1,3,5: Luggage, equipment, furniture son incontables: how much luggage, any furniture.
 > 2,6,8: Each (cada uno, individualmente), every (todos, en conjunto), both / neither (de dos).
 > 4: Plenty of (de sobra), several (varios), a couple of (un par de).
+! no more than | no más de
+! A couple of | Un par de
+! plenty of water | mucha agua
+! None at all | Ninguno en absoluto
 ? How much luggage do you have? | ¿Cuánto equipaje tienes?
 ? Neither of them came. | No vino ninguno de los dos.
 ? We have plenty of time. | Tenemos tiempo de sobra.
@@ -1021,6 +1273,14 @@ Developer: Great. I won't let you down. | Genial. No te defraudaré.
 > 1,3: Break down (averiarse), sort out (solucionar), call off (cancelar).
 > 2,5: Figure out (averiguar, entender), look into (investigar), get back to (volver a contactar con).
 > 7,8: Talk someone into (convencer a alguien de algo), let someone down (defraudar).
+! keeps breaking down | no para de fallar
+! figure out | averiguar
+! sort this out | resolver esto
+! call off | cancelar
+! narrowed it down | lo he acotado
+! get back to me | volver a contactarme
+! talk him into it | convencerle
+! let you down | defraudarte
 ? We need to sort this out. | Tenemos que solucionar esto.
 ? They called off the meeting. | Cancelaron la reunión.
 ? I won't let you down. | No te defraudaré.
@@ -1038,6 +1298,14 @@ Tony: Great. He's just set up his own business. | Genial. Acaba de montar su pro
 > 1,2: Run into (encontrarse con alguien por casualidad), catch up (ponerse al día).
 > 4,5: Take up (empezar una afición), give up (dejar), put off (posponer).
 > 7,8: Think over (pensarse algo), get on (irle a alguien), set up (montar, fundar).
+! ran into you | me encontré contigo
+! It's been ages | Hace siglos
+! catch up | ponernos al día
+! what have you been up to? | ¿qué has estado haciendo?
+! Good for you! | ¡Bien por ti!
+! putting off | aplazando
+! think it over | pensármelo
+! getting on | qué tal le va
 ? I ran into my teacher. | Me encontré con mi profesor.
 ? She took up yoga. | Empezó a hacer yoga.
 ? Don't put it off. | No lo pospongas.
@@ -1057,6 +1325,11 @@ Secretary: Very well. I'll draft a statement, lest we be caught unprepared. | Mu
 > 2,4,5: Subjuntivo inglés: tras demand, require, suggest, insist + that, el verbo va en forma base sin -s: that the director resign, that any director be given.
 > 6: Negación: that the press not hear (sin «does»). Es típico del registro formal y del inglés americano.
 > 8,9: Fórmulas fijas: be that as it may (sea como fuere), lest + subjuntivo (no sea que).
+! I'm aware | Soy consciente
+! thirty days' notice | treinta días de preaviso
+! Agreed | De acuerdo
+! Be that as it may | Sea como sea
+! caught unprepared | pillados desprevenidos
 ? They insisted that he leave. | Insistieron en que se fuera.
 ? It is vital that she be informed. | Es vital que se la informe.
 ? Be that as it may, we will continue. | Sea como fuere, continuaremos.
@@ -1074,6 +1347,10 @@ Historian: And you've just used one yourself! | ¡Y tú mismo acabas de usar una
 > 1,2: El subjuntivo sobrevive en expresiones fijas: God save the king, long live…, so be it.
 > 3,4: «Were» en condicionales irreales es un resto del subjuntivo pasado.
 > 5,7: Come what may (pase lo que pase), suffice it to say (baste decir).
+! God save the king | Dios salve al rey
+! long live the king | larga vida al rey
+! Come what may | Pase lo que pase
+! Suffice it to say | Baste decir que
 ? Come what may, I'll be there. | Pase lo que pase, estaré allí.
 ? If I were rich, I'd travel. | Si fuera rico, viajaría.
 ? Suffice it to say, it was a disaster. | Baste decir que fue un desastre.
@@ -1092,6 +1369,10 @@ Professor: Arguably, yes. Though it's worth being clear about what you did find.
 > 3,4,6: Hedging (atenuación): appear to, seem to, may, it would seem that… Rebajan la fuerza de una afirmación, esencial en la escritura académica.
 > 6: «To some extent» = en cierta medida. «Most of them» en vez de «all».
 > 8,9: Tend to, arguably (podría decirse), it's worth + -ing.
+! rather strong | bastante fuerte
+! to some extent | hasta cierto punto
+! absolute claims | afirmaciones absolutas
+! deals in certainties | trabaja con certezas
 ? The data appear to suggest a link. | Los datos parecen indicar una relación.
 ? It would seem that he was right. | Parecería que tenía razón.
 ? This may be true to some extent. | Esto puede ser cierto en cierta medida.
@@ -1110,6 +1391,10 @@ HR_Manager: « When they arrive » might be best left out. | «Cuando llegan» q
 > 4,6: Perhaps, could, there appears to be, some room for improvement: así se suaviza una crítica en un contexto profesional.
 > 8: «Rather» + adjetivo puede intensificar algo positivo (rather good = bastante bueno, incluso muy bueno).
 > 9: «Might be best left out» = quizá sea mejor omitirlo. Condicional cortés.
+! a little more diplomatically | con un poco más de tacto
+! room for improvement | margen de mejora
+! To be fair | Para ser justos
+! best left out | mejor omitirlo
 ? There seems to be some room for improvement. | Parece haber cierto margen de mejora.
 ? He could perhaps be more punctual. | Quizá podría ser más puntual.
 ? That might be best left out. | Quizá sea mejor omitirlo.
@@ -1127,6 +1412,10 @@ Minister: The introduction of training schemes and the expansion of public inves
 > 1,2: La nominalización transforma verbos en sustantivos (reduce → reduction, rise → a rise): el texto se vuelve más abstracto e impersonal.
 > 4,6: Nominalizaciones típicas: implementation, assessment, complexity, correlation.
 > 8: Las respuestas formales se construyen a menudo solo con sintagmas nominales.
+! In formal terms | En términos formales
+! the causation is less so | la causalidad, menos
+! a global recession | una recesión mundial
+! Critics argue | Los críticos sostienen
 ? The reduction in taxes was popular. | La bajada de impuestos fue popular.
 ? Its implementation took years. | Su aplicación llevó años.
 ? The expansion of the city continues. | La expansión de la ciudad continúa.
@@ -1144,6 +1433,10 @@ Supervisor: A fair point. Use nominalisation where it adds precision, not merely
 > 4,6: Look at how people use → social media use; lonely people post more → a correlation between loneliness and posting frequency.
 > 6: «Findings» = resultados de una investigación.
 > 8: El exceso de nominalización vuelve el texto pesado: el buen estilo académico la dosifica.
+! too informal | demasiado informal
+! much more concise | mucho más conciso
+! A fair point | Un buen argumento
+! to sound clever | para parecer listo
 ? This study examines energy use. | Este estudio examina el consumo de energía.
 ? The findings indicate a clear trend. | Los resultados indican una tendencia clara.
 ? That's a fair point. | Es una observación justa.
@@ -1161,6 +1454,15 @@ Joanna: Fair enough. I'll call you when the dust settles. | Me parece justo. Te 
 > 2,3: Once in a blue moon (muy de vez en cuando), keep someone on their toes (tener en vilo), burn the candle at both ends (quemarse trabajando).
 > 4,6: Make or break (decisivo), paint the town red (irse de juerga).
 > 7,8: Don't count your chickens (no vendas la piel del oso…), when the dust settles (cuando las aguas vuelvan a su cauce).
+! once in a blue moon | de Pascuas a Ramos
+! keeping me on my toes | teniéndome en vilo
+! take it easy | tomártelo con calma
+! burn the candle at both ends | quemarte trabajando
+! make or break | decisivo
+! keep my fingers crossed | cruzaré los dedos
+! paint the town red | irme de juerga
+! Count me in! | ¡Cuenta conmigo!
+! when the dust settles | cuando las aguas vuelvan a su cauce
 ? I see him once in a blue moon. | Lo veo muy de vez en cuando.
 ? Keep your fingers crossed. | Cruza los dedos.
 ? Let's wait until the dust settles. | Esperemos a que las aguas vuelvan a su cauce.
@@ -1178,6 +1480,11 @@ Partner: Noted. Let's sleep on it and reach a final decision tomorrow. | Anotado
 > 1,8: Colocaciones: make a decision, reach a decision (nunca «do a decision»). Se aprenden en bloque.
 > 2,4,5: Pose a risk, take into account, draw up a budget, meet requirements.
 > 6,8: Pay close attention, take the plunge (lanzarse), sleep on it (consultarlo con la almohada).
+! pose a serious risk | supondría un riesgo grave
+! can't afford to miss | no podemos permitirnos perder
+! drawn up a budget | elaborado un presupuesto
+! take the plunge | lanzarnos
+! sleep on it | consultarlo con la almohada
 ? We need to make a decision. | Tenemos que tomar una decisión.
 ? It poses a serious risk. | Supone un riesgo serio.
 ? Let me sleep on it. | Déjame consultarlo con la almohada.
@@ -1196,6 +1503,11 @@ Grandma: Last time she tried to, the kitchen nearly caught fire. | La última ve
 > 2,3: «So» y «not» sustituyen una frase entera: I hope so (espero que sí), I'm afraid not (me temo que no).
 > 4,6: Elipsis con auxiliares: he usually does, so would Mum. El auxiliar recoge el verbo anterior.
 > 7,8,9: El «to» solo sustituye al infinitivo: I've told her not to, she tried to. «She thinks she is» omite «a great cook».
+! I hope so | Espero que sí
+! I'm afraid not | Me temo que no
+! Shame | Qué pena
+! a great cook | una gran cocinera
+! caught fire | se incendió
 ? I hope so. | Espero que sí.
 ? I'm afraid not. | Me temo que no.
 ? She told me not to. | Me dijo que no lo hiciera.
@@ -1213,6 +1525,10 @@ Chair: Immediately, unless stated otherwise. | Inmediatamente, salvo que se indi
 > 2,6: «Do so» sustituye una acción ya mencionada en un registro formal: it may do so = puede hacerlo.
 > 4: «I believe so», «I suppose so», «I don't think so».
 > 8: Elipsis formal: unless (it is) stated otherwise.
+! provided | siempre que
+! if I'm not mistaken | si no me equivoco
+! take effect | entrar en vigor
+! unless stated otherwise | salvo que se indique lo contrario
 ? He may do so if he wishes. | Puede hacerlo si lo desea.
 ? I believe so. | Creo que sí.
 ? Unless stated otherwise, the rules apply. | Salvo que se indique lo contrario, las normas se aplican.
@@ -1231,6 +1547,14 @@ Moderator: On that note, we'll take questions from the audience. | Con eso, pasa
 > 2,3,4: Conceder y matizar: to a certain extent, that said, admittedly, granted, nevertheless.
 > 6,7: Ordenar y añadir: first and foremost, beyond that, by the same token (del mismo modo).
 > 8,9: Concluir y cambiar de tema: on balance (en conjunto), on that note (dicho esto, pasando a…).
+! To a certain extent | Hasta cierto punto
+! priced out | expulsados por los precios
+! Granted | Concedido
+! a blunt instrument | una herramienta tosca
+! First and foremost | Ante todo
+! By the same token | Del mismo modo
+! on balance | en conjunto
+! On that note | Y con eso
 ? That said, it's not easy. | Dicho esto, no es fácil.
 ? Granted, it's expensive. | Concedido, es caro.
 ? On balance, I agree. | En conjunto, estoy de acuerdo.
@@ -1248,6 +1572,12 @@ Principal: All things considered, yes. | Considerándolo todo, sí.
 > 2: «I wouldn't go that far» (yo no iría tan lejos) y «mind you» (eso sí) matizan sin rechazar.
 > 3,5: For one thing… for another (para empezar… y además), even so (aun así).
 > 6,7,8: As a matter of fact (de hecho), in a nutshell (en pocas palabras), all things considered (considerándolo todo).
+! I wouldn't go that far | Yo no iría tan lejos
+! Mind you | Eso sí
+! for one thing | para empezar
+! That's a valid point | Es un argumento válido
+! in a nutshell | en pocas palabras
+! All things considered | Considerándolo todo
 ? I wouldn't go that far. | Yo no iría tan lejos.
 ? Even so, it's worth trying. | Aun así, vale la pena intentarlo.
 ? In a nutshell, it works. | En pocas palabras, funciona.

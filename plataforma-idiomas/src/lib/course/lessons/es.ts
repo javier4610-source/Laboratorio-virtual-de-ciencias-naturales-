@@ -1576,4 +1576,569 @@ Directora: Me parece de lo más razonable. En resumidas cuentas, estamos de acue
 ? Por un lado es útil; por otro, es peligroso. | On the one hand it's useful; on the other, it's dangerous.
 ? Visto así, tiene sentido. | Seen that way, it makes sense.
 ? En resumidas cuentas, estamos de acuerdo. | In short, we agree.
+
+#! ───────────── A1 ─────────────
+## A1-1 · En el gimnasio · deporte
+@ Sara=f Andrés=m
+Andrés: ¡Hola! ¿Eres nueva en el gimnasio? | Hi! Are you new at the gym?
+Sara: Sí, soy Sara. Es mi primer día. | Yes, I'm Sara. It's my first day.
+Andrés: Yo soy Andrés, el entrenador. ¡Bienvenida! | I'm Andrés, the trainer. Welcome!
+Sara: Encantada. ¿Tú eres de aquí? | Nice to meet you. Are you from here?
+Andrés: No, soy de Colombia, de Medellín. ¿Y tú? | No, I'm from Colombia, from Medellín. And you?
+Sara: Yo soy de Bilbao. Soy enfermera. | I'm from Bilbao. I'm a nurse.
+Andrés: ¡Qué guay! Bueno, ¿empezamos? | Cool! Well, shall we start?
+Sara: ¡Venga, vamos! | Come on, let's go!
+> 1,2: «Ser» for identity and newness: ¿Eres nueva? Soy Sara.
+> 5,6: «Ser de» + place for origin; professions without an article: soy enfermera.
+> 7,8: «¡Qué guay!» (Spain, colloq.) = cool! «¡Venga!» = come on! «¿Empezamos?» = shall we start?
+! Es mi primer día | It's my first day
+! ¡Bienvenida! | Welcome! (to a woman)
+! Encantada | Nice to meet you (said by a woman)
+! ¡Qué guay! | Cool! (Spain, colloq.)
+! ¿empezamos? | shall we start?
+! ¡Venga, vamos! | Come on, let's go!
+? Soy de Colombia. | I'm from Colombia.
+? Es mi primer día. | It's my first day.
+? ¡Qué guay! | Cool!
+
+## A1-1 · La nueva vecina · casa
+@ Doña_Pilar=f Tomás=m
+Tomás: Buenas tardes. ¿Es usted la nueva vecina? | Good afternoon. Are you the new neighbour?
+Doña_Pilar: Sí, soy Pilar Gómez. Vivo en el segundo. | Yes, I'm Pilar Gómez. I live on the second floor.
+Tomás: Yo soy Tomás, del cuarto. Mucho gusto. | I'm Tomás, from the fourth floor. Pleased to meet you.
+Doña_Pilar: El gusto es mío. ¿Usted es estudiante? | The pleasure is mine. Are you a student?
+Tomás: No, soy cartero. Y mi mujer es médica. | No, I'm a postman. And my wife is a doctor.
+Doña_Pilar: ¡Qué bien! Yo soy profesora jubilada. | How nice! I'm a retired teacher.
+Tomás: Pues aquí estamos para lo que necesite. | Well, we're here for whatever you need.
+Doña_Pilar: Muchas gracias, es usted muy amable. | Thank you very much, you're very kind.
+> 1,4: «Usted» is the formal «you»; it takes the third-person form of the verb: ¿Es usted…?
+> 3,4: «Mucho gusto» – «El gusto es mío» is a polite exchange when meeting someone.
+> 7: «Para lo que necesite» = for whatever you need (formal subjunctive, very common set phrase).
+! Buenas tardes | Good afternoon
+! en el segundo | on the second floor
+! Mucho gusto | Pleased to meet you
+! El gusto es mío | The pleasure is mine
+! profesora jubilada | retired teacher
+! para lo que necesite | for whatever you need
+? ¿Es usted la nueva vecina? | Are you the new neighbour?
+? Mucho gusto. | Pleased to meet you.
+? Soy cartero. | I'm a postman.
+
+## A1-2 · ¿Qué tal el examen? · escuela
+@ Irene=f Mario=m
+Irene: ¡Hola, Mario! ¿Cómo estás? | Hi, Mario! How are you?
+Mario: Estoy hecho polvo. Estoy muy cansado y hoy es el examen de matemáticas. | I'm knackered. I'm really tired and today is the maths exam.
+Irene: ¿Estás nervioso? | Are you nervous?
+Mario: Un montón. Y el profesor es muy estricto. | Loads. And the teacher is very strict.
+Irene: Tranquilo, eres muy listo. ¿Dónde es el examen? | Relax, you're very clever. Where is the exam?
+Mario: Es en el aula doce. Está en el segundo piso. | It's in classroom twelve. It's on the second floor.
+Irene: Después estoy en la biblioteca con mi hermano y un amigo. ¿Nos vemos allí? | Afterwards I'll be in the library with my brother and a friend. Shall we meet there?
+Mario: ¡Vale! Deséame suerte. | OK! Wish me luck.
+Irene: ¡Mucha suerte! | Good luck!
+> 2,3: «Estar» for states and feelings: estoy hecho polvo, estás nervioso.
+> 4,5: «Ser» for characteristics: es estricto, eres listo. Note: events «take place» with ser: el examen es en el aula doce.
+> 2,4: «Estar hecho polvo» (colloq.) = to be worn out. «Un montón» = loads, a lot.
+! Estoy hecho polvo | I'm knackered (colloq.)
+! Un montón | Loads (colloq.)
+! eres muy listo | you're very clever
+! ¿Nos vemos allí? | Shall we meet there?
+! Deséame suerte | Wish me luck
+! ¡Mucha suerte! | Good luck!
+? Estoy hecho polvo. | I'm worn out.
+? Eres muy listo. | You're very clever.
+? ¡Mucha suerte! | Good luck!
+
+## A1-2 · En el hospital · salud
+@ Enfermera=f Señor_Vidal=m
+Enfermera: Buenos días, señor Vidal. ¿Cómo está hoy? | Good morning, Mr Vidal. How are you today?
+Señor_Vidal: Estoy mejor, gracias. Pero estoy un poco aburrido. | I'm better, thanks. But I'm a bit bored.
+Enfermera: Es normal. ¿Está cómodo en la cama? | That's normal. Are you comfortable in bed?
+Señor_Vidal: Sí. ¿Dónde está mi hija? | Yes. Where is my daughter?
+Enfermera: Está en la cafetería. Ahora viene. | She's in the café. She'll be here in a moment.
+Señor_Vidal: ¿Y el médico? | And the doctor?
+Enfermera: El doctor Ríos está en otra planta. Es muy bueno, no se preocupe. | Dr Ríos is on another floor. He's very good, don't worry.
+Señor_Vidal: Usted también es muy buena. ¡Es un sol! | You're very good too. You're a gem!
+> 1,2,3: «Estar» for health and states: ¿Cómo está? Estoy mejor. Estoy aburrido.
+> 4,5,7: «Estar» for location: ¿Dónde está mi hija? Está en la cafetería.
+> 7,8: «No se preocupe» = don't worry (formal). «Es un sol» (colloq.) = you're a gem.
+! Estoy mejor | I'm better
+! Es normal | That's normal
+! Ahora viene | She'll be here in a moment
+! en otra planta | on another floor
+! no se preocupe | don't worry (formal)
+! ¡Es un sol! | You're a gem!
+? Estoy mejor, gracias. | I'm better, thanks.
+? ¿Dónde está el médico? | Where is the doctor?
+? No se preocupe. | Don't worry.
+
+## A1-3 · De compras en el rastro · compras
+@ Vendedor=m Lola=f
+Lola: Perdone, ¿cuánto cuesta esta lámpara? | Excuse me, how much is this lamp?
+Vendedor: Quince euros. Es una lámpara antigua. | Fifteen euros. It's an antique lamp.
+Lola: ¿Y los platos azules? | And the blue plates?
+Vendedor: Los platos son tres euros cada uno. | The plates are three euros each.
+Lola: Me llevo cuatro platos y la lámpara. | I'll take four plates and the lamp.
+Vendedor: Son veintisiete euros. Le dejo todo en veinticinco. | That's twenty-seven euros. I'll let you have it all for twenty-five.
+Lola: ¡Qué buen precio! Muchas gracias. | What a good price! Thank you very much.
+Vendedor: A usted. ¡Que disfrute las cosas! | Thank you. Enjoy your things!
+> 1,2: Gender: la lámpara, una lámpara antigua (feminine); el plato (masculine).
+> 3,4: Plural: los platos azules; adjectives agree in number and gender.
+> 5,8: «Me llevo» = I'll take. «A usted» = thank you (to you).
+! ¿cuánto cuesta | how much is…?
+! cada uno | each
+! Me llevo | I'll take
+! Le dejo todo en | I'll let you have it all for
+! ¡Qué buen precio! | What a good price!
+! A usted | Thank you (formal reply)
+? ¿Cuánto cuesta esta lámpara? | How much is this lamp?
+? Me llevo los platos. | I'll take the plates.
+? Son tres euros cada uno. | They're three euros each.
+
+## A1-3 · Mi habitación es un desastre · casa
+@ Madre=f Álex=m
+Madre: ¡Álex! Tu habitación es un desastre. | Álex! Your room is a mess.
+Álex: ¡Que no, mamá! Está un poco desordenada. | It isn't, Mum! It's a bit untidy.
+Madre: ¿Un poco? Hay ropa en el suelo, en la silla y en la cama. | A bit? There are clothes on the floor, on the chair and on the bed.
+Álex: Las camisetas están limpias. | The T-shirts are clean.
+Madre: ¿Y los calcetines debajo de la mesa? ¿Y las tazas? | And the socks under the table? And the mugs?
+Álex: Vale, vale. Las tazas son de ayer. | OK, OK. The mugs are from yesterday.
+Madre: Pues hoy ordenas todo. Sin excusas. | Well, today you tidy everything. No excuses.
+Álex: ¡Qué pesada eres, mamá! | You're such a pain, Mum!
+Madre: Y tú, ¡qué morro tienes! | And you've got a nerve!
+> 1,3: Articles: la habitación, el suelo, la silla, la cama.
+> 4,5,6: Plurals: las camisetas, los calcetines, las tazas.
+> 2,8,9: «¡Que no!» = no, it isn't! «¡Qué pesada eres!» = you're such a pain! «¡Qué morro tienes!» (Spain, colloq.) = you've got a nerve!
+! es un desastre | is a mess
+! ¡Que no, mamá! | It isn't, Mum!
+! un poco desordenada | a bit untidy
+! Vale, vale | OK, OK
+! Sin excusas | No excuses
+! ¡Qué pesada eres | You're such a pain
+! ¡qué morro tienes! | you've got a nerve! (Spain)
+? Mi habitación es un desastre. | My room is a mess.
+? Sin excusas. | No excuses.
+? ¡Qué morro tienes! | You've got a nerve!
+
+## A1-4 · Turistas en Sevilla · viaje
+@ Turista=f Guardia=m
+Turista: Disculpe, ¿dónde está la Giralda? | Excuse me, where is the Giralda?
+Guardia: Está muy cerca, al final de esta calle, a la izquierda. | It's very close, at the end of this street, on the left.
+Turista: ¿Hay una oficina de turismo por aquí? | Is there a tourist office around here?
+Guardia: Sí, hay una en la plaza, enfrente de la catedral. | Yes, there's one in the square, opposite the cathedral.
+Turista: ¿Y hay baños públicos? | And are there public toilets?
+Guardia: Hay unos en el parque. Están detrás de la fuente. | There are some in the park. They're behind the fountain.
+Turista: Mil gracias. ¡Qué ciudad tan bonita! | Thanks a million. What a beautiful city!
+Guardia: De nada. ¡Disfrute de Sevilla! | You're welcome. Enjoy Seville!
+> 1,6: «Estar» to locate something specific: ¿Dónde está la Giralda?
+> 3,4,5: «Hay» to say that something exists: hay una oficina, hay baños.
+> 2,4,6: Prepositions of place: al final de, a la izquierda, enfrente de, detrás de.
+! Disculpe | Excuse me (formal)
+! muy cerca | very close
+! a la izquierda | on the left
+! Mil gracias | Thanks a million
+! ¡Qué ciudad tan bonita! | What a beautiful city!
+! De nada | You're welcome
+? ¿Dónde está la catedral? | Where's the cathedral?
+? Hay una farmacia en la plaza. | There's a pharmacy in the square.
+? Mil gracias. | Thanks a million.
+
+## A1-4 · Buscando aparcamiento · transporte
+@ Nuria=f Raúl=m
+Raúl: Uf, no hay sitio para aparcar. | Ugh, there's nowhere to park.
+Nuria: Hay un aparcamiento cerca del mercado. | There's a car park near the market.
+Raúl: ¿Dónde está el mercado? | Where's the market?
+Nuria: Está a dos calles, al lado de la iglesia. | It's two streets away, next to the church.
+Raúl: ¡Mira! Hay un hueco allí, delante del bar. | Look! There's a space there, in front of the bar.
+Nuria: No, es zona de carga y descarga. | No, it's a loading zone.
+Raúl: ¡Madre mía! Esta ciudad es imposible. | Good grief! This city is impossible.
+Nuria: Por eso yo voy en bici. ¡Ja! | That's why I go by bike. Ha!
+> 1,2,5: «Hay» + indefinite noun: no hay sitio, hay un aparcamiento, hay un hueco.
+> 3,4: «Estar» + definite noun: ¿Dónde está el mercado? Está a dos calles.
+> 7,8: «¡Madre mía!» = good grief! «Ir en bici» = to go by bike.
+! no hay sitio | there's nowhere
+! a dos calles | two streets away
+! delante del bar | in front of the bar
+! zona de carga y descarga | loading zone
+! ¡Madre mía! | Good grief!
+! Por eso | That's why
+! voy en bici | I go by bike
+? No hay sitio. | There's no room.
+? Está a dos calles. | It's two streets away.
+? Voy en bici. | I go by bike.
+
+## A1-5 · Una semana de locos · trabajo
+@ Teresa=f Jorge=m
+Jorge: ¿Qué tal la semana, Teresa? | How's the week going, Teresa?
+Teresa: ¡Una semana de locos! Trabajo diez horas al día. | A crazy week! I work ten hours a day.
+Jorge: ¿Diez horas? ¿Y comes en la oficina? | Ten hours? And do you eat at the office?
+Teresa: Sí, como un bocadillo delante del ordenador. | Yes, I eat a sandwich in front of the computer.
+Jorge: ¡Qué horror! ¿Y por la noche? | How awful! And in the evening?
+Teresa: Llego a casa, ceno algo y me acuesto. | I get home, have something for dinner and go to bed.
+Jorge: Necesitas unas vacaciones ya. | You need a holiday right now.
+Teresa: ¡Dímelo a mí! | Tell me about it!
+> 2,3,4: Regular present: trabajo (-ar), comes / como (-er).
+> 6: «Llegar», «cenar», «acostarse»: daily routine verbs.
+> 2,8: «Una semana de locos» = a crazy week. «¡Dímelo a mí!» = tell me about it!
+! ¿Qué tal la semana | How's the week going?
+! ¡Una semana de locos! | A crazy week!
+! un bocadillo | a sandwich (Spain)
+! ceno algo | I have something for dinner
+! ¡Dímelo a mí! | Tell me about it!
+? Trabajo diez horas al día. | I work ten hours a day.
+? Ceno algo y me acuesto. | I have something for dinner and go to bed.
+? ¡Dímelo a mí! | Tell me about it!
+
+## A1-5 · Compañeros de piso · casa
+@ Marta=f Iván=m
+Marta: Iván, ¿quién limpia el baño esta semana? | Iván, who's cleaning the bathroom this week?
+Iván: Tú. Yo limpio la cocina y saco la basura. | You. I clean the kitchen and take out the rubbish.
+Marta: Vale. ¿Y quién compra la comida? | OK. And who buys the food?
+Iván: Compramos juntos el sábado, ¿no? | We buy it together on Saturday, right?
+Marta: Perfecto. Oye, una pregunta: ¿tú usas mi champú? | Perfect. Hey, quick question: do you use my shampoo?
+Iván: ¿Yo? ¡Qué va! Bueno… a veces. | Me? No way! Well… sometimes.
+Marta: ¡Lo sabía! Pues este mes lo pagas tú. | I knew it! Well, this month you're paying for it.
+Iván: Me parece justo. | Seems fair.
+> 1,2,3: Regular present: limpia, limpio, compra (-ar); saco.
+> 4,5: First-person plural: compramos; second person: usas.
+> 7,8: «¡Lo sabía!» = I knew it! «Me parece justo» = seems fair.
+! saco la basura | I take out the rubbish
+! juntos | together
+! una pregunta | quick question
+! a veces | sometimes
+! ¡Lo sabía! | I knew it!
+! Me parece justo | Seems fair
+? Yo saco la basura. | I take out the rubbish.
+? Compramos juntos. | We buy together.
+? ¡Lo sabía! | I knew it!
+
+## A1-6 · ¿Te gusta el fútbol? · deporte
+@ Rocío=f Hugo=m
+Hugo: ¿Te gusta el fútbol, Rocío? | Do you like football, Rocío?
+Rocío: ¡Me encanta! Soy del Betis de toda la vida. | I love it! I've been a Betis fan all my life.
+Hugo: ¿Del Betis? A mí me gusta más el Sevilla. | Betis? I prefer Sevilla.
+Rocío: ¡Uf! Entonces no somos amigos. | Ugh! Then we're not friends.
+Hugo: ¡Ja, ja! ¿Y te gustan otros deportes? | Ha ha! And do you like other sports?
+Rocío: Me gusta el tenis, pero no me gusta nada correr. | I like tennis, but I don't like running at all.
+Hugo: A mí tampoco. Me aburre muchísimo. | Me neither. It bores me to death.
+Rocío: Bueno, algo tenemos en común. | Well, we have something in common.
+> 1,3: «Gustar» works like «to please»: me gusta el fútbol = football pleases me.
+> 5,6: Plural thing → «gustan»: ¿Te gustan otros deportes? With a verb, singular: no me gusta correr.
+> 2,7,8: «De toda la vida» = all my life. «A mí tampoco» = me neither. «Algo tenemos en común» = we have something in common.
+! Soy del Betis | I support Betis
+! de toda la vida | all my life
+! me gusta más | I prefer
+! A mí tampoco | Me neither
+! Me aburre muchísimo | It bores me to death
+! algo tenemos en común | we have something in common
+? Me gusta más el tenis. | I prefer tennis.
+? A mí tampoco. | Me neither.
+? No me gusta nada correr. | I don't like running at all.
+
+## A1-6 · En la heladería · comida
+@ Heladero=m Ana=f
+Heladero: ¡Hola, guapa! ¿Qué te pongo? | Hi, love! What can I get you?
+Ana: Hola. ¿Qué sabores tenéis? | Hi. What flavours have you got?
+Heladero: Fresa, chocolate, vainilla, limón y turrón. | Strawberry, chocolate, vanilla, lemon and nougat.
+Ana: Me encanta el chocolate, pero no me gusta la vainilla. | I love chocolate, but I don't like vanilla.
+Heladero: ¿Quieres probar el turrón? Está buenísimo. | Do you want to try the nougat? It's delicious.
+Ana: Vale… ¡Mmm, qué rico! Pues una bola de chocolate y una de turrón. | OK… Mmm, yummy! Then one scoop of chocolate and one of nougat.
+Heladero: ¿En cucurucho o en tarrina? | In a cone or a tub?
+Ana: En cucurucho, por favor. ¿Cuánto es? | In a cone, please. How much is it?
+Heladero: Tres euros. ¡Que aproveche! | Three euros. Enjoy!
+> 4: «Me encanta» is stronger than «me gusta»; it has no negative form.
+> 1,9: «¿Qué te pongo?» = what can I get you? «¡Que aproveche!» = enjoy your food!
+> 6,7: «Una bola» = a scoop. «Cucurucho» = cone; «tarrina» = tub.
+! ¿Qué te pongo? | What can I get you?
+! ¿Quieres probar | Do you want to try…?
+! Está buenísimo | It's delicious
+! una bola | a scoop
+! ¿Cuánto es? | How much is it?
+! ¡Que aproveche! | Enjoy your food!
+? ¿Qué te pongo? | What can I get you?
+? Me encanta el chocolate. | I love chocolate.
+? ¡Que aproveche! | Enjoy your meal!
+
+#! ───────────── A2 ─────────────
+## A2-1 · El concierto · ocio
+@ Carla=f Dani=m
+Dani: ¿Qué tal el concierto de anoche? | How was the concert last night?
+Carla: ¡Una pasada! Cantaron todas las canciones del disco nuevo. | Awesome! They played every song from the new album.
+Dani: ¿Llegasteis pronto? | Did you get there early?
+Carla: Sí, llegamos a las seis y esperamos dos horas en la cola. | Yes, we arrived at six and waited two hours in the queue.
+Dani: ¡Qué paciencia! ¿Y cenasteis algo? | What patience! And did you have dinner?
+Carla: Compramos unos bocadillos allí. Carísimos, por cierto. | We bought some sandwiches there. Really pricey, by the way.
+Dani: ¿Y a qué hora terminó? | And what time did it finish?
+Carla: A la una. Volví a casa a las tres y hoy estoy muerta. | At one. I got home at three and today I'm dead.
+Dani: Normal. ¡Pero valió la pena! | No wonder. But it was worth it!
+> 2,4: Regular preterite: cantaron, llegamos, esperamos (-ar endings: -é, -aste, -ó, -amos, -asteis, -aron).
+> 5,7: -er/-ir preterite: cenasteis, terminó, volví.
+> 2,8,9: «¡Una pasada!» (Spain, colloq.) = awesome! «Estoy muerta» = I'm dead tired. «Valió la pena» = it was worth it.
+! ¡Una pasada! | Awesome! (Spain, colloq.)
+! en la cola | in the queue
+! ¡Qué paciencia! | What patience!
+! Carísimos, por cierto | Really pricey, by the way
+! hoy estoy muerta | today I'm dead tired
+! Normal | No wonder
+! ¡Pero valió la pena! | But it was worth it!
+? ¡Fue una pasada! | It was awesome!
+? Esperamos dos horas. | We waited two hours.
+? Valió la pena. | It was worth it.
+
+## A2-1 · Un día en la playa · naturaleza
+@ Abuela=f Nieto=m
+Abuela: ¿Qué hicisteis ayer en la playa? | What did you do at the beach yesterday?
+Nieto: Nadamos mucho y jugamos al voleibol con unos chicos. | We swam a lot and played volleyball with some boys.
+Abuela: ¿Y os pusisteis crema? Hizo mucho sol. | And did you put on sun cream? It was very sunny.
+Nieto: Yo sí. Mi hermana no, y se quemó la espalda. | I did. My sister didn't, and she burnt her back.
+Abuela: ¡Ay, qué cabeza tiene esa niña! | Oh, that girl has no sense!
+Nieto: Luego comimos en un chiringuito. Probé los boquerones. | Then we ate at a beach bar. I tried the fried anchovies.
+Abuela: ¿Y te gustaron? | And did you like them?
+Nieto: ¡Me chiflaron! Volvemos el sábado, ¿te apuntas? | I was crazy about them! We're going back on Saturday, are you in?
+Abuela: ¡Claro que me apunto! | Of course I'm in!
+> 2,6: Regular preterite: nadamos, jugamos, comimos, probé.
+> 4: «Se quemó la espalda»: with body parts, Spanish uses the article, not the possessive.
+> 5,8: «¡Qué cabeza!» = how scatterbrained! «Me chiflaron» (colloq.) = I loved them. «¿Te apuntas?» = are you in?
+! Hizo mucho sol | It was very sunny
+! se quemó la espalda | she burnt her back
+! ¡Ay, qué cabeza tiene esa niña! | Oh, that girl has no sense!
+! un chiringuito | a beach bar
+! ¡Me chiflaron! | I loved them! (colloq.)
+! ¿te apuntas? | are you in?
+! ¡Claro que me apunto! | Of course I'm in!
+? ¿Te apuntas? | Are you in?
+? Ayer hizo mucho sol. | It was very sunny yesterday.
+? Comimos en un chiringuito. | We ate at a beach bar.
+
+## A2-2 · Las vacaciones desastrosas · viaje
+@ Elena=f Óscar=m
+Elena: ¿Qué tal las vacaciones en Roma? | How was your holiday in Rome?
+Óscar: Un desastre total. El primer día perdí la cartera. | A total disaster. On the first day I lost my wallet.
+Elena: ¡No! ¿Y qué hiciste? | No! And what did you do?
+Óscar: Fui a la comisaría y tuve que esperar tres horas. | I went to the police station and had to wait three hours.
+Elena: ¡Qué mala pata! ¿Y la recuperaste? | What bad luck! Did you get it back?
+Óscar: Sí, al día siguiente. Un señor la trajo al hotel. | Yes, the next day. A man brought it to the hotel.
+Elena: ¡Qué majo! ¿Y el resto del viaje? | How kind! And the rest of the trip?
+Óscar: Estuvo genial. Hice mil fotos y comí pasta como un loco. | It was great. I took a thousand photos and ate pasta like crazy.
+> 2,4: Irregular preterite: perdí (regular), fui, tuve.
+> 6,8: More irregulars: trajo (traer), estuvo (estar), hice (hacer).
+> 5,7: «¡Qué mala pata!» = what bad luck! «¡Qué majo!» (Spain) = how nice/kind!
+! Un desastre total | A total disaster
+! la comisaría | the police station
+! ¡Qué mala pata! | What bad luck!
+! al día siguiente | the next day
+! ¡Qué majo! | How kind! (Spain)
+! como un loco | like crazy
+? ¡Qué mala pata! | What bad luck!
+? Fui a la comisaría. | I went to the police station.
+? Hice mil fotos. | I took a thousand photos.
+
+## A2-2 · La boda de mi primo · fiesta
+@ Silvia=f Fede=m
+Silvia: ¿Cómo fue la boda de tu primo? | How was your cousin's wedding?
+Fede: ¡Fue la leche! Vinieron más de doscientas personas. | It was amazing! More than two hundred people came.
+Silvia: ¡Madre mía! ¿Y qué tal la novia? | Wow! And how was the bride?
+Fede: Guapísima. Llevó el vestido de su abuela. | Gorgeous. She wore her grandmother's dress.
+Silvia: ¡Qué bonito! ¿Y tú qué hiciste? | How lovely! And what did you do?
+Fede: Di un discurso. Me puse rojo como un tomate, pero todos se rieron. | I gave a speech. I went as red as a tomato, but everyone laughed.
+Silvia: ¿Y bailaste? | And did you dance?
+Fede: Toda la noche. Al día siguiente no pude levantarme. | All night. The next day I couldn't get up.
+> 2,4: Irregular preterite: fue (ser/ir), vinieron (venir).
+> 6,8: di (dar), me puse (ponerse), pude (poder).
+> 2,6: «¡Fue la leche!» (Spain, very colloq.) = it was amazing! «Ponerse rojo como un tomate» = to go as red as a beetroot.
+! ¡Fue la leche! | It was amazing! (Spain, very colloq.)
+! la novia | the bride
+! Guapísima | Gorgeous
+! Di un discurso | I gave a speech
+! rojo como un tomate | as red as a beetroot
+! Toda la noche | All night
+? Me puse rojo como un tomate. | I went as red as a beetroot.
+? Vinieron muchas personas. | Lots of people came.
+? Di un discurso. | I gave a speech.
+
+## A2-3 · Los veranos en el pueblo · recuerdos
+@ Begoña=f Luis=m
+Luis: ¿Dónde pasabas los veranos de pequeña? | Where did you spend your summers as a child?
+Begoña: En el pueblo de mis abuelos, en Asturias. Íbamos todos los años. | In my grandparents' village in Asturias. We went every year.
+Luis: ¿Y qué hacíais allí? | And what did you do there?
+Begoña: Montábamos en bici, cogíamos moras y nos bañábamos en el río. | We rode our bikes, picked blackberries and swam in the river.
+Luis: ¡Qué envidia! Yo vivía en la ciudad y me aburría como una ostra. | I'm so jealous! I lived in the city and I was bored stiff.
+Begoña: Mi abuelo tenía vacas y yo le ayudaba por las mañanas. | My grandfather had cows and I helped him in the mornings.
+Luis: ¿Y no echas de menos aquella época? | And don't you miss those days?
+Begoña: Muchísimo. Era otra vida. | So much. It was another life.
+> 2,4: Imperfect for repeated actions in the past: íbamos, montábamos, cogíamos, nos bañábamos.
+> 5,6: Imperfect for descriptions: vivía, tenía, ayudaba.
+> 5,7: «Aburrirse como una ostra» = to be bored stiff. «Echar de menos» = to miss.
+! de pequeña | as a child (said of a girl)
+! todos los años | every year
+! ¡Qué envidia! | I'm so jealous!
+! me aburría como una ostra | I was bored stiff
+! echas de menos | you miss
+! Era otra vida | It was another life
+? Íbamos todos los años. | We went every year.
+? Me aburría como una ostra. | I was bored stiff.
+? Echo de menos el pueblo. | I miss the village.
+
+## A2-3 · Mi primer trabajo · trabajo
+@ Paco=m Lucía=f
+Lucía: Paco, ¿cuál fue tu primer trabajo? | Paco, what was your first job?
+Paco: Era camarero en un bar de mi barrio. Tenía dieciséis años. | I was a waiter in a bar in my neighbourhood. I was sixteen.
+Lucía: ¿Y te gustaba? | And did you like it?
+Paco: Al principio no. Trabajaba muchas horas y el jefe tenía muy mal genio. | Not at first. I worked long hours and the boss had a terrible temper.
+Lucía: ¿Y por qué seguías? | So why did you keep going?
+Paco: Porque quería comprarme una moto. Ahorraba cada euro. | Because I wanted to buy myself a motorbike. I saved every euro.
+Lucía: ¿Y te la compraste? | And did you buy it?
+Paco: Sí, y era mi tesoro. La limpiaba todos los domingos. | Yes, and it was my treasure. I cleaned it every Sunday.
+> 2,4: Imperfect to describe the past: era camarero, tenía dieciséis años, trabajaba.
+> 5,6: Imperfect for ongoing reasons and wishes: seguías, quería, ahorraba.
+> 4,8: «Tener mal genio» = to have a bad temper. «Mi tesoro» = my treasure.
+! cuál fue tu primer trabajo | what was your first job
+! Al principio | At first
+! tenía muy mal genio | had a terrible temper
+! Ahorraba cada euro | I saved every euro
+! era mi tesoro | it was my treasure
+? Tenía dieciséis años. | I was sixteen.
+? Al principio no me gustaba. | At first I didn't like it.
+? Tiene muy mal genio. | He has a terrible temper.
+
+## A2-4 · La cena sorpresa · comida
+@ Julia=f Pedro=m
+Julia: ¿Has comprado el vino para la cena? | Have you bought the wine for dinner?
+Pedro: Sí, lo compré esta mañana. Y el pastel, ¿lo recogiste tú? | Yes, I bought it this morning. And the cake, did you pick it up?
+Julia: Sí, lo tengo en la nevera. ¿Le dijiste a Marta la hora? | Yes, I've got it in the fridge. Did you tell Marta the time?
+Pedro: Se la dije, pero no le dije que es una sorpresa. | I told her, but I didn't tell her it's a surprise.
+Julia: ¡Perfecto! ¿Y las velas? ¿Las encontraste? | Perfect! And the candles? Did you find them?
+Pedro: No las encuentro por ningún lado. | I can't find them anywhere.
+Julia: Están en el cajón de la cocina. Te las doy ahora. | They're in the kitchen drawer. I'll give them to you now.
+Pedro: ¡Menos mal! Esto va a salir genial. | Thank goodness! This is going to turn out great.
+> 2,3,5: Direct object pronouns: lo (el vino, el pastel), las (las velas).
+> 4,7: Indirect + direct: le dije → se la dije; te las doy.
+> 6,8: «Por ningún lado» = anywhere. «¡Menos mal!» = thank goodness!
+! lo tengo en la nevera | I've got it in the fridge
+! Se la dije | I told her (it)
+! es una sorpresa | it's a surprise
+! por ningún lado | anywhere
+! Te las doy ahora | I'll give them to you now
+! ¡Menos mal! | Thank goodness!
+? Se lo dije ayer. | I told him yesterday.
+? ¡Menos mal! | Thank goodness!
+? No lo encuentro por ningún lado. | I can't find it anywhere.
+
+## A2-4 · El préstamo de apuntes · escuela
+@ Clara=f Rubén=m
+Rubén: Clara, ¿me dejas tus apuntes de historia? Ayer no fui a clase. | Clara, can you lend me your history notes? I didn't go to class yesterday.
+Clara: Te los dejo, pero me los devuelves mañana, ¿eh? | I'll lend them to you, but you give them back tomorrow, OK?
+Rubén: Te lo prometo. ¿Y el libro de la biblioteca? ¿Lo tienes tú? | I promise. And the library book? Have you got it?
+Clara: No, se lo di a Lucas. Pídeselo a él. | No, I gave it to Lucas. Ask him for it.
+Rubén: Vale. Oye, ¿el profesor puso deberes? | OK. Hey, did the teacher set homework?
+Clara: Sí, un resumen del tema cinco. Lo tenemos que entregar el viernes. | Yes, a summary of unit five. We have to hand it in on Friday.
+Rubén: ¡Qué faena! Gracias, eres la mejor. | What a pain! Thanks, you're the best.
+Clara: Ya lo sé. Me debes un café. | I know. You owe me a coffee.
+> 1,2: «Dejar» = to lend; te los dejo = I'll lend them to you.
+> 3,4: Pronoun order: indirect before direct; le → se: se lo di, pídeselo.
+> 7,8: «¡Qué faena!» (Spain) = what a pain! «Me debes un café» = you owe me a coffee.
+! ¿me dejas | can you lend me…?
+! ¿eh? | OK? / right?
+! Te lo prometo | I promise
+! Pídeselo a él | Ask him for it
+! ¡Qué faena! | What a pain! (Spain)
+! eres la mejor | you're the best
+! Me debes un café | You owe me a coffee
+? ¿Me dejas tu libro? | Can you lend me your book?
+? Te lo prometo. | I promise.
+? Se lo di a Lucas. | I gave it to Lucas.
+
+## A2-5 · Comprando un móvil · tecnologia
+@ Dependiente=m Laura=f
+Laura: Hola, busco un móvil nuevo. ¿Cuál me recomienda? | Hi, I'm looking for a new mobile. Which one do you recommend?
+Dependiente: Este es el más rápido de la tienda. Y tiene la mejor cámara. | This is the fastest in the shop. And it's got the best camera.
+Laura: ¿Y es más caro que ese? | And is it more expensive than that one?
+Dependiente: Sí, cuesta cien euros más. Pero la batería dura más que la del otro. | Yes, it costs a hundred euros more. But the battery lasts longer than the other one's.
+Laura: Uf, es un pastón. ¿El barato es tan bueno como este? | Phew, that's a fortune. Is the cheap one as good as this one?
+Dependiente: Para el día a día, sí. La cámara es peor, pero hace buenas fotos. | For everyday use, yes. The camera is worse, but it takes good photos.
+Laura: Pues me quedo con el barato. No necesito el mejor del mundo. | Then I'll go for the cheap one. I don't need the best in the world.
+Dependiente: Muy buena decisión. Es el que más vendemos. | Very good decision. It's our best-seller.
+> 2: Superlative: el más rápido de la tienda, la mejor cámara.
+> 3,4,5: Comparatives: más caro que, dura más que, tan bueno como.
+> 5,7: «Un pastón» (colloq.) = a fortune. «Me quedo con…» = I'll go for…
+! ¿Cuál me recomienda? | Which one do you recommend?
+! el más rápido de la tienda | the fastest in the shop
+! es un pastón | that's a fortune (colloq.)
+! Para el día a día | For everyday use
+! me quedo con el barato | I'll go for the cheap one
+! Muy buena decisión | Very good decision
+? Es un pastón. | It's a fortune.
+? Me quedo con este. | I'll go for this one.
+? Es el más rápido. | It's the fastest.
+
+## A2-5 · Mi hermano y yo · familia
+@ Raquel=f Jaime=m
+Jaime: ¿Te pareces a tu hermano? | Do you look like your brother?
+Raquel: Físicamente, sí. Pero somos como el día y la noche. | Physically, yes. But we're like chalk and cheese.
+Jaime: ¿En qué sentido? | In what way?
+Raquel: Él es más ordenado que yo y mucho más tranquilo. | He's tidier than me and much calmer.
+Jaime: ¿Y tú? | And you?
+Raquel: Yo soy más divertida, claro. ¡Y menos aburrida! | I'm more fun, of course. And less boring!
+Jaime: ¿Quién es el mayor? | Who's the eldest?
+Raquel: Él, pero yo soy la más alta de la familia. Le saco una cabeza. | Him, but I'm the tallest in the family. I'm a head taller than him.
+> 1: «Parecerse a» = to look like.
+> 4,6: Comparatives: más ordenado que, menos aburrida.
+> 2,8: «Como el día y la noche» = like chalk and cheese. «Sacar una cabeza a alguien» = to be a head taller than someone.
+! ¿Te pareces a | Do you look like…?
+! como el día y la noche | like chalk and cheese
+! ¿En qué sentido? | In what way?
+! mucho más tranquilo | much calmer
+! el mayor | the eldest
+! Le saco una cabeza | I'm a head taller than him
+? Me parezco a mi madre. | I look like my mother.
+? Somos como el día y la noche. | We're like chalk and cheese.
+? Es el mayor de la familia. | He's the eldest in the family.
+
+## A2-6 · Los planes del puente · ocio
+@ Mónica=f Sergio=m
+Sergio: ¿Qué vas a hacer en el puente de mayo? | What are you doing over the May long weekend?
+Mónica: Voy a ir a Granada con mi novio. Vamos a ver la Alhambra. | I'm going to Granada with my boyfriend. We're going to see the Alhambra.
+Sergio: ¡Qué planazo! ¿Ya tenéis las entradas? | What a great plan! Have you already got the tickets?
+Mónica: Sí, las compré hace un mes. Se agotan enseguida. | Yes, I bought them a month ago. They sell out straight away.
+Sergio: ¿Y dónde vais a dormir? | And where are you going to sleep?
+Mónica: En un hotelito en el Albaicín. Seguro que será precioso. | In a little hotel in the Albaicín. I'm sure it'll be gorgeous.
+Sergio: Yo me quedaré en casa. Estoy sin blanca. | I'll stay at home. I'm broke.
+Mónica: Pues te traeré un recuerdo. ¡No te quejes! | Well, I'll bring you a souvenir. Don't complain!
+> 1,2,5: «Ir a» + infinitive for plans: voy a ir, vamos a ver.
+> 6,7,8: Simple future for predictions and promises: será, me quedaré, te traeré.
+> 3,7: «¡Qué planazo!» (colloq.) = what a great plan! «Estar sin blanca» = to be broke. «Un puente» = a long weekend.
+! el puente de mayo | the May long weekend
+! ¡Qué planazo! | What a great plan! (colloq.)
+! Se agotan enseguida | They sell out straight away
+! un hotelito | a little hotel
+! Estoy sin blanca | I'm broke
+! te traeré un recuerdo | I'll bring you a souvenir
+! ¡No te quejes! | Don't complain!
+? ¡Qué planazo! | What a great plan!
+? Estoy sin blanca. | I'm broke.
+? Voy a ir a Granada. | I'm going to go to Granada.
+
+## A2-6 · La adivina · ocio
+@ Adivina=f Cliente=m
+Cliente: Buenas. Quiero saber mi futuro. | Hello. I want to know my future.
+Adivina: Siéntese. Déjeme ver su mano… Veo un viaje. Viajará muy lejos. | Sit down. Let me see your hand… I see a trip. You'll travel very far.
+Cliente: ¿En serio? ¿Y el amor? | Really? And love?
+Adivina: Conocerá a una mujer morena. Se casarán en primavera. | You'll meet a dark-haired woman. You'll get married in spring.
+Cliente: ¡Hala! ¿Y tendré dinero? | Wow! And will I have money?
+Adivina: Mucho. Pero tendrá que trabajar duro. | A lot. But you'll have to work hard.
+Cliente: Vaya, eso no me lo esperaba. ¿Cuánto le debo? | Hmm, I didn't expect that. How much do I owe you?
+Adivina: Cincuenta euros. El futuro no es gratis, amigo. | Fifty euros. The future isn't free, my friend.
+Cliente: Pues ahora mismo veo un futuro sin blanca… el mío. | Well, right now I see a broke future… mine.
+> 2,4: Simple future: viajará, conocerá, se casarán.
+> 5,6: Irregular futures: tendré, tendrá (tener).
+> 5,7: «¡Hala!» = wow! «Eso no me lo esperaba» = I didn't expect that. «¿Cuánto le debo?» = how much do I owe you?
+! Quiero saber mi futuro | I want to know my future
+! Déjeme ver | Let me see
+! ¡Hala! | Wow!
+! trabajar duro | to work hard
+! eso no me lo esperaba | I didn't expect that
+! ¿Cuánto le debo? | How much do I owe you?
+! no es gratis | isn't free
+? Viajará muy lejos. | You'll travel very far.
+? ¿Cuánto le debo? | How much do I owe you?
+? Eso no me lo esperaba. | I didn't expect that.
 `;

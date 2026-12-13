@@ -1142,4 +1142,423 @@ C2-6.2:x9|en resumˈiðas kwˈɛntas
 C2-6.2:e1|poɾ ˈun lˈaðo ˈes ˈutil | poɾ ˈotɾo | ˈes peliɣɾˈoso
 C2-6.2:e2|bˈisto asˈi | tjˈene sentˈiðo
 C2-6.2:e3|en resumˈiðas kwˈɛntas | estˈamos ðe akwˈeɾðo
+A1-1.3:1|ˈola | ˈeɾes nwˈeβa en el ximnˈasjo
+A1-1.3:2|sˈi | sˈoɪ sˈaɾa | ˈes mi pɾimˈeɾ ðˈia
+A1-1.3:3|ʝˈo sˈoɪ andɾˈes | el entɾenaðˈoɾ | bjembenˈiða
+A1-1.3:4|enkantˈaða | tˈu ˈeɾes ðe akˈi
+A1-1.3:5|nˈo | sˈoɪ ðe kolˈombja | de meðeʎˈin | i tˈu
+A1-1.3:6|ʝˈo sˈoɪ ðe βilβˈao | sˈoɪ emfeɾmˈeɾa
+A1-1.3:7|kˈe ɣwˈaɪ | bwˈeno | empeθˈamos
+A1-1.3:8|bˈɛŋɡa | bˈamos
+A1-1.3:x1|ˈes mi pɾimˈeɾ ðˈia
+A1-1.3:x2|bjembenˈiða
+A1-1.3:x3|enkantˈaða
+A1-1.3:x4|kˈe ɣwˈaɪ
+A1-1.3:x5|empeθˈamos
+A1-1.3:x6|bˈɛŋɡa | bˈamos
+A1-1.3:e1|sˈoɪ ðe kolˈombja
+A1-1.3:e2|ˈes mi pɾimˈeɾ ðˈia
+A1-1.3:e3|kˈe ɣwˈaɪ
+A1-1.4:1|bwˈenas tˈaɾðes | ˈes ustˈed la nwˈeβa βeθˈina
+A1-1.4:2|sˈi | sˈoɪ pilˈaɾ ɣˈomeθ | bˈiβo en el seɣˈundo
+A1-1.4:3|ʝˈo sˈoɪ tomˈas | del kwˈaɾto | mˈutʃo ɣˈusto
+A1-1.4:4|el ɣˈusto ˈes mˈio | ustˈeð ˈes estuðjˈante
+A1-1.4:5|nˈo | sˈoɪ kaɾtˈeɾo | i mi muxˈeɾ ˈes mˈeðika
+A1-1.4:6|kˈe βjˈen | ʝˈo sˈoɪ pɾofesˈoɾa xuβilˈaða
+A1-1.4:7|pwˈes akˈi estˈamos paɾa lo ke neθesˈite
+A1-1.4:8|mˈutʃas ɣɾˈaθjas | ˈes ustˈed mˈuj amˈaβle
+A1-1.4:x1|bwˈenas tˈaɾðes
+A1-1.4:x2|en el seɣˈundo
+A1-1.4:x3|mˈutʃo ɣˈusto
+A1-1.4:x4|el ɣˈusto ˈes mˈio
+A1-1.4:x5|pɾofesˈoɾa xuβilˈaða
+A1-1.4:x6|paɾa lo ke neθesˈite
+A1-1.4:e1|ˈes ustˈed la nwˈeβa βeθˈina
+A1-1.4:e2|mˈutʃo ɣˈusto
+A1-1.4:e3|sˈoɪ kaɾtˈeɾo
+A1-2.3:1|ˈola | mˈaɾjo | kˈomo estˈas
+A1-2.3:2|estˈoɪ ˈetʃo pˈolβo | estˈoɪ mˈuj kansˈaðo i ˈoɪ ˈes el eksˈamen de matemˈatikas
+A1-2.3:3|estˈas neɾβjˈoso
+A1-2.3:4|ˈun montˈon | i el pɾofesˈoɾ ˈes mˈuj estɾˈikto
+A1-2.3:5|tɾankˈilo | ˈeɾes mˈuj lˈisto | dˈonde ˈes el eksˈamen
+A1-2.3:6|ˈes en el ˈaʊla ðˈoθe | estˈa en el seɣˈundo pˈiso
+A1-2.3:7|despwˈes estˈoɪ en la βiβliotˈeka kon mi eɾmˈano i ˈun amˈiɣo | nos βˈemos aʎˈi
+A1-2.3:8|bˈale | desˈeame swˈeɾte
+A1-2.3:9|mˈutʃa swˈeɾte
+A1-2.3:x1|estˈoɪ ˈetʃo pˈolβo
+A1-2.3:x2|ˈun montˈon
+A1-2.3:x3|ˈeɾes mˈuj lˈisto
+A1-2.3:x4|nos βˈemos aʎˈi
+A1-2.3:x5|desˈeame swˈeɾte
+A1-2.3:x6|mˈutʃa swˈeɾte
+A1-2.3:e1|estˈoɪ ˈetʃo pˈolβo
+A1-2.3:e2|ˈeɾes mˈuj lˈisto
+A1-2.3:e3|mˈutʃa swˈeɾte
+A1-2.4:1|bwˈenos ðˈias | seɲˈoɾ βiðˈal | kˈomo estˈa ˈoɪ
+A1-2.4:2|estˈoɪ mexˈoɾ | ɡɾˈaθjas | peɾo estˈoɪ ˈum pˈoko aβurˈiðo
+A1-2.4:3|ˈes noɾmˈal | estˈa kˈomoðo en la kˈama
+A1-2.4:4|sˈi | dˈonde estˈa mi ˈixa
+A1-2.4:5|estˈa en la kafeteɾˈia | aˈoɾa βjˈene
+A1-2.4:6|i el mˈeðiko
+A1-2.4:7|el ðoktˈoɾ rˈios estˈa en ˈotɾa plˈanta | ˈes mˈuj βwˈeno | nˈo se pɾeokˈupe
+A1-2.4:8|ustˈed tambjˈen ˈes mˈuj βwˈena | ˈes ˈun sˈol
+A1-2.4:x1|estˈoɪ mexˈoɾ
+A1-2.4:x2|ˈes noɾmˈal
+A1-2.4:x3|aˈoɾa βjˈene
+A1-2.4:x4|en ˈotɾa plˈanta
+A1-2.4:x5|nˈo se pɾeokˈupe
+A1-2.4:x6|ˈes ˈun sˈol
+A1-2.4:e1|estˈoɪ mexˈoɾ | ɡɾˈaθjas
+A1-2.4:e2|dˈonde estˈa el mˈeðiko
+A1-2.4:e3|nˈo se pɾeokˈupe
+A1-3.3:1|peɾðˈone | kwˈanto kwˈesta ˈesta lˈampaɾa
+A1-3.3:2|kˈinθe ˈeʊɾos | ˈes ˈuna lˈampaɾa antˈiɣwa
+A1-3.3:3|i los plˈatos aθˈules
+A1-3.3:4|los plˈatos sˈon tɾˈes ˈeʊɾos kˈaða ˈuno
+A1-3.3:5|me ʎˈeβo kwˈatɾo plˈatos i la lˈampaɾa
+A1-3.3:6|sˈom beɪntisjˈete ˈeʊɾos | le ðˈexo tˈoðo em beɪntiθˈinko
+A1-3.3:7|kˈe βwˈem pɾˈeθjo | mˈutʃas ɣɾˈaθjas
+A1-3.3:8|a ustˈed | ke ðisfɾˈute las kˈosas
+A1-3.3:x1|kwˈanto kwˈesta
+A1-3.3:x2|kˈaða ˈuno
+A1-3.3:x3|me ʎˈeβo
+A1-3.3:x4|le ðˈexo tˈoðo ˈen
+A1-3.3:x5|kˈe βwˈem pɾˈeθjo
+A1-3.3:x6|a ustˈed
+A1-3.3:e1|kwˈanto kwˈesta ˈesta lˈampaɾa
+A1-3.3:e2|me ʎˈeβo los plˈatos
+A1-3.3:e3|sˈon tɾˈes ˈeʊɾos kˈaða ˈuno
+A1-3.4:1|ˈaleks | tu aβitaθjˈon ˈes ˈun desˈastɾe
+A1-3.4:2|ke nˈo | mamˈa | estˈa ˈum pˈoko ðesoɾðenˈaða
+A1-3.4:3|ˈum pˈoko | ˈaɪ rˈopa en el swˈelo | en la sˈiʎa i en la kˈama
+A1-3.4:4|las kamisˈetas estˈan lˈimpjas
+A1-3.4:5|i los kalθetˈines ðeβˈaxo ðe la mˈesa | i las tˈaθas
+A1-3.4:6|bˈale | bˈale | las tˈaθas sˈon de aʝˈeɾ
+A1-3.4:7|pwˈes ˈoɪ oɾðˈenas tˈoðo | sin ekskˈusas
+A1-3.4:8|kˈe pesˈaða ˈeɾes | mamˈa
+A1-3.4:9|i tˈu | kˈe mˈoro tjˈenes
+A1-3.4:x1|ˈes ˈun desˈastɾe
+A1-3.4:x2|ke nˈo | mamˈa
+A1-3.4:x3|ˈum pˈoko ðesoɾðenˈaða
+A1-3.4:x4|bˈale | bˈale
+A1-3.4:x5|sin ekskˈusas
+A1-3.4:x6|kˈe pesˈaða ˈeɾes
+A1-3.4:x7|kˈe mˈoro tjˈenes
+A1-3.4:e1|mi aβitaθjˈon ˈes ˈun desˈastɾe
+A1-3.4:e2|sin ekskˈusas
+A1-3.4:e3|kˈe mˈoro tjˈenes
+A1-4.3:1|diskˈulpe | dˈonde estˈa la xiɾˈalða
+A1-4.3:2|estˈa mˈuj θˈeɾka | al finˈal ðe ˈesta kˈaʎe | a la iθkjˈeɾða
+A1-4.3:3|ˈaɪ ˈuna ofiθˈina ðe tuɾˈismo poɾ akˈi
+A1-4.3:4|sˈi | ˈaɪ ˈuna en la plˈaθa | emfɾˈɛnte ðe la kateðɾˈal
+A1-4.3:5|i ˈaɪ βˈaɲos pˈuβlikos
+A1-4.3:6|ˈaɪ ˈunos en el pˈaɾke | estˈan detɾˈas ðe la fwˈɛnte
+A1-4.3:7|mˈil ɣɾˈaθjas | kˈe θjuðˈad tˈam bonˈita
+A1-4.3:8|de nˈaða | disfɾˈute ðe seβˈiʎa
+A1-4.3:x1|diskˈulpe
+A1-4.3:x2|mˈuj θˈeɾka
+A1-4.3:x3|a la iθkjˈeɾða
+A1-4.3:x4|mˈil ɣɾˈaθjas
+A1-4.3:x5|kˈe θjuðˈad tˈam bonˈita
+A1-4.3:x6|de nˈaða
+A1-4.3:e1|dˈonde estˈa la kateðɾˈal
+A1-4.3:e2|ˈaɪ ˈuna faɾmˈaθja en la plˈaθa
+A1-4.3:e3|mˈil ɣɾˈaθjas
+A1-4.4:1|ˈuf | nˈo ˈaɪ sˈitjo paɾa apaɾkˈaɾ
+A1-4.4:2|ˈaɪ ˈun apaɾkamjˈɛnto θˈeɾka ðel meɾkˈaðo
+A1-4.4:3|dˈonde estˈa el meɾkˈaðo
+A1-4.4:4|estˈa a ðˈos kˈaʎes | al lˈaðo ðe la iɣlˈesja
+A1-4.4:5|mˈiɾa | ˈaɪ ˈun wˈeko aʎˈi | delˈante ðel βˈaɾ
+A1-4.4:6|nˈo | ˈes θˈona ðe kˈaɾɣa i ðeskˈaɾɣa
+A1-4.4:7|mˈaðɾe mˈia | ˈesta θjuðˈað ˈes imposˈiβle
+A1-4.4:8|poɾ ˈeso ʝˈo βˈoɪ em bˈiθi | xˈa
+A1-4.4:x1|nˈo ˈaɪ sˈitjo
+A1-4.4:x2|a ðˈos kˈaʎes
+A1-4.4:x3|delˈante ðel βˈaɾ
+A1-4.4:x4|θˈona ðe kˈaɾɣa i ðeskˈaɾɣa
+A1-4.4:x5|mˈaðɾe mˈia
+A1-4.4:x6|poɾ ˈeso
+A1-4.4:x7|bˈoɪ em bˈiθi
+A1-4.4:e1|nˈo ˈaɪ sˈitjo
+A1-4.4:e2|estˈa a ðˈos kˈaʎes
+A1-4.4:e3|bˈoɪ em bˈiθi
+A1-5.3:1|kˈe tˈal la semˈana | teɾˈesa
+A1-5.3:2|ˈuna semˈana ðe lˈokos | tɾaβˈaxo ðjˈeθ ˈoɾas al ðˈia
+A1-5.3:3|djˈeθ ˈoɾas | i kˈomes en la ofiθˈina
+A1-5.3:4|sˈi | komo ˈum bokaðˈiʎo ðelˈante ðel oɾðenaðˈoɾ
+A1-5.3:5|kˈe orˈoɾ | i poɾ la nˈotʃe
+A1-5.3:6|ʎˈeɣo a kˈasa | θˈeno ˈalɣo i me akwˈesto
+A1-5.3:7|neθesˈitas ˈunas βakaθjˈones ʝˈa
+A1-5.3:8|dˈimelo a mˈi
+A1-5.3:x1|kˈe tˈal la semˈana
+A1-5.3:x2|ˈuna semˈana ðe lˈokos
+A1-5.3:x3|ˈum bokaðˈiʎo
+A1-5.3:x4|θˈeno ˈalɣo
+A1-5.3:x5|dˈimelo a mˈi
+A1-5.3:e1|tɾaβˈaxo ðjˈeθ ˈoɾas al ðˈia
+A1-5.3:e2|θˈeno ˈalɣo i me akwˈesto
+A1-5.3:e3|dˈimelo a mˈi
+A1-5.4:1|iβˈan | kjˈen lˈimpja el βˈaɲo ˈesta semˈana
+A1-5.4:2|tˈu | ʝˈo lˈimpjo la koθˈina i sˈako la βasˈuɾa
+A1-5.4:3|bˈale | i kjˈen kˈompɾa la komˈiða
+A1-5.4:4|kompɾˈamos xˈuntos el sˈaβaðo | nˈo
+A1-5.4:5|peɾfˈekto | ˈoʝe | ˈuna pɾeɣˈunta | tˈu ˈusas mi tʃampˈu
+A1-5.4:6|ʝˈo | kˈe βˈa | bwˈeno | a βˈeθes
+A1-5.4:7|lo saβˈia | pwˈes ˈeste mˈes lo pˈaɣas tˈu
+A1-5.4:8|me paɾˈeθe xˈusto
+A1-5.4:x1|sˈako la βasˈuɾa
+A1-5.4:x2|xˈuntos
+A1-5.4:x3|ˈuna pɾeɣˈunta
+A1-5.4:x4|a βˈeθes
+A1-5.4:x5|lo saβˈia
+A1-5.4:x6|me paɾˈeθe xˈusto
+A1-5.4:e1|ʝˈo sˈako la βasˈuɾa
+A1-5.4:e2|kompɾˈamos xˈuntos
+A1-5.4:e3|lo saβˈia
+A1-6.3:1|te ɣˈusta el fˈutβol | roθˈio
+A1-6.3:2|me enkˈanta | sˈoɪ ðel βˈetis ðe tˈoða la βˈiða
+A1-6.3:3|del βˈetis | a mˈi me ɣˈusta mˈas el seβˈiʎa
+A1-6.3:4|ˈuf | entˈonθes nˈo sˈomos amˈiɣos
+A1-6.3:5|xˈa | xˈa | i te ɣˈustan ˈotɾos ðepˈoɾtes
+A1-6.3:6|me ɣˈusta el tˈenis | peɾo nˈo me ɣˈusta nˈaða korˈeɾ
+A1-6.3:7|a mˈi tampˈoko | me aβˈure mutʃˈisimo
+A1-6.3:8|bwˈeno | ˈalɣo tenˈemos en komˈun
+A1-6.3:x1|sˈoɪ ðel βˈetis
+A1-6.3:x2|de tˈoða la βˈiða
+A1-6.3:x3|me ɣˈusta mˈas
+A1-6.3:x4|a mˈi tampˈoko
+A1-6.3:x5|me aβˈure mutʃˈisimo
+A1-6.3:x6|ˈalɣo tenˈemos en komˈun
+A1-6.3:e1|me ɣˈusta mˈas el tˈenis
+A1-6.3:e2|a mˈi tampˈoko
+A1-6.3:e3|nˈo me ɣˈusta nˈaða korˈeɾ
+A1-6.4:1|ˈola | ɡwˈapa | kˈe te pˈoŋɡo
+A1-6.4:2|ˈola | kˈe saβˈoɾes tenˈeis
+A1-6.4:3|fɾˈesa | tʃokolˈate | baɪnˈiʎa | limˈon i turˈon
+A1-6.4:4|me enkˈanta el tʃokolˈate | peɾo nˈo me ɣˈusta la βaɪnˈiʎa
+A1-6.4:5|kjˈeɾes pɾoβˈaɾ el turˈon | estˈa βwenˈisimo
+A1-6.4:6|bˈale | emeemeˈɛme | kˈe rˈiko | pwˈes ˈuna βˈola ðe tʃokolˈate i ˈuna ðe turˈon
+A1-6.4:7|en kukuɾˈutʃo o en tarˈina
+A1-6.4:8|en kukuɾˈutʃo | poɾ faβˈoɾ | kwˈanto ˈes
+A1-6.4:9|tɾˈes ˈeʊɾos | ke apɾoβˈetʃe
+A1-6.4:x1|kˈe te pˈoŋɡo
+A1-6.4:x2|kjˈeɾes pɾoβˈaɾ
+A1-6.4:x3|estˈa βwenˈisimo
+A1-6.4:x4|ˈuna βˈola
+A1-6.4:x5|kwˈanto ˈes
+A1-6.4:x6|ke apɾoβˈetʃe
+A1-6.4:e1|kˈe te pˈoŋɡo
+A1-6.4:e2|me enkˈanta el tʃokolˈate
+A1-6.4:e3|ke apɾoβˈetʃe
+A2-1.3:1|kˈe tˈal el konθjˈeɾto ðe anˈotʃe
+A2-1.3:2|ˈuna pasˈaða | kantˈaɾon tˈoðas las kanθjˈones ðel ðˈisko nwˈeβo
+A2-1.3:3|ʎeɣˈasteɪs pɾˈonto
+A2-1.3:4|sˈi | ʎeɣˈamos a las sˈeɪs i espeɾˈamos ðˈos ˈoɾas en la kˈola
+A2-1.3:5|kˈe paθjˈɛnθja | i θenˈasteɪs ˈalɣo
+A2-1.3:6|kompɾˈamos ˈunos βokaðˈiʎos aʎˈi | kaɾˈisimos | poɾ θjˈeɾto
+A2-1.3:7|i a kˈe ˈoɾa teɾminˈo
+A2-1.3:8|a la ˈuna | bolβˈi a kˈasa a las tɾˈes i ˈoɪ estˈoɪ mwˈeɾta
+A2-1.3:9|noɾmˈal | peɾo βaljˈo la pˈena
+A2-1.3:x1|ˈuna pasˈaða
+A2-1.3:x2|en la kˈola
+A2-1.3:x3|kˈe paθjˈɛnθja
+A2-1.3:x4|kaɾˈisimos | poɾ θjˈeɾto
+A2-1.3:x5|ˈoɪ estˈoɪ mwˈeɾta
+A2-1.3:x6|noɾmˈal
+A2-1.3:x7|peɾo βaljˈo la pˈena
+A2-1.3:e1|fwˈe ˈuna pasˈaða
+A2-1.3:e2|espeɾˈamos ðˈos ˈoɾas
+A2-1.3:e3|baljˈo la pˈena
+A2-1.4:1|kˈe iθˈisteɪs aʝˈeɾ en la plˈaʝa
+A2-1.4:2|naðˈamos mˈutʃo i xuɣˈamos al βoleɪβˈol kon ˈunos tʃˈikos
+A2-1.4:3|i os pusˈisteɪs kɾˈema | ˈiθo mˈutʃo sˈol
+A2-1.4:4|ʝˈo sˈi | mi eɾmˈana nˈo | i se kemˈo la espˈalða
+A2-1.4:5|ˈaɪ | kˈe kaβˈeθa tjˈene ˈesa nˈiɲa
+A2-1.4:6|luˈeɣo komˈimos en ˈun tʃiɾiŋɡˈito | pɾoβˈe los βokeɾˈones
+A2-1.4:7|i te ɣustˈaɾon
+A2-1.4:8|me tʃiflˈaɾon | bolβˈemos el sˈaβaðo | te apˈuntas
+A2-1.4:9|klˈaɾo ke me apˈunto
+A2-1.4:x1|ˈiθo mˈutʃo sˈol
+A2-1.4:x2|se kemˈo la espˈalða
+A2-1.4:x3|ˈaɪ | kˈe kaβˈeθa tjˈene ˈesa nˈiɲa
+A2-1.4:x4|ˈun tʃiɾiŋɡˈito
+A2-1.4:x5|me tʃiflˈaɾon
+A2-1.4:x6|te apˈuntas
+A2-1.4:x7|klˈaɾo ke me apˈunto
+A2-1.4:e1|te apˈuntas
+A2-1.4:e2|aʝˈeɾ ˈiθo mˈutʃo sˈol
+A2-1.4:e3|komˈimos en ˈun tʃiɾiŋɡˈito
+A2-2.3:1|kˈe tˈal las βakaθjˈones en rˈoma
+A2-2.3:2|ˈun desˈastɾe totˈal | el pɾimˈeɾ ðˈia peɾðˈi la kaɾtˈeɾa
+A2-2.3:3|nˈo | i kˈe iθˈiste
+A2-2.3:4|fwˈi a la komisaɾˈia i tˈuβe ke espeɾˈaɾ tɾˈes ˈoɾas
+A2-2.3:5|kˈe mˈala pˈata | i la rekupeɾˈaste
+A2-2.3:6|sˈi | al ðˈia siɣjˈɛnte | ˈun seɲˈoɾ la tɾˈaxo al otˈel
+A2-2.3:7|kˈe mˈaxo | i el rˈesto ðel βjˈaxe
+A2-2.3:8|estˈuβo xenjˈal | ˈiθe mˈil fˈotos i komˈi pˈasta komo ˈun lˈoko
+A2-2.3:x1|ˈun desˈastɾe totˈal
+A2-2.3:x2|la komisaɾˈia
+A2-2.3:x3|kˈe mˈala pˈata
+A2-2.3:x4|al ðˈia siɣjˈɛnte
+A2-2.3:x5|kˈe mˈaxo
+A2-2.3:x6|komo ˈun lˈoko
+A2-2.3:e1|kˈe mˈala pˈata
+A2-2.3:e2|fwˈi a la komisaɾˈia
+A2-2.3:e3|ˈiθe mˈil fˈotos
+A2-2.4:1|kˈomo fwˈe la βˈoða ðe tu pɾˈimo
+A2-2.4:2|fwˈe la lˈetʃe | binjˈeɾon mˈas ðe ðosθjˈɛntas peɾsˈonas
+A2-2.4:3|mˈaðɾe mˈia | i kˈe tˈal la nˈoβja
+A2-2.4:4|ɡwapˈisima | ʎeβˈo el βestˈiðo ðe su aβwˈela
+A2-2.4:5|kˈe βonˈito | i tˈu kˈe iθˈiste
+A2-2.4:6|dˈi ˈun diskˈuɾso | me pˈuse rˈoxo komo ˈun tomˈate | peɾo tˈoðos se riˈeɾon
+A2-2.4:7|i βaɪlˈaste
+A2-2.4:8|tˈoða la nˈotʃe | al ðˈia siɣjˈɛnte nˈo pˈuðe leβantˈaɾme
+A2-2.4:x1|fwˈe la lˈetʃe
+A2-2.4:x2|la nˈoβja
+A2-2.4:x3|ɡwapˈisima
+A2-2.4:x4|dˈi ˈun diskˈuɾso
+A2-2.4:x5|rˈoxo komo ˈun tomˈate
+A2-2.4:x6|tˈoða la nˈotʃe
+A2-2.4:e1|me pˈuse rˈoxo komo ˈun tomˈate
+A2-2.4:e2|binjˈeɾon mˈutʃas peɾsˈonas
+A2-2.4:e3|dˈi ˈun diskˈuɾso
+A2-3.3:1|dˈonde pasˈaβas los βeɾˈanos ðe pekˈeɲa
+A2-3.3:2|en el pwˈeβlo ðe mis aβwˈelos | en astˈuɾjas | ˈiβamos tˈoðos los ˈaɲos
+A2-3.3:3|i kˈe aθˈiaɪs aʎˈi
+A2-3.3:4|montˈaβamos em bˈiθi | koxˈiamos mˈoɾas i nos βaɲˈaβamos en el rˈio
+A2-3.3:5|kˈe embˈiðja | ʝˈo βiβˈia en la θjuðˈað i me aβurˈia komo ˈuna ˈostɾa
+A2-3.3:6|mi aβwˈelo tenˈia βˈakas i ʝˈo le aʝuðˈaβa poɾ las maɲˈanas
+A2-3.3:7|i nˈo ˈetʃas ðe mˈenos akˈeʎa ˈepoka
+A2-3.3:8|mutʃˈisimo | ˈeɾa ˈotɾa βˈiða
+A2-3.3:x1|de pekˈeɲa
+A2-3.3:x2|tˈoðos los ˈaɲos
+A2-3.3:x3|kˈe embˈiðja
+A2-3.3:x4|me aβurˈia komo ˈuna ˈostɾa
+A2-3.3:x5|ˈetʃas ðe mˈenos
+A2-3.3:x6|ˈeɾa ˈotɾa βˈiða
+A2-3.3:e1|ˈiβamos tˈoðos los ˈaɲos
+A2-3.3:e2|me aβurˈia komo ˈuna ˈostɾa
+A2-3.3:e3|ˈetʃo ðe mˈenos el pwˈeβlo
+A2-3.4:1|pˈako | kwˈal fwˈe tu pɾimˈeɾ tɾaβˈaxo
+A2-3.4:2|ˈeɾa kamaɾˈeɾo en ˈum bˈaɾ ðe mi βˈario | tenˈia ðjeθisˈeis ˈaɲos
+A2-3.4:3|i te ɣustˈaβa
+A2-3.4:4|al pɾinθˈipjo nˈo | tɾaβaxˈaβa mˈutʃas ˈoɾas i el xˈefe tenˈia mˈuj mˈal xˈenjo
+A2-3.4:5|i poɾ kˈe seɣˈias
+A2-3.4:6|poɾke keɾˈia kompɾˈaɾme ˈuna mˈoto | aorˈaβa kˈaða ˈeʊɾo
+A2-3.4:7|i te la kompɾˈaste
+A2-3.4:8|sˈi | i ˈeɾa mi tesˈoɾo | la limpjˈaβa tˈoðos los ðomˈiŋɡos
+A2-3.4:x1|kwˈal fwˈe tu pɾimˈeɾ tɾaβˈaxo
+A2-3.4:x2|al pɾinθˈipjo
+A2-3.4:x3|tenˈia mˈuj mˈal xˈenjo
+A2-3.4:x4|aorˈaβa kˈaða ˈeʊɾo
+A2-3.4:x5|ˈeɾa mi tesˈoɾo
+A2-3.4:e1|tenˈia ðjeθisˈeis ˈaɲos
+A2-3.4:e2|al pɾinθˈipjo nˈo me ɣustˈaβa
+A2-3.4:e3|tjˈene mˈuj mˈal xˈenjo
+A2-4.3:1|ˈas kompɾˈaðo el βˈino paɾa la θˈena
+A2-4.3:2|sˈi | lo kompɾˈe ˈesta maɲˈana | i el pastˈel | lo rekoxˈiste tˈu
+A2-4.3:3|sˈi | lo tˈɛŋɡo en la neβˈeɾa | le ðixˈiste a mˈaɾta la ˈoɾa
+A2-4.3:4|se la ðˈixe | peɾo nˈo le ðˈixe ke ˈes ˈuna soɾpɾˈesa
+A2-4.3:5|peɾfˈekto | i las βˈelas | las enkontɾˈaste
+A2-4.3:6|nˈo las enkwˈɛntɾo poɾ niŋɡˈun lˈaðo
+A2-4.3:7|estˈan en el kaxˈon de la koθˈina | te las ðˈoɪ aˈoɾa
+A2-4.3:8|mˈenos mˈal | ˈesto βˈa a salˈiɾ xenjˈal
+A2-4.3:x1|lo tˈɛŋɡo en la neβˈeɾa
+A2-4.3:x2|se la ðˈixe
+A2-4.3:x3|ˈes ˈuna soɾpɾˈesa
+A2-4.3:x4|poɾ niŋɡˈun lˈaðo
+A2-4.3:x5|te las ðˈoɪ aˈoɾa
+A2-4.3:x6|mˈenos mˈal
+A2-4.3:e1|se lo ðˈixe aʝˈeɾ
+A2-4.3:e2|mˈenos mˈal
+A2-4.3:e3|nˈo lo enkwˈɛntɾo poɾ niŋɡˈun lˈaðo
+A2-4.4:1|klˈaɾa | me ðˈexas tus apˈuntes ðe istˈoɾja | aʝˈeɾ nˈo fwˈi a klˈase
+A2-4.4:2|te los ðˈexo | peɾo me los ðeβwˈelβes maɲˈana | ˈe
+A2-4.4:3|te lo pɾomˈeto | i el lˈiβɾo ðe la βiβliotˈeka | lo tjˈenes tˈu
+A2-4.4:4|nˈo | se lo ðˈi a lˈukas | pˈiðeselo a ˈel
+A2-4.4:5|bˈale | ˈoʝe | el pɾofesˈoɾ pˈuso ðeβˈeɾes
+A2-4.4:6|sˈi | ˈun resˈumen del tˈema θˈinko | lo tenˈemos ke entɾeɣˈaɾ el βjˈeɾnes
+A2-4.4:7|kˈe faˈena | ɡɾˈaθjas | ˈeɾes la mexˈoɾ
+A2-4.4:8|ʝˈa lo sˈe | me ðˈeβes ˈun kafˈe
+A2-4.4:x1|me ðˈexas
+A2-4.4:x2|ˈe
+A2-4.4:x3|te lo pɾomˈeto
+A2-4.4:x4|pˈiðeselo a ˈel
+A2-4.4:x5|kˈe faˈena
+A2-4.4:x6|ˈeɾes la mexˈoɾ
+A2-4.4:x7|me ðˈeβes ˈun kafˈe
+A2-4.4:e1|me ðˈexas tu lˈiβɾo
+A2-4.4:e2|te lo pɾomˈeto
+A2-4.4:e3|se lo ðˈi a lˈukas
+A2-5.3:1|ˈola | bˈusko ˈun mˈoβil nwˈeβo | kwˈal me rekomjˈɛnda
+A2-5.3:2|ˈeste ˈes el mˈas rˈapiðo ðe la tjˈɛnda | i tjˈene la mexˈoɾ kˈamaɾa
+A2-5.3:3|i ˈes mˈas kˈaɾo ke ˈese
+A2-5.3:4|sˈi | kwˈesta θjˈen ˈeʊɾos mˈas | peɾo la βateɾˈia ðˈuɾa mˈas ke la ðel ˈotɾo
+A2-5.3:5|ˈuf | ˈes ˈum pastˈon | el βaɾˈato ˈes tˈam bwˈeno komo ˈeste
+A2-5.3:6|paɾa el ðˈia a ðˈia | sˈi | la kˈamaɾa ˈes peˈoɾ | peɾo ˈaθe βwˈenas fˈotos
+A2-5.3:7|pwˈes me kˈeðo kon el βaɾˈato | nˈo neθesˈito el mexˈoɾ ðel mˈundo
+A2-5.3:8|mˈuj βwˈena ðeθisjˈon | ˈes el ke mˈas βendˈemos
+A2-5.3:x1|kwˈal me rekomjˈɛnda
+A2-5.3:x2|el mˈas rˈapiðo ðe la tjˈɛnda
+A2-5.3:x3|ˈes ˈum pastˈon
+A2-5.3:x4|paɾa el ðˈia a ðˈia
+A2-5.3:x5|me kˈeðo kon el βaɾˈato
+A2-5.3:x6|mˈuj βwˈena ðeθisjˈon
+A2-5.3:e1|ˈes ˈum pastˈon
+A2-5.3:e2|me kˈeðo kon ˈeste
+A2-5.3:e3|ˈes el mˈas rˈapiðo
+A2-5.4:1|te paɾˈeθes a tu eɾmˈano
+A2-5.4:2|fˈisikamˈente | sˈi | peɾo sˈomos komo el ðˈia i la nˈotʃe
+A2-5.4:3|en kˈe sentˈiðo
+A2-5.4:4|ˈel ˈes mˈas oɾðenˈaðo ke ʝˈo i mˈutʃo mˈas tɾankˈilo
+A2-5.4:5|i tˈu
+A2-5.4:6|ʝˈo sˈoɪ mˈas ðiβeɾtˈiða | klˈaɾo | i mˈenos aβurˈiða
+A2-5.4:7|kjˈen ˈes el maʝˈoɾ
+A2-5.4:8|ˈel | peɾo ʝˈo sˈoɪ la mˈas ˈalta ðe la famˈilja | le sˈako ˈuna kaβˈeθa
+A2-5.4:x1|te paɾˈeθes ˈa
+A2-5.4:x2|komo el ðˈia i la nˈotʃe
+A2-5.4:x3|en kˈe sentˈiðo
+A2-5.4:x4|mˈutʃo mˈas tɾankˈilo
+A2-5.4:x5|el maʝˈoɾ
+A2-5.4:x6|le sˈako ˈuna kaβˈeθa
+A2-5.4:e1|me paɾˈeθko a mi mˈaðɾe
+A2-5.4:e2|sˈomos komo el ðˈia i la nˈotʃe
+A2-5.4:e3|ˈes el maʝˈoɾ ðe la famˈilja
+A2-6.3:1|kˈe βˈas a aθˈeɾ en el pwˈɛnte ðe mˈaʝo
+A2-6.3:2|bˈoɪ a ˈiɾ a ɣɾanˈaða kon mi nˈoβjo | bˈamos a βˈeɾ la alˈambɾa
+A2-6.3:3|kˈe planˈaθo | ʝˈa tenˈeis las entɾˈaðas
+A2-6.3:4|sˈi | las kompɾˈe ˈaθe ˈun mˈes | se aɣˈotan enseɣˈiða
+A2-6.3:5|i ðˈonde βˈaɪs a ðoɾmˈiɾ
+A2-6.3:6|en ˈun otelˈito en el alβaɪθˈin | seɣˈuɾo ke seɾˈa pɾeθjˈoso
+A2-6.3:7|ʝˈo me keðaɾˈe en kˈasa | estˈoɪ sim blˈanka
+A2-6.3:8|pwˈes te tɾaeɾˈe ˈun rekwˈeɾðo | nˈo te kˈexes
+A2-6.3:x1|el pwˈɛnte ðe mˈaʝo
+A2-6.3:x2|kˈe planˈaθo
+A2-6.3:x3|se aɣˈotan enseɣˈiða
+A2-6.3:x4|ˈun otelˈito
+A2-6.3:x5|estˈoɪ sim blˈanka
+A2-6.3:x6|te tɾaeɾˈe ˈun rekwˈeɾðo
+A2-6.3:x7|nˈo te kˈexes
+A2-6.3:e1|kˈe planˈaθo
+A2-6.3:e2|estˈoɪ sim blˈanka
+A2-6.3:e3|bˈoɪ a ˈiɾ a ɣɾanˈaða
+A2-6.4:1|bwˈenas | kjˈeɾo saβˈeɾ mi futˈuɾo
+A2-6.4:2|sjˈentese | dˈexeme βˈeɾ su mˈano | bˈeo ˈum bjˈaxe | bjaxaɾˈa mˈuj lˈexos
+A2-6.4:3|en sˈeɾjo | i el amˈoɾ
+A2-6.4:4|konoθeɾˈa a ˈuna muxˈeɾ moɾˈena | se kasaɾˈan em pɾimaβˈeɾa
+A2-6.4:5|ˈala | i tendɾˈe ðinˈeɾo
+A2-6.4:6|mˈutʃo | peɾo tendɾˈa ke tɾaβaxˈaɾ ðˈuɾo
+A2-6.4:7|bˈaʝa | ˈeso nˈo me lo espeɾˈaβa | kwˈanto le ðˈeβo
+A2-6.4:8|θinkwˈɛnta ˈeʊɾos | el futˈuɾo nˈo ˈes ɣɾˈatis | amˈiɣo
+A2-6.4:9|pwˈes aˈoɾa mˈismo βˈeo ˈum futˈuɾo sim blˈanka | el mˈio
+A2-6.4:x1|kjˈeɾo saβˈeɾ mi futˈuɾo
+A2-6.4:x2|dˈexeme βˈeɾ
+A2-6.4:x3|ˈala
+A2-6.4:x4|tɾaβaxˈaɾ ðˈuɾo
+A2-6.4:x5|ˈeso nˈo me lo espeɾˈaβa
+A2-6.4:x6|kwˈanto le ðˈeβo
+A2-6.4:x7|nˈo ˈes ɣɾˈatis
+A2-6.4:e1|bjaxaɾˈa mˈuj lˈexos
+A2-6.4:e2|kwˈanto le ðˈeβo
+A2-6.4:e3|ˈeso nˈo me lo espeɾˈaβa
 `;

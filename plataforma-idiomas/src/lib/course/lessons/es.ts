@@ -2719,4 +2719,601 @@ Toni: Touché. Mejor cambiamos de tema. | Touché. Let's change the subject.
 ? A la larga sale más barato. | In the long run it's cheaper.
 ? Lee la letra pequeña. | Read the small print.
 ? Mejor cambiamos de tema. | Let's change the subject.
+
+#! ───────────── C1 ─────────────
+## C1-1 · Cuando sea mayor · familia
+@ Madre=f Hijo=m
+Hijo: Mamá, cuando sea mayor, quiero ser astronauta. | Mum, when I grow up, I want to be an astronaut.
+Madre: ¡Qué bien! En cuanto termines los deberes, hablamos de cohetes. | Great! As soon as you finish your homework, we'll talk about rockets.
+Hijo: ¿Y cuando vaya a la Luna, vendrás a verme? | And when I go to the Moon, will you come and see me?
+Madre: Mientras no tenga que subir a un cohete, lo que haga falta. | As long as I don't have to get into a rocket, whatever it takes.
+Hijo: Hasta que no seas astronauta, no lo sabrás. ¡A lo mejor te gusta! | Until you're an astronaut, you won't know. Maybe you'll like it!
+Madre: Lo dudo mucho. Tengo vértigo hasta en una escalera. | I very much doubt it. I get vertigo even on a ladder.
+Hijo: Bueno, cuando me hagan famoso, te mando una postal desde Marte. | Well, when I become famous, I'll send you a postcard from Mars.
+Madre: Trato hecho. Y ahora, antes de que se enfríe la cena, ¡a la mesa! | Deal. And now, before dinner gets cold, to the table!
+> 1,3,7: «Cuando» + subjunctive for the future: cuando sea mayor, cuando vaya, cuando me hagan famoso.
+> 2,4,5: «En cuanto», «mientras», «hasta que» + subjunctive for future time.
+> 8: «Antes de que» always takes the subjunctive: antes de que se enfríe. «¡A la mesa!» = dinner's ready!
+! cuando sea mayor | when I grow up
+! lo que haga falta | whatever it takes
+! Lo dudo mucho | I very much doubt it
+! Tengo vértigo | I get vertigo
+! te mando una postal | I'll send you a postcard
+! ¡a la mesa! | dinner's ready!
+? Cuando sea mayor, seré médico. | When I grow up, I'll be a doctor.
+? En cuanto llegues, llámame. | As soon as you arrive, call me.
+? Lo dudo mucho. | I very much doubt it.
+
+## C1-1 · La reforma interminable · casa
+@ Clienta=f Albañil=m
+Clienta: ¿Cuándo terminarán la reforma? Llevamos dos meses sin cocina. | When will you finish the renovation? We've been without a kitchen for two months.
+Albañil: En cuanto llegue el pedido de azulejos, la acabamos en una semana. | As soon as the tile order arrives, we'll finish it in a week.
+Clienta: Eso me dijo hace tres semanas. ¡Esto es el cuento de nunca acabar! | You told me that three weeks ago. This is a never-ending story!
+Albañil: Lo sé, señora. Pero hasta que no tenga el material, no puedo hacer milagros. | I know, madam. But until I have the materials, I can't work miracles.
+Clienta: ¿Y si el proveedor vuelve a fallar? | And if the supplier lets you down again?
+Albañil: En el caso de que no lleguen el lunes, los compro yo en otro sitio. | In case they don't arrive on Monday, I'll buy them somewhere else myself.
+Clienta: Más le vale. Cada vez que veo el microondas en el salón, me pongo de los nervios. | You'd better. Every time I see the microwave in the living room, I get on edge.
+Albañil: Le doy mi palabra: antes de que acabe el mes, tendrá su cocina. | I give you my word: before the end of the month, you'll have your kitchen.
+> 2,4,8: Temporal clauses with future reference + subjunctive: en cuanto llegue, hasta que no tenga, antes de que acabe.
+> 6,7: «En el caso de que» + subjunctive; «cada vez que» + indicative for habits.
+> 3,4,7: «El cuento de nunca acabar» = a never-ending story. «Hacer milagros» = to work miracles. «Más le vale» = you'd better.
+! Llevamos dos meses sin cocina | We've been without a kitchen for two months
+! el cuento de nunca acabar | a never-ending story
+! no puedo hacer milagros | I can't work miracles
+! vuelve a fallar | lets you down again
+! Más le vale | You'd better
+! me pongo de los nervios | I get on edge
+! Le doy mi palabra | I give you my word
+? En cuanto llegue, te aviso. | As soon as it arrives, I'll let you know.
+? Es el cuento de nunca acabar. | It's a never-ending story.
+? No puedo hacer milagros. | I can't work miracles.
+
+## C1-2 · El viaje que salió mal · viaje
+@ Patricia=f Ernesto=m
+Ernesto: ¿Qué tal el viaje a Marruecos? | How was the trip to Morocco?
+Patricia: Para cuando llegamos al aeropuerto, el avión ya había despegado. | By the time we got to the airport, the plane had already taken off.
+Ernesto: ¡No fastidies! ¿Y eso? | You're kidding! How come?
+Patricia: El taxi que habíamos reservado no apareció. Y a esas horas no había otro. | The taxi we'd booked didn't show up. And at that hour there wasn't another one.
+Ernesto: ¿Y qué hicisteis? | And what did you do?
+Patricia: Compramos otro vuelo, que nos costó un riñón. Nunca había pagado tanto por un billete. | We bought another flight, which cost us a fortune. I'd never paid so much for a ticket.
+Ernesto: Por lo menos llegasteis. | At least you got there.
+Patricia: Sí, y mereció la pena. Fue el viaje de nuestra vida. | Yes, and it was worth it. It was the trip of a lifetime.
+> 2,4: Pluperfect for an action before another past action: ya había despegado, habíamos reservado.
+> 6: «Nunca había…» = I had never… before that moment.
+> 3,6: «¡No fastidies!» (Spain) = you're kidding! «Costar un riñón» = to cost a fortune. «¿Y eso?» = how come?
+! Para cuando llegamos | By the time we got there
+! ¡No fastidies! | You're kidding! (Spain)
+! ¿Y eso? | How come?
+! a esas horas | at that hour
+! nos costó un riñón | cost us a fortune
+! Por lo menos | At least
+! el viaje de nuestra vida | the trip of a lifetime
+? Cuando llegué, ya se había ido. | When I arrived, she'd already left.
+? Nos costó un riñón. | It cost us a fortune.
+? ¡No fastidies! | You're kidding!
+
+## C1-2 · El secreto de la abuela · recuerdos
+@ Nieta=f Tío=m
+Nieta: Tío, ¿es verdad que la abuela había estado casada antes? | Uncle, is it true that Grandma had been married before?
+Tío: Sí. Se había casado muy joven, antes de la guerra. Nadie lo sabía. | Yes. She'd married very young, before the war. Nobody knew.
+Nieta: ¿Y cómo lo descubriste? | And how did you find out?
+Tío: Encontré unas cartas que había escondido en el desván. | I found some letters she'd hidden in the attic.
+Nieta: ¡Qué fuerte! ¿Y qué le había pasado a su primer marido? | That's crazy! And what had happened to her first husband?
+Tío: Había emigrado a Argentina y nunca volvió. | He'd emigrated to Argentina and never came back.
+Nieta: ¿Y ella nunca te habló de él? | And she never told you about him?
+Tío: Jamás. Se llevó el secreto a la tumba. | Never. She took the secret to her grave.
+> 1,2,4: Pluperfect: había estado, se había casado, había escondido.
+> 5,6: Pluperfect for background to a past story: había pasado, había emigrado.
+> 5,8: «¡Qué fuerte!» (Spain, colloq.) = that's crazy! «Llevarse un secreto a la tumba» = to take a secret to one's grave.
+! es verdad que | is it true that
+! muy joven | very young
+! Nadie lo sabía | Nobody knew
+! en el desván | in the attic
+! ¡Qué fuerte! | That's crazy! (Spain)
+! Se llevó el secreto a la tumba | She took the secret to her grave
+? ¡Qué fuerte! | That's crazy!
+? Se lo llevó a la tumba. | She took it to her grave.
+? Nadie lo sabía. | Nobody knew.
+
+## C1-3 · Se me ha roto el móvil · tecnologia
+@ Técnico=m Jimena=f
+Jimena: Buenas. Se me ha caído el móvil al agua y no se enciende. | Hello. I've dropped my phone in the water and it won't turn on.
+Técnico: ¿Al agua? ¿Cómo se le cayó? | In the water? How did you drop it?
+Jimena: Se me resbaló de las manos en la piscina. Fue en un segundo. | It slipped out of my hands at the pool. It was in a second.
+Técnico: Vaya. ¿Se le ocurrió meterlo en arroz? | Oh dear. Did it occur to you to put it in rice?
+Jimena: Sí, pero se me olvidó sacarlo y lo dejé tres días. | Yes, but I forgot to take it out and left it there three days.
+Técnico: Bueno, eso no le hace daño. Lo miro y le digo algo. | Well, that doesn't hurt it. I'll have a look and let you know.
+Jimena: ¿Se podrán recuperar las fotos? Se me caería el mundo encima si las pierdo. | Will the photos be recoverable? My world would fall apart if I lost them.
+Técnico: Se hará lo que se pueda. Crucemos los dedos. | We'll do what we can. Let's keep our fingers crossed.
+> 1,3,5: Accidental «se» + indirect pronoun: se me ha caído, se me resbaló, se me olvidó (it happened to me, not on purpose).
+> 4,7: «Se le ocurrió» = it occurred to you; «se me caería el mundo encima» = my world would fall apart.
+> 7,8: Passive/impersonal «se»: se podrán recuperar, se hará lo que se pueda.
+! Se me ha caído | I've dropped
+! no se enciende | it won't turn on
+! Se me resbaló de las manos | It slipped out of my hands
+! ¿Se le ocurrió | Did it occur to you…?
+! le digo algo | I'll let you know
+! Se me caería el mundo encima | My world would fall apart
+! Crucemos los dedos | Let's keep our fingers crossed
+? Se me ha caído el vaso. | I've dropped the glass.
+? Se me olvidó llamarte. | I forgot to call you.
+? Crucemos los dedos. | Let's keep our fingers crossed.
+
+## C1-3 · Se busca camarero · trabajo
+@ Dueña=f Aspirante=m
+Aspirante: Hola, vengo por el cartel de « Se busca camarero ». | Hi, I'm here about the «Waiter wanted» sign.
+Dueña: Muy bien. Aquí se trabaja duro, se lo advierto. Se abre a las siete. | Very good. People work hard here, I warn you. We open at seven.
+Aspirante: No me asusta madrugar. Se me da bien tratar con la gente. | I'm not scared of getting up early. I'm good with people.
+Dueña: Eso se nota. ¿Se maneja con la cafetera? | That shows. Can you handle the coffee machine?
+Aspirante: Me defiendo. En mi último trabajo se servían más de doscientos cafés al día. | I get by. In my last job we served more than two hundred coffees a day.
+Dueña: ¡Caramba! ¿Y por qué se fue? | Goodness! And why did you leave?
+Aspirante: Se cerró el bar. El dueño se jubiló. | The bar closed. The owner retired.
+Dueña: Pues se queda a prueba esta semana. Si me convence, el puesto es suyo. | Then you're on trial this week. If you convince me, the job is yours.
+> 1,2,5: Impersonal «se»: se busca, se trabaja, se abre, se servían.
+> 3,4: «Se me da bien» = I'm good at; «manejarse con» = to handle.
+> 5,6: «Me defiendo» = I get by. «¡Caramba!» = goodness! «A prueba» = on trial.
+! Se busca camarero | Waiter wanted
+! se lo advierto | I warn you
+! No me asusta madrugar | I'm not scared of getting up early
+! Se me da bien | I'm good at
+! Me defiendo | I get by
+! ¡Caramba! | Goodness!
+! a prueba | on trial
+! el puesto es suyo | the job is yours
+? Se me da bien cocinar. | I'm good at cooking.
+? Me defiendo en inglés. | I get by in English.
+? ¡Caramba! | Goodness!
+
+## C1-4 · Dejar de fumar · salud
+@ Médica=f Paciente=m
+Médica: ¿Cómo lleva lo de dejar de fumar? | How's quitting smoking going?
+Paciente: Llevo tres semanas sin fumar, pero estoy que me subo por las paredes. | I've gone three weeks without smoking, but I'm climbing the walls.
+Médica: Es normal. ¿Ha vuelto a caer alguna vez? | That's normal. Have you relapsed at all?
+Paciente: Estuve a punto de comprar tabaco el sábado, pero me contuve. | I was about to buy cigarettes on Saturday, but I held back.
+Médica: ¡Muy bien! Tiene que seguir aguantando. Va a empezar a notar los beneficios. | Very good! You have to keep holding on. You're going to start noticing the benefits.
+Paciente: Ya he empezado a respirar mejor. Y he dejado de toser por las mañanas. | I've already started breathing better. And I've stopped coughing in the mornings.
+Médica: ¿Lo ve? Acabará olvidándose del tabaco. | See? You'll end up forgetting about tobacco.
+Paciente: Eso espero. Aunque sigo soñando con cigarrillos. | I hope so. Although I still dream about cigarettes.
+> 2,5: «Llevar + time + sin + infinitive» (have gone without); «seguir + gerund» (keep doing).
+> 3,4,6: Phase periphrases: volver a (again), estar a punto de (about to), empezar a (start), dejar de (stop).
+> 2,7: «Subirse por las paredes» = to climb the walls. «Acabar + gerund» = to end up doing.
+! ¿Cómo lleva lo de | How's… going?
+! estoy que me subo por las paredes | I'm climbing the walls
+! ha vuelto a caer | have you relapsed
+! Estuve a punto de | I was about to
+! me contuve | I held back
+! notar los beneficios | noticing the benefits
+! Eso espero | I hope so
+? Estuve a punto de llamarte. | I was about to call you.
+? He dejado de fumar. | I've stopped smoking.
+? Eso espero. | I hope so.
+
+## C1-4 · La tesis eterna · escuela
+@ Directora=f Doctorando=m
+Directora: ¿Cuánto tiempo llevas escribiendo la tesis? | How long have you been writing your thesis?
+Doctorando: Cinco años. Y cada vez que la releo, vuelvo a cambiarlo todo. | Five years. And every time I reread it, I change everything again.
+Directora: Tienes que dejar de buscar la perfección. Vas a acabar loco. | You have to stop chasing perfection. You're going to end up going mad.
+Doctorando: Lo sé. Ando un poco obsesionado. | I know. I'm a bit obsessed.
+Directora: Te propongo algo: vas a entregar un capítulo cada mes, sin falta. | I propose something: you're going to hand in one chapter a month, without fail.
+Doctorando: ¿Cada mes? Me va a dar algo. | Every month? I'm going to have a fit.
+Directora: Tienes que ponerte las pilas. Lo perfecto es enemigo de lo bueno. | You have to get your act together. The perfect is the enemy of the good.
+Doctorando: Vale. A partir de hoy, me pongo a escribir sin mirar atrás. | OK. From today, I'll start writing without looking back.
+> 1,2,4: «Llevar + gerund» (have been doing); «volver a» (again); «andar + adjective/gerund» (to be going around).
+> 3,5,8: «Tener que» (obligation), «ir a» (future), «ponerse a» (start doing).
+> 6,7: «Me va a dar algo» = I'm going to have a fit. «Ponerse las pilas» = to get one's act together. «Lo perfecto es enemigo de lo bueno» = the perfect is the enemy of the good.
+! vuelvo a cambiarlo todo | I change everything again
+! Vas a acabar loco | You're going to end up going mad
+! Ando un poco obsesionado | I'm a bit obsessed
+! sin falta | without fail
+! Me va a dar algo | I'm going to have a fit
+! ponerte las pilas | get your act together
+! Lo perfecto es enemigo de lo bueno | The perfect is the enemy of the good
+! sin mirar atrás | without looking back
+? Tienes que ponerte las pilas. | You have to get your act together.
+? Llevo dos años estudiando chino. | I've been studying Chinese for two years.
+? Me va a dar algo. | I'm going to have a fit.
+
+## C1-5 · ¿Quién se comió la tarta? · familia
+@ Madre=f Hijo=m
+Madre: Alguien se ha comido la tarta de cumpleaños. ¿Fuiste tú? | Someone has eaten the birthday cake. Was it you?
+Hijo: ¡No! Fue el perro quien se la comió. | No! It was the dog who ate it.
+Madre: ¿El perro? Pues es en tu cara donde hay chocolate. | The dog? Well, it's on your face that there's chocolate.
+Hijo: Eso es… de otra cosa. Lo que pasó es que tenía hambre. | That's… from something else. What happened is that I was hungry.
+Madre: Lo que más me molesta no es la tarta. Es que me mientas. | What bothers me most isn't the cake. It's that you lie to me.
+Hijo: Vale, fui yo. Pero fue solo un trocito. | OK, it was me. But it was only a tiny piece.
+Madre: ¿Un trocito? ¡Si no queda nada! | A tiny piece? But there's nothing left!
+Hijo: Bueno, un trocito… detrás de otro. Lo siento, mamá. | Well, one tiny piece… after another. I'm sorry, Mum.
+> 2,3: Cleft sentences: fue el perro quien…, es en tu cara donde…
+> 4,5: «Lo que pasó es que…», «Lo que más me molesta es…»: highlight information.
+> 6,7,8: «Un trocito» = a tiny piece. «¡Si no queda nada!» = but there's nothing left! «Lo siento» = I'm sorry.
+! ¿Fuiste tú? | Was it you?
+! Fue el perro quien | It was the dog who
+! Lo que pasó es que | What happened is that
+! Lo que más me molesta | What bothers me most
+! un trocito | a tiny piece
+! ¡Si no queda nada! | But there's nothing left!
+! detrás de otro | after another
+? Fue ella quien me llamó. | It was her who called me.
+? Lo que pasó es que me dormí. | What happened is that I overslept.
+? ¡Si no queda nada! | But there's nothing left!
+
+## C1-5 · El problema real · negocios
+@ Consultora=f Gerente=m
+Gerente: Las ventas bajan. Supongo que es culpa de la competencia. | Sales are falling. I suppose it's the competition's fault.
+Consultora: Con todos mis respetos, no es la competencia lo que les está hundiendo. | With all due respect, it's not the competition that's sinking you.
+Gerente: ¿Ah, no? ¿Y qué es, entonces? | Oh, no? Then what is it?
+Consultora: Es su página web la que espanta a los clientes. Tarda una eternidad en cargar. | It's your website that's scaring customers off. It takes forever to load.
+Gerente: ¿Y eso es tan grave? | And is that so serious?
+Consultora: Lo que buscan hoy los clientes es rapidez. Si tardan más de tres segundos, se van. | What customers want today is speed. If it takes more than three seconds, they leave.
+Gerente: Entonces, ¿por dónde empezamos? | So where do we start?
+Consultora: Es ahí donde hay que invertir primero. Lo demás puede esperar. | That's where you need to invest first. The rest can wait.
+> 2,4: Cleft sentences: no es la competencia lo que…, es su página web la que…
+> 6,8: «Lo que buscan… es…», «es ahí donde…»: highlighting.
+> 2,4: «Con todos mis respetos» = with all due respect. «Tardar una eternidad» = to take forever.
+! es culpa de | it's the fault of
+! Con todos mis respetos | With all due respect
+! les está hundiendo | is sinking you
+! espanta a los clientes | is scaring customers off
+! Tarda una eternidad | It takes forever
+! ¿por dónde empezamos? | where do we start?
+! Lo demás | The rest
+? Con todos mis respetos, no estoy de acuerdo. | With all due respect, I disagree.
+? Tarda una eternidad. | It takes forever.
+? Es ahí donde hay que invertir. | That's where we need to invest.
+
+## C1-6 · La cena de empresa · fiesta
+@ Marisa=f Quique=m
+Quique: ¿Vas a ir a la cena de empresa? | Are you going to the work dinner?
+Marisa: ¡Ni de broma! El año pasado el jefe se puso como una cuba y nos dio la lata toda la noche. | Not on your life! Last year the boss got plastered and bored us stiff all night.
+Quique: Ya, pero si no vas, quedas fatal. | I know, but if you don't go, you look bad.
+Marisa: Me da igual. No pienso hacer el paripé otra vez. | I don't care. I'm not putting on a show again.
+Quique: Venga, no seas aguafiestas. Esta vez hay barra libre. | Come on, don't be a party pooper. This time there's a free bar.
+Marisa: Eso lo cambia todo… Bueno, voy, pero me piro a las doce. | That changes everything… OK, I'll go, but I'm out of there at twelve.
+Quique: ¡Esa es mi chica! Nos lo vamos a pasar bomba. | That's my girl! We're going to have a blast.
+Marisa: Eso ya lo veremos. | We'll see about that.
+> 2,4: «Ponerse como una cuba» = to get plastered. «Dar la lata» = to pester. «Hacer el paripé» = to put on a show.
+> 5,6: «Un aguafiestas» = a party pooper. «Pirarse» (Spain, slang) = to leave.
+> 7,8: «Pasarlo bomba» = to have a blast. «Eso ya lo veremos» = we'll see about that.
+! ¡Ni de broma! | Not on your life!
+! se puso como una cuba | got plastered
+! nos dio la lata | bored us stiff
+! quedas fatal | you look bad
+! Me da igual | I don't care
+! hacer el paripé | to put on a show
+! no seas aguafiestas | don't be a party pooper
+! barra libre | free bar
+! me piro | I'm out of here (slang)
+! nos lo vamos a pasar bomba | we're going to have a blast
+! Eso ya lo veremos | We'll see about that
+? ¡No seas aguafiestas! | Don't be a party pooper!
+? Me da igual. | I don't care.
+? Lo pasamos bomba. | We had a blast.
+
+## C1-6 · El vecino cotilla · ciudad
+@ Pilar=f Vecino=m
+Vecino: Pilar, ¿te has enterado? Los del tercero se separan. | Pilar, have you heard? The couple on the third floor are splitting up.
+Pilar: Mira, Ramón, no me cuentes chismes. Eso a mí ni me va ni me viene. | Look, Ramón, don't tell me gossip. That has nothing to do with me.
+Vecino: Pero si es vox populi. Él estaba más pendiente del fútbol que de ella. | But it's common knowledge. He paid more attention to football than to her.
+Pilar: Tú siempre metiendo las narices donde no te llaman. | You're always poking your nose where it doesn't belong.
+Vecino: Yo no meto las narices. Es que las paredes son de papel. | I don't poke my nose. It's just that the walls are paper-thin.
+Pilar: Ya, ya. Y tú tienes la oreja pegada a la pared. | Sure, sure. And you've got your ear glued to the wall.
+Vecino: Bueno, a veces. Pero no se lo digas a nadie. | Well, sometimes. But don't tell anyone.
+Pilar: Tranquilo, que yo soy una tumba. | Don't worry, my lips are sealed.
+> 2,3: «Ni me va ni me viene» = it's nothing to do with me. «Ser vox populi» = to be common knowledge.
+> 4,5: «Meter las narices» = to poke one's nose in. «Las paredes son de papel» = the walls are paper-thin.
+> 8: «Ser una tumba» = to keep a secret, my lips are sealed.
+! ¿te has enterado? | have you heard?
+! se separan | are splitting up
+! no me cuentes chismes | don't tell me gossip
+! ni me va ni me viene | has nothing to do with me
+! es vox populi | it's common knowledge
+! metiendo las narices | poking your nose
+! las paredes son de papel | the walls are paper-thin
+! yo soy una tumba | my lips are sealed
+? Eso ni me va ni me viene. | That has nothing to do with me.
+? Soy una tumba. | My lips are sealed.
+? No metas las narices. | Don't poke your nose in.
+
+#! ───────────── C2 ─────────────
+## C2-1 · El contrato de alquiler · negocios
+@ Notaria=f Arrendatario=m
+Arrendatario: Antes de firmar, ¿podría explicarme esta cláusula? « El que incumpliere las condiciones… » | Before signing, could you explain this clause to me? «Whosoever shall breach the conditions…»
+Notaria: Es lenguaje jurídico. Significa « quien incumpla ». Es una fórmula fija. | It's legal language. It means «whoever breaches». It's a fixed formula.
+Arrendatario: ¿Y « otrosí digo »? Suena a película de época. | And «otrosí digo»? It sounds like a period film.
+Notaria: Equivale a « además ». Los juristas somos muy de tradiciones. | It means «furthermore». We lawyers are big on traditions.
+Arrendatario: Ya veo. ¿Y qué pasa si me retraso en el pago? | I see. And what happens if I'm late with the payment?
+Notaria: « Si el arrendatario se retrasare más de treinta días, el contrato quedará resuelto ». | «Should the tenant be more than thirty days late, the contract shall be terminated.»
+Arrendatario: O sea, que me ponen en la calle. | In other words, they throw me out.
+Notaria: En resumen, sí. Por eso conviene leer la letra pequeña antes de estampar la firma. | In short, yes. That's why it's best to read the small print before putting your signature to it.
+> 1,6: Future subjunctive (incumpliere, se retrasare): archaic, survives in legal texts.
+> 2,3,4: «Otrosí» = furthermore (legal archaism). «Ser muy de algo» (colloq.) = to be big on something.
+> 7,8: «Poner a alguien en la calle» = to throw someone out. «Estampar la firma» = to put one's signature.
+! Suena a película de época | It sounds like a period film
+! una fórmula fija | a fixed formula
+! somos muy de tradiciones | we're big on traditions
+! Ya veo | I see
+! me retraso en el pago | I'm late with the payment
+! me ponen en la calle | they throw me out
+! En resumen | In short
+! estampar la firma | putting your signature to it
+? Ya veo. | I see.
+? Somos muy de tradiciones. | We're big on traditions.
+? Me retrasé en el pago. | I was late with the payment.
+
+## C2-1 · Los refranes del abuelo · familia
+@ Abuelo=m Nieta=f
+Nieta: Abuelo, siempre dices « sea lo que fuere ». ¿Eso de dónde viene? | Grandad, you always say «sea lo que fuere». Where does that come from?
+Abuelo: Del castellano antiguo, hija. Antes se usaba el futuro de subjuntivo para todo. | From old Castilian, love. In the past the future subjunctive was used for everything.
+Nieta: ¿Y queda algo hoy, aparte de tus manías? | And is there anything left today, apart from your quirks?
+Abuelo: En los refranes. « Donde fueres, haz lo que vieres ». Más claro, agua. | In proverbs. «When in Rome, do as the Romans do.» It couldn't be clearer.
+Nieta: ¿Y « a quien madruga, Dios le ayuda »? | And «the early bird catches the worm»?
+Abuelo: Ese es moderno, pero sabio. Aunque tú no lo aplicas mucho. | That one is modern, but wise. Although you don't apply it much.
+Nieta: ¡Oye! Es que no hay mal que cien años dure. | Hey! It's just that nothing bad lasts forever.
+Abuelo: Ni cuerpo que lo resista. Anda, que eres más lista que el hambre. | Nor a body to endure it. Go on, you're sharp as a tack.
+> 1,4: Fixed expressions with future subjunctive: sea lo que fuere, donde fueres, lo que vieres.
+> 4,5,7: Proverbs: «más claro, agua» (it couldn't be clearer), «a quien madruga, Dios le ayuda», «no hay mal que cien años dure».
+> 8: «Ser más listo que el hambre» = to be as sharp as a tack.
+! sea lo que fuere | whatever it may be
+! aparte de tus manías | apart from your quirks
+! Más claro, agua | It couldn't be clearer
+! a quien madruga, Dios le ayuda | the early bird catches the worm
+! no hay mal que cien años dure | nothing bad lasts forever
+! eres más lista que el hambre | you're sharp as a tack
+? Más claro, agua. | It couldn't be clearer.
+? A quien madruga, Dios le ayuda. | The early bird catches the worm.
+? Eres más listo que el hambre. | You're as sharp as a tack.
+
+## C2-2 · La herencia · familia
+@ Albacea=f Heredero=m
+Heredero: ¿Qué dejó escrito mi tía? | What did my aunt leave in writing?
+Albacea: Dejó dicho que, cuando usted hubiera cumplido cuarenta años, heredaría la casa. | She left instructions that, when you had turned forty, you would inherit the house.
+Heredero: Los cumplí en marzo. ¿Por qué nadie me lo dijo antes? | I turned forty in March. Why didn't anyone tell me before?
+Albacea: Ella pidió que no se le informara hasta que se hubiera vendido el terreno de al lado. | She asked that you not be informed until the plot next door had been sold.
+Heredero: Típico de ella. Le encantaba llevar la voz cantante, incluso desde el más allá. | Typical of her. She loved calling the shots, even from beyond the grave.
+Albacea: También dejó una carta: « Si me hubieras visitado más, no te haría esperar ». | She also left a letter: «If you had visited me more, I wouldn't make you wait.»
+Heredero: Me lo tengo merecido. Siempre decía que tenía la cabeza a pájaros. | I deserve that. She always said I had my head in the clouds.
+Albacea: Pues ya ve que, al final, le tenía mucho cariño. | Well, you can see that, in the end, she was very fond of you.
+> 2,4: Complex sequence of tenses: dejó dicho que… cuando hubiera cumplido… heredaría; pidió que no se le informara hasta que se hubiera vendido.
+> 6: Mixed conditional: si me hubieras visitado (past), no te haría esperar (present).
+> 5,7: «Llevar la voz cantante» = to call the shots. «El más allá» = the afterlife. «Tener la cabeza a pájaros» = to be scatterbrained.
+! ¿Qué dejó escrito | What did she leave in writing?
+! Dejó dicho que | She left instructions that
+! llevar la voz cantante | calling the shots
+! desde el más allá | from beyond the grave
+! Me lo tengo merecido | I deserve that
+! tenía la cabeza a pájaros | I had my head in the clouds
+! le tenía mucho cariño | she was very fond of you
+? Me lo tengo merecido. | I deserve it.
+? Siempre lleva la voz cantante. | She always calls the shots.
+? Le tenía mucho cariño. | She was very fond of him.
+
+## C2-2 · El correo que nunca llegó · trabajo
+@ Directora=f Asistente=m
+Directora: Le pedí que enviara el contrato antes de que el cliente se hubiera ido de vacaciones. | I asked you to send the contract before the client had gone on holiday.
+Asistente: Lo envié, se lo juro. Pero parece que se quedó en la bandeja de salida. | I sent it, I swear. But it seems it got stuck in the outbox.
+Directora: ¿Y no se le ocurrió comprobar que había llegado? | And it didn't occur to you to check it had arrived?
+Asistente: Habría sido lo suyo, sí. Metí la pata hasta el fondo. | That would have been the right thing to do, yes. I really put my foot in it.
+Directora: Si lo hubiera comprobado, ahora no estaríamos en este lío. | If you'd checked it, we wouldn't be in this mess now.
+Asistente: Tiene toda la razón. Lo llamaré para que lo firme en cuanto vuelva. | You're absolutely right. I'll call him so he signs it as soon as he's back.
+Directora: Que no vuelva a ocurrir. Una vez se perdona, dos no. | Don't let it happen again. Once is forgivable, twice isn't.
+Asistente: Entendido. A partir de ahora, lo compruebo todo por partida doble. | Understood. From now on, I'll check everything twice over.
+> 1,3: Sequence of tenses: le pedí que enviara antes de que se hubiera ido.
+> 5,6: Mixed conditional and future time clause: en cuanto vuelva.
+> 4,7,8: «Lo suyo» = the right thing. «Meter la pata hasta el fondo» = to really put one's foot in it. «Por partida doble» = twice over.
+! se lo juro | I swear
+! la bandeja de salida | the outbox
+! Habría sido lo suyo | That would have been the right thing
+! Metí la pata hasta el fondo | I really put my foot in it
+! en este lío | in this mess
+! Tiene toda la razón | You're absolutely right
+! Que no vuelva a ocurrir | Don't let it happen again
+! por partida doble | twice over
+? Metí la pata. | I put my foot in it.
+? Que no vuelva a ocurrir. | Don't let it happen again.
+? Tienes toda la razón. | You're absolutely right.
+
+## C2-3 · El discurso del rector · escuela
+@ Rector=m Secretaria=f
+Rector: Revise este párrafo de mi discurso, por favor. Lo noto flojo. | Please look over this paragraph of my speech. It feels weak to me.
+Secretaria: « La universidad ha crecido mucho ». Quizá sea demasiado coloquial para la ocasión. | «The university has grown a lot.» Perhaps it's too colloquial for the occasion.
+Rector: ¿Qué propone? | What do you suggest?
+Secretaria: « La consolidación de la institución se refleja en el notable incremento de la matrícula ». | «The consolidation of the institution is reflected in the notable increase in enrolment.»
+Rector: Suena a informe ministerial. No quiero que se me duerma el público. | It sounds like a ministry report. I don't want the audience to nod off.
+Secretaria: Entonces busquemos el término medio: « Hemos crecido, y ese crecimiento nos obliga ». | Then let's find a middle ground: «We have grown, and that growth obliges us.»
+Rector: Eso me gusta. Solemne, pero sin pasarse de rosca. | I like that. Solemn, but without overdoing it.
+Secretaria: Lo importante es que se entienda a la primera. | The important thing is for it to be understood first time.
+> 2,4: Nominalisation: «ha crecido mucho» → «el notable incremento de la matrícula».
+> 5,6: Excess nominalisation sounds bureaucratic («suena a informe»); the ideal is the «término medio».
+> 1,7,8: «Lo noto flojo» = it feels weak. «Pasarse de rosca» = to overdo it. «A la primera» = first time.
+! Lo noto flojo | It feels weak to me
+! para la ocasión | for the occasion
+! Suena a informe ministerial | It sounds like a ministry report
+! se me duerma el público | the audience nods off
+! el término medio | a middle ground
+! sin pasarse de rosca | without overdoing it
+! a la primera | first time
+? Suena a informe ministerial. | It sounds like a ministry report.
+? Busquemos el término medio. | Let's find a middle ground.
+? No te pases de rosca. | Don't overdo it.
+
+## C2-3 · El informe técnico · ciencia
+@ Ingeniera=f Becario=m
+Becario: He escrito: « La máquina se rompió porque la usamos demasiado ». | I've written: «The machine broke because we used it too much.»
+Ingeniera: Correcto, pero en un informe técnico hay que despersonalizar. | Correct, but in a technical report you have to depersonalise.
+Becario: ¿Algo como « la avería se produjo por un uso excesivo »? | Something like «the breakdown occurred due to excessive use»?
+Ingeniera: Mejor: « La avería obedeció a una sobrecarga continuada del sistema ». | Better: «The breakdown was due to a sustained overload of the system.»
+Becario: ¡Qué nivel! ¿Y la solución? « Hay que cambiar la pieza ». | Impressive! And the solution? «The part needs changing.»
+Ingeniera: « Se recomienda la sustitución del componente afectado ». | «Replacement of the affected component is recommended.»
+Becario: Me va a costar pillarle el truco a este estilo. | It's going to take me a while to get the hang of this style.
+Ingeniera: Con la práctica, te saldrá solo. Pero no olvides que la claridad manda. | With practice, it'll come naturally. But don't forget that clarity rules.
+> 3,4,6: Nominalisation and impersonal «se»: la avería se produjo, la sustitución del componente.
+> 4: «Obedecer a» = to be due to (formal register).
+> 5,7,8: «¡Qué nivel!» = impressive! «Pillarle el truco» = to get the hang of it. «Salir solo» = to come naturally.
+! demasiado | too much
+! hay que despersonalizar | you have to depersonalise
+! un uso excesivo | excessive use
+! obedeció a | was due to
+! ¡Qué nivel! | Impressive!
+! pillarle el truco | get the hang of
+! te saldrá solo | it'll come naturally
+! la claridad manda | clarity rules
+? ¡Qué nivel! | Impressive!
+? Ya le he pillado el truco. | I've got the hang of it now.
+? Te saldrá solo. | It'll come naturally.
+
+## C2-4 · La crítica del restaurante · restaurante
+@ Crítica=f Chef=m
+Chef: ¿Y bien? ¿Qué le ha parecido el menú degustación? | Well? What did you think of the tasting menu?
+Crítica: El primer plato no estaba exento de interés. | The first course was not without interest.
+Chef: « No exento de interés ». Eso suena a que no le ha entusiasmado. | «Not without interest.» That sounds like you weren't thrilled.
+Crítica: Digamos que el pescado tenía… personalidad. Mucha personalidad. | Let's say the fish had… personality. A lot of personality.
+Chef: Vamos, que estaba pasado de sal. | In other words, it was over-salted.
+Crítica: Yo no he dicho eso. Pero no me vendrá mal beber agua esta noche. | I didn't say that. But it won't do me any harm to drink some water tonight.
+Chef: ¿Y el postre? ¿También tenía « personalidad »? | And the dessert? Did that have «personality» too?
+Crítica: El postre es, sin exagerar, lo mejor que he probado en años. | The dessert is, without exaggeration, the best thing I've tasted in years.
+Chef: Menos mal. Me había dejado usted con el alma en vilo. | Thank goodness. You'd left me on tenterhooks.
+> 2,4: Litotes and euphemism: «no exento de interés», «tenía personalidad» (= it was too strong).
+> 5,6: «Vamos, que…» = in other words…; ironic understatement: «no me vendrá mal beber agua».
+> 8,9: «Sin exagerar» = without exaggeration. «Con el alma en vilo» = on tenterhooks.
+! ¿Y bien? | Well?
+! el menú degustación | the tasting menu
+! no estaba exento de interés | was not without interest
+! no le ha entusiasmado | you weren't thrilled
+! Vamos, que | In other words
+! pasado de sal | over-salted
+! no me vendrá mal | it won't do me any harm
+! sin exagerar | without exaggeration
+! con el alma en vilo | on tenterhooks
+? No está exento de interés. | It's not without interest.
+? Vamos, que no te gustó. | In other words, you didn't like it.
+? Me dejaste con el alma en vilo. | You left me on tenterhooks.
+
+## C2-4 · El regalo horrible · amistad
+@ Belén=f Toño=m
+Toño: ¿Te ha gustado el jersey que te regalé? | Did you like the jumper I gave you?
+Belén: Es… muy original. No he visto nada igual en mi vida. | It's… very original. I've never seen anything like it in my life.
+Toño: Lo tejió mi madre. Tardó tres meses. | My mother knitted it. It took her three months.
+Belén: Se nota que le ha puesto cariño. Y muchos colores. | You can tell she put love into it. And a lot of colours.
+Toño: ¿No te lo vas a poner? | Aren't you going to wear it?
+Belén: Claro que sí… en una ocasión especial. Muy especial. | Of course I am… on a special occasion. A very special occasion.
+Toño: Belén, que nos conocemos. No te gusta nada. | Belén, I know you. You don't like it at all.
+Belén: Vale, me has pillado. Pero no se lo digas a tu madre, que me tiene en un altar. | OK, you've caught me. But don't tell your mother, she thinks the world of me.
+> 2,4: Polite irony: «muy original», «se nota que le ha puesto cariño… y muchos colores».
+> 6: Understatement with repetition: «en una ocasión especial. Muy especial».
+> 7,8: «Que nos conocemos» = come on, I know you. «Me has pillado» = you've caught me. «Tener a alguien en un altar» = to think the world of someone.
+! muy original | very original
+! nada igual en mi vida | anything like it in my life
+! le ha puesto cariño | she put love into it
+! en una ocasión especial | on a special occasion
+! que nos conocemos | I know you
+! me has pillado | you've caught me
+! me tiene en un altar | she thinks the world of me
+? Me has pillado. | You've caught me.
+? Se nota que le has puesto cariño. | You can tell you've put love into it.
+? Que nos conocemos… | Come on, I know you…
+
+## C2-5 · El taxista de Ciudad de México · viaje
+@ Taxista=m Turista=f
+Taxista: ¿Adónde la llevo, güera? | Where can I take you, miss?
+Turista: Al centro, por favor. Al Zócalo. ¿Está muy lejos? | To the centre, please. To the Zócalo. Is it very far?
+Taxista: Ahorita llegamos, nomás que hay mucho tráfico. ¿De dónde es usted? | We'll be there in a moment, it's just that there's a lot of traffic. Where are you from?
+Turista: De Madrid. Es mi primera vez en México. | From Madrid. It's my first time in Mexico.
+Taxista: ¡Órale! Pues tiene que probar los tacos al pastor. Están bien chidos. | Wow! Then you have to try tacos al pastor. They're really cool.
+Turista: ¿« Chidos »? En España diríamos « guays ». | «Chidos»? In Spain we'd say «guays».
+Taxista: ¿Y « ahorita »? ¿Cómo dicen ustedes? | And «ahorita»? How do you say it?
+Turista: « Ahora mismo ». Aunque me han dicho que vuestro « ahorita » puede ser dentro de una hora. | «Ahora mismo». Although I've been told your «ahorita» can mean in an hour.
+Taxista: ¡Ja, ja! Pues sí, güera. ¡Bienvenida a México! | Ha ha! Well, yes, miss. Welcome to Mexico!
+> 1,3,5: Mexican Spanish: «güera» (fair-haired woman, friendly term), «ahorita» (in a moment), «nomás» (just), «¡órale!» (wow!/come on!), «chido» (cool).
+> 6,8: Comparing varieties: «chido» = «guay» (Spain); «ahorita» can be very flexible!
+> 3: Mexican Spanish uses «ustedes» for the plural «you», never «vosotros».
+! ¿Adónde la llevo | Where can I take you?
+! güera | miss, blondie (Mexico, friendly)
+! Ahorita llegamos | We'll be there in a moment (Mexico)
+! nomás que | it's just that (Mexico)
+! ¡Órale! | Wow! (Mexico)
+! bien chidos | really cool (Mexico)
+! ¡Bienvenida a México! | Welcome to Mexico!
+? ¡Órale! | Wow!
+? Está bien chido. | It's really cool.
+? Ahorita vengo. | I'll be right back.
+
+## C2-5 · El chat de las primas · telefono
+@ Valentina=f Mercedes=f
+Valentina: ¡Hola, prima! ¿Cómo andás? Acá en Buenos Aires hace un calor bárbaro. | Hi, cousin! How are you? Here in Buenos Aires it's boiling hot.
+Mercedes: ¡Hola! Aquí en Sevilla, igual. Estamos a cuarenta grados, ¡qué calor más grande! | Hi! Here in Seville, same. It's forty degrees, what heat!
+Valentina: ¿Viste el video que te mandé? Es re gracioso. | Did you see the video I sent you? It's really funny.
+Mercedes: ¡Sí! Me partí de risa. Por cierto, ¿por qué escribís « video » sin tilde? | Yes! I cracked up. By the way, why do you write «video» without an accent?
+Valentina: Porque así lo decimos: vi-de-o. Ustedes dicen « vídeo », ¿no? | Because that's how we say it: vi-de-o. You say «vídeo», right?
+Mercedes: Exacto. ¡Y vosotros tenéis el « che » y el « boludo »! | Exactly. And you've got «che» and «boludo»!
+Valentina: Che, con cariño, ¿eh? « Boludo » entre amigos es casi un abrazo. | Che, with affection, eh? «Boludo» among friends is almost a hug.
+Mercedes: Pues aquí sería « tío »: « ¡Qué pasa, tío! » | Well, here it'd be «tío»: «What's up, mate!»
+Valentina: ¡Qué lindo es tener una prima del otro lado del charco! | How lovely to have a cousin on the other side of the pond!
+> 1,3,4: Rioplatense voseo: «andás», «escribís». «Re» (Arg.) = very. «Bárbaro» = huge, great.
+> 5,6: Stress differences: «video» (Am.) vs «vídeo» (Spain); «ustedes» vs «vosotros».
+> 7,8,9: «Che» (Arg.) = hey. «Boludo» can be an insult or affectionate. «Del otro lado del charco» = across the pond.
+! ¿Cómo andás? | How are you? (Argentina)
+! un calor bárbaro | boiling hot (Argentina)
+! ¡qué calor más grande! | what heat!
+! re gracioso | really funny (Argentina)
+! Me partí de risa | I cracked up
+! casi un abrazo | almost a hug
+! ¡Qué pasa, tío! | What's up, mate! (Spain)
+! del otro lado del charco | on the other side of the pond
+? Me partí de risa. | I cracked up.
+? Hace un calor bárbaro. | It's boiling hot.
+? Vive del otro lado del charco. | She lives across the pond.
+
+## C2-6 · ¿Semana laboral de cuatro días? · trabajo
+@ Sindicalista=f Empresario=m
+Sindicalista: Proponemos una semana laboral de cuatro días, sin reducción de sueldo. | We propose a four-day working week, with no pay cut.
+Empresario: Entiendo la propuesta. Ahora bien, ¿quién paga el día que no se trabaja? | I understand the proposal. That said, who pays for the day not worked?
+Sindicalista: Los estudios demuestran que la productividad se mantiene. Es más, a menudo aumenta. | Studies show that productivity holds. What's more, it often increases.
+Empresario: En ciertos sectores, tal vez. En otros, en cambio, sería inviable. | In certain sectors, perhaps. In others, on the other hand, it would be unworkable.
+Sindicalista: Por eso planteamos una prueba piloto. Sin ir más lejos, en Valencia ya se ha probado. | That's why we're proposing a pilot. Without looking any further, it's already been tried in Valencia.
+Empresario: Bien mirado, no perdemos nada por probar. Eso sí, con plazos claros. | All things considered, we've got nothing to lose by trying. Mind you, with clear deadlines.
+Sindicalista: Desde luego. Seis meses y una evaluación conjunta. | Of course. Six months and a joint evaluation.
+Empresario: De acuerdo. A fin de cuentas, a todos nos interesa que funcione. | Agreed. At the end of the day, it's in all our interests that it works.
+> 2,3: «Ahora bien» (that said), «es más» (what's more).
+> 4,5,6: «En cambio» (on the other hand), «sin ir más lejos» (to give a close example), «bien mirado» (all things considered), «eso sí» (mind you).
+> 7,8: «Desde luego» (of course), «a fin de cuentas» (at the end of the day).
+! sin reducción de sueldo | with no pay cut
+! Es más | What's more
+! en cambio | on the other hand
+! sería inviable | would be unworkable
+! Sin ir más lejos | Without looking any further
+! Bien mirado | All things considered
+! no perdemos nada por probar | we've got nothing to lose by trying
+! Eso sí | Mind you
+! Desde luego | Of course
+! A fin de cuentas | At the end of the day
+? Es más, me encanta. | What's more, I love it.
+? Bien mirado, tienes razón. | All things considered, you're right.
+? A fin de cuentas, es lo mismo. | At the end of the day, it's the same.
+
+## C2-6 · La tertulia literaria · libros
+@ Moderador=m Escritora=f
+Moderador: Su última novela ha dividido a la crítica. ¿Cómo lo vive? | Your latest novel has divided the critics. How do you feel about it?
+Escritora: Con serenidad. Por una parte, me halaga que genere debate; por otra, algunas críticas me parecen injustas. | Calmly. On the one hand, I'm flattered it generates debate; on the other, some criticism seems unfair to me.
+Moderador: Le reprochan un final abierto. | They criticise you for an open ending.
+Escritora: Precisamente. A mi juicio, el lector debe completar la historia. Dicho sea de paso, así lo hacía Cortázar. | Precisely. In my view, the reader should complete the story. Incidentally, that's what Cortázar did.
+Moderador: ¿No teme que los lectores se sientan defraudados? | Aren't you afraid readers will feel let down?
+Escritora: En absoluto. Es más, me escriben para contarme cómo imaginan el desenlace. | Not at all. In fact, they write to me to tell me how they imagine the ending.
+Moderador: Entonces, en suma, la polémica le favorece. | So, in sum, the controversy works in your favour.
+Escritora: Digamos que no hay mal que por bien no venga. | Let's say every cloud has a silver lining.
+> 2,4: «Por una parte… por otra», «a mi juicio» (in my view), «dicho sea de paso» (incidentally).
+> 6,7: «En absoluto» (not at all), «en suma» (in sum).
+> 8: «No hay mal que por bien no venga» = every cloud has a silver lining.
+! ha dividido a la crítica | has divided the critics
+! ¿Cómo lo vive? | How do you feel about it?
+! Con serenidad | Calmly
+! me halaga | I'm flattered
+! Le reprochan | They criticise you for
+! A mi juicio | In my view
+! Dicho sea de paso | Incidentally
+! se sientan defraudados | will feel let down
+! en suma | in sum
+! no hay mal que por bien no venga | every cloud has a silver lining
+? A mi juicio, es injusto. | In my view, it's unfair.
+? Dicho sea de paso, llegas tarde. | Incidentally, you're late.
+? No hay mal que por bien no venga. | Every cloud has a silver lining.
 `;

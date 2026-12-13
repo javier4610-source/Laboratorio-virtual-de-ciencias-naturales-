@@ -256,6 +256,9 @@ Julien: Oui, je vais travailler… mais dimanche, je vais aller au cinéma. | S�
 > 1,2: Futuro próximo: «aller» en presente + infinitivo. Je vais partir = voy a irme. Igual que en español, pero sin «a».
 > 4: Conjugación de «aller»: je vais, tu vas, il va, nous allons, vous allez, ils vont.
 > 7,8: «Il va faire beau / chaud» = va a hacer buen tiempo / calor. El tiempo se expresa con «il fait».
+! fruits de mer | marisco
+! il va faire beau | va a hacer buen tiempo
+! j'espère | espero, ojalá
 ? Je vais prendre le train. | Voy a coger el tren.
 ? Nous allons dormir à l'hôtel. | Vamos a dormir en el hotel.
 ? Il va faire chaud demain. | Mañana va a hacer calor.
@@ -274,6 +277,9 @@ Sophie: Vers vingt heures. Ne va pas être en retard ! | Hacia las ocho. ¡No va
 > 1: «Chez moi» = en mi casa. Chez + persona: chez Paul, chez le médecin.
 > 6: «Une tarte aux pommes» = tarta de manzana. «Au / aux» indican el ingrediente principal: poulet au citron.
 > 8: «S'amuser» = divertirse, pasarlo bien. Con futuro próximo: on va s'amuser.
+! On va bien s'amuser | Lo vamos a pasar bien
+! À quelle heure ? | ¿A qué hora?
+! Vers vingt heures | Hacia las ocho de la tarde
 ? Tu vas venir samedi ? | ¿Vas a venir el sábado?
 ? Je vais apporter le dessert. | Voy a llevar el postre.
 ? Ils vont acheter du vin. | Van a comprar vino.
@@ -292,6 +298,9 @@ Laura: Oui, j'ai adoré ! Mais je n'ai pas dormi assez. | ¡Sí, me encantó! Pe
 > 2,4: Passé composé = «avoir» en presente + participio: j'ai joué, nous avons mangé. Equivale a nuestro pretérito (jugué) y a menudo al perfecto (he jugado).
 > 6,7: Participios irregulares frecuentes: faire → fait, lire → lu, voir → vu, prendre → pris.
 > 9: En negativo, «ne… pas» rodea al auxiliar: je n'ai pas dormi.
+! Tu as passé un bon week-end ? | ¿Has pasado un buen fin de semana?
+! malheureusement | por desgracia
+! j'ai fait le ménage | he limpiado la casa
 ? J'ai joué au tennis. | Jugué al tenis.
 ? Nous avons vu un film. | Vimos una película.
 ? Elle n'a pas mangé. | Ella no comió.
@@ -310,6 +319,9 @@ Rémi: Bon, c'est déjà ça ! | Bueno, ¡algo es algo!
 > 2,4: Para ordenar un relato: d'abord (primero), ensuite (luego), après (después), enfin (por último).
 > 6,8: Más participios irregulares: recevoir → reçu, offrir → offert.
 > 9: «C'est déjà ça» = algo es algo. Expresión coloquial para consolarse.
+! Une catastrophe ! | ¡Un desastre!
+! il a présenté ses excuses | pidió disculpas
+! c'est déjà ça | algo es algo
 ? Nous avons attendu une heure. | Esperamos una hora.
 ? Il a oublié la commande. | Olvidó el pedido.
 ? Tu as réservé une table ? | ¿Reservaste una mesa?
@@ -327,6 +339,9 @@ Clémence: Non, mais je suis rentrée très fatiguée chaque soir ! | No, ¡pero
 > 2,3,4: Algunos verbos de movimiento forman el passé composé con «être»: aller, venir, partir, arriver, rester, monter, descendre, tomber, rentrer…
 > 2,4,5: Con «être», el participio concuerda con el sujeto: elle est arrivée, je suis allée (si habla una mujer), ils sont partis.
 > 6: «À pied» = a pie; pero «en train, en bus, en avion».
+! Quel voyage ! | ¡Menudo viaje!
+! à pied | a pie, andando
+! chaque soir | cada noche
 ? Elle est partie lundi. | Ella se fue el lunes.
 ? Nous sommes restés trois jours. | Nos quedamos tres días.
 ? Il est tombé dans la rue. | Se cayó en la calle.
@@ -344,6 +359,9 @@ Guichetier: Du quai numéro quatre. N'oubliez pas de valider votre billet. | Del
 > 1: «Un aller simple» = billete de ida; «un aller-retour» = de ida y vuelta.
 > 5: «Le train est arrivé»: «arriver» también va con «être» aunque el sujeto sea una cosa.
 > 6: «Il y a eu» = hubo / ha habido. Es el passé composé de «il y a».
+! un aller-retour | un billete de ida y vuelta
+! avec une heure de retard | con una hora de retraso
+! Je suis désolé | Lo siento
 ? Le train est parti à l'heure. | El tren salió puntual.
 ? Je reviens vendredi. | Vuelvo el viernes.
 ? Il y a eu un accident. | Hubo un accidente.
@@ -361,6 +379,9 @@ Vendeur: Excellent choix. Voulez-vous aussi un casque ? | Excelente elección. �
 > 2,4,5: Comparativo: plus… que (más… que), moins… que (menos… que), aussi… que (tan… como).
 > 6,7: «Bon» tiene un comparativo irregular: meilleur (mejor). Nunca se dice «plus bon».
 > 6: Superlativo: le / la / les + plus / moins + adjetivo: le plus cher, la moins chère, le meilleur.
+! Lequel | Cuál (de los dos)
+! Excellent choix | Excelente elección
+! cent euros de moins | cien euros menos
 ? Ce vélo est plus léger. | Esta bici es más ligera.
 ? Elle est aussi grande que sa sœur. | Ella es tan alta como su hermana.
 ? C'est le meilleur restaurant de la ville. | Es el mejor restaurante de la ciudad.
@@ -378,6 +399,9 @@ Pauline: Tu vois ! Chaque endroit a ses avantages. | ¡Ya ves! Cada lugar tiene 
 > 2,3: Con sustantivos: plus de, moins de, autant de + sustantivo: plus de magasins, moins d'espace.
 > 6: «Autant de… que» = tanto… como (con sustantivos); «aussi… que» con adjetivos.
 > 4,7: El superlativo suele ir seguido de «de»: le plus calme de la région.
+! C'est vrai | Es verdad
+! Exactement | Exacto
+! Tu vois ! | ¡Lo ves!
 ? Il y a plus de bruit en ville. | Hay más ruido en la ciudad.
 ? J'ai autant de livres que toi. | Tengo tantos libros como tú.
 ? C'est le village le plus calme. | Es el pueblo más tranquilo.
@@ -395,6 +419,9 @@ Grand-père: Pas vraiment… je préférais aider mon père avec les animaux ! |
 > 1,2: El imperfecto (imparfait) describe el pasado y las costumbres: c'était, on habitait, il n'y avait pas.
 > 4,6: Se forma con la raíz de «nous» en presente + -ais, -ais, -ait, -ions, -iez, -aient: nous jouons → je jouais.
 > 1,7: «Être» es el único irregular: j'étais, tu étais, il était…
+! comment c'était | cómo era
+! Pas vraiment | No mucho, la verdad
+! On jouait aux cartes | Jugábamos a las cartas
 ? Quand j'étais petit, j'habitais à Lyon. | Cuando era pequeño, vivía en Lyon.
 ? Nous jouions dans le jardin. | Jugábamos en el jardín.
 ? Il n'y avait pas d'ordinateur. | No había ordenador.
@@ -412,6 +439,9 @@ Hélène: Pas toujours ! Il pleuvait souvent, mais nous étions heureux. | ¡No 
 > 2: «Chaque été» = cada verano. Las expresiones de hábito (chaque, toujours, souvent, d'habitude) piden imperfecto.
 > 6: Verbos pronominales en imperfecto: je me levais, tu te levais, il se levait.
 > 7,8: El tiempo en el pasado: il faisait beau, il pleuvait (de «pleuvoir»).
+! Regarde | Mira
+! toute la journée | todo el día
+! Pas toujours ! | ¡No siempre!
 ? Chaque été, nous allions à la mer. | Cada verano íbamos al mar.
 ? Il pleuvait souvent. | Llovía a menudo.
 ? Je me levais tard. | Me levantaba tarde.
@@ -430,6 +460,9 @@ Docteur_Martin: Et ne fumez pas, surtout ! | ¡Y sobre todo no fume!
 > 3,5,7: Imperativo de «vous»: la forma del presente sin el sujeto: ouvrez, prenez, restez, buvez.
 > 3: «Dire» tiene una forma irregular con «vous»: vous dites → dites.
 > 2: «Avoir mal à» + parte del cuerpo = doler: j'ai mal à la tête, j'ai mal au dos.
+! qu'est-ce qui ne va pas ? | ¿qué le pasa?
+! J'ai mal à la gorge | Me duele la garganta
+! C'est grave, docteur ? | ¿Es grave, doctor?
 ? Prenez ce médicament. | Tome este medicamento.
 ? Restez au lit. | Quédese en la cama.
 ? J'ai mal à la tête. | Me duele la cabeza.
@@ -447,6 +480,9 @@ Charlotte: Promis. Et surtout, n'oublie pas de manger correctement. | Prometido.
 > 2,6: Imperativo de «tu»: los verbos en -er pierden la «s»: tu regardes → regarde; los otros la conservan: prends, viens.
 > 4: Con verbos pronominales, el pronombre va detrás y con guion: couche-toi. En negativo vuelve delante: ne te couche pas.
 > 4,7,8: Imperativo negativo: ne + verbo + pas: ne regarde pas, ne cours pas, n'oublie pas.
+! Je suis épuisé | Estoy agotado
+! Fais une pause ! | ¡Tómate un descanso!
+! Promis | Prometido
 ? Repose-toi un peu. | Descansa un poco.
 ? Ne travaille pas trop. | No trabajes demasiado.
 ? Viens avec moi. | Ven conmigo.
@@ -1365,13 +1401,13 @@ Léo: Bon, d'accord… il est un peu mignon. | Bueno, vale… es un poco mono.
 ## A1-2 · La fête de famille · fiesta
 @ Mamie=f Lucas=m Anaïs=f
 Mamie: Lucas, mon chéri ! Tu as quel âge maintenant ? | ¡Lucas, cariño! ¿Cuántos años tienes ya?
-Lucas: J'ai dix-huit ans, Mamie. | Tengo dieciocho años, abuela.
+Lucas: J'ai dix-huit ans, Mamie. Je suis un homme maintenant ! | Tengo dieciocho años, abuela. ¡Ya soy un hombre!
 Mamie: Déjà ! Le temps passe vite ! | ¡Ya! ¡Cómo pasa el tiempo!
 Anaïs: Mamie, tu as faim ? Il y a des crêpes. | Abuela, ¿tienes hambre? Hay crepes.
 Mamie: Miam ! J'adore les crêpes. | ¡Mmm! Me encantan las crepes.
 Lucas: Moi aussi, j'ai une faim de loup ! | ¡Yo también, tengo un hambre de lobo!
 Anaïs: Doucement, il y a des crêpes pour tout le monde ! | ¡Tranquilo, hay crepes para todos!
-Mamie: Ah, les jeunes ! Toujours faim ! | ¡Ay, los jóvenes! ¡Siempre con hambre!
+Mamie: Ah, les jeunes ! Toujours faim ! Comme ton père à ton âge. | ¡Ay, los jóvenes! ¡Siempre con hambre! Como tu padre a tu edad.
 > 1,2: «Mamie» y «Papi» son las formas cariñosas de «grand-mère» y «grand-père».
 > 3: «Le temps passe vite» = el tiempo pasa rápido; se dice al ver crecer a los niños.
 > 6: «Avoir une faim de loup» (tener un hambre de lobo): tener muchísima hambre.
@@ -1554,4 +1590,277 @@ Aya: Mais non, c'est la base ! | ¡Qué va, es lo básico!
 ? Le téléphone ne marche pas. | El teléfono no funciona.
 ? Je ne sais pas comment faire. | No sé cómo hacerlo.
 ? Ça marche, à demain ! | ¡Vale, hasta mañana!
+
+#! ───────────── A2 ─────────────
+## A2-1 · Ça te dit ? · ocio
+@ Yanis=m Chloé=f
+Yanis: Chloé, ça te dit un ciné ce soir ? | Chloé, ¿te apetece ir al cine esta noche?
+Chloé: Ce soir ? J'ai la flemme… Je vais rester au calme. | ¿Esta noche? Me da una pereza… Voy a quedarme tranquila.
+Yanis: Allez ! On va voir la nouvelle comédie. Tout le monde en parle. | ¡Venga! Vamos a ver la nueva comedia. Todo el mundo habla de ella.
+Chloé: Bon… Et après, on va manger quelque part ? | Bueno… ¿Y después vamos a comer algo por ahí?
+Yanis: Grave ! Je connais un resto libanais super bon. | ¡Totalmente! Conozco un restaurante libanés buenísimo.
+Chloé: Ça marche. Mais c'est toi qui vas réserver ! | Vale. ¡Pero vas a reservar tú!
+Yanis: Pas de souci, je m'en occupe. | Sin problema, me encargo yo.
+Chloé: On se retrouve où ? | ¿Dónde quedamos?
+Yanis: Devant le cinéma, à vingt heures pile. | Delante del cine, a las ocho en punto.
+> 1: «Ça te dit… ?» (¿te apetece…?) es la forma más natural de proponer un plan entre amigos.
+> 2: «J'ai la flemme» (fam.) = me da pereza. Muy usado por los jóvenes.
+> 5: «Grave !» (fam.) significa «¡totalmente!»; delante de un adjetivo, «muy»: grave bon. «Resto» = restaurante.
+! ça te dit | ¿te apetece…? (fam.)
+! J'ai la flemme | Me da pereza (fam.)
+! Grave ! | ¡Totalmente! ¡Ya te digo! (fam.)
+! Pas de souci | Sin problema
+! On se retrouve où ? | ¿Dónde quedamos?
+! vingt heures pile | las ocho en punto
+? Ça te dit un café demain ? | ¿Te apetece un café mañana?
+? J'ai la flemme de sortir. | Me da pereza salir.
+? On va se retrouver devant la gare. | Vamos a quedar delante de la estación.
+
+## A2-1 · Le grand déménagement · casa
+@ Lucie=f Romain=m
+Lucie: Samedi, on déménage ! Tu vas venir nous aider ? | ¡El sábado nos mudamos! ¿Vas a venir a ayudarnos?
+Romain: Bien sûr. Vous allez louer un camion ? | Claro. ¿Vais a alquilar un camión?
+Lucie: Oui, mon frère va le conduire. On commence à sept heures. | Sí, mi hermano lo va a conducir. Empezamos a las siete.
+Romain: Sept heures ?! Tu rigoles ? | ¿¡A las siete!? ¿Estás de broma?
+Lucie: Non, il y a beaucoup de cartons. Ça va être long. | No, hay muchas cajas. Va a ser largo.
+Romain: Bon, je vais apporter des croissants pour tout le monde. | Bueno, voy a traer cruasanes para todos.
+Lucie: T'es un amour ! Et le soir, on va fêter ça avec une pizza. | ¡Eres un amor! Y por la noche lo vamos a celebrar con una pizza.
+Romain: Là, je suis partant ! | ¡Para eso me apunto!
+> 1: «Déménager» = mudarse de casa; «le déménagement» = la mudanza.
+> 4: «Tu rigoles ?» (fam.) = ¿estás de broma? «Rigoler» es un sinónimo familiar de «rire» (reír).
+> 8: «Être partant» = estar dispuesto, apuntarse a algo.
+! on déménage | nos mudamos
+! Tu rigoles ? | ¿Estás de broma? (fam.)
+! Ça va être long | Va a ser largo
+! T'es un amour ! | ¡Eres un amor! (fam.)
+! fêter ça | celebrarlo
+! je suis partant | me apunto
+? On va déménager en juin. | Vamos a mudarnos en junio.
+? Tu rigoles ? C'est trop tôt ! | ¿Estás de broma? ¡Es demasiado pronto!
+? Je suis partant pour une pizza. | Me apunto a una pizza.
+
+## A2-2 · Le week-end de folie · fiesta
+@ Inès=f Sami=m
+Sami: Alors, ce mariage ? Raconte ! | Bueno, ¿qué tal esa boda? ¡Cuenta!
+Inès: C'était ouf ! On a dansé jusqu'à cinq heures du matin. | ¡Fue una pasada! Bailamos hasta las cinco de la mañana.
+Sami: Cinq heures ! Et tu as dormi ? | ¡Las cinco! ¿Y has dormido?
+Inès: Trois heures… J'ai une tête de déterrée aujourd'hui. | Tres horas… Hoy tengo una cara de muerta viviente.
+Sami: Ha ha ! Et la mariée, elle était comment ? | ¡Ja, ja! ¿Y la novia, qué tal estaba?
+Inès: Magnifique. Et son père a fait un discours trop émouvant. | Preciosa. Y su padre dio un discurso de lo más emotivo.
+Sami: Tu as pleuré ? | ¿Lloraste?
+Inès: Un peu… Tout le monde a pleuré, même le DJ ! | Un poco… ¡Todo el mundo lloró, hasta el DJ!
+> 1: «Raconte !» (¡cuenta!) anima a alguien a contar algo que ha vivido.
+> 2: «C'est ouf» (verlan de «fou», loco) = es una pasada, es increíble. Muy de los jóvenes.
+> 4: «Avoir une tête de déterré(e)» (cara de desenterrado) = tener muy mala cara por cansancio.
+! Raconte ! | ¡Cuenta!
+! C'était ouf ! | ¡Fue una pasada! (verlan, fam.)
+! une tête de déterrée | una cara de muerta viviente (fam.)
+! trop émouvant | de lo más emotivo
+! même le DJ | hasta el DJ
+? On a dansé toute la nuit. | Bailamos toda la noche.
+? C'était ouf, ce concert ! | ¡Ese concierto fue una pasada!
+? Tu as bien dormi ? | ¿Has dormido bien?
+
+## A2-2 · Une journée galère · trabajo
+@ Marion=f Antoine=m
+Antoine: Tu as l'air énervée. Ça s'est mal passé ? | Pareces enfadada. ¿Ha ido mal?
+Marion: Quelle galère ! J'ai raté mon bus ce matin. | ¡Menudo marrón! He perdido el autobús esta mañana.
+Antoine: Aïe ! Tu as pris un taxi ? | ¡Ay! ¿Cogiste un taxi?
+Marion: Non, j'ai couru… et j'ai cassé mon talon ! | No, corrí… ¡y me rompí el tacón!
+Antoine: Oh non ! Et ta réunion ? | ¡Oh, no! ¿Y tu reunión?
+Marion: Je suis arrivée en retard et mon chef a fait la tête toute la journée. | Llegué tarde y mi jefe estuvo de morros todo el día.
+Antoine: Allez, viens, je t'offre un verre. Tu l'as bien mérité ! | Venga, ven, te invito a una copa. ¡Te lo has ganado!
+Marion: Ah, enfin une bonne nouvelle ! | ¡Por fin una buena noticia!
+> 2: «Une galère» (fam.) es una situación complicada y pesada: «Quelle galère !» = ¡menudo lío!
+> 6: «Faire la tête» = estar de morros, enfurruñado.
+> 7: «Je t'offre un verre» = te invito a una copa. «Tu l'as bien mérité» = te lo has ganado.
+! Tu as l'air | Pareces (por tu aspecto)
+! Quelle galère ! | ¡Menudo marrón! ¡Qué lío! (fam.)
+! Aïe ! | ¡Ay!
+! a fait la tête | estuvo de morros
+! je t'offre un verre | te invito a una copa
+! Tu l'as bien mérité | Te lo has ganado
+? J'ai raté le train. | He perdido el tren.
+? Quelle galère, ce trajet ! | ¡Qué lío, este trayecto!
+? Je t'offre un café. | Te invito a un café.
+
+## A2-3 · Perdus à Marseille · viaje
+@ Hugo=m Léna=f Passant=m
+Hugo: On est où, là ? Je suis complètement perdu. | ¿Dónde estamos? Estoy completamente perdido.
+Léna: Moi aussi. Le GPS ne marche plus. | Yo también. El GPS ya no funciona.
+Hugo: Excusez-moi, monsieur ! Le Vieux-Port, c'est loin ? | ¡Perdone, señor! ¿El Puerto Viejo está lejos?
+Passant: Pas du tout ! Vous descendez cette rue et vous tournez à gauche. | ¡Para nada! Bajan esta calle y giran a la izquierda.
+Léna: Merci beaucoup ! Nous sommes arrivés hier et on ne connaît rien. | ¡Muchas gracias! Llegamos ayer y no conocemos nada.
+Passant: Bienvenue à Marseille ! Goûtez la bouillabaisse, hein ! | ¡Bienvenidos a Marsella! ¡Prueben la bullabesa, eh!
+Hugo: Promis ! Et le soir, c'est animé, le port ? | ¡Prometido! ¿Y por la noche hay ambiente en el puerto?
+Passant: Ah, ça bouge ! Vous allez adorer. | ¡Ah, hay mucha marcha! Les va a encantar.
+> 1: «On est où, là ?» es la manera hablada de preguntar dónde estamos.
+> 4: «Pas du tout !» = ¡en absoluto!, ¡para nada!
+> 8: «Ça bouge» (fam.) = hay ambiente, hay marcha. En el sur de Francia se oye mucho «hein» al final de la frase.
+! On est où, là ? | ¿Dónde estamos? (fam.)
+! complètement perdu | completamente perdido
+! Excusez-moi | Perdone
+! Pas du tout ! | ¡Para nada!
+! hein | eh, ¿vale? (muletilla)
+! ça bouge | hay marcha, hay ambiente (fam.)
+? Je suis perdue. | Estoy perdida.
+? Vous tournez à droite. | Gira a la derecha.
+? Nous sommes arrivés lundi. | Llegamos el lunes.
+
+## A2-3 · Le vol annulé · transporte
+@ Agente=f Thomas=m
+Thomas: Bonjour, mon vol pour Montréal est annulé ! Qu'est-ce que je fais ? | Buenos días, ¡mi vuelo a Montreal está cancelado! ¿Qué hago?
+Agente: Je suis désolée, monsieur. Il y a une grève. | Lo siento, señor. Hay una huelga.
+Thomas: Encore une grève ! C'est pas vrai ! | ¡Otra huelga! ¡No puede ser!
+Agente: Il y a un autre vol demain à dix heures. | Hay otro vuelo mañana a las diez.
+Thomas: Et ce soir, je dors où, moi ? | ¿Y esta noche, dónde duermo yo?
+Agente: La compagnie paie l'hôtel. Voici votre bon. | La compañía paga el hotel. Aquí tiene su vale.
+Thomas: Bon, tant pis. Merci quand même. | Bueno, qué se le va a hacer. Gracias de todas formas.
+Agente: Bon courage, monsieur, et désolée encore. | Ánimo, señor, y perdone otra vez.
+> 3: «C'est pas vrai !» = ¡no puede ser! Al hablar, el «ne» de la negación casi siempre desaparece.
+> 7: «Tant pis» = qué se le va a hacer, mala suerte. Es lo contrario de «tant mieux».
+> 7,8: «Merci quand même» = gracias de todos modos; «Bon courage» = ¡ánimo!
+! C'est pas vrai ! | ¡No puede ser! (fam.)
+! une grève | una huelga
+! tant pis | qué se le va a hacer
+! Merci quand même | Gracias de todos modos
+! Bon courage | ¡Ánimo!
+? Mon train est annulé. | Mi tren está cancelado.
+? Tant pis, on part demain. | Qué se le va a hacer, nos vamos mañana.
+? Bon courage pour l'examen ! | ¡Ánimo con el examen!
+
+## A2-4 · Le meilleur kebab du quartier · comida
+@ Bilal=m Jade=f
+Jade: On mange où ? J'ai trop faim. | ¿Dónde comemos? Tengo mucha hambre.
+Bilal: Viens, je connais le meilleur kebab du quartier. | Ven, conozco el mejor kebab del barrio.
+Jade: Meilleur que celui de la gare ? | ¿Mejor que el de la estación?
+Bilal: Bien meilleur ! Et moins cher. Le patron est trop sympa. | ¡Mucho mejor! Y más barato. El dueño es muy majo.
+Jade: Ça a l'air bon… mais c'est plus gras, non ? | Tiene buena pinta… pero es más grasiento, ¿no?
+Bilal: Un peu. Mais c'est le plus délicieux de Paris, je te jure ! | Un poco. ¡Pero es el más rico de París, te lo juro!
+Jade: OK, je te fais confiance. Sauce blanche ? | Vale, me fío de ti. ¿Salsa blanca?
+Bilal: Évidemment, et des frites ! Ça déchire ! | ¡Por supuesto, y patatas fritas! ¡Está de muerte!
+> 3: «Celui de» = el de; sirve para no repetir el sustantivo al comparar.
+> 4: «Bien meilleur» = mucho mejor. Nunca se dice «plus bon»: el comparativo de «bon» es «meilleur».
+> 8: «Ça déchire !» (lit. rompe) = ¡es la bomba!, ¡está genial! Es argot juvenil.
+! J'ai trop faim | Tengo mucha hambre (fam.)
+! Bien meilleur | Mucho mejor
+! Ça a l'air bon | Tiene buena pinta
+! je te jure | te lo juro
+! je te fais confiance | me fío de ti
+! Ça déchire ! | ¡Está de muerte! ¡Es la bomba! (argot)
+? C'est le meilleur restaurant de la ville. | Es el mejor restaurante de la ciudad.
+? Ce gâteau a l'air délicieux. | Este pastel tiene una pinta deliciosa.
+? Je te fais confiance. | Me fío de ti.
+
+## A2-4 · iPhone ou Android ? · tecnologia
+@ Maxime=m Laura=f
+Laura: Je dois changer de téléphone. Tu me conseilles quoi ? | Tengo que cambiar de teléfono. ¿Qué me recomiendas?
+Maxime: Ça dépend. Tu veux le plus beau ou le moins cher ? | Depende. ¿Quieres el más bonito o el más barato?
+Laura: Le moins cher, je suis fauchée ce mois-ci. | El más barato, estoy pelada este mes.
+Maxime: Alors un Android. C'est aussi bien et c'est moins cher. | Entonces un Android. Es igual de bueno y más barato.
+Laura: Et l'appareil photo ? Il est aussi bon ? | ¿Y la cámara? ¿Es igual de buena?
+Maxime: Presque. La différence, franchement, ça ne se voit pas. | Casi. La diferencia, la verdad, no se nota.
+Laura: Super. Et la batterie dure plus longtemps ? | Genial. ¿Y la batería dura más?
+Maxime: Oui, deux jours ! Tu vas kiffer. | ¡Sí, dos días! Te va a molar.
+> 2: «Ça dépend» = depende. Es una respuesta muy frecuente antes de comparar opciones.
+> 3: «Être fauché(e)» (fam.) = estar sin blanca, pelado.
+> 8: «Kiffer» (argot, del árabe) = encantar, molar: «je kiffe cette chanson».
+! Tu me conseilles quoi ? | ¿Qué me recomiendas?
+! Ça dépend | Depende
+! je suis fauchée | estoy pelada, sin blanca (fam.)
+! franchement | sinceramente, la verdad
+! ça ne se voit pas | no se nota
+! Tu vas kiffer | Te va a molar (argot)
+? Je suis fauché jusqu'à la fin du mois. | Estoy sin blanca hasta final de mes.
+? Il est aussi rapide que l'autre. | Es igual de rápido que el otro.
+? Je kiffe cette chanson ! | ¡Me mola esta canción!
+
+## A2-5 · Les colonies de vacances · recuerdos
+@ Papa=m Nina=f
+Nina: Papa, tu allais en colonie de vacances quand tu étais petit ? | Papá, ¿ibas de campamento cuando eras pequeño?
+Papa: Oui, tous les étés ! On dormait sous la tente. | ¡Sí, todos los veranos! Dormíamos en tienda de campaña.
+Nina: Trop bien ! Et vous faisiez quoi ? | ¡Qué guay! ¿Y qué hacíais?
+Papa: On faisait des randonnées, on chantait autour du feu… | Hacíamos excursiones, cantábamos alrededor del fuego…
+Nina: Et tu avais des copains ? | ¿Y tenías amigos?
+Papa: Plein ! Mon meilleur pote s'appelait Fred. On faisait des bêtises. | ¡Un montón! Mi mejor colega se llamaba Fred. Hacíamos travesuras.
+Nina: Quelles bêtises ? | ¿Qué travesuras?
+Papa: Ça, c'est un secret ! | ¡Eso es un secreto!
+> 1: «La colonie de vacances» (o simplemente «la colo») es el campamento de verano para niños.
+> 3: «Trop bien !» = ¡qué guay! Los niños y los jóvenes lo dicen constantemente.
+> 6: «Plein !» (fam.) = ¡un montón!; «un pote» = un colega; «faire des bêtises» = hacer travesuras.
+! Trop bien ! | ¡Qué guay! (fam.)
+! tous les étés | todos los veranos
+! Plein ! | ¡Un montón! (fam.)
+! Mon meilleur pote | Mi mejor colega (fam.)
+! On faisait des bêtises | Hacíamos travesuras
+? Quand j'étais petite, j'allais en colonie. | Cuando era pequeña, iba de campamento.
+? On chantait autour du feu. | Cantábamos alrededor del fuego.
+? C'était trop bien ! | ¡Era muy guay!
+
+## A2-5 · Le quartier d'avant · ciudad
+@ Monsieur_Blanc=m Aïcha=f
+Aïcha: Vous habitez ici depuis longtemps, Monsieur Blanc ? | ¿Vive usted aquí desde hace mucho, señor Blanc?
+Monsieur_Blanc: Depuis cinquante ans ! Avant, c'était un vrai village. | ¡Desde hace cincuenta años! Antes era un pueblo de verdad.
+Aïcha: Ah bon ? Il y avait des magasins ? | ¿Ah, sí? ¿Había tiendas?
+Monsieur_Blanc: Une boulangerie, une boucherie… Tout le monde se connaissait. | Una panadería, una carnicería… Todo el mundo se conocía.
+Aïcha: Et maintenant, il y a surtout des bureaux. | Y ahora hay sobre todo oficinas.
+Monsieur_Blanc: Oui, c'était mieux avant, comme on dit ! | Sí, ¡antes todo era mejor, como se suele decir!
+Aïcha: Vous n'exagérez pas un peu ? | ¿No exagera usted un poco?
+Monsieur_Blanc: Peut-être… Mais le pain était meilleur, ça, c'est sûr ! | Quizá… Pero el pan era mejor, ¡eso seguro!
+> 1,2: «Depuis» + duración = desde hace: depuis cinquante ans.
+> 6: «C'était mieux avant» es una frase hecha, algo irónica, de quien siente nostalgia por el pasado.
+> 8: «Ça, c'est sûr !» = ¡eso seguro!, ¡de eso no hay duda!
+! depuis longtemps | desde hace mucho
+! un vrai village | un pueblo de verdad
+! c'était mieux avant | antes todo era mejor
+! comme on dit | como se suele decir
+! ça, c'est sûr | eso seguro
+? J'habite ici depuis dix ans. | Vivo aquí desde hace diez años.
+? Avant, il y avait une boulangerie. | Antes había una panadería.
+? Tout le monde se connaissait. | Todo el mundo se conocía.
+
+## A2-6 · Fais gaffe ! · deporte
+@ Coach=m Ines=f
+Coach: Allez, Ines ! Lève les genoux ! Plus haut ! | ¡Venga, Ines! ¡Levanta las rodillas! ¡Más alto!
+Ines: Je n'en peux plus, coach… | No puedo más, entrenador…
+Coach: Respire ! Ne t'arrête pas maintenant ! | ¡Respira! ¡No pares ahora!
+Ines: Ouf… Je peux boire un peu d'eau ? | Uf… ¿Puedo beber un poco de agua?
+Coach: Vas-y, mais pas trop. Et fais gaffe à ton genou. | Adelante, pero no mucho. Y ojo con la rodilla.
+Ines: Ça va, il ne me fait plus mal. | Tranquilo, ya no me duele.
+Coach: Bien. Encore un effort ! Dernier tour ! | Bien. ¡Un último esfuerzo! ¡Última vuelta!
+Ines: C'est toujours le dernier tour avec toi ! | ¡Contigo siempre es la última vuelta!
+> 1,3: El imperativo da órdenes: lève, respire, ne t'arrête pas. Con «tu», los verbos en -er pierden la -s: tu respires → respire !
+> 5: «Fais gaffe !» (fam.) = ¡ten cuidado!, ¡ojo! Equivale a «fais attention».
+> 5: «Vas-y !» = ¡adelante!, ¡dale! Delante de «y» el imperativo de «aller» recupera la -s.
+! Allez | ¡Venga! ¡Vamos!
+! Ouf | ¡Uf!
+! Vas-y | ¡Adelante! ¡Dale!
+! fais gaffe | ten cuidado, ojo (fam.)
+! Encore un effort ! | ¡Un último esfuerzo!
+? Fais gaffe, la route est glissante ! | ¡Cuidado, la carretera resbala!
+? Ne t'arrête pas ! | ¡No pares!
+? Vas-y, je te regarde ! | ¡Dale, te estoy mirando!
+
+## A2-6 · Le premier rendez-vous · amistad
+@ Léo=m Sarah=f
+Léo: Demain, j'ai un premier rendez-vous. Je stresse à mort ! | Mañana tengo una primera cita. ¡Estoy de los nervios!
+Sarah: Détends-toi ! Sois toi-même, c'est le plus important. | ¡Relájate! Sé tú mismo, es lo más importante.
+Léo: Je mets quoi ? Une chemise ? | ¿Qué me pongo? ¿Una camisa?
+Sarah: Oui, mais pas trop classe. Reste simple. | Sí, pero nada demasiado elegante. Sé sencillo.
+Léo: Et on va où ? Au restaurant ? | ¿Y adónde vamos? ¿A un restaurante?
+Sarah: Non, propose un café. C'est plus cool. Et ne parle pas de ton ex ! | No, proponle un café. Es más relajado. ¡Y no hables de tu ex!
+Léo: Promis. Et si ça se passe mal ? | Prometido. ¿Y si sale mal?
+Sarah: Arrête de te prendre la tête ! Tout va bien se passer. | ¡Deja de comerte la cabeza! Todo va a salir bien.
+> 1: «Stresser à mort» (fam.) = estar nerviosísimo. «À mort» intensifica: j'ai faim à mort.
+> 2: Imperativos irregulares: «sois» (être), «aie» (avoir). «Détends-toi» = relájate.
+> 8: «Se prendre la tête» (fam.) = comerse la cabeza, agobiarse.
+! un premier rendez-vous | una primera cita
+! Je stresse à mort | Estoy de los nervios (fam.)
+! Détends-toi | Relájate
+! Sois toi-même | Sé tú mismo
+! ton ex | tu ex
+! te prendre la tête | comerte la cabeza (fam.)
+? Sois patient ! | ¡Ten paciencia!
+? Ne te prends pas la tête ! | ¡No te comas la cabeza!
+? Détends-toi, tout va bien. | Relájate, todo va bien.
 `;
